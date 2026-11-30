@@ -50,6 +50,7 @@ House Stark (and per book canon).
 | Knows | In the bakehouse (day 16): she wears a kerchief 'because of Jon'; Jon is 'my friend… He made me a wolf. Out of wood'; she knows the Watch vows; promised 'I won't make it harder for him'; said: 'You love him a bit too. Don't you, my lady. Under it.' | Ch. 002, exch. 0017 | 1 |
 | Knows | Told her: keep to the kitchens, no hall, yard, godswood or walls; hair covered; eyes down to the king's people | Ch. 002, exch. 0017 | 1 |
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
+| Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0029 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

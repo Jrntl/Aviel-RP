@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0029, 2026-11-30T19:17:21Z
+- **Last checkpoint:** Exchange 0030, 2026-11-30T19:57:07Z
 - **Gaps:** none
 
 ---
@@ -1880,6 +1880,175 @@ That's roughly **40 hit points** in total, which would leave her with nothing fo
 If you agree, I'll record the precedent ("her healing restores damage; it doesn't undo lasting injury; restoration magic is the open question") and write the scene. Or choose (b) or (c) instead.))
 
 <!-- /exchange 0029 -->
+
+#### Exchange 0030
+<!-- exchange: 30 | id: bb91d9a8-9f2f-4fdd-8369-7639754febc5 | kind: transcribed | label: jsonl-match | sha256: 66f0b21c8f076c40bb87779391ab6cf28011efe4dfd020ce335cb9d90feb1e02 | time: 2026-11-30T19:18:29Z -->
+
+**Player:**
+
+> Agreed, go with the refined (a)
+>
+> The question is, Bran was asleep not only because of his injury, but because of the three eyed crow
+
+**GM:**
+
+((OOC: Recorded and applied as you agreed. Her dossier now carries the precedent: her healing restores what damage took, but not what is destroyed. Whether *lesser restoration* could ever reach such an injury is listed as an open question for when she gets it.
+
+And yes, the three-eyed crow fits. Her light mends Bran's body completely. He sleeps on anyway, because the sleep was never only his wounds.))
+
+---
+
+**AVIEL**
+
+She put her hands on him.
+
+There was no deciding, at the end. She had thought there would be; she had knelt there with her palms an inch above his chest and Hesperiel's voice in her head and Maester Luwin running, and she had thought, *now I'll decide.* And then Bran's breath caught at the bottom, rattling, and did not come again for a long moment, and her hands were on him before the moment ended. One flat on his chest, over his heart, through his torn tunic. One on his forehead, in the blood.
+
+"Hold on," she told him. "Hold on with both hands. You promised."
+
+The light came out of her.
+
+She had done this before. Not often. A burned scullion once, in the tavern kitchen, when the fat caught; a Fist recruit in the crypts with his arm opened to the bone; a little boy in the orphanage, the fever winter, who had lived. Each time it had felt the same: as though there were a warm pool somewhere deep inside her, under her breastbone, golden and still, and she had put her hands down into it and cupped them and lifted, and the warmth had run up her arms and out through her palms into whoever was hurt. She did it now. The first touch, the small one, the one that was hers as an aasimar, went into him all at once, a quick bright gush of rose and gold under her hands, and she felt it take hold somewhere in the dark of him like a hook in water.
+
+Then she reached for the pool. All of it.
+
+She poured it into him. Not carefully, not a little at a time as the sergeant's priest had taught her to husband it in the crypts. All of it, as fast as it would go. She felt it leave her, the whole warm golden weight of it running out down her arms and through her palms like water out of a cracked jug, and she heard herself saying words, low and quick, in the tongue she had always said them in, the tongue the light had taught her in dreams before she could remember, words that meant *mend, mend, mend, hold, live,* over and over. And under her hands, where his chest rose and fell, she felt the light going down into him and finding the broken places, one by one, and closing over them like warm wax.
+
+She heard the bones.
+
+It was not loud. It was the smallest sound, a series of soft wet clicks and grinds, like someone working a stiff joint, like ice settling on a pond. His arm first, the one underneath him; she felt it shift against the cobbles and straighten. Then his skull, under her left hand, where the blood was; she felt something give and settle, the way a cracked crock settles when you press its pieces together. Then his legs. Down there, below her hands, she heard them, the shin and the thigh of the one that was bent the wrong way, grinding, and moving, and turning slowly back into the shape of a leg. Someone behind her made a sound like a man being sick.
+
+The pool was empty. She felt the bottom of it, dry and cold. She had nothing left of it.
+
+She had three more. The prayers. The ones that took something out of her deeper down, that she could only do three times between one night's sleep and the next. She did not hesitate. She said the first one, with her hands on him, and felt it go out, a great warm flare; and the second; and the third, which took her breath with it, so that for a moment the yard went grey and swam, and she was kneeling on the cobbles with her hands on a boy's chest and her own heart going too slow and nothing, nothing at all, left in her anywhere.
+
+The light went out of her palms.
+
+She knelt there, panting, and looked down.
+
+Bran's face was no longer white. It was pale, still, but there was colour in it, a faint pinkness at the cheeks and the lips, as though he had been sleeping in the sun. The blood under his head had stopped spreading. His breath went in and out, slow and deep and even, without the rattle; she could see his chest rising under her hand. His arm lay straight at his side. His legs lay straight on the cobbles. If she had not seen them before, she would never have known.
+
+His eyes did not open.
+
+"Bran," she said. "Bran. You can wake up now."
+
+He did not.
+
+She felt it then, under her right palm, where her hand still lay flat on his chest, low down, almost at the ribs: something the light had gone down into and not been able to close. A place in his back, deep, behind everything, where the pool had flowed and flowed and found nothing to take hold of. Not a wound. Not broken, the way the bones had been broken. Gone. Like a rope cut through, and the two ends lying a finger's breadth apart, and no light in the world able to tie them.
+
+Below it, she could feel nothing at all. Nothing in his legs. No warmth answering, no pulse of pain, no life of any kind. Just the bones, mended, and straight, and as dead as wood.
+
+"No," she whispered. "No, no, no—"
+
+"Child."
+
+A hand on her shoulder. She looked up. Maester Luwin was standing over her, with his grey robes in his fist and his chain swinging, and his face—
+
+She had never seen a face like that. Not in the Gate, not anywhere. It was white as Bran's had been, and his mouth was open, and his eyes were enormous, looking not at her but at her hands, still flat on Bran's chest, where the last faint glow of rose and gold was fading out of the skin. Behind him, in a ragged half-circle at the edge of the little yard, there were people. Grooms. Guardsmen. Two of the kitchen girls. Hodor, huge and frightened, with his hands over his mouth. A man in a crimson Lannister cloak. All of them staring. All of them silent. Ghost stood among them, white and still, with his red eyes on her.
+
+And in the arched gate on the far side, holding herself up with one hand on the stone, with her auburn hair half fallen from its pins and her face gone grey as ashes, was Lady Catelyn.
+
+She had seen. Aviel knew it at once. She had seen everything.
+
+"His legs," Aviel said to Maester Luwin. Her voice came out cracked. She did not seem to be able to make it do anything else. "I fixed his legs. The bones. But there's something in his back. I can't— I couldn't— there's nothing left." She looked down at her hands. They were shaking. "I'm sorry. I'm sorry. I tried. I didn't have enough."
+
+---
+
+**BRAN**
+
+He was falling.
+
+He had been falling for a long time. There was no tower any more, no window, no golden knight, no queen; only the falling, through grey, through mist, through a cold so deep it was like being inside the Wall. The ground was somewhere below him. He could not see it. He knew it was there.
+
+*Fly,* said a voice.
+
+He did not know where it came from. It came from everywhere. It was cracked and harsh and old, older than Old Nan, older than the stones of the First Keep; it sounded like a crow, if a crow could talk.
+
+*I can't fly,* Bran said. *I can't. I don't know how.*
+
+*Then you will die.*
+
+He fell. The grey went past him. Far below, through the mist, he began to see things: the whole of the world spread out like a map, but alive, moving. Winterfell, very small. Mother, in a room, crying. Father, on a road, riding south. Robb, alone in a great hall, with a sword across his knees. The Wall, far off in the north, white and endless; and behind it, beyond it, a darkness in the snow, a cold that went down and down into the heart of the world, and things moving in it, pale things, with eyes like blue stars—
+
+*Fly,* said the crow. *Or die.*
+
+He did not want to die. He was so frightened. And so cold.
+
+And then, beneath him, there was a light.
+
+It came up out of the grey like dawn. Not white, like the cold in the north. Warm. Rose and gold, the colours of the sky in the morning before the sun has quite come up over the wolfswood; it rose up under him, soft and enormous, like a pair of great cupped hands, and the falling slowed. Not stopped. Slowed. He was still falling, but gently now, as a leaf falls, and the warmth came up round him and through him and into his bones, and the cold went out of him, and he could breathe.
+
+*Hold on,* said a voice, far off. Not the crow. A woman's voice, low and husky and very frightened. *Hold on with both hands. You promised.*
+
+*I'm holding on,* Bran said. *I'm holding on, I am.*
+
+And above him, very close now, he felt something turn its attention toward the light. Something old and patient and enormous, perched somewhere he could not see, like a crow on a branch above a well, looking down into it. He felt it look at the rose-gold light beneath him for a long, long time.
+
+*Ah,* it said, softly. *There you are.*
+
+---
+
+**CATELYN**
+
+They carried him to his own bed in the tower above the bridge, the bed he had slept in since he was out of the cradle, and Maester Luwin cut his clothes away and examined him for an hour, and then another, while Catelyn sat on the stool at his bedside and held his hand and did not let go.
+
+The girl sat on the floor in the corner.
+
+Catelyn had not told her to come. Nobody had. Luwin had lifted Bran onto a door they had brought for a litter, with Hodor and Jory, and Catelyn had walked beside it with her hand on her son's, through the yards, across the bridge, up the stair, and somewhere in all of it she had looked back and seen the girl following, ten paces behind, small and grey-faced and stumbling, with her hair all down and her hands held out a little in front of her as though they belonged to someone else. When they reached Bran's chamber she had stopped at the door. And then, when nobody sent her away, she had come in, and gone to the corner, and sat down on the rushes with her knees drawn up and her back against the wall, and she had been there ever since. She had not said a word. She had not moved.
+
+Catelyn had not looked at her. She could not, yet. She looked at Bran.
+
+He was sleeping. That was what he looked like: a boy asleep. His face was quiet and his cheeks had colour in them and his breath went in and out, slow and even, and his hair lay soft on the pillow, and if she had not seen him lying at the foot of that tower with his legs twisted under him and the blood spreading under his head, she would have bent and kissed his brow and told him it was time to get up. She had seen. She had been at the window of the sept when the wolves began. She had seen Ghost going across the yard, white, like an arrow, and seen where he was going, and she had known, the way a mother knows, before she knew anything; and she had run. And she had come through the gate of that little yard and seen her son broken on the stones, and a girl kneeling over him, with light coming out of her hands.
+
+*Light.*
+
+She had prayed to the Seven her whole life. She had lit candles to the Mother for every one of her children, and the Smith, and the Warrior, and the Crone, and kept vigil in septs and learned the prayers, and she had believed, she still believed, that the gods watched over the world and answered, sometimes, in their own way, in their own time. She had never once in her life seen them answer. Not so that you could see it. Not with light, rose and gold, pouring out of a kitchen girl's palms into a dying boy, and bones grinding back into their places under it, and the colour coming up into a white face like dawn coming up over a field.
+
+Luwin straightened, at last, from the bed. He was very slow about it. His face was grey and old, older than Catelyn had ever seen it.
+
+"My lady," he said.
+
+"Tell me."
+
+"His skull was cracked. It's whole. His arm was broken in two places. It's whole. His right leg was—" He stopped. "The bones of both his legs are whole, my lady. Straight, and set, and knit, as though they'd had a month to mend and the best bonesetter in Oldtown to see to them. I've never seen the like. I've never read of the like, in all the Citadel." He drew breath. "There's nothing else broken. Nothing bleeding inside him that I can find. His heart is strong. By every measure I know, he is a healthy boy asleep."
+
+"Then why won't he wake?"
+
+Luwin did not answer.
+
+"Maester," said Catelyn. "Why won't my son wake?"
+
+"I don't know," said Luwin, very low. "I don't know, my lady. There's no wound left to keep him under. It may be the blow to his head. Sometimes, after such a fall, the mind needs time to come back to the body, even when the body's mended. It may be days." He hesitated. "And his back, my lady. Low in his back. There's a place where—" He stopped again. "I'll know more when he wakes. If he can feel his legs. I'm not certain he'll be able to."
+
+Catelyn closed her eyes.
+
+When she opened them again, she was looking at the corner of the room.
+
+The girl had not moved. She sat on the floor with her knees drawn up and her arms round them and her face turned toward the bed, toward Bran; and her face was the colour of whey, and wet. She was crying. Not loudly. Not at all, really; there was no sound. The tears were just there, running down her face and dripping off her chin onto her grey skirt, steadily, as though they had been running for an hour and she had stopped noticing them. Her eyes were open, and fixed on Bran, and they were not lit. Not at all. For the first time since Catelyn had seen her ride in through the Hunter's Gate, the girl's eyes were dull: a flat, dark, ordinary gold, like old coins, like a candle with the flame gone out.
+
+*There's nothing left,* she had said, in the yard. *I didn't have enough.*
+
+Catelyn looked at her for a long time.
+
+She did not know what the girl was. She did not know where she came from, or what had sent her, or what had put her under the white tree, or what that light had been. She did not know if it came from the Seven or the old gods or something else, something worse, something no septon or maester had a name for. She was afraid of it. She was more afraid of it now than she had been on the first day, and she had been afraid then.
+
+But Bran was breathing. His skull was whole, and his arm, and his legs were straight. He had been dying on the stones of that yard, and he was not dying now. And the creature who had done it was sitting on the floor of his room in the rushes, emptied out like a cup, weeping for the one thing she had not been able to mend.
+
+Catelyn let go of Bran's hand. It was the first time she had let go of it in two hours. She stood up. She crossed the room, slowly, her skirts whispering in the rushes, and stood over the girl in the corner, and looked down.
+
+The girl looked up at her. Her face was wet and blank and very young.
+
+Catelyn did not know what she was going to say until she said it.
+
+"Get up," she said. "You'll take a chill on that floor. There's a chair by the hearth."
+
+The girl stared at her.
+
+"Get up," said Catelyn again, more gently. She held out her hand.
+
+<!-- /exchange 0030 -->
+
+<!-- session resumed at 2026-11-30T19:56:41Z | marker-id: resume:8764c474-f715-453c-9705-939c00d101d5 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
