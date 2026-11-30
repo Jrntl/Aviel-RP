@@ -2,20 +2,59 @@
 
 > Hidden truths, plots, and information the player has not discovered (`CLAUDE.md` §5). **Never reveal these outside of play.** A secret is revealed only when the PC learns it in-story; then mark it revealed and record it in `player/character.md` → Knowledge. Unplayed facts here yield to anything established on-page (`CLAUDE.md` §7).
 >
-> New campaign: no secrets, plots, or off-screen developments from any other campaign (including Aeralith-RP, Raya-RP) carry over. Populate only after Session Zero.
+> New campaign: no secrets, plots, or off-screen developments from any other campaign (including Aeralith-RP, Raya-RP) carry over. Prepared in Session Zero, 2026-11-30 (brief §8, step 5).
 
 ## Active Secrets
 
-<!--
-### <Short title>
+### The source: why she loops (the core secret)
 
-- **Truth:**
-- **Who knows:**
-- **Who suspects:**
-- **Clues available:**
-- **Consequences if revealed:**
-- **Related files:**
--->
+- **Truth:** Two powers hold Aviel, for opposite ends.
+  1. **Hesperiel** (her angelic guide) is a deva of Lathander, the Morninglord of Faerûn: a psychopomp, sent at her death to carry her soul to the dawn. He had watched over her since her birth at her father's request (below), and at her death he would not let her go. He **stole her soul** and fled with it across the edge between worlds, to a place no god of Faerûn could follow and take her back.
+  2. At the edge, they fell into **the river of the weirwoods**: the green, timeless memory of the old gods, the gathered dead greenseers of Westeros. The old gods caught the stray soul and **bound it as a thread they can rewind**. They gave her a body again (her own, as it was at her death, with her gear) and laid her beneath a heart tree in the wolfswood. The old gods want a weapon against the Long Night: a living soul that can see the future by dying, and does not break.
+- **Hesperiel is bound into the loop with her.** He is the only being who **remembers every loop** as she does. He can reach her only in dreams, and through the light of her Radiant Soul (her wings are his gift, made of his own feathers' pattern; she does not know it). He cannot act in the world. He knows Faerûn and the planes; he knows nothing of Westeros beyond what she sees.
+- **His agenda:** keep her. He loves her, truly and possessively; he helps her survive, comforts her, teaches her, and lies to her by omission about what he did. He fears the old gods will use her up. He is jealous of anyone she grows close to; because he remembers the loops, he can come to *prefer* a loop in which a rival never mattered to her. He will **never** kill her or cause her death directly (he cannot act in the world), but in dreams he may shade his advice, at most, toward the outcome he wants. Dark, obsessive, devoted; not a villain, not safe.
+- **The old gods' agenda:** prepare her against the Others. They are not kind and barely personal: cold, ancient, slow, speaking in leaves and red sap. They will let her die as many times as it takes.
+- **Who knows:** Hesperiel (his own part; he knows the old gods hold the loop, not why). The old gods. **Bloodraven** (the three-eyed crow) perceives her as a knot in the river, a stretch of time that repeats; he sees faint echoes of erased loops, as greenseers see the past, but does not know who she is or why. Nobody else.
+- **Clues available:** her wings' feathers match the light in her dreams; the heart tree she wakes under; déjà vu in greenseers (Bran later, if he becomes one); dreams of falling through a river of white branches; Hesperiel's evasions about how she died and what came after; the cold roots when she tries to tell (below).
+- **Consequences if revealed:** to her: her trust in Hesperiel breaks or deepens, her choice; the road to the late-game power opens (below).
+
+### Her name, and her parentage (provisional, may be shaped by play)
+
+- **Truth:** her father was **Ormael**, a deva of Lathander who loved a mortal: **Wenna**, a Lower City singer, who died bearing her. Before she was born, Ormael named her soul **Aviel**; the name was spoken over her and she remembered it before she could remember anything. Ormael could not stay in the mortal world; he asked his companion Hesperiel to watch over her. The orphanage named her Nell. Ormael does not know what Hesperiel did at her death.
+- **Who knows:** Hesperiel. (Ormael, in Faerûn, out of reach.)
+- **Clues available:** her insistence on her name; her singing (her mother's gift); Hesperiel's slips (he calls her by the name before she tells it to him; he knows songs Wenna sang).
+- **Status:** the brief leaves her parentage open for play. This is the GM's working answer; if play gives cause, it may change before it is revealed.
+
+### Her first death (to surface in fragments)
+
+- **Truth:** in Baldur's Gate, at 22, she died in a Lower City cellar. **Bram Hollis**, a dockhand she had fed in the tavern kitchen for two winters, fell to the murder-worship of Bhaal and took **Pip**, a little girl from her old orphanage, into the cellar. Aviel went down after them alone, her sword sheathed, to talk him out of it (the tenet of Peace). She kept talking while he cut her. Pip ran out and lived. Aviel's last thought was that she was not finished yet.
+- **Why it matters:** that stubbornness is what held her soul at the edge, and what made Hesperiel love her. Her body was left in the cellar; in Faerûn she is dead.
+- **Who knows:** Hesperiel. (Bram Hollis and Pip, in Faerûn.)
+- **Fragments, in order of surfacing:** the smell of a wet cellar; a child's voice; a man she knew by name; a knife she did not draw against; Pip running up the stairs; the light that came for her and did not take her where it should have.
+
+### The secrecy (Return by Death cannot be told)
+
+- **Truth:** when she tries to tell anyone of the loop, by word, writing or sign, **time stops**: the world goes grey and still, and **white roots with red sap** come up through the floor, the earth, the air, and close through her chest around her heart: cold, old, whispering like a heart tree's leaves. It is the old gods keeping the river's secret. The pain is total; she cannot breathe. If she stops trying, time resumes and she is left shaking, the listener having seen nothing but a sudden pause.
+- **Escalation:** if she persists, the roots crush her heart and she dies (and loops). From the **third** attempt in any one loop, the roots may close on the **listener's** heart instead, and the listener dies of a stopped heart. Applies once established by in-play attempts; the escalation is GM-only until it happens.
+- **Exception:** heart trees already know. Speaking the truth aloud **to a heart tree alone** brings no roots. (She can learn this only by trying.)
+
+### The late-game power (GM-only; form secret until earned)
+
+- **Form:** **the Dawn Return.** She may carry **one** person's memory back with her through a reset: one soul who remembers the loop with her. Once chosen, that person remembers every later loop too (and keeps the burden). The choice can be changed only at great cost (decided when it arises).
+- **Conditions, all required:** she has learned (1) how she died in Faerûn, (2) that Hesperiel stole her soul, (3) that the old gods hold the loop, and (4) the truth of her name; then she kneels at a heart tree and speaks the whole truth to it, and the tree answers. Not before most of the story has passed.
+- **Hesperiel's reaction:** he will fear it, because the person she chooses will share what until then only he shared with her.
+
+## Return by Death — Anchors (GM-only)
+
+> The rules are in `world/rules.md` → Return by Death. Anchors are fixed here; she learns where she wakes only by dying. Anchor snapshots go in `loops/` once the engine exists.
+
+| # | Anchor | Status |
+|---|--------|--------|
+| 1 | The first moment she wakes after being found by the hunting party in the wolfswood (exact place and hour fixed by play; the snapshot is taken then) | **Current** from that moment |
+| 2 | Provisional: the morning after the royal court's arrival at Winterfell (the day after the welcome feast) | Planned; moves only if play makes another turning point fit better |
+| 3 | Provisional: the morning after Bran's fall, or after whatever event takes its place | Planned |
+
+- An anchor moves only forward, and only at turning points the GM sets here before they are reached.
 
 ## Plots in Motion
 
@@ -23,7 +62,11 @@
 
 | Plot / consequence | Instigator | Goal | Progress | Next step | Last advanced |
 |--------------------|------------|------|----------|-----------|---------------|
-|                    |            |      |          |           |               |
+| Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | He has not yet spoken to her in Westeros | First dream on her first night in Westeros: comfort, her name, a warning that this world is cruel | Session Zero |
+| A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
+| The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival through the weirwoods | Watches through Winterfell's and the wolfswood's heart trees; after her first loops, begins to see echoes | Session Zero |
+| The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
+| The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | On the kingsroad, about a month from Winterfell | Raven to Winterfell announcing the king's coming (canon clock) | Session Zero |
 
 ## Off-Screen Developments
 
@@ -31,7 +74,9 @@
 
 | Campaign day / date | Development | Who knows | Related plot |
 |---------------------|-------------|-----------|--------------|
-|                     |             |           |              |
+| Before day 1 (298 AC) | Jon Arryn dies in King's Landing (book canon: poisoned with the tears of Lys by Lysa Arryn at Littlefinger's urging). Lysa flees with her son to the Eyrie. Robert sets out north with his court. | Canon per book; Lysa, Littlefinger | The royal progress north |
+| Before day 1 | Beyond the Wall, Ser Waymar Royce and Will are killed by the Others (AGOT prologue); Gared flees south, deserting | Gared | Canon clock |
+| Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
 
@@ -39,10 +84,22 @@
 
 | News | Origin and date | Carriers (raven, rider, ship, rumour) | Has reached | Form / distortion | Expected next |
 |------|-----------------|----------------------------------------|-------------|-------------------|---------------|
-|      |                 |                                        |             |                   |               |
+| Jon Arryn is dead | King's Landing, before day 1 | Ravens; riders; court gossip | The south, the Vale, the Riverlands | "A fever took him"; in the Vale, whispers of more | Winterfell: by the king's raven (canon clock, about day 4) |
+| The king rides north | King's Landing, before day 1 | Raven to Winterfell; the progress itself; heralds | Lands along the kingsroad | That Robert comes to visit his old friend; that he means to name Ned Hand (rumour at court) | Winterfell, about day 4 |
+| A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | — | — | Winterfell on the party's return |
 
 ## Revealed Secrets
 
 | Secret | Revealed in | How | Who learned it |
 |--------|-------------|-----|----------------|
 |        |             |     |                |
+
+## Invented Names (GM-only, binding)
+
+| Name | What | Where recorded |
+|------|------|----------------|
+| Hesperiel | Her angelic guide; deva of Lathander, psychopomp | Active Secrets |
+| Ormael | Her father (provisional), deva of Lathander | Active Secrets |
+| Wenna | Her mother (provisional), Lower City singer, died bearing her | Active Secrets |
+| Bram Hollis | Dockhand of Baldur's Gate, Bhaal worshipper, her killer | Active Secrets |
+| Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

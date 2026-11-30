@@ -15,3 +15,4 @@
 | 2026-11-30T07:33:28Z | `world/canon.md` | 685cd5a29e46 |
 | 2026-11-30T07:33:30Z | `campaign/state.md` | d74d55385884 |
 | 2026-11-30T07:35:01Z | `world/rules.md` | 30e7c907ba34 |
+| 2026-11-30T07:37:26Z | `secrets/secrets.md` | d95d40665822 |
