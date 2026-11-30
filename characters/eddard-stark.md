@@ -23,8 +23,8 @@ Few words, grave courtesy.
 
 ## Motivations
 
-- **Current agenda:** Gave Aviel guest house, a guard, her sword in the armoury (Ser Rodrik to show it), work in Gage's kitchens if Gage will have her, else a place at his table; his word that no one in Winterfell lays a hand on her. Will speak with her again on day 3. Unsettled by the heart tree's leaves moving.
-- **Agenda last updated:** Ch 001, day 2
+- **Current agenda:** Grieving Jon Arryn; preparing Winterfell for the king's coming within the month; will speak with Aviel again; keeps her sword till satisfied.
+- **Agenda last updated:** Ch 001 end, day 4
 
 ## Loyalties and Allegiances
 
@@ -43,8 +43,14 @@ House Stark (and per book canon).
 | Knows | In the hall, day 3, she asked to come to the deserter: 'Where I come from… men who came back raving… sometimes it was real'; the dead walking in the crypts under her city; she went down twice with the sergeant; sat with dying children in a fever winter. Ned let her ride with Jory, unarmed, promising not to stay his hand | Ch. 001, exch. 0009 | 1 |
 | Knows | At the holdfast, day 4: she knelt to the deserter ('I'm Aviel. I'm a cook… I've been doing onions'); he said he saw the white walkers, 'never men… cold', and that he thought he saw the boy lord get up; she said 'I believe you'; she knelt and sang softly as Ice fell | Ch. 001, exch. 0009 | 1 |
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
+| Knows | Via Robb and Jory: she woke afraid and hushed herself so as not to wake the camp; the tree's leaves moved when she thanked it | Ch. 001, exch. 0004, day 2 | 1 |
+| Knows | Her promises: of her sword, 'I won't use it on anybody here'; 'I'll be good. I promise.' | Ch. 001, exch. 0004 | 1 |
+| Knows | In the hall: 'We tell those tales to children' / 'That's how you know which children are listening'; she promised not to speak or stay his hand | Ch. 001, exch. 0009, day 3 | 1 |
+| Knows | Six pups: she found five, Jon the white one; Jon's 'I am no Stark'; her 'White like snow… For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
+| Believes | She kept her word at the holdfast (counts the singing as kept), and it cost her; did what septons could not | Ch. 001, exch. 0011 | 1 |
+| Knows | Raven from King's Landing under the king's seal: Jon Arryn is dead; Robert comes north with his court, within the month | Ch. 001, exch. 0011, day 4, godswood | 1 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 

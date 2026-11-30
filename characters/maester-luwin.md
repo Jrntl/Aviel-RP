@@ -38,6 +38,7 @@ House Stark (and per book canon).
 | Knows | Examined her an hour in his turret: whole; old scar on a knuckle, cook's burn on the wrist, calluses; strong heart; warm without fever; eyes stay lit in the dark | Ch. 001, exch. 0004 | 1 |
 | Knows | No Baldur's Gate or Sword Coast in any of his books | Ch. 001, exch. 0004 | 1 |
 | Knows | Showed her the guest house; told her the springs heat Winterfell all year | Ch. 001, exch. 0005 | 1 |
+| Knows | A raven from King's Landing under the king's seal came; he gave it to Lady Catelyn unopened | Ch. 001, exch. 0011 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

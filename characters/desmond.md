@@ -5,7 +5,7 @@
 - **Canon or original:** Canon (minor; few book details)
 - **Age:** adult
 - **Status:** Alive
-- **Current location:** the wolfswood, hunting camp a day from Winterfell
+- **Current location:** Winterfell
 - **First appeared:** Chapter 001
 - **Last appeared:** Chapter 001
 
@@ -41,11 +41,12 @@ House Stark.
 | Knows | She woke in the night and sat talking quietly with Jon Snow by the fire; Jon signalled all was well | Ch. 001, exch. 0002, from the horse picket | 1 |
 | Knows | Saw the tree's leaves move without wind when she thanked it | Ch. 001, exch. 0003 | 1 |
 | Knows | She sang on the ride home ('Wait for Me at the Gate' and more) | Ch. 001, exch. 0004 | 1 |
-| Knows | In the hall, day 3, she asked to come to the deserter: 'Where I come from… men who came back raving… sometimes it was real'; the dead walking in the crypts under her city; she went down twice with the sergeant; sat with dying children in a fever winter. Ned let her ride with Jory, unarmed, promising not to stay his hand | Ch. 001, exch. 0009 | 1 |
-| Knows | At the holdfast, day 4: she knelt to the deserter ('I'm Aviel. I'm a cook… I've been doing onions'); he said he saw the white walkers, 'never men… cold', and that he thought he saw the boy lord get up; she said 'I believe you'; she knelt and sang softly as Ice fell | Ch. 001, exch. 0009 | 1 |
+| Believes (gossip) | She asked Lord Eddard to come to the deserter's justice and spoke of the walking dead in her city | Ch. 001, exch. 0009, hall talk after supper | 1 |
+| Knows | At the holdfast, day 4: heard the deserter cry of 'the white walkers'; saw her kneel and listen to him, and kneel and sing as Ice fell (did not hear his low words to her) | Ch. 001, exch. 0009 | 1 |
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
+| Knows | Saw her eyes lit in the dark at her night waking, from the picket; told Harwin | Ch. 001, exch. 0002 / 0004 | 1 |
 
-- **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
+- **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 

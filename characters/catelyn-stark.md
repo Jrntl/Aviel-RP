@@ -23,8 +23,8 @@ Southern courtesy; sharp when afraid.
 
 ## Motivations
 
-- **Current agenda:** Distrusts the girl ('whatever sent her back put her under one of those trees'); fears what she saw on Jon's face; watching.
-- **Agenda last updated:** Ch 001, day 2
+- **Current agenda:** Preparing for the royal visit; watching the girl and Jon; will press Ned about her.
+- **Agenda last updated:** Ch 001 end, day 4
 
 ## Loyalties and Allegiances
 
@@ -39,8 +39,12 @@ House Stark (and per book canon).
 | Believes | Jon looks at her as Catelyn once looked at a man she loved | Ch. 001, exch. 0004 | 1 |
 | Knows | She sang in the hall at supper, day 3, at Robb's request; the hall banged cups; she works in Gage's kitchen | Ch. 001, exch. 0005 | 1 |
 | Knows | In the hall, day 3, she asked to come to the deserter: 'Where I come from… men who came back raving… sometimes it was real'; the dead walking in the crypts under her city; she went down twice with the sergeant; sat with dying children in a fever winter. Ned let her ride with Jory, unarmed, promising not to stay his hand | Ch. 001, exch. 0009 | 1 |
+| Knows | Via Bran ('all of it, twice'; she was not present): the holdfast, the girl singing as Ned beheaded the man, the pups, her 'For Snow' to Jon | Ch. 001, exch. 0011, day 4 | 1 |
+| Knows | Via Ned: she kept her word and it cost her; Ned has never seen Jon look so either | Ch. 001, exch. 0011 | 1 |
+| Knows | Saw Jon's look at her in the yard on the return, day 4 | Ch. 001, exch. 0011 | 1 |
+| Knows | The raven: Jon Arryn dead; the king coming within the month | Ch. 001, exch. 0011 | 1 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 

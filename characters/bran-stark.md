@@ -40,6 +40,9 @@ House Stark (and per book canon).
 | Knows | In the hall, day 3, she asked to come to the deserter: 'Where I come from… men who came back raving… sometimes it was real'; the dead walking in the crypts under her city; she went down twice with the sergeant; sat with dying children in a fever winter. Ned let her ride with Jory, unarmed, promising not to stay his hand | Ch. 001, exch. 0009 | 1 |
 | Knows | At the holdfast, day 4: she knelt to the deserter ('I'm Aviel. I'm a cook… I've been doing onions'); he said he saw the white walkers, 'never men… cold', and that he thought he saw the boy lord get up; she said 'I believe you'; she knelt and sang softly as Ice fell | Ch. 001, exch. 0009 | 1 |
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
+| Knows | The pups: each carried one; Jon's 'five trueborn children' speech; the white pup; her 'For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
+| Knows | She said 'good morning, Bran'; at the holdfast he heard parts of the deserter's words to her ('the boy lord', 'I didn't go back') | Ch. 001, exch. 0009 | 1 |
+| Knows | He told Mother everything, twice | Ch. 001, exch. 0011 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

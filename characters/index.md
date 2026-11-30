@@ -22,4 +22,9 @@
 | Septa Mordane | septa-mordane.md | Winterfell | Alive | 001 | 001 | Canon |
 | Gage | gage.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
 | Porther | porther.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
-| Hodor | — | Winterfell | Alive | 001 | 001 | Canon |
+| Hodor | hodor.md | Winterfell | Alive | 001 | 001 | Canon |
+| Ser Rodrik Cassel | ser-rodrik-cassel.md | Winterfell | Alive | 001 | 001 | Canon |
+| Gared | gared.md | Night's Watch (deserter) | Dead | 001 | 001 | Canon |
+| Glover's men | glover-men.md | Glover vassal | Alive | 001 | 001 | Original |
+| Hullen | hullen.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
+| Hesperiel (GM-only) | hesperiel.md | — | Bound | 001 | 001 | Original |

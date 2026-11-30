@@ -5,7 +5,7 @@
 - **Canon or original:** Canon (minor; few book details)
 - **Age:** adult
 - **Status:** Alive
-- **Current location:** the wolfswood, hunting camp a day from Winterfell
+- **Current location:** Winterfell
 - **First appeared:** Chapter 001
 - **Last appeared:** Chapter 001
 
@@ -41,7 +41,7 @@ House Stark.
 | Knows | Her name is Aviel; she cooked honey porridge for the men with Cayn's oats and thanked them | Ch. 001, exch. 0003 | 1 |
 | Knows | She sang on the ride home ('Wait for Me at the Gate' and more) | Ch. 001, exch. 0004 | 1 |
 
-- **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
+- **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 

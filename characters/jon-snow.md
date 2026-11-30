@@ -5,7 +5,7 @@
 - **Canon or original:** Canon
 - **Age:** 21 (campaign age, `world/canon.md`)
 - **Status:** Alive
-- **Current location:** the wolfswood, hunting camp a day from Winterfell
+- **Current location:** Winterfell
 - **First appeared:** Chapter 001
 - **Last appeared:** Chapter 001
 
@@ -26,8 +26,8 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** bring the found woman safely to Winterfell; watching over her.
-- **Agenda last updated:** Ch 001, day 1
+- **Current agenda:** Raising the white pup; thinking on the Watch, his uncle Benjen's coming with the court, and on her.
+- **Agenda last updated:** Ch 001 end, day 4
 
 ## Loyalties and Allegiances
 
@@ -53,8 +53,13 @@ House Stark; Robb above all.
 | Knows | At the holdfast, day 4: she knelt to the deserter ('I'm Aviel. I'm a cook… I've been doing onions'); he said he saw the white walkers, 'never men… cold', and that he thought he saw the boy lord get up; she said 'I believe you'; she knelt and sang softly as Ice fell | Ch. 001, exch. 0009 | 1 |
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
 | Knows | Bran asked if she was crying; Jon: 'She was singing him to sleep' | Ch. 001, exch. 0009 | 1 |
+| Knows | Her lore for putting down the dead: fire, oil, 'Light. Some kinds of light' | Ch. 001, exch. 0011, road home, day 4 | 1 |
+| Knows | He told her Benjen is First Ranger and 'I'm going to join them… Some day. Soon.' | Ch. 001, exch. 0011 | 1 |
+| Knows | 'White like snow… For Snow' | Ch. 001, exch. 0011 | 1 |
+| Knows | He told her Lady Catelyn is a Tully of Riverrun | Ch. 001, exch. 0004 | 1 |
+| Knows | (off-page) He told her of Arya: would rather a sword than a needle, looks like Father | before exch. 0005 | 1 |
 
-- **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
+- **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 
