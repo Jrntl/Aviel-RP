@@ -15,7 +15,7 @@
 
 ## Campaign Setup
 
-- **Campaign title:** Undecided
+- **Campaign title:** Aviel-RP
 - **Starting point in canon:** 298 AC, 8th moon, 1st day; about a month before King Robert's court reaches Winterfell (`world/canon.md` → Campaign Start Point)
 - **Starting region:** the North: the **wolfswood**, about a day's ride from Winterfell
 - **Premise (agreed with player, Session Zero 2026-11-30):** Aviel, an aasimar paladin from Baldur's Gate, sent to Westeros through her death, is found **unconscious, with her gear**, in the wolfswood by a **hunting party** from Winterfell: **Jon Snow, Robb Stark, Theon Greyjoy and Jory Cassel, with company**. Chapter 001 opens with their POVs as they find her. Her first anchor is the moment she wakes (GM-only details in `secrets/`). The only power she has beyond her level is Return by Death (`world/rules.md` → Return by Death).
