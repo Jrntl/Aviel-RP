@@ -1,0 +1,216 @@
+# World and Table Rules
+
+> House rules for how the game is run, decided with the player. See `CLAUDE.md` §1. The GM never fills these in on the player's behalf; blank means undecided.
+
+## Campaign Status
+
+**NEW — NOT YET STARTED.** A fresh campaign set up on 2026-11-30 from the Aeralith-RP repository, following the hand-off brief in `notes/new-campaign-brief.md`. Nothing from Aeralith-RP's story carries over (`world/canon.md` → Campaign Baseline). The table rules below marked **Default** are carried over from Aeralith-RP as it stood at exchange 0761, or were proposed by the player in the brief; each is binding only once the player confirms it in Session Zero.
+
+## Session Zero
+
+> Play does not begin while any **required** item is undecided. A **Default** item is a proposal carried over from Aeralith-RP or from the brief: it counts as undecided until the player confirms or changes it. Record decisions in the section named, then mark the item **Decided** with the date.
+
+| Item | Required | Status | Decided in section |
+|------|----------|--------|--------------------|
+| The PC's character dossier received and recorded: identity, appearance, personality, skills, any magical abilities, documented limitations | Yes | Undecided (drafted in the brief §3, for the player's approval) | `player/character.md` |
+| The PC's background and origins | Yes | Undecided (brief §3; parts GM-only to develop by design) | `player/character.md` → Background |
+| The PC's starting possessions, condition, and Knowledge at campaign start | Yes | Undecided (gear list open, brief §3) | `player/character.md` |
+| Campaign start point (year AC, relation to book events) | Yes | Default (brief §2: 298 AC, about a month before the royal court reaches Winterfell) | `world/canon.md` → Campaign Start Point |
+| Premise, starting location, and political situation at start | Yes | Default (brief §2: found unconscious near Winterfell) | `campaign/state.md` → Campaign Setup; `world/canon.md` → Campaign Start Point |
+| Resolution system — general method | Yes | Default (to confirm) | Resolution System |
+| How the PC fits the resolution system | Yes | Default (to confirm) | Resolution System |
+| Player-character death | Yes | Default (brief §4: Return by Death) | Combat and Danger; Return by Death |
+| Return by Death — anchors, secrecy, memory, reset | Yes | Default (brief §4) | Return by Death |
+| Other permanent outcomes (maiming, capture, loss of abilities) | Yes | Default (to confirm) | Combat and Danger |
+| Lethality wording | Yes | Default (to confirm) | Combat and Danger |
+| Combat reflexes — whether the GM may narrate the PC's reflexive defence (parry, dodge, flinch) or stops before every reaction | Yes | Default (to confirm) | Combat and Danger |
+| PC magic precedence — how the PC's abilities (if any) relate to the setting's magic baseline | Yes | Default (to confirm) | Magic and the Supernatural |
+| Magic baseline in the world | No | Default (to confirm) | Magic and the Supernatural |
+| Content lines and veils; tone | Yes | Default (to confirm; brief §6: nothing veiled) | Content Boundaries |
+| Spoiler tolerance | Yes | Default (to confirm) | Canon and Spoilers |
+| Canon additions (show elements, *Winds of Winter* sample chapters, author statements) | Yes | Default (to confirm) | `world/canon.md` → Additional canon decisions |
+| Canon mysteries policy — how unresolved book mysteries are treated | Yes | Default (to confirm) | `world/canon.md` → Unresolved Canon Questions |
+| Age rule for adult content | Yes | Default (to confirm) | `world/canon.md` → Age-Adjusted Continuity |
+| Secrets visibility — the player agrees not to read `secrets/` (and GM-only sections, commits and PR diffs touching them), or accepts seeing them | Yes | Default (to confirm) | Other House Rules |
+| Campaign format — roleplay or interactive novel | No | Default (brief §2: interactive novel from the start) | Narrative Preferences → Interactive Novel Mode; Delegation |
+| Turn length, style and pacing (including the record check and pacing rules from Aeralith's lessons) | No | Default (to confirm) | Narrative Preferences |
+| Romance | No | Default (brief §5) | Narrative Preferences → Romance |
+| Standing delegations | No | Default (to confirm) | Delegation |
+| Time-skip event roll, chapter titles, drinking contests | No | Default (to confirm) | Travel and Time; Other House Rules |
+| OOC in transcripts — one-line markers or full text | No | Default (to confirm) | Out-of-Character Conventions |
+| Campaign infrastructure (transcript capture) | No | Default (to confirm) | Campaign Infrastructure |
+| Reading copies — at every chapter end, or only on request | No | Undecided (brief §7; the GM recommends on request only) | Other House Rules |
+| PC level advancement | No | Default (brief §3: slow, by milestones tied to what she survives) | Other House Rules |
+
+## Resolution System
+
+> How uncertain outcomes are decided (`CLAUDE.md` §2, Intent and outcome).
+
+- **Method (Default, to confirm):** Narration first, over rolls. Narrative adjudication is primary, grounded in the setting, the PC's documented abilities and D&D build (used as a guideline), the available evidence, the circumstances and credible opposition. Because the PC is built on D&D 5e, rolls are needed somewhat more often than in a purely narrative game, but only when something is genuinely uncertain.
+- **When chance is used (Default, to confirm):** Only when genuine uncertainty remains, for the PC and for NPCs alike. NPCs acting as they do in book canon follow the canon clock (`CLAUDE.md` §6) without rolls; NPCs attempting uncertain things **outside canon** are rolled for. No roll is made when the outcome follows from established fiction or documented capabilities. Before rolling, the GM identifies what is uncertain, the stakes, and what the roll can change. Rolls are for uncertainty in the **world**: a failed roll cannot rewrite an NPC's motives or decide the PC's emotions, relationships or choices.
+- **Dice (Default, to confirm):** Rolls use **D&D 5e d20 mechanics**: d20 + the PC's modifiers against a DC, an Armor Class, or her spell save DC (ability checks, saving throws, attack rolls, spell attacks). NPCs are given matching 5e numbers consistent with their book characterisation. An open **d100 roll-under** is used only for pure-chance questions no statistic covers (weather, a patrol passing) and for the time-skip event roll (Travel and Time).
+- **How rolls are shown (Default, to confirm):** The GM states the DC or target (for d100, the percentage chance) before rolling, and rolls openly. Results are reported transparently and never secretly altered to enforce a plot outcome. Hidden NPC rolls are allowed when disclosing them would reveal facts the PC cannot know. No automatic miracle or catastrophe on a natural 1/20 outside 5e's own attack-roll rules, nor on 1/100 with d100.
+- **NPC spellcasters (Default, to confirm):** NPCs with class-based magic use strict **2014 D&D 5e** class, level, spell-slot, spell-level and advancement rules, described in ASOIAF terms; D&D cosmology is not imported. Wizard and Sorcerer are distinct; multiclassing carries its real costs.
+- **Official material only (Default, brief §1):** the PC's build uses official 5e material only, plus the few house rules recorded here. No homebrew power systems.
+- **How the PC fits the resolution system (Default, to confirm):** Her class and build (`player/character.md`) are a guideline for what she can do and how well; narration leads, and her 5e statistics are used when a roll is made. Her documented abilities always work as written (`CLAUDE.md` §3). **Hit points are a guideline**, not a strict buffer (Combat and Danger).
+
+## Combat and Danger
+
+> Danger is genuine and the PC is not artificially weakened (`CLAUDE.md` §3).
+
+- **Lethality (Default, to confirm):** Maximum, and described in detail. Violence is fast, realistic and often final, as in the books. Dice decide and bind; no softening, no protection.
+- **Injury and recovery (Default, to confirm):** Hit points are a guideline. Wounds are described realistically and can leave lasting injury; some blows can kill regardless of remaining hit points (a bolt to the throat, a knife while she is helpless or asleep). Her documented abilities still apply as written and are never quietly weakened.
+- **Player-character death (Default, brief §4):** The PC dies whenever the dice and the fiction say so, and every death triggers **Return by Death** (below). Her deaths are written in full.
+- **Other permanent outcomes (Default, to confirm):** Maiming and capture are possible; non-lethal injuries last until she dies (Return by Death). Loss of abilities is possible only with a very well-reasoned in-world cause, never a convenient or generic one (`CLAUDE.md` §3), or through her oath (Other House Rules → Oath).
+- **Combat reflexes (Default, to confirm):** The GM may narrate the PC's involuntary reflexes: dodging, flinching, parrying, raising her shield, catching her balance. Abilities she *chooses* to use as a reaction are decisions: outside interactive novel mode the GM stops and asks.
+
+## Return by Death
+
+> The PC's one extraordinary power (brief §4). **Default, to confirm in Session Zero.** The engine support it needs (`loops/` records and a `campaign.py loop` command) is not built yet: it is step 3 of the brief and is done under a maintenance grant before play begins.
+
+- **Trigger:** every death of the PC returns her to the current **return point (anchor)**. There is no other way back.
+- **Anchors:** fixed, GM-only, and held in `secrets/`. Her first anchor is the moment she wakes after being found. An anchor moves forward only at turning points the GM sets; she learns where she wakes only by dying.
+- **Secrecy:** she cannot tell anyone. Trying brings something terrible; its exact form is GM-only.
+- **Memory and cost:** she feels and remembers everything. Pain, fear and trauma accumulate in her mind and are written honestly. No other magical toll.
+- **Body:** injuries that do not kill her stay until she dies; her body resets on death. Only her mind keeps everything.
+- **World reset:** the world returns to the anchor exactly. Every NPC forgets, lovers included. Only she remembers; relationships are rebuilt each loop.
+- **The source** of the power, and a **late-game power** unlocked only when enough truths about the loop have been uncovered, are GM-only and revealed only through play.
+- **Records:** transcripts stay append-only; each loop gets a heading in the chapter ("Loop 3 — waking on day 1 again"). Anchor snapshots, the loop log and per-loop divergence lists live in `loops/` once built (brief §4, Records). NPC Knowledge rows carry the loop they belong to.
+
+## Magic and the Supernatural
+
+> Setting baseline for magic in the world at large.
+
+- **Baseline (Default, to confirm):** Magic is rare, ambiguous, and frightening to most people, as in the books.
+- **PC magic precedence (Default, to confirm):** **Otherworldly.** The PC's abilities come from outside this world and work exactly as documented in `player/character.md`, whatever Westeros's own magic baseline (`CLAUDE.md` §3). To Westerosi eyes they resemble nothing they know; NPCs react on their own terms and knowledge (§4).
+- **Visibility of magic in the world at the campaign start:**
+- **Notes:**
+
+## Travel and Time
+
+- **Travel speed reference:** <!-- e.g. a source or agreed rule of thumb; otherwise reasonable extrapolation, recorded when used -->
+- **Time skips:** See Delegation (`CLAUDE.md` §2).
+- **Event roll on every time skip (Default, to confirm):** Every time skip, whoever starts it, includes a d100 roll to see whether something **of consequence** happens during it. The roll is open, per the Resolution System: the GM states the chance first, set by the length of the skip and the circumstances (place, season, danger, who is looking for the PC), then rolls. On a success, the GM interrupts the skip at that event and hands control back where the PC would react or decide (`CLAUDE.md` §2). Hidden NPC rolls remain allowed only where disclosing them would reveal what the PC cannot know.
+  - **Chance scale (Default, to confirm):** "Of consequence" includes not only danger but visitors, messages, quarrels, NPCs acting on their own plans, beasts and news.
+
+    | Skip length | Safe, quiet place | Busy place (castle, town) | Wilderness / travel | Danger or someone searching for her |
+    |---|---|---|---|---|
+    | Up to a few hours | 15% | 25% | 30% | 40% |
+    | Overnight / half a day | 20% | 30% | 40% | 50% |
+    | A full day | 30% | 40% | 50% | 60% |
+    | Several days | 50% | 60% | 70% | 80% |
+    | A week or more | 70% | 80% | 90% | 95% |
+
+    Modifiers: **+10%** if several NPCs have active plans involving her that could come due during the skip; **−10%** if she deliberately secludes herself (a guarded door and the like).
+
+## Economy
+
+- **Currency:** gold dragons, silver stags, copper pennies (and Essosi coin where relevant).
+- **Notes:**
+
+## Content Boundaries
+
+> Binding on the GM (`CLAUDE.md` §10) once confirmed. The player may pause or veil any scene OOC at any time.
+
+- **Lines (never included) (Default, to confirm):** No additional lines. The GM's own limit on sexual content is recorded under Sexual content; age requirements are in `world/canon.md` → Age-Adjusted Continuity.
+- **Veils (happens off-screen / fade to black) (Default, brief §6):** None. Nothing is veiled and no punches are pulled: the player chose a fragile PC to feel the dangers and ugly consequences of the world, and softening the narrative would defeat the purpose. Her deaths are written in full.
+- **Tone preferences (Default, to confirm):** Mature, taking its inspiration from the books: a dark and grim world full of peril and lust, and the narration should reflect that. The full range of ASOIAF's mature and darker subject matter, unsanitised where narratively relevant: brutal violence, warfare, injuries, torture, executions, political coercion, slavery, manipulation, exploitation, abuse, trauma, sexuality, nudity, seduction, romance, jealousy, luxury, sensuality, pleasure, humour and affection. Adult, unsoftened and character-driven, not unrelenting misery or shock for its own sake.
+- **Sexual content (Default, to confirm):** Depicted on-page in literary rather than graphic language. Anatomical description of the sex act, explicit language for genitals, and step-by-step mechanics are left out. This limit is the GM's own, not a table preference.
+- **Player-supplied explicit text (Default, to confirm):** The player may supply explicit text written elsewhere; it is saved verbatim as player input and, if the player adopts it, becomes campaign continuity by retcon. The GM does not continue, expand, rewrite or summarise such text explicitly; records refer to it in plain terms.
+
+## Canon and Spoilers
+
+- **Books the player has read:**
+- **Spoiler tolerance (Default, to confirm):** Unrestricted. The GM may use its full knowledge of the published books to keep the world continuous. The PC does not possess this knowledge: player knowledge, GM knowledge and character knowledge stay distinct (`CLAUDE.md` §5). Spoiler tolerance does not make GM-only campaign secrets visible (Other House Rules).
+
+## Narrative Preferences
+
+### Interactive Novel Mode (Default, brief §2: from the start of play)
+
+> Carried over from Aeralith-RP, where it was adopted on 2026-11-26 (chapter 009). Proposed here from the first exchange of chapter 001. Switching to roleplay later is possible by agreement; record the switch and the exchange where it takes effect here and in the Change Log. While the mode is in force, `CLAUDE.md` §2 → Interactive novel mode governs.
+
+- **Authorship (option A):** the GM writes the PC as a novelist writes a protagonist — her dialogue, thoughts, feelings, interpretations, decisions and actions — under the standing delegation **Full authorship of the PC** (Delegation). The player steers when they wish.
+- **Steering:** any plain message from the player is direction (what happens next, where the story goes, a skip, a tone, a focus). Words the player gives the PC in quotation marks, and actions they declare for her, are used as given and override anything the GM would have written. The player may ask for any passage to be rewritten; a rewrite of saved text is a retcon (`CLAUDE.md` §7).
+- **Turn length — chapter sections:** each turn is a chapter section of about **4,000–6,000 words**: several connected scenes that move the story on. When something major lands (an arrival, a revelation, an attack, a death, a turning point), the turn may be a single scene and stop there so the player can steer. About 6,000 words is the ceiling. A turn ends at a natural chapter beat, not mid-moment.
+- **Perspective:** third person, past tense. The narration may move between the PC and other characters within a turn, each section in the deep third-person limited style below (Narrative perspective and psychological interiority), **including the PC's own sections**. NPC sections keep the depth rule (option a) and its handling of revealed secrets.
+- **Multiple POVs, ASOIAF style:** the PC is the main character, but the novel is told through several point-of-view characters in the manner of the books. Each POV character is the protagonist of their own sections: their own goals, fears, private stakes and storylines, followed for their own sake and not only where they touch the PC. Sections are headed with the POV character's name, as in the books (e.g. **JON**), and each is written in that character's deep third-person limited voice. POV characters are chosen from those with real stakes in the story at that point; a section may follow events the PC is nowhere near. The PC's own sections appear regularly and carry the main line. (Brief §2: the first chapter opens with the POVs of those who find her.)
+- **Dark, complex characters:** the morally dark and complex characters are developed in play as full POVs with their own aims. NPCs still owe the PC no default interest (`CLAUDE.md` §4).
+- **Book characterisation:** characters are written to their **book** characterisation, never the show's (e.g. Jon complex, ambitious, observant, political and sharp-tongued; Jaime and Tyrion as the books' complex figures, Tyrion ugly and capable of cruelty).
+- **Sensual detail:** everything short of an explicit sex scene is described in full sensual detail — kisses, touch, breath, taste, scent, tongues — naming sounds and touch precisely (a gasp, a moan, a whispered name; nails, teeth) rather than "a sound" or "a touch". The literary limit on sex scenes stands (Content Boundaries).
+- **Interiority in the moment, never flash-forward:** interiority stays in the present of the scene. Flash-forward constructions ("would remember until the day he died", "she would later learn" and the like) are not used.
+- **Dice kept:** uncertain outcomes are still rolled under the Resolution System, for the PC and NPCs alike, and the result binds the story; the GM writes what she does, the dice say whether it works. Rolls are reported as before.
+- **Secrets kept hidden:** Other House Rules → GM-only secrets is unchanged. Plots, NPC agendas, anchors and the canon clock stay hidden from the player and surface through the story.
+- **Unchanged:** NPC independence and knowledge limits, canon and continuity, the content boundaries, capture, checkpoints, chapters and pull requests (`CLAUDE.md` §4–§8). The roleplay preferences below still govern prose, NPC segments and the weaving of any lines the player gives her.
+
+### New rules from the lessons of Aeralith (Default, brief §7)
+
+- **Record check before every turn:** before writing, re-read the records of every character on-page and check every physical detail (eyes, hair, height, injuries), every date and every "who knows what" against them. Never write such details from memory. (Aeralith's chapter 013 opened with six slips, all from writing from memory.)
+- **Pacing:** every turn moves **at least one relationship and at least one plot thread** forward. The world acts on its own; no stretches where nothing happens.
+- **The PC's appearance is a focal point** in every turn in which she is seen, as recorded in `player/character.md`, never muted or toned down.
+
+### Romance (Default, brief §5)
+
+- Romance is the heart of the campaign, otome-style, with ASOIAF characters; dark, obsessive and possessive characters are especially wanted. The plot keeps moving too (Pacing).
+- Everyone is fair game within the age rule (`world/canon.md` → Age-Adjusted Continuity). The player prefers man–woman romance with the PC as the woman, without closing other pairings.
+- Every route is earned against the character's **book** characterisation and real dangers; a love interest is as likely to harm her as to love her. NPCs owe her no default interest (`CLAUDE.md` §4). Under Return by Death, every route is forgotten by the NPC at a reset and must be earned again.
+
+### Roleplay preferences (used in roleplay mode, and for NPC segments and player-given lines in novel mode)
+
+- **Perspective / tense:** third person, past tense (default)
+- **Omniscient non-playable segments (Default, to confirm):** In **non-playable segments**, the GM narrates in **true omniscient**, including NPCs' thoughts, feelings, doubts and reasons. These segments are: (1) stretches where the PC is not acting or perceiving (for example, while she is unconscious); (2) off-screen interludes the player asks for; (3) any "non-playable long segment" the player asks for, **even when the PC is involved**; and (4) NPC POV segments at the end of chapters, in which the PC may appear. Limits:
+  - Outside interactive novel mode, **the PC's own thoughts, feelings and interpretations are never narrated** (`CLAUDE.md` §2). In these segments she appears as the NPCs perceive her. She makes no new meaningful choice in a segment unless the player has declared or delegated it; if one becomes necessary, the GM stops and hands back control.
+  - **Depth (option a):** NPCs think fully and truthfully, including hidden agendas and private knowledge. If GM-only secrets or book mysteries come up naturally in their thoughts, they are shown. A secret revealed this way becomes **player knowledge only**: it is logged in `secrets/secrets.md` → Revealed Secrets as "revealed to the player, not the PC", and the PC learns it only through play (`CLAUDE.md` §5, Player knowledge versus the PC's knowledge).
+  - Once the PC can act and perceive in playable narration, the GM returns to her limited perspective (`CLAUDE.md` §5), outside interactive novel mode.
+  - **Narrative perspective and psychological interiority (player's guideline, carried over):**
+    - Write each POV segment in **deep third-person limited**, with extensive **free indirect discourse** and psychologically rich interiority, filtered through the POV character's personality, education, culture, memories, prejudices, values, intelligence, desires and experience. The reader should inhabit the character's consciousness, not merely observe their behaviour.
+    - Characters **actively interpret** what they witness: opinions, judgements, speculation, associations, memories, doubts, rationalizations, comparisons, contradictions and evolving conclusions.
+    - Emotional repression is not an absence of thought: a character may be outwardly composed, guarded or inarticulate while having a complex, active inner world.
+    - Use **sparingly**, never as a substitute for interiority: "He did not know why", "She could not name the feeling", "He did not remember doing it", "Something stirred within him", "She did not allow herself to think about it", "He found himself…", "He did not know when it had happened".
+    - Avoid repetitive observational narration (runs of "he watched / he saw / he felt / he thought"); fold observation and thought into the prose through free indirect discourse.
+    - Vary sentence length, paragraph structure, rhythm and psychic distance. Do not manufacture significance through excessive fragments, repetition, italics or deliberate vagueness.
+    - Every POV character is an **independent psychological entity** with concerns, ambitions, relationships, biases and motives of their own; segments must not reduce them to spectators of the PC or instruments for showing her beauty, power or exceptional nature. They may admire, distrust, misunderstand, resent, desire, fear, criticize or disagree with her as their character and circumstances dictate.
+    - Let significant events generate sustained reflection: what they feel, what they believe happened and why, what it means to them, and how it challenges or confirms their worldview.
+    - Preserve ambiguity where the character truly lacks knowledge, but distinguish genuine uncertainty from an unwillingness to explore their psychology.
+    - Aim: mature, immersive, character-driven literary fantasy with distinctive voices, psychological depth, natural prose and meaningful subtext. (The player's example, Jon on "I told them you are mine": *Hers. Gods, did the woman ever consider the things she said before saying them? … But Father would have said* my son. *Robb would have said* my brother. *She had simply said* mine*, as though no further explanation were necessary. … He hoped, at least, that Robb had not heard her.*)
+- **Turn length (Default, to confirm):** Cinematic and literary-immersive: rich, novel-like description of architecture, clothes, scents, sounds, food, atmosphere, gestures and subtext. In roleplay mode, long prose never means long stretches of taking control from the player: write expansively until the PC has a meaningful opportunity to act, then stop.
+- **Pacing (Default, to confirm):** NPCs speak naturally, interrupt one another, act simultaneously and pursue their own business. Routine moments are summarised or skipped (Delegation). No menu-like choices at the end of turns.
+- **Weaving the PC's declared words and actions (Default, to confirm):** Every narration puts on the page what the player declared the PC says and does. It need not come first: it is woven naturally through the passage where it fits, and the declared actions are elaborated in outward, physical detail to fit the prose (how she smiles, moves, holds herself, how the light falls on her), never adding thoughts, feelings, motives, further words or choices (in novel mode, the GM's own authorship around them is unaffected). The PC's words are used as given, or as close to them as possible (per Delegation → Rendering the PC's dialogue), adding nothing. When the player gives speech indirectly and a direct rendering would need invented content, it is reported indirectly instead. Declared actions are narrated as stated. The PC's lines are never skipped, summarised away or left implied by the NPCs' answers.
+
+## Delegation
+
+> Standing permissions for the GM to voice or decide limited things for the PC (`CLAUDE.md` §2, Delegation). Only the player adds or removes entries. All rows below are **Defaults carried over from Aeralith-RP**, to confirm in Session Zero.
+
+| Permission | Scope and limits | Granted (date) |
+|------------|------------------|----------------|
+| GM-initiated time skips | The GM may start narratively appropriate skips of any length without asking first. Never skips over important encounters, threats, discoveries or decisions needing the player's input, or meaningful chances for the PC to interact or intervene. Never invents the PC's voluntary choices, thoughts, dialogue, actions, relationships, agreements or travel decisions during the skip (except under Full authorship below). NPCs and factions keep pursuing their own plans during skipped time (`CLAUDE.md` §4). | Default (to confirm) |
+| Rendering the PC's dialogue in their own words | When the player states what the PC says, in the third person or the first person, the GM renders it as direct speech in the PC's own voice, in the register of ASOIAF (period diction, no modern idiom), consistent with their established personality. **Wording only:** the GM keeps the player's meaning and adds nothing to it: no extra claims, promises, oaths, lies, revelations, concessions, threats, emotions or intentions. Actions stated with the speech are narrated as trivial implied actions. If the meaning is unclear, the GM asks OOC first. Words the player writes in quotation marks are used as written, apart from minor punctuation. | Default (to confirm) |
+| The PC's thoughts on cue | When the player writes that she "asks herself", "pictures herself", "wonders to herself" or the like, the GM has full creative freedom to write her inner thoughts and her answer to that question, in her established personality. Covers only that thought or question; it does not extend to her outward words, oaths or actions unless the player also hands those over, one instruction at a time. | Default (to confirm) |
+| Full authorship of the PC (interactive novel) | While Interactive Novel Mode is in force (proposed: from the first exchange of chapter 001), the GM writes **everything** the PC says, thinks, feels, interprets, decides and does, as the protagonist of a novel. Included, by name: dialogue; inner thoughts, emotions and emotional interpretation; decisions and choices of every weight; oaths, promises and vows; lies; revealing or keeping secrets (her origin, her powers, her guide; Return by Death itself stays bound by its secrecy rule); major commitments; violence, including killing; romance and intimacy within the Content Boundaries; and uses of her abilities. **Limits:** she stays consistent with her established personality, dossier, precedents and campaign history, and changes only as the story earns it; dice still decide uncertain outcomes; lines and actions the player gives her override the GM's; the player may steer or ask for a rewrite at any time. Supersedes the narrower rows above where they overlap; those rows stay as the rules for anything the player writes for her. | Default (brief §2, to confirm) |
+
+## Out-of-Character Conventions
+
+- OOC messages use `((double parentheses))` or start with `OOC:`.
+- **OOC in transcripts (Default, to confirm):** full. Out-of-character exchanges (player messages beginning `((` or `OOC:`, and the GM's replies) are transcribed verbatim and marked as OOC. **Limits, disclosed:** capture runs only while play is on, so Session Zero and other conversations outside play are not captured; table commands (PLAY, SAVE, PAUSE …) stay one-line markers; an OOC remark inside an in-character message is saved as part of that exchange; and OOC exchanges carry the same verification labels and gap rules as any other (`CLAUDE.md` §8).
+- Table commands: the player types **SESSION ZERO**, **PLAY**, **SAVE**, **PAUSE**, **RESUME**, **END CHAPTER**, or **FORCE UNLOCK** as a whole message (`CLAUDE.md` §9, Table commands).
+- **Wait for the GM's reply to finish before sending another message.** Messages sent during a reply are queued and may arrive combined into one; if a combined message is ambiguous, the GM asks OOC before acting on it (`CLAUDE.md` §2).
+
+## Campaign Infrastructure
+
+> Transcript capture and the save/resume scripts (`CLAUDE.md` §8). Only the player changes this setting. While it is **No**, `scripts/campaign.py play` refuses to start and nothing is captured. Play also stays blocked while any required Session Zero item is undecided.
+
+- **Campaign infrastructure deployed:** No <!-- Default carried over from Aeralith-RP: Yes. The player confirms in Session Zero. -->
+
+## Other House Rules
+
+- **GM-only secrets (Default, to confirm):** The player will not normally read `secrets/`. The GM independently maintains hidden continuity — NPC motivations, conspiracies, off-screen events, private plans, anchors and settled answers to mysteries — consults the existing records before advancing related events, and never silently rewrites an established secret to suit a new scene. Because commits and pull requests can show secret files, player-facing summaries, proposals and pull-request descriptions do not display their contents unnecessarily.
+- **Reading copies:** Undecided — Session Zero. Either at every chapter end (as in Aeralith-RP) or only on the player's request (the GM's recommendation: in Aeralith, applying every correction to a copy doubled the cost of each slip and made chapter end take about two hours). `CLAUDE.md` §8 → Reading copies follows this setting.
+- **Level advancement (Default, brief §3):** slow, by milestones tied to what she survives, judged by the GM and recorded with the milestone in `player/character.md`.
+- **Oath (Default, brief §3):** small lapses keep her powers; a deliberate, unrepented betrayal of her oath's tenets puts her on the road to Oathbreaker, decided in play. Details in `player/character.md` once recorded.
+- **Chapter titles (Default, to confirm):** the GM titles each chapter at its end; the player may change a title.
+- **Drinking contests (Default, to confirm):** from the third cup each drinker rolls d20 + modifier against a target starting at 8 and rising 1 per cup; a failure is a drunk mark; at 3 marks slurring and −2; at 5, under the table. The PC's modifier is her Constitution modifier; any special tolerance is set by precedent. Rolls in the open; the player may stop or act between cups.
+
+## Change Log
+
+| Date | Change | Agreed by |
+|------|--------|-----------|
+| 2026-11-30 | Repository set up as a new campaign from Aeralith-RP (paused at exchange 0761), following `notes/new-campaign-brief.md`: engine copied (CLAUDE.md made character-neutral: novel mode and reading copies follow this file; a record check added to the pre-turn checklist); empty records; Aeralith's table rules, interactive-novel rules and roleplay rules carried over as defaults to confirm; Aeralith-specific rules (her romance, spell list, lessons, druid levels) not carried over; the brief's proposals (format, Return by Death, romance, no veils, record check, pacing) added as defaults. Nothing from Aeralith-RP's story carries over. | Player (setup request) |

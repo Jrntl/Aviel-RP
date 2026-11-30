@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/capture.py user-prompt",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/capture.py stop",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/capture.py stop-failure",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/capture.py post-compact",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/capture.py session-start",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/guard.py",
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/campaign.py status)",
+      "Bash(python3 scripts/campaign.py check)",
+      "Bash(python3 scripts/campaign.py save)",
+      "Bash(python3 scripts/campaign.py scene *)",
+      "Bash(python3 scripts/campaign.py propose *)",
+      "Bash(python3 scripts/campaign.py integrity)",
+      "Bash(python3 scripts/campaign.py revoke)",
+      "Edit(/campaign/state.md)",
+      "Edit(/chronicle/**)",
+      "Edit(/characters/**)",
+      "Edit(/factions/**)",
+      "Edit(/locations/**)",
+      "Edit(/secrets/**)"
+    ],
+    "ask": [
+      "Bash(python3 scripts/campaign.py play*)",
+      "Bash(python3 scripts/campaign.py pause)",
+      "Bash(python3 scripts/campaign.py end-chapter)",
+      "Bash(python3 scripts/campaign.py confirm *)",
+      "Bash(python3 scripts/campaign.py review *)",
+      "Bash(python3 scripts/campaign.py recover*)",
+      "Bash(python3 scripts/campaign.py sync)",
+      "Bash(python3 scripts/campaign.py force-unlock*)",
+      "Bash(python3 scripts/campaign.py apply *)",
+      "Bash(python3 scripts/campaign.py authorize *)",
+      "Edit(/player/character.md)",
+      "Edit(/world/**)",
+      "Edit(/campaign/session.md)",
+      "Edit(/chapters/**)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/.claude/**)",
+      "Edit(/scripts/**)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push --force-with-lease*)",
+      "Bash(git reset --hard*)",
+      "Bash(git rebase*)",
+      "Bash(git clean*)",
+      "Bash(git branch -D*)",
+      "Bash(git checkout -- *)",
+      "Bash(git restore *)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}

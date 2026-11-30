@@ -1,0 +1,22 @@
+---
+name: play
+description: Use when the player types PLAY to begin or continue in-character play, and on every in-character turn while capture is on.
+---
+
+# PLAY
+
+## Starting
+
+1. Do RESUME (the `resume` skill). If it stops, stop.
+2. Run `python3 scripts/campaign.py play` (add `--new-chapter` if no chapter is open; the new file keeps its `<Title>` placeholder until the player names it). If it prints STOP, report it and stop: capture stays off.
+3. Reply OOC: "Ready — capture is on." Do not narrate. The player's next message is the first captured exchange.
+
+## Every play turn
+
+1. Make any record updates that are due (`CLAUDE.md` §8 Checkpoints, §4, §6). Edit `campaign/state.md`, `chronicle/`, `secrets/`, `characters/`, `factions/` and `locations/` directly; anything else protected waits for a proposal at the next pause (§8, Protected files).
+2. Run `python3 scripts/campaign.py save`. It commits those updates and the previous exchange. If it prints STOP or check errors, report them OOC and do not narrate; for an inconsistent capture state, follow RECOVER in the `resume` skill.
+   - If it prints RESUMED, or the hook reminded you of a restart or compaction, re-read `campaign/state.md`, the end of the current chapter and the records of NPCs present before narrating (`CLAUDE.md` §9).
+   - If it reports an exchange needing review, raise it OOC at the next natural pause (for example at SAVE or PAUSE), never inside the narration block.
+3. Write no text before or between these tool calls. Write the narration as **one final block, with no tool call after it** (§8 Capture). Follow §2, §4, §5 and the §11 checklist.
+
+Never retype, reconstruct or "tidy" a past exchange. A missing response stays a gap (§8).
