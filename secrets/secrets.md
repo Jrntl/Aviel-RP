@@ -99,6 +99,8 @@
 | Day 4, morning | Gared, deserter of the Night's Watch, beheaded by Lord Eddard at a Glover holdfast on the Stony Way; told Aviel he saw the white walkers and thought he saw Ser Waymar get up. On the way home the party finds a dead direwolf and her pups | Ned's party | Canon clock |
 | Day 4, evening | A raven reaches Winterfell: Jon Arryn is dead; King Robert rides north with his court and will arrive within the month. Ned and Catelyn read it in the godswood | Ned, Catelyn, Luwin | The royal progress north |
 | Day 24, dawn | Maester Luwin sends a raven to Archmaester Marwyn at the Citadel: a copy of her map, her written name, and a letter on the grove, tree, eyes, warmth and her claim to have died | Luwin | Luwin's letter |
+| Night of day 31 | Lysa's hidden letter reaches Catelyn via Luwin: the Lannisters murdered Jon Arryn (canon) | Catelyn, Ned, Luwin | Canon clock |
+| Day 32 | Ned accepts the Handship; Sansa to be betrothed to Joffrey; Ned to go south with Sansa and Arya | Court; castle by evening | Canon clock |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit

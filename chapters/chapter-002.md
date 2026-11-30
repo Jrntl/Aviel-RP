@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0024, 2026-11-30T18:37:37Z
+- **Last checkpoint:** Exchange 0025, 2026-11-30T18:38:20Z
 - **Gaps:** none
 
 ---
@@ -1469,6 +1469,21 @@ This also makes Cersei's fear of the prophecy land properly: she isn't looking a
 The four changes are staged: the notes for each chapter, the two retcons in `world/canon.md`, and the dossier. Reply "approve" to apply them all, or adjust the wording. Then the story continues from Cersei sending for Tyrion.))
 
 <!-- /exchange 0024 -->
+
+#### Exchange 0025
+<!-- exchange: 25 | id: 12c50400-155f-46dc-b025-7bad9d62dd29 | kind: transcribed | label: jsonl-match | sha256: 71351bcacd2565f201175f4f28dd8868519ac8358f5fc018b7ecc857c775b1ba | time: 2026-11-30T18:37:51Z -->
+
+**Player:**
+
+> Approve
+
+**GM:**
+
+((OOC: All four corrections are applied and pushed: the retcon notes for chapters 001 and 002, the two retcons in `world/canon.md`, and the dossier's build and beauty lines.
+
+The story stands at noon on day 32. Cersei has ground a honey cake under her heel and sent Senelle for Tyrion. Say "Continue" when you're ready.))
+
+<!-- /exchange 0025 -->
 
 ---
 
