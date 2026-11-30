@@ -1,0 +1,59 @@
+# Jory Cassel
+
+- **Full name / titles:** Jory Cassel, captain of Lord Eddard's household guard
+- **House / affiliation:** House Stark
+- **Canon or original:** Canon
+- **Age:** adult (book canon)
+- **Status:** Alive
+- **Current location:** the wolfswood, hunting camp a day from Winterfell
+- **First appeared:** Chapter 001
+- **Last appeared:** Chapter 001
+
+## Appearance
+
+Bearded, a seasoned guardsman (book canon).
+
+## Personality
+
+Steady, loyal, cautious; nephew of Ser Rodrik Cassel.
+
+## Voice and Mannerisms
+
+Calls Robb 'm'lord'; quiet counsel.
+
+## Motivations
+
+- **Current agenda:** guard the heir; wary of the woman; mindful of Lady Stark's reaction.
+- **Agenda last updated:** Ch 001, day 1
+
+## Loyalties and Allegiances
+
+House Stark.
+
+## Knowledge
+
+> They must never act on information outside this section or plausibly available to them (`CLAUDE.md` §5).
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
+| Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
+| Believes (possibly false) | Her coin may be from an Essosi city (Qohor, Norvos) | Ch. 001, exch. 0001 | 1 |
+
+- **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
+
+## Relationship to the PC
+
+- **Attitude:** Wary
+- **Basis:** A woman in mail, alone, with a bag like that
+- **How they met:** Found her, day 1
+
+## Secrets (GM-only)
+
+
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 001 | Counselled caution; set the watch | exch. 0001 |

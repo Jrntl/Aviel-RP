@@ -1,0 +1,23 @@
+# Porther
+
+- **Full name / titles:** Porther, guardsman of Winterfell
+- **Canon or original:** Canon (minor)
+- **Status:** Alive
+- **First appeared:** Chapter 001
+
+## Appearance
+
+Large, broken nose (campaign detail).
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | Guarded her door night of day 2; followed her when she got lost (covered bridge, the glass gardens) on the way to the kitchens | Ch. 001, exch. 0005 | 1 |
+| Knows | Robb set him on her door; she asked him the way to the kitchens | Ch. 001, exch. 0005 | 1 |
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 001 | Her door guard | Lord Eddard's order |

@@ -64,9 +64,9 @@
 
 | Plot | Instigator | Goal | Progress | Next step | Last advanced |
 |------|------------|------|----------|-----------|---------------|
-| Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | He has not yet spoken to her in Westeros | First dream on her first night in Westeros: comfort, her name, a warning that this world is cruel | Session Zero |
+| Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | First dream given (ch. 001, exch. 0002): named himself Hesperiel; told her Pip lived; said no god of the Sword Coast can reach her here, only he; evaded why he did not take her to the light ('you weren't finished'); warned her the world is cruel, to be careful with kindness, not to tell of what she is or of him; she promised only 'to be careful'. Called her 'my heart'. Has seen Jon's kindness and is wary of it. Second dream (exch. 0005, night of day 2): praised Ned as just but warned 'just men do terrible things'; 'the lady will not' be fair; a jealous aside about Jon | Nightly dreams; he will shade toward keeping her apart from those she grows close to, gently | Ch 001, day 1–2 night |
 | A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
-| The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival through the weirwoods | Watches through Winterfell's and the wolfswood's heart trees; after her first loops, begins to see echoes | Session Zero |
+| The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival; heard her thank the grove's heart tree (the tree answered with its leaves); watched through a raven in its branches as she left (ch. 001, exch. 0003) Winterfell's godswood tree stirred (no wind) on nights 2 and 4 while Ned sat beneath it | Watches Winterfell closely; after her first loops, begins to see echoes | Ch 001, day 4 |
 
 ## Plots in Motion
 
@@ -74,8 +74,9 @@
 
 | Plot / consequence | Instigator | Goal | Progress | Next step | Last advanced |
 |--------------------|------------|------|----------|-----------|---------------|
-| The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
-| The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | On the kingsroad, about a month from Winterfell | Raven to Winterfell announcing the king's coming (canon clock) | Session Zero |
+| The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | (advanced to day 4: unchanged) In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
+| Her worth | Theon Greyjoy | Undecided: he sees her as priceless to a great lord, and thinks of his father, who sends no letters | A thought only (ch. 001, exch. 0003) | Watches; may speak of her in letters or to anyone who would pay; nothing yet | Ch 001, day 2 |
+| The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | Raven arrived day 4; the court is on the kingsroad, under a month away | Arrives about day 30 | Ch 001, day 4 |
 
 ## Off-Screen Developments
 
@@ -85,6 +86,9 @@
 |---------------------|-------------|-----------|--------------|
 | Before day 1 (298 AC) | Jon Arryn dies in King's Landing (book canon: poisoned with the tears of Lys by Lysa Arryn at Littlefinger's urging). Lysa flees with her son to the Eyrie. Robert sets out north with his court. | Canon per book; Lysa, Littlefinger | The royal progress north |
 | Before day 1 | Beyond the Wall, Ser Waymar Royce and Will are killed by the Others (AGOT prologue); Gared flees south, deserting | Gared | Canon clock |
+| Day 3, evening | A Glover rider reaches Winterfell: a Night's Watch deserter (Gared) taken on the Stony Way, held at a holdfast half a day north-east | Winterfell's hall | Canon clock |
+| Day 4, morning | Gared, deserter of the Night's Watch, beheaded by Lord Eddard at a Glover holdfast on the Stony Way; told Aviel he saw the white walkers and thought he saw Ser Waymar get up. On the way home the party finds a dead direwolf and her pups | Ned's party | Canon clock |
+| Day 4, evening | A raven reaches Winterfell: Jon Arryn is dead; King Robert rides north with his court and will arrive within the month. Ned and Catelyn read it in the godswood | Ned, Catelyn, Luwin | The royal progress north |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
@@ -93,9 +97,10 @@
 
 | News | Origin and date | Carriers (raven, rider, ship, rumour) | Has reached | Form / distortion | Expected next |
 |------|-----------------|----------------------------------------|-------------|-------------------|---------------|
-| Jon Arryn is dead | King's Landing, before day 1 | Ravens; riders; court gossip | The south, the Vale, the Riverlands | "A fever took him"; in the Vale, whispers of more | Winterfell: by the king's raven (canon clock, about day 4) |
-| The king rides north | King's Landing, before day 1 | Raven to Winterfell; the progress itself; heralds | Lands along the kingsroad | That Robert comes to visit his old friend; that he means to name Ned Hand (rumour at court) | Winterfell, about day 4 |
-| A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | — | — | Winterfell on the party's return |
+| Jon Arryn is dead | King's Landing, before day 1 | Ravens; riders; court gossip | The south, the Vale, the Riverlands | "A fever took him"; in the Vale, whispers of more | **Reached Winterfell day 4 evening** (Ned, Catelyn, Luwin); the household by day 5 |
+| The king rides north | King's Landing, before day 1 | Raven to Winterfell; the progress itself; heralds | Lands along the kingsroad | That Robert comes to visit his old friend; that he means to name Ned Hand (rumour at court) | **Reached Winterfell day 4 evening**; the household and Wintertown within days |
+| A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | Winterfell, day 2: the whole castle (Harwin's tale, then gossip of her arrival); Wintertown next | Grove, bleeding tree, hounds, eyes that shine, porridge | Wintertown and nearby holdfasts within days; Glover's men saw her on day 4, so Deepwood Motte within a week or two |
+| A deserter's tale: white walkers beyond the Wall; the dead lord 'got up' | Gared, Stony Way, day 4 | Ned's party; Glover's men; gossip | Winterfell, a Glover holdfast | Mad talk to most; Aviel believes it | Wintertown and Deepwood within days; Benjen when he comes south |
 
 ## Revealed Secrets [persists]
 
@@ -110,5 +115,9 @@
 | Hesperiel | Her angelic guide; deva of Lathander, psychopomp | Active Secrets |
 | Ormael | Her father (provisional), deva of Lathander | Active Secrets |
 | Wenna | Her mother (provisional), Lower City singer, died bearing her | Active Secrets |
+| Cook | The Lower City tavern's cook who raised her in the kitchen ('It's what it is, girl, now make the soup') | ch. 001 |
+| Old Garret | An old man who slept by the tavern kitchen hearth the winter his roof fell in | ch. 001 |
 | Bram Hollis | Dockhand of Baldur's Gate, Bhaal worshipper, her killer | Active Secrets |
+| Wait for Me at the Gate | A Baldur's Gate dockside song: a sailor's wife watches every evening for ships, none his | ch. 001 |
+| Sergeant Brask | Flaming Fist sergeant with one ear who taught her the sword after nearly two years of her watching | ch. 001 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

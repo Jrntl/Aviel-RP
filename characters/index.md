@@ -5,3 +5,26 @@
 | Name | File | Affiliation | Status | First appeared | Last appeared | Canon / Original |
 |------|------|-------------|--------|----------------|---------------|------------------|
 |      |      |             |        |                |               |                  |
+| Jon Snow | jon-snow.md | House Stark | Alive | 001 | 001 | Canon |
+| Robb Stark | robb-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Theon Greyjoy | theon-greyjoy.md | Greyjoy / ward | Alive | 001 | 001 | Canon |
+| Jory Cassel | jory-cassel.md | Stark guard | Alive | 001 | 001 | Canon |
+| Harwin | harwin.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
+| Alyn | alyn.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
+| Cayn | cayn.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
+| Desmond | desmond.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
+| Eddard Stark | eddard-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Catelyn Stark | catelyn-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Maester Luwin | maester-luwin.md | Winterfell | Alive | 001 | 001 | Canon |
+| Sansa Stark | sansa-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Arya Stark | arya-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Bran Stark | bran-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Septa Mordane | septa-mordane.md | Winterfell | Alive | 001 | 001 | Canon |
+| Gage | gage.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
+| Porther | porther.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
+| Hodor | hodor.md | Winterfell | Alive | 001 | 001 | Canon |
+| Ser Rodrik Cassel | ser-rodrik-cassel.md | Winterfell | Alive | 001 | 001 | Canon |
+| Gared | gared.md | Night's Watch (deserter) | Dead | 001 | 001 | Canon |
+| Glover's men | glover-men.md | Glover vassal | Alive | 001 | 001 | Original |
+| Hullen | hullen.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
+| Hesperiel (GM-only) | hesperiel.md | — | Bound | 001 | 001 | Original |

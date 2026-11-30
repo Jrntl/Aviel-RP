@@ -1,0 +1,38 @@
+<!-- loop: persists -->
+# Hesperiel — GM-ONLY FILE
+
+> Everything in this file is GM-only except what Aviel has been told on-page (marked). See `secrets/secrets.md` → Active Secrets.
+
+- **Who:** deva of Lathander, psychopomp; Aviel's guide; remembers every loop
+- **Canon or original:** Original
+- **Status:** bound into the loop; reaches her only in dreams and through her Radiant Soul
+- **First appeared:** Chapter 001 (dream)
+
+## Appearance (as she sees him)
+
+Taller than any man, made of light; long, fine, grave face; hair pale as morning, moving as if in wind; eyes gold "like the sun, with nothing behind it"; great white wings shading to rose and gold at the tips.
+
+## Voice and Mannerisms
+
+Low, clear, "like a struck bell under water"; tender, possessive; calls her "my heart"; evades.
+
+## Motivations
+
+- **Current agenda:** keep her; nightly dreams; wary of Jon's kindness and of Lady Catelyn; never says why he did not take her to the light.
+- **Agenda last updated:** Ch 001, day 4
+
+## What he has told her (on-page)
+
+| Detail | Exchange | Loop |
+|--------|----------|------|
+| His name; that he has always been the light | 0002 | 1 |
+| The girl she saved lived | 0002 | 1 |
+| This world is beyond any Sword Coast god's reach; only he can reach her; she probably can't go home | 0002 | 1 |
+| The world is cruel; be careful with kindness; don't tell them what she is or about him. She promised only 'to be careful' | 0002 | 1 |
+| Ned is just: be grateful and careful; 'the lady will not' be fair; jealous aside about Jon | 0005 | 1 |
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 001 | First shaped dream in Westeros; second dream at Winterfell | Plot: Keep Aviel |

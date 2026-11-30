@@ -86,6 +86,7 @@
 - **PC magic precedence (decided 2026-11-30):** **Otherworldly.** The PC's abilities come from outside this world and work exactly as documented in `player/character.md`, whatever Westeros's own magic baseline (`CLAUDE.md` §3). To Westerosi eyes they resemble nothing they know; NPCs react on their own terms and knowledge (§4).
 - **Visibility of magic in the world at the campaign start:**
 - **Notes:**
+  - **Radiant energy and the dead (decided by the player, 2026-11-30, during chapter 001):** Westeros has no radiant power of its own, which is why its lore holds fire as the way to hurt the dead. Radiant energy is **especially effective against the undead**, more than fire. In this campaign **wights are undead** under the PC's 5e rules: her radiant damage harms them, Divine Smite deals its extra 1d8 against them, and Divine Sense detects them. **The Others are not undead:** radiant damage affects them only as ordinary damage, Divine Smite gets no extra die against them, and Divine Sense does not detect them as undead. What kills the Others stays as in book canon.
 
 ## Travel and Time
 
@@ -223,3 +224,4 @@
 | 2026-11-30 | Session Zero: all remaining defaults confirmed by the player (resolution system; combat and danger; Return by Death; magic; content and tone; spoilers; canon additions, mysteries policy and age rule; secrets visibility; interactive novel from chapter 001; narrative preferences; romance; delegations; chapter titles; drinking contests; OOC in full). Campaign title: Aviel-RP. Age roster kept unchanged for the 298 AC start. | Player |
 | 2026-11-30 | Session Zero: campaign infrastructure deployed set to Yes by the player. Session Zero complete. | Player |
 | 2026-11-30 | Return by Death engine built (`campaign.py anchor` and `loop`, `loops/` records, tests) under a maintenance grant the player approved. | Player |
+| 2026-11-30 | Magic: radiant energy is especially effective against the undead (wights), not against the Others; wights count as undead for her Divine Smite and Divine Sense (Magic and the Supernatural → Notes). | Player (OOC, chapter 001, exchanges 0006–0007) |

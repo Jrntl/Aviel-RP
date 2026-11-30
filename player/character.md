@@ -50,6 +50,8 @@
 - **Her death in Faerûn:** she died once in Faerûn. How is GM-only, to surface in play in fragments.
 - **How she came to Westeros:** she was **sent**, by someone or something, through that death. Who, why and how are GM-only, revealed only through play.
 - **Details:** left to the GM, within the outline above.
+- **Established in play (chapter 001):** the tavern's **Cook** raised her in the kitchen ("It's what it is, girl, now make the soup"); old **Garret** slept by the kitchen hearth the winter his roof fell in. **Sergeant Brask** of the Flaming Fist, one-eared and always shouting, taught her the sword after she watched the drill for nearly two years ("to make me stop"). She went down **twice** with him into the crypts under the Outer City after the walking dead. At eleven she sat with the dying little ones in the orphanage's **fever winter**, singing to them. She bought her bag of holding **from a wizard in the Wide**, after two years of saving. Old scars: a thin white scar across one knuckle; a cook's burn inside one wrist (the summer the big stockpot slipped).
+- **Her guide:** since early childhood she has seen a warm gold-and-rose light in dreams, on the worst nights and the best, without keeping its words. In Westeros it took shape for the first time and named itself **Hesperiel** (chapter 001).
 
 ## Goals and Motivations
 
@@ -132,7 +134,7 @@ Hers alone, sworn to no god or order. Tenets:
 
 | Chapter | Attempt | Outcome | Basis |
 |---------|---------|---------|-------|
-|         |         |         |       |
+| 001 (ruling, OOC) | Her radiant abilities against the dead of Westeros | Wights are undead: her radiant damage harms them and is more effective than fire; Divine Smite gets its extra 1d8 against them; Divine Sense detects them. The Others are not undead: ordinary radiant damage only, no extra Smite die, not detected as undead | Player decision, 2026-11-30; `world/rules.md` → Magic and the Supernatural |
 
 ### Open Questions
 
@@ -152,7 +154,7 @@ Hers alone, sworn to no god or order. Tenets:
 
 ## Condition
 
-- **Health / injuries:** found unconscious near Winterfell at the campaign start; otherwise whole.
+- **Health / injuries:** whole. The wounds of her death (under the ribs, and lower) are gone without a scar.
 - **Exhaustion / hunger / other:**
 - **Lasting effects:**
 
@@ -163,14 +165,17 @@ Hers alone, sworn to no god or order. Tenets:
 | Item | Notes |
 |------|-------|
 | Chain mail | Good, well-kept armour |
+| Clothes (shown) | A pink shirt and grey wool skirt; a plain pale rose-pink wool gown with a short sleeveless old-gold tunic laced at the sides; a plain brown hooded cloak (from the bag) |
 | **Sentinel Shield** | Uncommon magic item (Abilities). Emblazoned with **her own eye**: molten gold, lit from within, with paler rays around the pupil like sunlight through honey, on a field of pink and gold |
-| Longsword | Mundane, well made |
+| Longsword | Mundane, well made. **Kept in Winterfell's armoury** by Lord Eddard's order until he is satisfied; she may see it there (Ser Rodrik) |
 | **Bag of holding** | Uncommon magic item. Holds the items below |
 | Spare clothes | In her pink and gold |
 | Provisions | About a week's rations |
 | Harp | Small travelling harp |
 | Cook's utensils | |
 | Trinkets | Small keepsakes from Baldur's Gate (details left to the GM, recorded when shown) |
+| Weirwood leaf | Taken from her hair on waking, kept inside her mail |
+| Food (shown) | Seeded dark bread, hard cheese, dried meat, dried apples, a pot of honey, spice (cinnamon-like); a small black iron pot |
 | Maps | Of Faerûn; no use in Westeros, and she gets lost easily anyway |
 | Potions of healing | 3 (2d4 + 2 each) |
 | Rope | 50 ft, hempen |
@@ -185,24 +190,33 @@ Hers alone, sworn to no god or order. Tenets:
 > What she knows (`CLAUDE.md` §5).
 
 - **Important facts:** her life in Baldur's Gate: the orphanage, the tavern kitchen, the Flaming Fist, the city and the Sword Coast. She knows nothing of Westeros: its lands, houses, gods or customs.
+- **The undead (player, 2026-11-30):** from Baldur's Gate and her training with the Flaming Fist she has real history with, and knowledge of, the undead of Faerûn: what they are, how they are put down, and that radiant light is what they fear most. As a paladin she is well versed in destroying them. She knows Faerûn's undead, not Westeros's: on meeting a wight she will recognise what kind of thing it is, not its local name or lore.
+- **Westeros (chapter 001):** she is in the North of the Seven Kingdoms, Westeros; Winterfell, House Stark: Lord Eddard (just; does his own justice with his sword), Lady Catelyn (a Tully of Riverrun; "careful"), Robb the heir, Jon Snow (bastard; "Snow" is the North's bastard name), Arya, Sansa, Bran; Theon Greyjoy of Pyke; Maester Luwin; Gage. Heart trees, the old gods of the North ("they watch through them"). The Night's Watch: sworn men on the Wall; deserters die; Jon's uncle Benjen is its First Ranger, and Jon means to join. Westerosi tales say fire and dragonglass against the Others and the walking dead. No one here has heard of Baldur's Gate or the Sword Coast; none of the stars are hers. Winterfell is warmed by hot springs piped through its walls.
 - **Secrets learned:**
-- **Rumours heard:**
-- **Beliefs that may be mistaken:**
-- **Her death and her arrival:** what she remembers of her death in Faerûn, and of anything after it, surfaces in fragments in play.
+- **Rumours heard:** the deserter Gared's account: white walkers beyond the Wall, 'never men… cold'; he thought he saw the dead 'boy lord' get up. She believes him.
+- **Beliefs that may be mistaken:** that she cannot go home (Hesperiel: 'I don't think so'); that no god of her world can reach her here; that Hesperiel has never lied to her.
+- **Her guide (chapter 001):** Hesperiel told her the girl she saved lived; that this world is beyond her gods' reach and only he can reach her; that it is cruel; to be careful with kindness and not to tell anyone what she is or of him. He did not say why the light did not take her where it should have.
+- **Her death and her arrival:** what she remembers of her death in Faerûn, and of anything after it, surfaces in fragments in play. Surfaced so far: the pain, then cold; the smell of wet stone and rot in a cellar; a child's voice going up the stairs; a light; falling through endless white branches with red leaves and carved eyes, held by something warm.
 - **Return by Death:** she does not know of it until her first death.
 
 ## Reputation
 
 | Group / person | Standing | Why |
 |----------------|----------|-----|
-|                |          |     |
+| Winterfell's guardsmen | Warming | She cooked for them and sang on the road |
+| Lord Eddard Stark | Guarded goodwill | She kept her word at the holdfast |
+| Lady Catelyn Stark | Distrust | Under a heart tree, back from the dead, and Jon's look |
 
 ## Oaths, Debts, and Obligations
 
 - **Oath of Redemption** (above), sworn to no one but herself.
+- **To Hesperiel:** "I promise to be careful." (not to keep from kindness)
+- **To Lord Eddard:** of her sword, "I won't use it on anybody here." And "I'll be good. I promise." Also promised not to speak or stay his hand at the deserter's justice (kept, ch. 001).
+- **To Arya:** to ask Lord Eddard whether she may teach her the sword with a stick.
+- **Guest under Lord Eddard's roof:** his word that no one in Winterfell lays a hand on her.
 
 ## Character Development Log
 
 | Chapter | Change |
 |---------|--------|
-|         |        |
+| 001 | Arrived in Westeros; met the Starks; sat with a condemned man and watched him die without looking away, weighing her tenet of Wisdom against Peace |

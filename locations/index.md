@@ -5,3 +5,5 @@
 | Location | File | Region | Controlled by | Visited? | First appeared |
 |----------|------|--------|---------------|----------|----------------|
 |          |      |        |               |          |                |
+| Heart-tree grove (wolfswood) | weeping-grove.md | the North | — | Yes | 001 |
+| Winterfell | winterfell.md | the North | House Stark | Yes | 001 |
