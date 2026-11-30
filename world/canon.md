@@ -19,7 +19,7 @@
 
 ### Additional canon decisions
 
-**Default carried over from Aeralith-RP (decided in Vaelyra-RP on 2026-10-30, confirmed in Raya-RP on 2026-11-11 and in Aeralith-RP on 2026-11-21); to be confirmed in Session Zero.** Source hierarchy for this campaign:
+**Confirmed by the player in Session Zero, 2026-11-30** (carried over from Aeralith-RP; decided in Vaelyra-RP on 2026-10-30). Source hierarchy for this campaign:
 
 1. The five published ASOIAF novels.
 2. The official published companion books: *Fire & Blood*, *The World of Ice & Fire*, and the Tales of Dunk and Egg. The novels prevail in any conflict. *Fire & Blood* and *The World of Ice & Fire* remain in-world maester histories (Canon Sources).
@@ -41,15 +41,15 @@
 
 ## Age-Adjusted Continuity
 
-> **Default carried over from Aeralith-RP, with its age roster (brief §5); to be confirmed in Session Zero.**
+> **Confirmed by the player in Session Zero, 2026-11-30**, with Aeralith-RP's age roster.
 
 - Characters involved in adult romance, marriage or sexual relationships are at least 18.
 - Characters already 18 or older keep their canonical ages unless a specific adjustment is necessary. Children are not aged up automatically.
 - An adjusted age is an explicit campaign convention: birth years are not recalculated and established history is preserved wherever possible. Every adjusted age is recorded under Divergences, and no revised age roster is adopted without the player first seeing and approving it.
 
-### Age roster (Default carried over from Aeralith-RP)
+### Age roster (carried over from Aeralith-RP; confirmed 2026-11-30)
 
-> **To confirm in Session Zero:** the ages below are those adopted in Aeralith-RP for its 297 AC start. Whether they advance by a year for this campaign's 298 AC start is for the player to decide; the PC, Aviel, is 22 (brief §3).
+> **Decided by the player, 2026-11-30:** the campaign ages below are kept exactly as adopted in Aeralith-RP, although that campaign began in 297 AC and this one in 298 AC; they are not advanced a year. The column headings keep Aeralith's labels. The PC, Aviel, is 22.
 
 > **Method agreed by the player:** within each family, the youngest character who is a possible romantic interest is aged up to 18; their siblings keep their canonical age gaps to that character (Option B). Across the cast, Sansa Stark is the youngest who counts. Birth years are not recalculated (convention above). Characters not listed keep their canonical ages; other families are calculated the same way when they first become relevant, and each new adjustment is shown to the player before it is adopted. Canon ages are approximate (book birth years are partly inferred).
 
@@ -104,7 +104,7 @@
 
 ## Unresolved Canon Questions
 
-- **Policy** (default carried over from Aeralith-RP; decided in Vaelyra-RP on 2026-10-30 and confirmed in Raya-RP on 2026-11-11 and in Aeralith-RP on 2026-11-21; to be confirmed in Session Zero): Follow the strongest available book evidence. Where the books leave a mystery unresolved, base interpretation on the most sound, textually supported fan theories, judged by evidence, chronology, established lore and character motivations, not popularity. The GM may settle necessary answers privately in `secrets/`, keeping them internally consistent and distinguishing established book facts from interpretations and campaign-specific decisions. Private answers are not revealed to the player prematurely, and the PC gains no knowledge they have not acquired (`CLAUDE.md` §5).
+- **Policy** (confirmed by the player in Session Zero, 2026-11-30; carried over from Aeralith-RP; decided in Vaelyra-RP on 2026-10-30 and confirmed in Raya-RP on 2026-11-11 and in Aeralith-RP on 2026-11-21): Follow the strongest available book evidence. Where the books leave a mystery unresolved, base interpretation on the most sound, textually supported fan theories, judged by evidence, chronology, established lore and character motivations, not popularity. The GM may settle necessary answers privately in `secrets/`, keeping them internally consistent and distinguishing established book facts from interpretations and campaign-specific decisions. Private answers are not revealed to the player prematurely, and the PC gains no knowledge they have not acquired (`CLAUDE.md` §5).
 
 <!-- e.g. GM fixes answers privately in secrets/ / answers stay open until play forces them / follow the strongest book evidence -->
 
