@@ -46,6 +46,9 @@ House Stark (and per book canon).
 | Knows | She spent the better part of an hour in Ned's solar after supper, day 5 | Ch. 002, exch. 0015 | 1 |
 | Knows | Ned's decision (above); his word that Jon will go to the Wall when Benjen comes | Ch. 002, exch. 0016 | 1 |
 | Believes | Robert never listened to anyone about a woman, not even Ned | Ch. 002, exch. 0016 | 1 |
+| Knows | The fight and its cause, from Septa Mordane, Robb and Ned (day 15) | Ch. 002, exch. 0017 | 1 |
+| Knows | In the bakehouse (day 16): she wears a kerchief 'because of Jon'; Jon is 'my friend… He made me a wolf. Out of wood'; she knows the Watch vows; promised 'I won't make it harder for him'; said: 'You love him a bit too. Don't you, my lady. Under it.' | Ch. 002, exch. 0017 | 1 |
+| Knows | Told her: keep to the kitchens, no hall, yard, godswood or walls; hair covered; eyes down to the king's people | Ch. 002, exch. 0017 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

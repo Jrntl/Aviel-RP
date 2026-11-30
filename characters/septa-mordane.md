@@ -38,6 +38,7 @@ House Stark (and per book canon).
 | Believes | Castle gossip from Harwin's tale (grove, tree, eyes) | Ch. 001, day 2 | 1 |
 | Knows | Found Arya in the kitchens with her | Ch. 001, exch. 0005 | 1 |
 | Knows | Her supper song and kitchen-girl curtsey | Ch. 001, exch. 0005 | 1 |
+| Knows | Castle talk: the bastard and the Greyjoy fought over the cook | Ch. 002, exch. 0017 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0016, 2026-11-30T17:02:01Z
+- **Last checkpoint:** Exchange 0017, 2026-11-30T17:20:47Z
 - **Gaps:** none
 
 ---
@@ -485,6 +485,220 @@ Theon Greyjoy had always been good at knowing what people would pay for.
 <!-- /exchange 0016 -->
 
 <!-- session resumed at 2026-11-30T17:01:30Z | marker-id: resume:782289f4-f844-4525-b6f4-10c4b1f0764a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0017
+<!-- exchange: 17 | id: 59a5a66a-cf86-4ee9-b89f-35c7d17653ed | kind: transcribed | label: jsonl-match | sha256: e2b4b3212437aa5669334e8b9edf150868098b448f9070e8d258c48dd00d8695 | time: 2026-11-30T17:03:39Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+((Time-skip roll for the rest of the month before the court arrives: Winterfell is busy, more than a week, 80%, plus 10% for active plans: 90%. d100 = **65**. Something happens: the skip is interrupted.
+Practice bout in the yard, Jon against Theon, each rolling d20 plus his modifier: Jon 3 + 5 = **8**, Theon 5 + 4 = **9**. Theon takes it.))
+
+---
+
+**AVIEL**
+
+She did not tell anyone. Not in the morning, when Gage came in yawning and found the bread done and the bakehouse swept and her asleep on a sack of flour by the cold oven; not at noon, when Porther came looking for her with a face like thunder and wanted to know where she had been all night, and she said *the bakehouse*, which was true. She did not think it was anyone else's business. Theon had asked her a thing and she had said no, and that was finished. She had said no to men before. In the Lower City you learned to, early, or you did not last.
+
+But she thought about it, all that day, with her hands in the dough.
+
+*He'll weep for you after. But he'll not stop it.*
+
+She did not believe that. She had looked into Lord Eddard's face in the solar and at the holdfast, and she did not believe it. But Theon had said it so surely, as though he knew, as though he had watched it happen, and Theon had lived in this castle for nine years and she had lived in it for twelve days. She did not know the king. She did not know what kings did here. At home the Duke had been one man among four, and the Fist had kept the streets, and if a great lord had laid hands on a tavern girl in the Lower City he would have had to reckon with her friends, and the Fist, and very likely a riot. Here she had no friends, not really. Only a kitchen. Only Gage, who threw ladles, and Arya, who fell off tables, and Jon.
+
+That evening he came to the step as he always did, with the white wolf at his heel; it was walking now, still wobbling, its red eyes open and following everything. He sat down beside her. He looked at her for a while in the dusk, the way he did. She was looking at the steam on the walls.
+
+"What's wrong?" he said.
+
+She thought about not saying. She thought about Hesperiel, *don't give it to him.* But Jon had asked, and he had asked properly, as though he wanted the answer, and she did not know how to lie to someone who asked like that.
+
+"Theon came to the bakehouse last night," she said. "He asked me to be his salt wife. So that no one else would touch me when the king comes. I said no."
+
+Jon did not move. Did not say anything. The white wolf, at his feet, lifted its head.
+
+"He said the king will want me," Aviel said. "And that your father won't stop him, because the king is the king. He said I've got no one." She turned the little wooden wolf over in her apron pocket, with her fingers, where Jon could not see. "I don't think he's right. About your father. But he made me think about it, and I don't like thinking about it. That's all. It's nothing. I'm all right."
+
+Jon was very quiet for a long moment. Then he said, in a voice she had not heard from him before, low and level and very cold, like the bottom of a winter river:
+
+"He touched you?"
+
+"No. He put his hand on the board. Near mine. That's all." She looked at him. His face had gone very white, and very still, and there was something in his eyes she did not like at all. "Jon. It's nothing. I said no and he went away. Please don't."
+
+"Don't what?"
+
+"Whatever you're thinking." She put her hand on his arm. It was the first time she had touched him since the night in the wolfswood, when he gave her back the cloak. Through the wool his arm was hard and tense as a drawn bowstring. "Please. I don't want anybody hurt because of me. Not him either."
+
+He looked down at her hand on his arm for a long time.
+
+"All right," he said at last.
+
+She did not believe him. She did not say so.
+
+---
+
+**JON**
+
+He did not wait.
+
+He should have. He knew it even as he did it, the next morning in the yard with the practice swords: that Father would hear, and Lady Stark, and Ser Rodrik, who saw everything, and that whatever came of it would be laid at the girl's door as much as his. He knew it, and he went down into the yard anyway at the hour Theon always went to practise, and took a blunted longsword from the rack, and called him out.
+
+Theon looked at him across the yard, and smiled. As though he had been expecting it.
+
+"Snow," he said. "You want a lesson?"
+
+"I want a bout."
+
+"And I've no time for bastards this morning." But Theon was already taking off his cloak, handing it to a squire, choosing a blade from the rack: a little longer than Jon's, a little heavier. He weighed it in his hand and his smile widened. "Unless you'd like to tell me why. In front of everyone."
+
+Robb was coming across the yard from the stables. Jon saw him from the corner of his eye. Ser Rodrik, by the armoury door, had turned his head. A ring of squires and stable boys had begun to gather, the way they always did; nothing in Winterfell drew a crowd like Jon Snow and Theon Greyjoy with steel in their hands.
+
+Jon did not answer. He brought his sword up, and went in.
+
+He was the better swordsman. He knew it, and Theon knew it, and Ser Rodrik had said as much a hundred times: Jon was the best blade of the three of them, Robb the strongest, Theon the best bow. In a fair bout, Jon won two times in three. He had never once lost to Theon with a longsword when he was paying attention.
+
+He was not paying attention.
+
+He was angry. He had been angry since the step last night, when she put her hand on his arm and said *please,* and he had lain awake half the night with it burning in him, cold and steady, and come down into the yard with it still burning. Anger made you fast. It also made you stupid; Ser Rodrik had told him that too, a hundred times, and he had nodded and thought he understood. He went in hard and high, to finish it quick, to put Theon on his back in the dirt in front of all of them and stand over him and say, low, so only Theon could hear: *Go near her again.*
+
+Theon did not go on his back. Theon stepped aside.
+
+It was so simple. Jon saw it happening and could not stop it: his own weight carrying him past, too far, his blade going wide; Theon's turning in the corner of his eye, almost lazy; and then a crack like a branch breaking and a white burst of pain across the side of his head, above the ear, and the sky tilting, and the stones of the yard coming up very hard against his knees and then his hands.
+
+The crowd made a sound. Somebody laughed.
+
+He knelt there on the cobbles with his head ringing and something hot running down past his ear into his collar, and looked at the stones, and could not for a moment think at all.
+
+Theon's boots came into sight in front of him. Then Theon crouched, easy, with the blunted sword across his knees, and looked into Jon's face, and smiled his best smile.
+
+"Is that what she's paying you with?" he said, very softly. "Is she worth it? I hope so, bastard. Because she said no to me, and I'm a lord's son. What's she saying to *you*?"
+
+Jon came up off the stones at him with his bare hands. He did not decide to. He did not remember deciding anything. He only knew that his hands were on Theon's collar and Theon's back was against the post of the practice rack and the whole yard was shouting, and then there were other hands, hard ones, on his own arms and his shoulders, dragging him off: Robb's, and one of the guardsmen's, and Ser Rodrik's voice like a bull's roaring over all of it.
+
+"*Enough!* Enough, the both of you! In the name of the seven bloody hells—"
+
+They pulled them apart. Jon stood with Robb's arm locked across his chest, breathing hard, blood running down into his eye now, and looked at Theon, who was straightening his collar, and smiling still, though the smile had gone thin and white at the edges. Ser Rodrik stood between them with his white whiskers bristling and his face purple.
+
+"I'll not ask what that was," he said. "I'll not ask, because I've no wish to know, and if I knew I'd have to tell Lord Eddard, and he's grief enough this month without his wards and his son brawling like drunk sellswords in his own yard. Greyjoy. Snow. You'll keep out of this yard for three days, both of you. And if I see either of you so much as look at the other across the hall, I'll have you mucking out the kennels till the king's gone." He looked at Jon's head. "And get that seen to. Luwin. Now."
+
+Theon picked up his cloak from the squire and went, without a word, though at the gate of the yard he looked back once, at Jon, and smiled again.
+
+Robb walked Jon to the maester's turret. He did not say anything until they were on the stair, out of sight of the yard. Then he stopped, and turned, and looked at Jon in the dim light from the arrow slit.
+
+"Was it about her?" he said.
+
+Jon did not answer.
+
+"It was." Robb's voice was very low. "Gods, Jon. In front of the whole yard."
+
+"He went to her," Jon said. His head hurt. His voice came out rough. "In the night. In the bakehouse. Alone. He told her the king would take her and Father would let him, and that she'd no one, and that she'd best be his salt wife, so at least it'd be a Greyjoy and not a Baratheon." He heard himself say it and was ashamed, and angrier for being ashamed. "She told me. She asked me not to do anything. I did it anyway."
+
+Robb was quiet a long time. Jon could see him thinking. He could see him being angry, and deciding what to be angry at, and then, slowly, setting his face the way Father did, the way Robb had learned to do.
+
+"You lost," Robb said finally.
+
+"I know I lost."
+
+"You never lose to Theon."
+
+"I know."
+
+Robb looked at him a moment longer. Then he put his hand on Jon's shoulder, hard, and left it there.
+
+"I'll speak to Theon," he said. "Not with swords."
+
+"Robb—"
+
+"I'm Father's heir. He's Father's ward. If he's frightening Father's guests in the night, that's mine to deal with." A pause. "Not yours, Jon." It was not unkind. That was the worst of it. It was not unkind at all. "Now come on. Luwin's waiting, and you're bleeding on my boots."
+
+---
+
+**CATELYN**
+
+She heard of it the same afternoon, from three different directions, which was how she heard of most things that mattered in Winterfell.
+
+From Septa Mordane first, with her lips pressed white: that the bastard and the Greyjoy boy had fought with swords in the yard, and that the bastard had lost, and that the whole castle was saying it was over the cook. From Robb second, at supper, quietly, in the window alcove, with his jaw set: that Theon had gone to the girl's bakehouse alone in the night and pressed her to be his salt wife, and frightened her, and that Robb had spoken to him, and it would not happen again. From Ned last, in their bed, in the dark, so quiet she almost did not hear: *Gods, Cat. You were right.*
+
+She lay awake a long time after he slept.
+
+In the morning she went to the kitchens.
+
+She had not been in them in some weeks. It was not a lady's place, not as such; her place was the solar and the sept and the hall, and Gage came to her each morning for the day's orders and the week's accounts. But she was the lady of Winterfell, and there was a feast to plan, and if she chose to see for herself how the larders stood, no one would think it strange. So she told herself. She did not quite believe it.
+
+The heat struck her at the door, and the noise, and the smell of bread and roasting meat and woodsmoke. The kitchen girls stopped and bobbed and stared. Gage came hurrying, wiping his hands, red to the top of his bald head. Catelyn asked him about the larders, and listened to him tell her, and nodded, and looked past him down the long room to the far end, by the bakehouse door, where a small figure in an apron was bent over the table with her back to them all, cutting something.
+
+Her hair was tied up in a kerchief. A plain one, faded blue. All of it, or nearly; a few curls had escaped at the nape and the temples, and they caught the light from the high window and burned, rose and gold, against the dull cloth. But it was covered. Catelyn looked at the kerchief a long moment.
+
+"Who told her to do that?" she said.
+
+Gage looked round. "M'lady? Oh. The kerchief. Nobody, m'lady. She come in wearing it yesterday morning." He coughed. "After the—after the business in the yard. Didn't say why. Didn't need to, I reckon."
+
+Catelyn went down the long room.
+
+The girl looked up when she was still several paces off, and saw her, and her face changed. Not the smile; Catelyn had braced herself for the smile, and it did not come. Something more careful came instead. She put down her knife, and wiped her hands on her apron, and dropped the little kitchen-girl's bob of a curtsey that some cook somewhere must have taught her once.
+
+"My lady," she said.
+
+Close to, she was smaller even than Catelyn had thought. Her head would not have reached Catelyn's chin. Her face was flushed from the ovens and there was flour on one cheekbone and the eyes in it were exactly as everyone had said, and worse: gold, and lit, faintly, even in the daylight, and very steady, and very wary. Catelyn had seen deer look so, at the edge of the wolfswood, when the hounds were out.
+
+"I'd speak with you," Catelyn said. "Alone."
+
+Gage cleared the bakehouse in a moment. The girl stood by the big table where Theon Greyjoy had found her, three nights ago, and waited. Catelyn closed the door behind her, and turned, and looked at her, and found she did not know where to begin.
+
+"The kerchief," she said at last.
+
+"Yes, my lady."
+
+"Why?"
+
+The girl thought about it. Catelyn watched her think. Ned had said she did it with her whole face, and so she did; it was very disarming, and Catelyn did not wish to be disarmed.
+
+"Because of Jon," the girl said finally. "Because he got hurt. Because of me. I asked him not to, and he did anyway, and Theon hit him, and he's got a cut on his head now this long." She showed a span between finger and thumb. "And everyone's saying it was about me. And it was." She paused. "So I thought, if they can't see my hair so much. If I'm just a cook in a kerchief. Then maybe nobody else will do anything stupid."
+
+Catelyn had not expected that. She did not know what she had expected. That the girl had been told to; that she was hiding; that it was a trick, a show of modesty for the lady of the castle's benefit. It might yet be. But she had said *because of Jon,* first, before anything, without being asked; and she had said it as though it were the most obvious reason in the world.
+
+"Do you know what you are to him?" Catelyn said, before she could stop herself.
+
+The girl looked at her. "To Jon?"
+
+"Yes."
+
+"He's my friend," said the girl. "He found me. He sat with me. He brings the white wolf in the evenings." She hesitated. "He made me a wolf. Out of wood." Her hand went to her apron pocket, and stayed there. "I don't know if that's what you mean, my lady. I'm not very good at knowing what people mean. Cook always said so."
+
+*She doesn't know,* Catelyn thought. *Gods be good, she truly doesn't know.*
+
+And then, after it, colder: *Or she knows very well, and this is how she does it.*
+
+She did not know which. She looked at the girl's face, and could not tell, and that frightened her more than anything else had. Catelyn Tully had been reading faces since she was a girl at her father's table at Riverrun, with Petyr Baelish and Lysa and Edmure all round her, and she had grown very good at it. She could not read this one. It was too open. There was nothing to read: no hidden line, no tell, no flicker at the corner of the mouth. It was like looking into clear water and not being able to see the bottom.
+
+"The king will be here within the fortnight," Catelyn said. "My husband has told you to keep to the kitchens. Do so. Don't sing in the hall. Don't go into the yard, or the godswood, or the walls. Keep your hair covered as you've covered it. If any man of the king's party speaks to you, say *my lady* or *my lord* and look at the floor and go back to your ovens. Do you understand?"
+
+"Yes, my lady."
+
+"And Jon." Catelyn heard her own voice go thin. "Jon is going to the Wall. When his uncle comes. My husband has decided it. He'll take the black, and he'll swear the vows: no wife, no lands, no children, for the rest of his life. Do you know what that means?"
+
+The girl had gone very still.
+
+"Yes, my lady," she said. "He told me."
+
+"Then you'll know," said Catelyn, "that whatever he is to you, or you to him, there's no road at the end of it. None. Not for a bastard and a girl with no name. Not here." She made herself go on. "If you are his friend, as you say, you'll not make it harder for him than it is."
+
+The girl looked at her for a long, long moment. Her eyes had brightened, Catelyn saw. Not as they had in the yard on the first day, frightened bright, nor as Bran said they had at the stream, with the pups. Something else. Something steady, and burning, and very far down.
+
+"I won't make it harder for him," the girl said. "I promise."
+
+And then, before Catelyn could say anything, she said the last thing Catelyn had expected. She said it softly, and quite simply, looking straight up into Catelyn's face with her strange gold eyes.
+
+"You love him a bit too. Don't you, my lady. Under it. Or you wouldn't mind so much."
+
+Catelyn stood in the hot bakehouse with her hand on the door, and could not, for the life of her, find a single word to say.
+
+<!-- /exchange 0017 -->
+
+<!-- session resumed at 2026-11-30T17:20:22Z | marker-id: resume:6cb6986d-f34f-4b62-b202-a923a25cb8ad | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

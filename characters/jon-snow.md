@@ -62,6 +62,8 @@ House Stark; Robb above all.
 | Knows | She gave Rickon his pup; she laughed aloud | Ch. 002, exch. 0015 | 1 |
 | Knows | Evenings on the kitchen step, days 6–13: he told her of Winterfell, the crypts, the Wall (700 ft of ice) and the Watch's vows; she told him of Pip, the little girl whose voice she heard going up the cellar stairs ('I think so… It's what I would do') | Ch. 002, exch. 0016 | 1 |
 | Knows | He carved and gave her a small wooden direwolf sitting with its tail round its feet (day 12) | Ch. 002, exch. 0016 | 1 |
+| Knows | She told him (day 14 evening) of Theon's salt-wife offer; asked 'Please don't'; he said 'All right' | Ch. 002, exch. 0017 | 1 |
+| Knows | Lost a practice bout to Theon (day 15), cut above the ear; Theon: 'Is that what she's paying you with?… she said no to me'; banned from the yard three days; Robb: 'Not yours, Jon' | Ch. 002, exch. 0017 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

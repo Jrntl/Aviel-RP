@@ -27,6 +27,7 @@ Gruff; runs his kitchen hard.
 | Knows | She came by way of the glass garden with thyme: 'I got lost'; he called her 'a lordling's pet with hair like a sunset' | Ch. 001, exch. 0005, day 3 | 1 |
 | Knows | Day 5: the king is coming with ~300; she said yes to 'a pie for three hundred' and did geese (forty) | Ch. 002, exch. 0015 | 1 |
 | Knows | Her sun-shaped honey cakes; told the bakehouse to do as she says | Ch. 002, exch. 0016 | 1 |
+| Knows | She wears a faded blue kerchief over her hair since day 15 | Ch. 002, exch. 0017 | 1 |
 
 ## Relationship to the PC
 

@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
-**Last checkpoint:** Exchange 0016, 2026-11-30T17:02:01Z
-**Last saved exchange:** 16
+**Last checkpoint:** Exchange 0017, 2026-11-30T17:20:47Z
+**Last saved exchange:** 17
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 8th moon, 13th day
+- **Moon / day:** 8th moon, 16th day
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 13
+- **Campaign day:** 16
 - **Time of day:** evening
 
 ## Current Location
@@ -50,7 +50,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Night of day 13: Theon offered to make her his salt wife; she refused and sent him out of the bakehouse. Ned has resolved to keep her in the kitchens while the court is here.
+Day 16: after Theon's refused offer (day 13) and Jon's lost bout with Theon over it (day 15), Lady Catelyn came to the bakehouse, told her to keep to the kitchens with her hair covered while the court is here, and that Jon will take the black. She promised not to make it harder for him, and told Catelyn she loves Jon 'a bit too'.
 
 ## Thread Register
 
