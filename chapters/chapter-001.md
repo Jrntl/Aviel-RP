@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0002, 2026-11-30T13:05:43Z
+- **Last checkpoint:** Exchange 0003, 2026-11-30T13:43:23Z
 - **Gaps:** none
 
 ---
@@ -689,6 +689,267 @@ She opened her eyes to grey light, and pine needles, and the smell of a fire bei
 <!-- /exchange 0002 -->
 
 <!-- session resumed at 2026-11-30T13:05:07Z | marker-id: resume:74b1969c-5ab4-4cae-bcd3-90e403c41b5b | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0003
+<!-- exchange: 3 | id: 7a13a1b7-af2d-46aa-8403-c78965a97583 | kind: transcribed | label: jsonl-match | sha256: 80ade52af2229b0020fa82c4b71f6d969bcb4de731f6f0d8a2abea56b9910421 | time: 2026-11-30T13:07:52Z -->
+
+**Player:**
+
+> The other's POVs as they wake up and she wakes up
+>
+> Go
+
+**GM:**
+
+**ROBB**
+
+He woke with the cold in his bones and a root in his back, and for a moment he did not know where he was.
+
+Then he did. Pine needles under his cheek; the smell of a fire gone mostly to ash; grey light coming down through the trees, the kind of light that is not yet morning, only the night growing thin. Somewhere a man was pissing against a tree and whistling. Robb lay still and let the day come back to him piece by piece: the stag, the stream, the hounds on their bellies. The grove. The tree.
+
+The girl.
+
+He sat up so fast his head swam. The litter was where they had laid it, by the fire, and it was empty. His cloak was gone from it. There was nothing on the cloak-and-poles but a scatter of red leaves.
+
+"Jon—"
+
+"Quiet," said Jon. "She's sleeping."
+
+His brother was crouched at the fire, feeding it twigs from a little heap at his knee, coaxing it back. He did not look up. He jerked his chin instead, across the fire, toward a big pine at the edge of the firelight, and Robb looked, and there she was.
+
+She was sitting with her back against the trunk and her knees drawn up, wrapped in Robb's grey cloak so that nothing showed of her but her face and a hand and her hair. Her head had fallen to one side against the bark. In the grey light the hair was paler than it had been in the sun or the firelight, the colour of the inside of a shell, and there was so much of it, poured down over the cloak and over her knees and onto the needles in a great soft heap, that she looked half buried in it. Her mouth was a little open. One of her hands lay curled on her knee, small and loose.
+
+She looked, Robb thought, like Arya used to look when she had fallen asleep somewhere she was not supposed to be, in the hayloft or on the stair to the library tower, and Old Nan would find her and scold. Sixteen, he would have said, if he had not seen the mail. Or a woman grown, very small. He could not tell. He did not like that he could not tell.
+
+"She woke," he said.
+
+"In the night." Jon blew on the twigs; a flame caught and ran. "My watch."
+
+"You should have woken me."
+
+Jon did look up then. It was the look he got sometimes, flat and careful, that Robb had never liked: as though Jon were measuring how much Robb was Father's heir and how much Robb was his brother, and had not yet decided which one he was talking to.
+
+"She was frightened," Jon said. "When she woke. She thought—I don't know what she thought. She went for her sword and it wasn't there and she put her back to that tree. Then she saw everyone sleeping and she put her hands over her mouth, so as not to wake you." He paused. "It seemed a poor thanks to wake you all after that."
+
+Robb opened his mouth and shut it again. It was the sort of thing that would have been absurd if anyone else had told it to him. Jon did not say absurd things.
+
+"Did she say who she is?"
+
+"Her name is Aviel. Only Aviel. No house. She says she's from a city called Baldur's Gate, on a coast called the Sword Coast." Jon put a bigger stick on the fire. "I told her I'd never heard of either. She told me it's the biggest city there is."
+
+"There's no such place."
+
+"No. And she knows that now. I told her." Jon was quiet a moment. "She took it better than I would have."
+
+"Did she say how she came to be under the tree?"
+
+"She doesn't know." And then, after a breath, in a different voice, lower, as though he were not sure he ought to say it: "She says she died."
+
+Robb looked at him.
+
+"She had two wounds," Jon said. "She showed me where. Here, under the ribs, and lower down. She pulled up her mail to feel for them, and they weren't there. She said, *I was hurt, I'm not now.* And then she said she thought she'd died." He did not look at Robb while he said it. He looked at the fire. "She's not mad, Robb. I sat with her half the night. I thought she must be, and she isn't. She's—" He searched for it. "She's simple, maybe. Not stupid. Simple. She says what she thinks. But she's not mad."
+
+Robb did not know what to say to that. He thought of Maester Luwin, who would have an answer, or at least a book. He thought of Father, who would listen to all of it without a change in his face and then ask the one question nobody had thought of. He thought of Mother.
+
+He thought, too, though he did not want to, of Jon kneeling in the leaves by her yesterday before anyone had told him to, and Jon by the litter all evening with his knees drawn up, and Jon on watch through the night with her awake and talking, telling no one. *My watch.* Not *I should have woken you.* Robb did not know why that troubled him. Jon had done nothing wrong. Jon never did anything wrong; that was one of the things about Jon that could be very tiring.
+
+"Well," he said, "we'll have to wake her now. We need to be moving if we're to reach Winterfell before dark."
+
+Jon nodded. He did not get up. He looked across the fire at her, and said, not loudly, "Aviel."
+
+That was all. Just her name, said quietly. Robb would have shouted, or gone over and touched her shoulder. Jon said her name the way you would say it to someone you had known a long time, and her eyes opened.
+
+He had seen them by firelight, a glimpse, last night—no, he had not; she had not woken for him. He had only Jon's word, and Jon had said nothing about her eyes. Robb found himself unprepared. They were gold. That was the plain fact of it, and the plain fact was not enough. They were the colour of a thing that has been in a forge, that has just come out of the fire, before it has had time to cool; and there was light in them, real light, that did not come from the grey sky or from Jon's small flames. For a moment it was bright, bright as a lamp, as she started and looked wildly round, and then she found Jon across the fire and it eased, and dimmed, and settled to something deep and steady like the glow at the bottom of a cup of mead held to a window.
+
+Then she found Robb.
+
+He was on his feet. He did not remember standing. She was getting up too, scrambling, the cloak sliding off one shoulder, and she stood with her back to the pine and her hands knotted in the grey wool and looked at him. She was very small standing. The top of her head would not have reached his chin.
+
+"You're Robb," she said. "Jon's brother. You found me."
+
+Her voice was low and husky with sleep, and there was something in it Robb could not place: not an accent exactly, not Dornish or Valyrian or any of the Free City tongues he had heard on merchants in the yard; it was the Common Tongue, plain and clear, but it sat in her mouth oddly, as though it were a new pair of boots she had not yet worn in. He would think about that later.
+
+"I'm Robb Stark," he said. "Yes. My lady."
+
+"Oh—I'm not a lady." She said it quickly and with great earnestness, as though it were important he not be misled. "I'm a cook. I'm sorry. I mean, thank you. Both. Thank you for finding me and I'm sorry for the trouble." She looked down at the cloak in her hands, and he saw her see the wolf on the clasp, and her face changed; she began to unwrap herself from it at once, carefully, folding it as she went. "This is yours. Jon said. You put it on me."
+
+"Keep it till we're moving. It's cold."
+
+"I'm never cold," she said. She held it out to him across the fire, folded small and neat as a laundress would have folded it, and after a moment he took it, because she plainly would not stop holding it out until he did. The wool was warm through. Warm as though it had been lying on a hearthstone, not wrapped round a girl against a tree all night.
+
+He did not know what to say. Father would have known. Father would have asked her name, though Robb already had it, and her house, though she had none, and then he would have said something grave and courteous that made her feel safe and told her nothing. Robb had heard him do it a hundred times with petitioners and envoys. He tried to think what the words were.
+
+"You're our guest," he said, finally, "until my father has heard you. You'll come to Winterfell with us. No harm will come to you."
+
+It came out stiffer than he had meant. She did not seem to mind. She looked at him with those strange bright eyes, steady and open, as though she were taking him in all at once, his face and his voice and the cloak over his arm; and then she smiled.
+
+It was not a lady's smile. It was not careful in any way. It came all at once, the way the sun comes out from behind a cloud and lies suddenly across a whole hillside, and it made her face, which had been only lovely, into something else. Robb felt it hit him somewhere under the breastbone, like a blunt arrow in the practice yard, and he stood there with his cloak over his arm and said nothing at all.
+
+"Thank you," Aviel said. "That's very kind." And then, looking past him at the fire and the men beginning to stir round it: "Are you going to make breakfast? Can I help?"
+
+---
+
+**THEON**
+
+By the time Theon had found his boots and gone off among the trees to piss and come back again, the girl had taken over the fire.
+
+He stopped at the edge of the camp to watch. There was a great deal to watch. She had a pot from somewhere, a small black iron thing, and she was kneeling in front of the fire with it on the coals and the sleeves of her padded shirt pushed up above the mail at her wrists, stirring. Cayn's sack of oats, that should have been for the horses on the ride home if the hunt went badly, which it had, was open at her knee. Alyn was crouched beside her holding a waterskin like a squire holding a lord's shield, waiting to be told when to pour. Harwin and old Desmond had drifted nearer than they needed to be, and so had Jory, though Jory pretended he was looking at the horses. Robb stood on the other side of the fire with his own cloak over his arm, as though he had forgotten he was holding it. And Snow sat where he had been all night, by the pine, with his elbows on his knees and his eyes on her, and no expression on his face at all, which with Snow was its own sort of expression.
+
+She said something Theon did not hear. Alyn laughed, too loud, and poured.
+
+It was full daylight now, or near enough. The sun was up somewhere behind the trees and its light came slanting down the slope in long gold bars between the trunks, and one of them lay across her where she knelt, and Theon saw what Snow must have seen yesterday in the grove: her skin took the light and gave something back. Not much. A sheen, faint and warm, like the gloss on a pearl, or the way fine Myrish glass catches the sun along its edge. It ran along her cheek and down her neck and was gone when she leaned forward out of the light, and came back when she sat up.
+
+*Lyseni,* Theon thought, and did not believe it any longer.
+
+He was not a fool, whatever Lord Eddard's son and Lord Eddard's bastard might think. A Lyseni pillow girl did not kneel in the dirt in mail to cook porridge for guardsmen. A Lyseni pillow girl did not have hands like that; Theon could see them from here, small and quick and sure on the spoon, and the calluses. And no woman born of man had eyes like those, or skin that did that in the sun. Whatever she was, she had come out of that grove, from under that tree, and Theon did not like the tree.
+
+He also did not like standing at the edge of the camp while every man in it stood closer to her than he did. That, at least, he could mend.
+
+He crossed the clearing, and smiled his best smile at Alyn until Alyn got up and made room, and crouched down by the fire at her elbow.
+
+"So," he said. "The sleeping beauty wakes."
+
+She looked round at him. Close to, the eyes were a shock even when you knew to expect them. Theon had been ready for that and was shocked anyway. They were not lit now, as Jory had told him in a mutter that they had been when she first sat up; they were only gold, but gold the way the inside of a candle flame is gold, and the paler lines round the black were fine as a spider's work, and the lashes round them were long and darker than her hair and tipped, absurdly, with gold, as though someone had dipped a brush in gilt and touched each one. She looked at him with no particular expression. She looked at him, he thought, exactly as she had looked at Alyn.
+
+"Theon Greyjoy," he said, and bowed from where he crouched, a little mocking, the way he did for the serving girls in the winter town. "Of Pyke. Heir to the Iron Islands. At your service, my lady."
+
+"I'm not a lady," she said. "I'm Aviel." She looked at him a moment longer, considering. "What's Pyke?"
+
+"My father's seat. A castle on the sea, far to the west. Greater than Winterfell," Theon said, because none of the Starks were close enough to hear it, "and much older."
+
+"Oh," said Aviel. "Do you miss it?"
+
+It was not a question he was used to. People asked him about Pyke to see what he would say about the rebellion, or to remind him that he was a hostage, or, sometimes, the girls, because they thought an heir to anything would have money. Nobody asked whether he missed it. He found he had no ready answer, and covered it with a laugh.
+
+"Not the weather," he said. "Tell me, are all the girls where you come from as pretty as you? Because if they are, I'll go there myself, and hang the Iron Islands."
+
+She took that seriously. He saw her do it: she thought about it, stirring.
+
+"No," she said. "Most of them are taller."
+
+Behind him, someone made a sound, quickly smothered. Theon did not need to look to know it was Harwin. He kept his smile where it was by main force.
+
+"I'll take a short one, then," he said. "I'm not particular."
+
+"That's good," she said, still perfectly serious, and turned back to her pot. Theon waited for the rest of it, the blush or the giggle or the sideways look, the coy little *my lord,* even a slap; any of the ten things a girl did when a man spoke to her so. Nothing came. She simply stirred her porridge, and then reached into that cursed bag of hers, which lay at her knee, and came out with a little clay pot stoppered with wax, and broke the wax with her thumbnail and tipped something in. Honey. Theon could smell it. Then a pinch of something from a twist of paper, brown and fragrant, like the spices they sold on the quays at White Harbor at a silver stag the thimble.
+
+It was the bag that brought him back to himself. He looked at it lying there, plain brown leather, so very small and flat, and remembered his arm going in, and in, and finding no bottom.
+
+"That bag of yours," he said. "Where'd you come by it?"
+
+"I bought it." She glanced at him. "Jon said you'd all looked in it. To find my name." It was not an accusation. She said it as she said everything, plainly, as though she were telling him where the well was. "Did you take my harp out? Jon said someone took my harp out."
+
+"I did," said Theon. He would not have it said he was ashamed of it.
+
+"Was it all right?"
+
+"Your harp?"
+
+"Yes. It's old. The strings are good but the pegs slip if you bump it." She looked at him with real concern. "You didn't bump it?"
+
+Theon looked at her. He had been called a great many things in his life, by a great many women. *Bold* and *wicked* and *handsome* and *dear* and, once, by a Winter Town girl who had found him in bed with her sister, *a squid-fucking bastard of a pirate's whelp.* He had never yet been looked at by a woman with such earnest worry as to whether he had bumped her harp.
+
+"No," he said. "I didn't bump it."
+
+"Good," she said, and smiled, quick and sudden, and went back to stirring.
+
+He went on crouching there beside her for a while after that, because getting up and going away would have been a defeat, and he would not be defeated by a short girl and a pot of porridge in front of Harwin. She did not speak to him again. She did not seem to need to. When the porridge was ready she ladled it out into whatever the men held out to her, cups and bowls and in Cayn's case his own two hands cupped together, until Desmond, laughing, gave him a wooden trencher; and Theon watched them all take it from her, one by one, these grey Northern guardsmen who had been calling her a witch at sundown, and say *thank you, m'lady,* and *gods bless,* and go away grinning like boys.
+
+She gave Theon his last of all but Robb's and Snow's. It was very good porridge. He had not known porridge could be good. There was something in it like cinnamon, and the honey had made a sweet crust on top where it had caught on the iron, and he ate it all, and it was warm all the way down, and he thought, with a cold clear part of himself that he kept behind the smile, as Lord Eddard kept Ice in its sheath behind the door of his solar:
+
+*She doesn't know what she is. She doesn't know what she's worth.*
+
+He thought of the eyes, and the skin in the sun, and the bag that swallowed arms, and the tree. He thought of every great lord he had heard of who would give half his lands for a thing like that to keep in a tower. He thought of his own father, on Pyke, who sent no letters.
+
+He finished his porridge and got up and went to see to his horse, and he did not look back at her, and he did not need to.
+
+---
+
+**JORY**
+
+"Her sword," Robb said.
+
+He said it low, standing at the horse picket with Jory while the men broke camp round them: Alyn and Cayn rolling blankets, Harwin kicking earth over the fire, Desmond tightening girths. He said it as though it had been sitting in him since he woke. Jory had been waiting for it.
+
+"Keep it," said Jory. "M'lord."
+
+Robb looked across the camp to where the girl was scouring her pot with a handful of sand from the streambank, kneeling by the water with that hair of hers twisted up and knotted at her nape in a great loose rope that was already coming down again. She looked about as dangerous as a kitten. Jory had seen kittens take the eye out of a hound.
+
+"She hasn't asked for it," Robb said.
+
+"She asked Jon for it in the night. He told me." Jory kept his voice even. "He gave her the bag and not the sword. That was well done. Let it stand." He paused. "Robb. You don't know what she is. None of us do. Your lord father will want to see her before she has a blade in her hand inside his walls, and your lady mother will want it even more. If you ride into the yard with her armed, and something comes of it, there's no taking it back."
+
+He watched Robb think about it. That was the part Jory liked best, the thinking. When Robb had been a boy he had done whatever came into his head first and then thought about it afterward, and Jory and his uncle Rodrik between them had spent ten years teaching him the order of things. It had taken. Mostly. Robb looked at the girl a long moment, and then at the sword where it lay with her shield beside the packhorse, and Jory saw him decide.
+
+"We keep it," Robb said. "Till Father's seen her. You tell her, Jory. No. I'll tell her."
+
+He went and told her. Jory watched from the picket. He could not hear what was said, but he saw the girl look up from the stream, and listen, and nod, and say something short, and go back to her pot. No argument. No pleading, no tears, no angry looks. Robb came back looking faintly baffled.
+
+"She said that's fair," he said. "She said she'd do the same."
+
+"Did she," said Jory.
+
+He had served in the Winterfell guard since he was a boy of twelve. He had been at the Tower of Joy with Lord Eddard, holding the horses, and come back from Dorne with seven dead men's bones on a packhorse behind him; he had stood on Pyke's broken walls in the rebellion and seen what men do when the walls come down. He did not think himself a hard man, or a suspicious one. But he had learned a long time ago that the things that frightened him most were never the things that were frightening. A man who roared and drew his sword, you knew where you were with him. It was the quiet ones, the ones who said *that's fair* and went back to scrubbing their pots, that he watched.
+
+And yet. He had watched her cook for men who had called her a witch, and serve every one of them before she served herself, and the Starks last of all because they were the Starks and she seemed to think it was only polite. He had watched her thank Cayn, who had muttered *witch* under that tree, for the loan of his oats. He had watched Theon Greyjoy try her for a quarter hour and get nowhere at all, which Jory had enjoyed more than he would ever admit.
+
+He did not know what she was. That was the plain truth, and he would tell it to Lord Eddard just so.
+
+They were nearly ready when she came to Robb again. Jory saw her coming and went over, on principle. She had her bag over her shoulder and her pot put away in it and her hair coming down, and she stood in front of Robb and looked up at him, far up, and said:
+
+"Before we go. Could I go back? To the tree?"
+
+Robb glanced at Jory. Jory said nothing; it was not his to say. Not yet.
+
+"Why?" said Robb.
+
+"To say thank you." She said it as though it were obvious. "It kept me. All day, Jon said, I was lying under it. And no wolves came, or anything. It kept me safe till you found me. I should say thank you." She hesitated, and then, as if she felt she must be fair: "I don't know if it can hear. But I should still say it. You say thank you to people even when you don't know if they heard."
+
+Robb was quiet a moment. Jory watched him, and knew what he was thinking, because he was thinking it too: of Lord Eddard in the godswood, alone, with his back to the heart tree, every day of his life; of the old gods, whom the North kept and Lady Catelyn did not.
+
+"It's on our way," Robb said at last. "Near enough. Jory, take two men. Jon, go with her. We'll come down with the horses and meet you at the stream."
+
+---
+
+The hounds would not go near the grove again. Farlen's best leash-hound, old Brindle, lay down in the bracken on the near bank and would not get up for any calling, and Harwin had to stay with him. So it was Jory and Jon and Desmond who crossed the stream with her, wading to the knee in the cold brown water; or rather, Jory and Jon and Desmond waded, and the girl, after one look at the water, simply walked in after them in her boots and mail with her skirts of padded wool soaking dark to the thigh and did not seem to notice the cold at all.
+
+The oaks closed round them. The light went green and dim. Jory found he had put his hand on his sword hilt, and left it there.
+
+It was smaller than he remembered, the clearing. The tree was not. It stood in the middle of its ring of heaved-up roots and red leaves, white as a skull, and its face looked down at them with its long mournful eyes, and the sap had run again in the night, fresh and dark, so that the streaks on the bark glistened red as if the wounds were new. Jory had prayed before heart trees all his life. He had never prayed before this one, and he did not think he wanted to.
+
+The girl went straight to it.
+
+She did not hesitate at the edge of the roots as he did. She walked in among them as though she were walking into a kitchen she knew, and stopped in the hollow where they had found her, where the moss still held the shape of her, and looked up at the face for a long time. Jory could not see her expression. He saw her put out one small hand and lay it flat on the white bark, just below the mouth.
+
+"Thank you," she said.
+
+Not loudly. Not as a man prays in a sept, either, with his head bowed and his voice gone strange and solemn. She said it the way she had said it to Cayn for the oats. As though the tree were a person who had done her a kindness, and she wished it to know she knew.
+
+"Thank you for keeping me," she said. "I don't know why you did. I don't know who you are, either. Jon says you're the old gods. I'm sorry I didn't know you before. Nobody told me about you, where I'm from." She stopped, and Jory saw her shoulders move, a breath. "I'm going to Winterfell now. With Robb and Jon and the others. I don't know what happens next. But I wanted to say thank you. That's all."
+
+The leaves stirred overhead.
+
+There was no wind. Jory was sure of that; he was standing in the open and could feel nothing on his face. But the whole crown of the tree moved above them, slow and long, the five-fingered leaves turning and showing their pale undersides and turning back, a sound going through them like a great breath let out. Desmond, at Jory's shoulder, made the sign of the Seven without seeming to know he did it, though Desmond had never been south of the Neck in his life. Jon Snow, three paces from the girl, went very still.
+
+The girl only tipped her head back and looked up into the moving red, and then she smiled. Jory saw it side-on. It was a small smile, private and pleased, the smile of someone who has said a thing they meant and been answered.
+
+"You're welcome," she said to the tree, as though it had spoken. And then, turning away, cheerfully, to Jon: "All right. We can go now."
+
+She walked past Jory on her way out of the hollow, back toward the stream, and for a moment she was close enough to touch. She came no higher than his shoulder. She smelled of woodsmoke and honey and something under it, clean and warm, like linen dried in the sun. Her eyes were bright again, though not frightened bright as they had been at waking, and she gave him a little nod as she passed, the way a scullery maid nods to the captain of the guard: polite, unafraid, not much interested.
+
+Jory let her go by. Jon followed her. Desmond followed Jon, with one backward look at the tree and his face grey. Jory came last, as was his place, and at the edge of the oaks he stopped and turned, he did not know why, to look back.
+
+The tree stood white in its ring of roots. The leaves had gone still.
+
+There was a bird in its branches.
+
+He had not seen it come. A black bird, a crow or a raven, sitting high up in the red where the trunk divided, very still, its head turned so that one eye was toward him. Ravens were nothing; there were ravens in every wood in the North. Jory looked at it and it looked at him, and it did not fly, and it did not call, and it did not move at all, not a feather, the whole time it took him to stand there. Not when the girl laughed at something on the far side of the oaks. Not when Robb's voice came up from the stream, calling them to the horses.
+
+Jory turned away. He did not look back again. He waded the cold stream with his hand on his sword, and climbed the bank, and went to his horse; and he could feel it watching him all the way, between his shoulders, a small cold patch like the place where a blade has been laid against the skin and taken away.
+
+<!-- /exchange 0003 -->
+
+<!-- session resumed at 2026-11-30T13:42:50Z | marker-id: resume:f50dafa4-8ad2-40ff-9a5c-d07e8611b591 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

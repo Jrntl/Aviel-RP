@@ -39,6 +39,8 @@ House Stark.
 | Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
 | Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
 | Believes (possibly false) | Her coin may be from an Essosi city (Qohor, Norvos) | Ch. 001, exch. 0001 | 1 |
+| Knows | She accepted the sword being kept; she thanked the heart tree aloud ('Thank you for keeping me… Nobody told me about you, where I'm from'); its leaves moved with no wind and she said 'You're welcome' | Ch. 001, exch. 0003 | 1 |
+| Knows | A raven sat unmoving in the weirwood and watched him go | Ch. 001, exch. 0003 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 
@@ -57,3 +59,4 @@ House Stark.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 001 | Counselled caution; set the watch | exch. 0001 |
+| 001 | Advised keeping her sword; escorted her to the tree; saw the raven | exch. 0003 |

@@ -41,6 +41,8 @@ Himself; the Drowned God; an uneasy belonging at Winterfell.
 | Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
 | Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
 | Believes (possibly false) | She is Lyseni, a runaway pillow girl; or a witch | Ch. 001, exch. 0001 | 1 |
+| Knows | Her name is Aviel; she took his flirting literally ('Most of them are taller'), asked if he misses Pyke, worried whether he bumped her harp; she cooked spiced honey porridge for the camp | Ch. 001, exch. 0003 | 1 |
+| Believes | She doesn't know what she is or what she's worth; great lords would pay for such a thing | Ch. 001, exch. 0003 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 
@@ -59,3 +61,4 @@ Himself; the Drowned God; an uneasy belonging at Winterfell.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 001 | Opened her bag, pulled out the harp and map, poured her coin; slept far from the litter | exch. 0001 |
+| 001 | Tried flirting and got nowhere (Harwin laughed); now thinks of her worth | exch. 0003 |

@@ -45,6 +45,7 @@ House Stark; Robb above all.
 | Knows | She woke in the night; told him her name is Aviel ('just Aviel'; called Nell at an orphanage), that she comes from Baldur's Gate on the Sword Coast, that she died ('I think I died'; two wounds, under the ribs and lower, now gone), that she bought her bag from 'a wizard, in the Wide', that she can cook, sing and play and will work; she doesn't know the old gods or the stars; she agreed to come to Winterfell | Ch. 001, exch. 0002, by the fire on second watch | 1 |
 | Knows | Her eyes glow from within when she is frightened or moved | Ch. 001, exch. 0002 | 1 |
 | Believes | 'No one's looking for her' — said aloud without knowing why | Ch. 001, exch. 0001 | 1 |
+| Knows | She thanked the heart tree; its leaves moved without wind | Ch. 001, exch. 0003 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 

@@ -39,6 +39,7 @@ House Stark.
 | Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
 | Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
 | Knows | She woke in the night and sat talking quietly with Jon Snow by the fire; Jon signalled all was well | Ch. 001, exch. 0002, from the horse picket | 1 |
+| Knows | Saw the tree's leaves move without wind when she thanked it | Ch. 001, exch. 0003 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 

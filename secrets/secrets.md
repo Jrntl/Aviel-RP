@@ -66,7 +66,7 @@
 |------|------------|------|----------|-----------|---------------|
 | Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | First dream given (ch. 001, exch. 0002): named himself Hesperiel; told her Pip lived; said no god of the Sword Coast can reach her here, only he; evaded why he did not take her to the light ('you weren't finished'); warned her the world is cruel, to be careful with kindness, not to tell of what she is or of him; she promised only 'to be careful'. Called her 'my heart'. Has seen Jon's kindness and is wary of it | Nightly dreams; he will shade toward keeping her apart from those she grows close to, gently | Ch 001, day 1–2 night |
 | A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
-| The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival through the weirwoods | Watches through Winterfell's and the wolfswood's heart trees; after her first loops, begins to see echoes | Session Zero |
+| The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival; heard her thank the grove's heart tree (the tree answered with its leaves); watched through a raven in its branches as she left (ch. 001, exch. 0003) | Watches through Winterfell's godswood heart tree; after her first loops, begins to see echoes | Ch 001, day 2 |
 
 ## Plots in Motion
 
@@ -75,6 +75,7 @@
 | Plot / consequence | Instigator | Goal | Progress | Next step | Last advanced |
 |--------------------|------------|------|----------|-----------|---------------|
 | The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
+| Her worth | Theon Greyjoy | Undecided: he sees her as priceless to a great lord, and thinks of his father, who sends no letters | A thought only (ch. 001, exch. 0003) | Watches; may speak of her in letters or to anyone who would pay; nothing yet | Ch 001, day 2 |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | On the kingsroad, about a month from Winterfell | Raven to Winterfell announcing the king's coming (canon clock) | Session Zero |
 
 ## Off-Screen Developments

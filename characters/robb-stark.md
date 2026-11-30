@@ -39,6 +39,8 @@ House Stark.
 |-----------------------------|--------|----------------------|------|
 | Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
 | Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
+| Knows | From Jon: her name is Aviel, no house; from 'Baldur's Gate' on the 'Sword Coast'; she says she died and had two wounds now gone; Jon thinks her simple, not mad | Ch. 001, exch. 0003, dawn day 2 | 1 |
+| Knows | Met her awake: gold eyes lit from within; says she is 'not a lady, a cook'; folded and returned his cloak, warm through ('I'm never cold'); accepted his keeping her sword till Lord Eddard sees her ('that's fair'); thanked the heart tree | Ch. 001, exch. 0003 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 
@@ -57,3 +59,4 @@ House Stark.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 001 | Led the hunt; ordered her brought to Winterfell; uneasy at Jon's guarding her | exch. 0001 |
+| 001 | Named her a guest till Father hears her; struck by her smile; kept her sword on Jory's advice; let her return to thank the tree; troubled that Jon kept her waking to himself | exch. 0003 |
