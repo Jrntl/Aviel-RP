@@ -2,12 +2,12 @@
 
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
-**Campaign status:** NEW — NOT YET STARTED
+**Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
-**Last chapter played:** None
+**Last chapter played:** Chapter 001 (in progress)
 **Last checkpoint:** None
 **Last saved exchange:** 0
-**Session Zero:** Incomplete — see `world/rules.md` → Session Zero
+**Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
 
@@ -23,17 +23,17 @@
 
 ## Current In-World Date
 
-- **Year (AC):**
-- **Moon / day:**
-- **Season:**
-- **Campaign day:** <!-- day 1 = first day of play -->
-- **Time of day:**
+- **Year (AC):** 298
+- **Moon / day:** 8th moon, 1st day
+- **Season:** late summer, the long summer ending
+- **Campaign day:** 1
+- **Time of day:** afternoon into dusk
 
 ## Current Location
 
-- **Region:**
-- **Place:**
-- **Immediate surroundings:**
+- **Region:** the North
+- **Place:** the wolfswood, about a day's ride from Winterfell
+- **Immediate surroundings:** a hidden grove with an old heart tree; the hunting party's camp nearby
 
 ## Present in Scene
 
