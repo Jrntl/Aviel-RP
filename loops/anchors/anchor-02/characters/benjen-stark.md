@@ -1,0 +1,47 @@
+# Benjen Stark
+
+- **Full name / titles:** Benjen Stark, First Ranger of the Night's Watch
+- **Canon or original:** Canon
+- **Age:** book canon (~30s)
+- **Status:** Alive
+- **Current location:** Winterfell
+- **First appeared:** Chapter 002
+
+## Appearance
+
+Lean, windburned, Stark face that moves more than Ned's.
+
+## Personality
+
+Book Benjen.
+
+## Voice and Mannerisms
+
+Wry, direct.
+
+## Motivations
+
+- **Current agenda:** Came south ahead of the king; will ride north fast; told Jon to be sure before he asks again.
+- **Agenda last updated:** Ch 002, day 31
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | From Ned in the solar, morning of day 31: the whole of her story — tree, deserter, pups | Ch. 002, exch. 0021 | 1 |
+| Knows | Beyond the Wall: wildlings emptying west; Waymar Royce's ranging did not return; a ranger's horse came back riderless | Before the campaign | 1 |
+| Knows | Jon sits with her every evening (from Ned); Jon asked to go to the Wall; he said 'think… ask me again' | Ch. 002, exch. 0021 | 1 |
+
+## Relationship to the PC
+
+- **Attitude:** Unmet; wary for Jon's sake
+
+## Secrets (GM-only)
+
+Per book canon.
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 002 | Arrived at Winterfell with the court, day 31 | Canon clock |
