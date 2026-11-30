@@ -132,7 +132,7 @@ Hers alone, sworn to no god or order. Tenets:
 
 | Chapter | Attempt | Outcome | Basis |
 |---------|---------|---------|-------|
-|         |         |         |       |
+| 001 (ruling, OOC) | Her radiant abilities against the dead of Westeros | Wights are undead: her radiant damage harms them and is more effective than fire; Divine Smite gets its extra 1d8 against them; Divine Sense detects them. The Others are not undead: ordinary radiant damage only, no extra Smite die, not detected as undead | Player decision, 2026-11-30; `world/rules.md` → Magic and the Supernatural |
 
 ### Open Questions
 
@@ -185,6 +185,7 @@ Hers alone, sworn to no god or order. Tenets:
 > What she knows (`CLAUDE.md` §5).
 
 - **Important facts:** her life in Baldur's Gate: the orphanage, the tavern kitchen, the Flaming Fist, the city and the Sword Coast. She knows nothing of Westeros: its lands, houses, gods or customs.
+- **The undead (player, 2026-11-30):** from Baldur's Gate and her training with the Flaming Fist she has real history with, and knowledge of, the undead of Faerûn: what they are, how they are put down, and that radiant light is what they fear most. As a paladin she is well versed in destroying them. She knows Faerûn's undead, not Westeros's: on meeting a wight she will recognise what kind of thing it is, not its local name or lore.
 - **Secrets learned:**
 - **Rumours heard:**
 - **Beliefs that may be mistaken:**
