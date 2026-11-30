@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0018, 2026-11-30T17:38:01Z
+- **Last checkpoint:** Exchange 0019, 2026-11-30T17:38:36Z
 - **Gaps:** none
 
 ---
@@ -838,6 +838,34 @@ Then it put its head back down across Jon's boots, and went to sleep again.
 <!-- /exchange 0018 -->
 
 <!-- session resumed at 2026-11-30T17:37:28Z | marker-id: resume:3290da87-974e-4f24-8945-5e445691c962 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0019
+<!-- exchange: 19 | id: 4d21fc8b-f7e2-4403-a092-b1b336c9f455 | kind: ooc | label: captured | sha256: 02c8242ccb64374e9a0c667826a62ac1dd6e95cc392d39351b3c1ab0ea400add | time: 2026-11-30T17:38:34Z -->
+
+**Player:**
+
+> ((I want to add something if it fits with the secrets the GM has. Whoever or whatever that sent her to Westeros gave her the language, but not only the common tongue. It gave her every language in this world, even the one *the others* speak, dothraki, valyrian, the first man tongue, all of them. There can be multiple explanations. Maybe this entity didn't know where she would land. Maybe it is tied to her destiny in this world. Up to GM. It should only come up in play naturally and with reason. She doesn't know this herself either))
+
+**GM:**
+
+((OOC: Accepted. It fits what's already settled behind the screen, so I've recorded the reason privately and it will only surface through play. She doesn't know about it.
+
+There are two details I've set as defaults. Change either if you see it differently:
+
+1. **Speech only, not writing.** In the last scene she couldn't read Luwin's Common Tongue scroll; the letters looked "almost" familiar. So the gift is understanding and speaking every tongue, not reading this world's scripts.
+2. **She doesn't notice it.** Any tongue simply reaches her as meaning. Spoken to in Dothraki or Valyrian, she answers in it without realising, unless someone points it out or she has a reason to notice.
+
+**Dossier change for your approval:**
+
+- **Identity → Languages** becomes: Faerûnian Common; Celestial; and every spoken tongue of this world, given her by whatever sent her: the Common Tongue, Valyrian high and low, Dothraki, the Old Tongue of the First Men, the tongues of Essos, and the oldest and strangest, including the speech of the Others. *She does not know it.* She knows only that she understands the Common Tongue and doesn't know why.
+- **Abilities**, a new entry, *The gift of tongues*:
+  - She understands and speaks every spoken language of this world from her arrival. She does not read this world's scripts.
+  - She doesn't know she has it. When addressed in a tongue she answers in it without noticing, unless someone points it out or she has cause to notice.
+  - It comes up only in play, naturally and with reason. Its source and purpose are GM-only.
+
+Reply "approve", or adjust either default. The story picks up after that: the outriders came in today, and the king is four days off.))
+
+<!-- /exchange 0019 -->
 
 ---
 

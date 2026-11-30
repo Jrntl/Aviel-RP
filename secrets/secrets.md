@@ -20,6 +20,13 @@
 - **Clues available:** her wings' feathers match the light in her dreams; the heart tree she wakes under; déjà vu in greenseers (Bran later, if he becomes one); dreams of falling through a river of white branches; Hesperiel's evasions about how she died and what came after; the cold roots when she tries to tell (below).
 - **Consequences if revealed:** to her: her trust in Hesperiel breaks or deepens, her choice; the road to the late-game power opens (below).
 
+### The gift of tongues (player addition, 2026-11-30, ch. 002)
+
+- **Truth:** when the old gods gave her a body again, they gave her every **spoken** tongue of this world, not only the Common Tongue: High and bastard Valyrian, Dothraki, the Old Tongue of the First Men and the giants, the tongues of the Free Cities, Ghiscari, the Summer Tongue, Asshai'i, and the oldest: the True Tongue of the children of the forest, and the speech of the Others (cracking ice). The river of the weirwoods remembers every word ever spoken under a heart tree, and the greenseers poured all of it into her as they bound her. Why: a weapon against the Long Night must understand its enemy, and those who might stand with her. It was not chosen with care; it was all of it, as the river holds it.
+- **What it is not:** she does not read this world's scripts (ch. 002, exch. 0018); the gift is of speech and hearing. Exact rulings in `player/character.md` once approved.
+- **Who knows:** the old gods. Not Hesperiel (he assumes the gift was his own doing, or the binding's accident; he never asks). Not Aviel: she simply understands.
+- **Clues:** she answers a Dothrak, a Valyrian, a wildling in their tongue without noticing; the leaves of a heart tree may, one day, almost make words; the Others' voices are words to her.
+
 ### Her name, and her parentage (provisional, may be shaped by play)
 
 - **Truth:** her father was **Ormael**, a deva of Lathander who loved a mortal: **Wenna**, a Lower City singer, who died bearing her. Before she was born, Ormael named her soul **Aviel**; the name was spoken over her and she remembered it before she could remember anything. Ormael could not stay in the mortal world; he asked his companion Hesperiel to watch over her. The orphanage named her Nell. Ormael does not know what Hesperiel did at her death.
