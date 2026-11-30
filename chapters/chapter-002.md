@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0031, 2026-11-30T19:59:51Z
+- **Last checkpoint:** Exchange 0033, 2026-11-30T20:03:00Z
 - **Gaps:** none
 
 ---
@@ -2081,6 +2081,57 @@ Other threats exist that you haven't seen. Those stay behind the screen.
 Shall I continue with Catelyn holding out her hand, or do you want to steer?))
 
 <!-- /exchange 0031 -->
+
+#### Exchange 0032
+<!-- exchange: 32 | id: 4599c235-49f3-4539-b671-f2f22f422fb8 | kind: ooc | label: captured | sha256: 38943a6087e69bcd472b3cbedfa8e5630b23261e9400307942586b7dca7b6ad3 | time: 2026-11-30T20:00:25Z -->
+
+**Player:**
+
+> ((I want a new rule. I am very interested in the timelines where she dies. How people react to her death and happens afterwards. Maybe we can explore that after each death before beginning her new cycle))
+
+**GM:**
+
+((OOC: I love this. It suits Return by Death and the multi-POV style: each death becomes a glimpse of a world that will never be, and only you see it.
+
+**The rule as drafted for `world/rules.md` → Return by Death:**
+
+> **Aftermath of a death.** After each death, and before her new cycle begins, the erased timeline is explored. The GM writes one or more **aftermath** turns: non-playable segments in true omniscient, with NPC points of view and thoughts, showing how people react to her death and what happens afterward in that timeline. The GM proposes how far the aftermath runs (hours, days, moons, or longer) and whose eyes it follows; the player may extend it, shorten it or steer it. Dice still decide uncertain outcomes in it. The aftermath ends when the player says so (for example "wake her"); her new cycle then begins with `loop`.
+> - **Player knowledge only.** Nothing in an aftermath enters her Knowledge; she never sees it. Secrets shown in it are logged as revealed to the player, not the PC.
+> - **Records.** Aftermath turns are saved normally, under a transcript heading. The world records keep the date and place of her death until the reset. What happens in the erased timeline is recorded in a new player-visible file, `loops/aftermaths.md`, so every lost timeline is kept even though the world forgets it.
+
+A note on how it plays: aftermaths are where a lot of hidden things can surface for you, because NPCs think freely in them. That's a feature. It's still worth saying, since it means you'll learn things she can't, and she'll go on acting only on what she knows.
+
+**Two steps to put it in place:**
+
+1. **Approve the rule** (proposal staged).
+2. **A short maintenance grant** at the permission prompt that follows (30 minutes, three named files). The engine's own instructions currently say "run `loop` on the very next turn after her death", so I need to amend `CLAUDE.md` §3 and the `play` skill to allow aftermath turns first, and to create `loops/aftermaths.md`. The script itself needs no change: I checked, and `loop` works fine after intervening turns.
+
+Reply "approve" and I'll apply the rule, request the grant, make the three edits, and show you the result. Then we go back to Catelyn's outstretched hand.))
+
+<!-- /exchange 0032 -->
+
+#### Exchange 0033
+<!-- exchange: 33 | id: 4d0291ad-fdf6-4668-8fb3-c36f00888d78 | kind: transcribed | label: jsonl-match | sha256: 2c22f0ea9a62fd71b9781fcb01c5abd61aa7bf4e7970ac14ef6f178a0a54711f | time: 2026-11-30T20:02:14Z -->
+
+**Player:**
+
+> Approve
+
+**GM:**
+
+((OOC: Done. The aftermath rule is in force, the grant has been revoked early, and the integrity check passes. Everything is pushed.
+
+What changed:
+- **`world/rules.md` → Return by Death** now has "Aftermath of a death" as you approved it, with an entry in the change log.
+- **`CLAUDE.md` §3:** after a death, aftermath turns come first, as true-omniscient NPC segments saved normally, with the world records held at the moment of her death. `loop` runs only on the turn that begins her new cycle. The pre-turn checklist and the repository map are updated to match.
+- **The `play` skill:** the same procedure. Each aftermath opens under its own scene heading in the transcript ("Aftermath of loop N").
+- **`loops/aftermaths.md`:** a new player-visible file where every erased timeline is kept after the world forgets it.
+
+So after each death: the death is written in full and the turn ends on it. Then I propose how far the aftermath runs and whose eyes it follows. You steer, extend or shorten it, and say "wake her" when you're ready, and her new cycle begins.
+
+We're back in Bran's chamber, with Catelyn holding out her hand. Say "Continue".))
+
+<!-- /exchange 0033 -->
 
 ---
 
