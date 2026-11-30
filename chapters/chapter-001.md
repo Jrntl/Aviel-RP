@@ -2123,6 +2123,7 @@ Reply "approve" (or approve by number). Then I'll close the chapter: the transcr
 
 ## End-of-Chapter Notes
 
+- **Chapter title:** *For Snow* (given by the GM at chapter end, 2026-11-30, at the player's request; the heading above keeps its placeholder because transcripts are append-only).
 - **Where play stopped:** Day 4 evening (298 AC, 8th moon). The party is home at Winterfell with six direwolf pups; in the godswood Ned has read the raven: Jon Arryn is dead and King Robert comes north within the month (Aviel does not know).
 - **Files updated:** campaign/state.md, chronicle/chapter-summaries.md, chronicle/timeline.md, secrets/secrets.md, secrets/canon-clock.md, player/character.md (approved), characters/ (knowledge backfill; new files: Ser Rodrik, Gared, Glover's men, Hullen, Hodor, Hesperiel [GM-only]), characters/relationships.md, locations/ (heart-tree grove, Winterfell), world/canon.md (proposal).
 - **Gap:** exchange 0010 (an interrupted turn). The player confirmed on 2026-11-30 that no text was shown (recorded as the player's statement; unverified).

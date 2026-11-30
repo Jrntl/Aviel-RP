@@ -27,3 +27,4 @@
 | 2026-11-30T16:03:12Z | `player/character.md` | 48204e61f7bf |
 | 2026-11-30T16:03:35Z | `chapters/chapter-001.md` | 08fff915689d |
 | 2026-11-30T16:05:57Z | `chronicle/chapter-summaries.md` | 0605ed605940 |
+| 2026-11-30T16:05:59Z | `chapters/chapter-001.md` | efc8df0563be |
