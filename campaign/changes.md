@@ -30,3 +30,4 @@
 | 2026-11-30T16:05:59Z | `chapters/chapter-001.md` | efc8df0563be |
 | 2026-11-30T17:39:48Z | `player/character.md` | f4e28d852e5f |
 | 2026-11-30T18:37:30Z | `chapters/chapter-001.md` | 8493228eba12 |
+| 2026-11-30T18:37:32Z | `chapters/chapter-002.md` | 1461a61c3b3b |

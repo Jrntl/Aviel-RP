@@ -1452,4 +1452,4 @@ Cersei had waited twenty-two years. She could wait a little longer.
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+- **C1** (exch. 0023, agreed 2026-11-30): Cersei's section understated her beauty. "She had not imagined a child" reads **"She had not imagined this"**; "past the girl's shoulders and her small breasts" reads **"past the girl's shoulders and the soft swell of her breasts"**; "that face, which was not a great beauty's face at all, not by the standards of the court: too round, too soft, too open, without one particle of artifice in it" reads **"that face, which was the most beautiful face Cersei had ever seen that was not her own, and nothing like a court beauty's: soft, open, lit from within, like an angel's in a sept window, without one particle of artifice in it"**. She is petite but wholly feminine (player, 2026-11-30).
