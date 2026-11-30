@@ -24,7 +24,7 @@
 
 - **Truth:** when the old gods gave her a body again, they gave her every **spoken** tongue of this world, not only the Common Tongue: High and bastard Valyrian, Dothraki, the Old Tongue of the First Men and the giants, the tongues of the Free Cities, Ghiscari, the Summer Tongue, Asshai'i, and the oldest: the True Tongue of the children of the forest, and the speech of the Others (cracking ice). The river of the weirwoods remembers every word ever spoken under a heart tree, and the greenseers poured all of it into her as they bound her. Why: a weapon against the Long Night must understand its enemy, and those who might stand with her. It was not chosen with care; it was all of it, as the river holds it.
 - **What it is not:** she does not read this world's scripts (ch. 002, exch. 0018); the gift is of speech and hearing. Exact rulings in `player/character.md` once approved.
-- **Who knows:** the old gods. Not Hesperiel (he assumes the gift was his own doing, or the binding's accident; he never asks). Not Aviel: she simply understands.
+- **Who knows:** the old gods. Not Hesperiel: he does not know its source, and on the night of day 31 he told her he gave it to her (a lie, to keep her trust; he whispered 'Forgive me'). Aviel now believes it was Hesperiel's gift. Tyrion Lannister has witnessed it (High Valyrian, Lyseni).
 - **Clues:** she answers a Dothrak, a Valyrian, a wildling in their tongue without noticing; the leaves of a heart tree may, one day, almost make words; the Others' voices are words to her.
 
 ### Her name, and her parentage (provisional, may be shaped by play)

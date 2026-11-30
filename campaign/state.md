@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
-**Last checkpoint:** Exchange 0021, 2026-11-30T18:06:19Z
-**Last saved exchange:** 21
+**Last checkpoint:** Exchange 0022, 2026-11-30T18:21:57Z
+**Last saved exchange:** 22
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 9th moon, 1st day (campaign convention: 30-day moons)
+- **Moon / day:** 9th moon, 2nd day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 31
+- **Campaign day:** 32
 - **Time of day:** evening
 
 ## Current Location
@@ -50,7 +50,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Day 16: after Theon's refused offer (day 13) and Jon's lost bout with Theon over it (day 15), Lady Catelyn came to the bakehouse, told her to keep to the kitchens with her hair covered while the court is here, and that Jon will take the black. She promised not to make it harder for him, and told Catelyn she loves Jon 'a bit too'. Day 20: Luwin copied her map and (day 24) wrote to Archmaester Marwyn. Day 27: royal outriders came (king four days off); on the step Jon told her she makes it harder and he'd rather it was hard; she will keep sitting there until he goes. Day 31 (event roll 70%, d100 81: quiet days): King Robert's court arrives; the welcome feast that night. Robert praised her honey cakes and wanted the cook fetched; Ned deflected. Past midnight Tyrion came to the kitchens (Theon had told him everything); he addressed her in High Valyrian and she answered in it, unaware.
+Day 16: after Theon's refused offer (day 13) and Jon's lost bout with Theon over it (day 15), Lady Catelyn came to the bakehouse, told her to keep to the kitchens with her hair covered while the court is here, and that Jon will take the black. She promised not to make it harder for him, and told Catelyn she loves Jon 'a bit too'. Day 20: Luwin copied her map and (day 24) wrote to Archmaester Marwyn. Day 27: royal outriders came (king four days off); on the step Jon told her she makes it harder and he'd rather it was hard; she will keep sitting there until he goes. Day 31 (event roll 70%, d100 81: quiet days): King Robert's court arrives; the welcome feast that night. Robert praised her honey cakes and wanted the cook fetched; Ned deflected. Past midnight Tyrion came to the kitchens (Theon had told him everything); he addressed her in High Valyrian and she answered in it, unaware; he warned her to hide it. In a dream Hesperiel claimed he gave her all tongues. Dawn of day 32: the morning after the feast; the king's hunt is gathering.
 
 **Pending continuity errors to raise OOC at the next pause:** (1) exch. 0021, Benjen says Waymar rode out 'to see what Gared said they saw' — in canon Gared rode with Waymar; (2) exch. 0021, Jon 'twenty years' watching Father's face vs ruling C1 (spans canon).
 

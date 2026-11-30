@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0021, 2026-11-30T18:06:19Z
+- **Last checkpoint:** Exchange 0022, 2026-11-30T18:21:57Z
 - **Gaps:** none
 
 ---
@@ -1116,6 +1116,153 @@ Then she set the pan down on the board, and turned round, and looked at him with
 <!-- /exchange 0021 -->
 
 <!-- session resumed at 2026-11-30T18:05:31Z | marker-id: resume:ec42d23f-7fef-4794-827d-890ebe4ab64a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0022
+<!-- exchange: 22 | id: caca87b6-65b7-49af-8072-f5d3d0a74c92 | kind: transcribed | label: jsonl-match | sha256: a32f38e42ffeafa7f0c0aeee485c261127f7c9ca4e2e50e06daa2d8e05e12481 | time: 2026-11-30T18:07:16Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+**TYRION**
+
+He was not going to be sick. He was, he thought, very possibly going to be sober, which was worse.
+
+"No," he said. "No, I'm not going to be sick. Sit down a moment. Would you? Please."
+
+She looked at him doubtfully. Then she dried her hands on her apron and came and sat, not on a stool, but on the edge of the long table, a little way off, with her small feet dangling, the way Joffrey's little sister sat on walls when she thought nobody was looking. She waited. She did it very well; Tyrion had noticed that already, in the short time he had been in her kitchen. Most people could not bear a silence. They rushed into it with talk, to fill it, to show you they were not afraid of it. She simply sat in it, with her gold eyes on him, as though she had all night.
+
+He put down the piece of honey cake. He found his hand was not quite steady, and that annoyed him, and he folded it with the other on the table in front of him like a maester at his lectern.
+
+"Where did you learn High Valyrian?" he said.
+
+She frowned. "I don't know any Valyrian."
+
+"You just spoke it."
+
+"I didn't." She looked genuinely puzzled. "You asked me if I had dragon's blood. And I said I didn't know what that was, and I was from Baldur's Gate." She paused, and he saw her go back over it, carefully, the way a child traces letters with a finger. "That's what I said. In—" She stopped again. The small frown deepened. "In the same as you said it in."
+
+"Which was?"
+
+She opened her mouth, and shut it. "I don't know," she said, slowly. "It sounded like talking."
+
+Tyrion Lannister had been to the Citadel. He had argued with archmaesters and read the *Ring of Asshai* and the *Unholy Unions* and the twenty-three surviving fragments of the *Lamentations of Galazza Galare,* in the original, with a dictionary and a great deal of wine. He had sat with old Maester Creylen at Casterly Rock every morning from his sixth year to his sixteenth, learning his declensions, because his father had thought it might at least make him useful and because there had been nothing else to do with a dwarf. He had learned High Valyrian as a man learns the language of a dead god: from books, from carvings, from the mouths of scholars who had themselves learned it from books. Nobody had spoken it as a mother tongue in four hundred years. Not in Lys, not in Volantis, not anywhere. In the Free Cities they spoke their bastard dialects, nine of them, each mangled in its own way; in Westeros the last Targaryens had used it for their dragon-words and their house mottoes and their incest, and even they had spoken it, the scholars said, with an accent.
+
+She had not spoken it with an accent. She had spoken it the way Tyrion imagined it must have been spoken in the Freehold before the Doom, by people who had never needed a dictionary in their lives. She had used a verb form he had only ever seen in two places, both of them very old poetry. And she had done it while scrubbing a roasting pan, without looking up, as though he had asked her to pass the salt.
+
+And she did not know she had done it.
+
+He believed that. He had been lied to by experts, all his life, and he knew the look of it. This was not that look. This was the look of a girl who had just been told she had been talking in her sleep.
+
+"Say something to me," he said. "In it. Whatever it was."
+
+She tried. He watched her try. She frowned and opened her mouth and said, in the Common Tongue, "I don't know how." And then, distressed, as though she had failed some simple task she ought to have managed: "I'm sorry. I don't know how. I only did it because you did."
+
+*Because you did.* Tyrion turned that over. Then he said, in the bastard Valyrian of Lys, which he spoke worse but more easily, the tongue of pillow houses and fishmongers' quays: "*And this? Do you understand this?*"
+
+"*Yes,*" she said, in Lyseni, with a dockside Lys accent he would have known anywhere, the long vowels and the dropped endings. "*Of course. You're asking if I understand you.*" And then, in the Common Tongue, quickly, her eyes widening: "Oh. Oh, that was different. That was another one. Wasn't it?"
+
+"It was," said Tyrion.
+
+She put both her hands over her mouth.
+
+He sat on his stool and looked at her, sitting on the end of the long table with her hands pressed to her lips and her gold eyes gone very wide and very bright above them, burning in the dim kitchen like twin lamps; and something occurred to him that had not occurred to him before, and that he did not much like.
+
+*The Greyjoy boy told me. He told me at the feast, in my ear, in front of half the hall. How many others has he told? How many more will he tell?*
+
+Tyrion thought about his sister. He thought about Cersei, at the high table tonight, looking down the hall at the kitchen door when Robert held up his cake. He had seen that look on his sister's face before. It was the look she wore when Robert's eye fell upon a serving girl, or a lord's daughter, or a whore in a Flea Bottom pothouse; a sort of stillness, a narrowing, as though she were taking a measurement. Cersei did not love Robert. She had not loved him for a very long time, if ever. But she did not care to see him want anything, either, that she had not chosen for him. And she had an exceedingly long memory, and a great many people who would do things for her without being asked twice.
+
+He thought about his brother, too. He thought about his father. He thought about what Lord Tywin Lannister would give, sitting in the Rock with his ledgers, to own a girl who could speak every tongue in the known world without having learned one of them. Spies would be the least of it. And then he thought about Qyburn-like men and pyromancers and the kind of maesters who were thrown out of the Citadel, and what they would give, and what they would do; and he found the honey cake sitting very heavy in his stomach.
+
+He was not a good man. He had never pretended to be. But he had a soft spot for cripples and bastards and broken things, as he had once told someone, and he was beginning to suspect that this small, earnest, terrifying creature in her kerchief was all three, in some way he did not yet understand.
+
+"Listen to me," he said quietly. "Will you?"
+
+She took her hands from her mouth. She nodded.
+
+"You did a thing tonight that I've never seen anyone do," said Tyrion. "I don't know how you did it, and I don't think you do either. That's no matter. What matters is that you don't do it again where anyone can hear. Not in front of anyone who might talk. And the court is full of people who might talk." He jerked his chin at the far end of the kitchen, where the other girls were scrubbing very hard and very slowly and not looking at them. "Those three heard you just now. They didn't understand it. I'd wager they think you were making fun of the dwarf in some kitchen gibberish. Let them think it. If anyone asks you, that's what you were doing."
+
+"That would be a lie," she said.
+
+"Yes."
+
+She thought about it, with her whole face, as he had seen her think about the wine. "I could say I don't know what it was," she offered. "That's true."
+
+"That," said Tyrion, "will do very well."
+
+He got down off his stool. He was more tired than he had been in years, and more sober, and both were unpleasant; he would need a very great deal of wine tomorrow to set them right. He made her a bow, an honest one this time, as deep as his legs allowed.
+
+"Thank you for the cheese," he said. "And the milk. You were right about the wine."
+
+"Will you be sick?"
+
+"Almost certainly. But not on your floor." He went to the door, and stopped there, and looked back at her: small and straight on the end of the long table, with the lamp behind her, and a curl of hair escaped from under the kerchief at her temple, burning rose-gold against the faded blue.
+
+"The Greyjoy boy," he said. "Who told me about you. He wanted a Lannister in his debt. I'd stay away from him, if I were you."
+
+"I do," she said. "He asked me to be his salt wife. I said no."
+
+Tyrion looked at her a moment longer. Then he laughed, short and surprised, the first honest laugh he had had in a fortnight, and went out into the cold.
+
+---
+
+**AVIEL**
+
+The light came as soon as she shut her eyes, and she went into it with her heart going too fast.
+
+"Hesperiel," she said. "Hesperiel, something happened."
+
+"I know," he said. He was holding her. He was always holding her, now, at the start, as though he had been waiting on the other side of her eyelids all day with his arms open. "I saw. The little lord. Tell me."
+
+She told him. The dwarf, with his big head and his mismatched eyes and his voice like somebody laughing at a joke nobody else had heard; the stool and the cheese and the milk; the strange question, and her answer, which she had not known was strange. And then the second one, and her hearing it, that time, hearing herself say something in a voice that was hers and words that were not, with the long sliding sounds of the Lys docks in them. She told him that she did not know how. She told him she had never learned any of it. She told him the dwarf had gone white and then told her never to do it again where people could hear, and that she had promised to say *I don't know what it was,* which was true.
+
+When she had finished, Hesperiel was quiet for a long moment.
+
+She looked up at him. His face in the light was very still, the way it went sometimes, the beautiful grave face with the gold eyes. She could not read it. She never could, quite, when it went still like that.
+
+"Do you know?" she asked. "How I did it?"
+
+He looked down at her. And then he smiled, slowly, and it was the warmest smile she had ever seen on him, and it went all through her like sun.
+
+"Of course I know," he said. "I gave it to you."
+
+"You did?"
+
+"When I brought you here." He stroked her hair back from her face. "Across the edge. I didn't know where we would fall, my heart. I didn't know what tongue they'd speak, or if they'd speak any tongue you knew. I couldn't bear it, that you might wake among strangers and not understand a word they said to you. That you'd be alone like that." His thumb moved on her cheek. "So I gave you all of them. Every tongue there is. So you'd never be alone."
+
+Aviel looked at him for a long time.
+
+She thought about the dwarf's face, going white. She thought about the words coming out of her mouth, in the cool smooth tongue that sounded like water over stones, and the other one, the dock one, with its long lazy vowels. She thought about waking by the fire in the wolfswood and hearing Jon say *my lady,* and understanding it; and how she had never once wondered why.
+
+"Thank you," she said.
+
+"You don't have to thank me."
+
+"I want to." She put her arms round him, as far as they would go. "That was kind. That was the kindest thing. Thank you."
+
+He held her very tight. Tighter than he usually did. He did not say anything else for a long time. She felt his face against her hair, and his breath, warm and slow, and his wings came round them both, enormous and soft, white shading to rose and gold, until there was nothing in the whole of the dream but the light and the feathers and the two of them inside them.
+
+"Listen to the little lord," he said at last, into her hair. "He's right. Don't let them hear. Not any of them. They'd take you apart to see how it works."
+
+"I promised him I wouldn't."
+
+"Good," said Hesperiel. "Good." And then, very softly, so softly she was not sure she heard it, so softly it was almost not words at all: "Forgive me."
+
+"For what?"
+
+But he only kissed her forehead, the way he did, light and warm as a sunbeam, and the light closed over her and she slept.
+
+---
+
+She woke in the grey before dawn to the sound of the castle waking: a hundred voices in the yard, horses stamping, a horn somewhere outside the walls, the king's huntsmen calling to their hounds. She lay a while under the white fur in the guest house with her eyes open, looking at the smoke-dark beams, and listening.
+
+Then she got up, and washed in the warm water, and tied her hair up under the faded blue kerchief, tight, so that nothing showed; and took the little wooden wolf from the stand by her bed and put it in her apron pocket; and went out into the morning after the feast.
+
+<!-- /exchange 0022 -->
+
+<!-- session resumed at 2026-11-30T18:21:32Z | marker-id: resume:b43b3b87-9449-4726-88c8-51517a3636f0 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

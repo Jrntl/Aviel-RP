@@ -31,6 +31,7 @@ Low, clear, "like a struck bell under water"; tender, possessive; calls her "my 
 | The world is cruel; be careful with kindness; don't tell them what she is or about him. She promised only 'to be careful' | 0002 | 1 |
 | Third dream (night of day 4): held her while she wept for the deserter: 'You did well. You did what you could.' | 0015 | 1 |
 | Nightly dreams days 6–13: stories of Lathander's temples and the City of Brass. Night of day 12, on Jon's carving: 'Don't give it to him. Don't give it to anyone who's going away.' (Knows the Watch's vows because Jon told her) | 0016 | 1 |
+| Night of day 31: claimed he gave her every tongue so she'd never be alone (a lie: the old gods did); 'Listen to the little lord… They'd take you apart'; whispered 'Forgive me' | 0022 | 1 |
 | Ned is just: be grateful and careful; 'the lady will not' be fair; jealous aside about Jon | 0005 | 1 |
 
 
