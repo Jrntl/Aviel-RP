@@ -42,6 +42,8 @@ House Stark; Robb above all.
 | Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
 | Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
 | Knows | She is warm to the touch, warmer than he; sword calluses on her hands | Ch. 001, exch. 0001, he checked her | 1 |
+| Knows | She woke in the night; told him her name is Aviel ('just Aviel'; called Nell at an orphanage), that she comes from Baldur's Gate on the Sword Coast, that she died ('I think I died'; two wounds, under the ribs and lower, now gone), that she bought her bag from 'a wizard, in the Wide', that she can cook, sing and play and will work; she doesn't know the old gods or the stars; she agreed to come to Winterfell | Ch. 001, exch. 0002, by the fire on second watch | 1 |
+| Knows | Her eyes glow from within when she is frightened or moved | Ch. 001, exch. 0002 | 1 |
 | Believes | 'No one's looking for her' — said aloud without knowing why | Ch. 001, exch. 0001 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
@@ -60,4 +62,5 @@ House Stark; Robb above all.
 
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
+| 001 | Gave her back her bag but not her sword ('not till my brother says'); shared her bread; told her he is a bastard; she asked if his father is kind | exch. 0002 |
 | 001 | Found her in the grove; took second watch beside her; was by her when she woke | The hunt (exch. 0001) |

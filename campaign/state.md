@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 001 (in progress)
-**Last checkpoint:** Exchange 0001, 2026-11-30T11:47:15Z
-**Last saved exchange:** 1
+**Last checkpoint:** Exchange 0002, 2026-11-30T13:05:43Z
+**Last saved exchange:** 2
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 8th moon, 1st day
+- **Moon / day:** 8th moon, 2nd day
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 1
-- **Time of day:** afternoon into dusk
+- **Campaign day:** 2
+- **Time of day:** dawn
 
 ## Current Location
 
@@ -46,7 +46,7 @@
 
 ## Current Situation
 
-Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen Harwin, Alyn, Cayn, Desmond) found Aviel unconscious under a heart tree in a hidden grove, carried her on a litter to their camp 200 paces away, and plan to ride for Winterfell at first light. She has just woken with Jon beside her.
+Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen Harwin, Alyn, Cayn, Desmond) found Aviel unconscious under a heart tree in a hidden grove, carried her on a litter to their camp 200 paces away, and plan to ride for Winterfell at first light. She woke in the night, talked quietly with Jon (gave her name and origin, said she died), ate, slept again and dreamed of her guide Hesperiel. Dawn of day 2: the camp is stirring and Jon has said her name to wake her.
 
 ## Pending Player Decision
 

@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0001, 2026-11-30T11:47:15Z
+- **Last checkpoint:** Exchange 0002, 2026-11-30T13:05:43Z
 - **Gaps:** none
 
 ---
@@ -354,6 +354,341 @@ They looked straight up at him. They did not seem to see him, at first. Then the
 <!-- /exchange 0001 -->
 
 <!-- session resumed at 2026-11-30T11:47:10Z | marker-id: resume:a48d9d90-c150-4f8a-81b5-d26ad820c02d | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0002
+<!-- exchange: 2 | id: 51276e2e-bab8-4b0c-877a-1848c49c838d | kind: transcribed | label: jsonl-match | sha256: 6bc18092c9f934df9b296636d7f6ae66c6576cb535c7f1c56ed29d71b6f8b142 | time: 2026-11-30T11:51:34Z -->
+
+**Player:**
+
+> She just woke up after dying. She is not an aggressive person, but she will be clearly startled, she will see people sleeping and then realize she shouldn't be loud as to not disturb their sleep
+>
+> Jon and Aviel POVs
+
+**GM:**
+
+**AVIEL**
+
+The last thing had been the cold.
+
+Not the cold of a winter street, or of the river wind off the Chionthar when you carried slops out to the midden before dawn. A deeper cold, that started in the middle of her and went outward, the way spilled water goes out across a floor. It had come up after the pain. The pain had been very large, and then it had been less, and then the cold had come and taken its place, and she had thought quite clearly, *oh,* and then, *no, not yet, I'm not finished,* and she had held onto that as hard as she had ever held onto anything.
+
+There had been a smell of wet stone. Old wet stone, and mould, and something sweet and rotten under it, like a cellar where the potatoes have gone bad. And a child's voice, high and thin, saying something she could not hear any more, going away, going up. Going up was good. She remembered that going up was good. And then there had been a light.
+
+Then she was falling.
+
+She did not fall down. She fell *through*. Through something white and branching, a great pale tangle like the roots of a tree seen from underneath, if the tree were as big as the whole sky and the roots went on forever, and they ran past her very fast, white and white and white, and there were leaves on them, red, and in among the branches there were eyes. Not eyes like people's. Eyes cut into wood. Hundreds of them. They watched her fall and they did not blink, and there was a sound like wind in a forest, or like very many people whispering very far away, and none of the words were words she knew.
+
+Something was holding her. She had been held, all the way down. Something warm.
+
+And then there was a hard breath, so hard it hurt, as though her chest had forgotten how and had to be shown again. She dragged it in. It tasted of smoke and pine needles and cold night air and horses, and she opened her eyes.
+
+A man's face was above her.
+
+It was very close. A long face, pale in the dark, with dark hair falling round it and dark eyes, grey or nearly black, she could not tell. He was saying something. He was kneeling right over her, and he had put out a hand toward her, and every bit of her that had just been in a cellar went tight all at once like a fist.
+
+She moved. She did not decide to. Her legs kicked and her elbows dug in and she was going backward, off whatever she was lying on, a scramble of mail and wool and leaves, her hand flying to her hip for the hilt that was always there, that had been there every day since the Fist sergeant had finally sighed and let her keep a practice blade, and there was nothing on her hip, nothing at all, and her heart was going so fast it made her sick. She came up hard against something, a tree, rough bark through the cloak and the mail, and stopped there with her back to it and her hands up in front of her, open, empty, and her eyes were burning the way they did when she was frightened, so bright that the man's face in front of her had gone gold-edged, as if she were looking at him through a candle.
+
+He had not moved. He was still on his knees by the place she had been lying. He held his hands up too, palms out, the way you show a frightened dog that you have nothing.
+
+She breathed. In. Out. It hurt less the second time.
+
+There was a fire. It was low, mostly coals, red and breathing in the dark. Round it there were shapes on the ground. Long shapes, rolled up in cloaks and blankets, with their boots sticking out. One of them was snoring. Not loudly. A small, comfortable, whistling snore, like old Garret who had slept by the kitchen hearth at the tavern the winter his roof fell in. Beyond the fire there were horses, tied in a line under the trees, and a man standing with them, and the man had turned his head toward her. Above it all were pine trees, black and very tall, and above the pines were stars.
+
+People were sleeping.
+
+She had been about to scream. She knew it because it was still in her throat, a big, ugly, frightened thing, and she had not let it out only because her breath had not come back yet. She clapped both hands over her mouth, hard, and the scream stayed in.
+
+*They're asleep,* she thought. *You can't scream at people who are asleep. They've been riding. Look at their boots.*
+
+It was a stupid thing to think, with her heart still banging and no sword and no idea at all where she was. But it was the thing she thought, and it helped. It was something to hold. She held onto it.
+
+She took her hands away from her mouth, slowly, and whispered, "Sorry."
+
+The man by the fire blinked.
+
+"Sorry," she whispered again. "I didn't mean to—I'm sorry. I'll be quiet. I didn't mean to wake anybody up."
+
+He looked round, quick, at the sleepers. None of them had moved. The snoring went on. He looked back at her. He had a very serious face, she thought, even like this, with his hands still up; it was the kind of face that looked serious when it was doing nothing. He lowered his hands to his knees.
+
+"You didn't wake anyone," he said, as low as she had. "Are you hurt?"
+
+She had been. She put her hand to her middle without thinking about it, flat, over the mail, the place just under her ribs where it had gone in. She pressed. Nothing. She pressed harder, and then she pulled up the hem of the mail and the padded shirt under it, there in the dark, with no thought for anything except needing to know, and put her palm against her own skin. Warm. Whole. Smooth. Not even a scar. She felt all round, sides, belly, the place where the second one had been, low down. Nothing.
+
+She let the mail fall.
+
+"No," she said. "I was. I'm not now."
+
+He was looking at her strangely. She did not blame him. She thought she would look at her strangely too.
+
+---
+
+**JON**
+
+He had seen men wake badly. Bran, once, after a fall from the wall by the broken tower that had knocked him senseless for half a morning; he had come up swinging and crying for Mother. A guardsman after a fever, who had thought he was back on Pyke in the rebellion and had tried to strangle Maester Luwin. Jon knew the look of it. The eyes that did not see you yet. The hands that went for what they always went for.
+
+Her hands had gone for a sword. That told him something, and he put it away to think about.
+
+Then she had seen the sleepers, and clapped her hands over her own mouth, and apologised for the noise.
+
+He did not know what to make of that, and so for a long moment he made nothing of it at all, and only looked at her. She sat with her back against the pine where she had fetched up, the cloak half off her and tangled round her legs, and her hair had come down all about her in a great disordered cloud. In the firelight it was not dawn-coloured any longer; it was the colour of the coals, gold and rose and deep red where the shadows were, and it went on and on, over her shoulders and down past her waist and onto the needles, and there were still weirwood leaves caught in it. Her eyes were the worst of it. They were still lit. Not reflecting the fire; the fire was behind her. They were lit from inside, bright as two candles in a dark room, gold with those pale rays round the black. Jon could see the light from them on the backs of her own hands where she held them in her lap.
+
+As he watched, they dimmed. Slowly, the way a coal dims when the wind drops. Not to nothing. To something like a cat's eyes at dusk.
+
+She had put her hand to her belly as though she expected to find a wound there. She had pulled up her mail to look. She had found nothing, and the look on her face when she found nothing was not relief. He did not have a word for what it was.
+
+"I was. I'm not now," she said.
+
+Jon kept his voice low. "We found you this afternoon. In the wood. You were lying under a tree, asleep, and we couldn't wake you. There was no wound on you. Not one."
+
+"Oh." She thought about that. He could see her thinking about it; she did not trouble to hide it. Her brows went together and her mouth pursed a little to one side, like a child working a sum. "There was one," she said. "There were two, actually." She touched the place again, under her ribs, and then lower. "Here and here."
+
+"There's nothing there now."
+
+"I know. I looked." She looked up at him, and her face was perfectly open, perfectly grave. "I think I died."
+
+The fire ticked. Somewhere down the slope a horse shifted its weight and blew.
+
+*Fever,* Jon thought. *Or a blow to the head. Or she's mad.* It was the sensible thought, and he made himself think it all the way through. People said things on waking. Bran had said Mother was a bird. But Bran had been eight and frightened, and his eyes had wandered, and this woman's eyes did not wander. They looked at Jon steadily and seriously, as though she had told him something that was true and was waiting to see what he would do with it.
+
+He thought of the tree. The sap running from the carved eyes. The hounds on their bellies.
+
+"You're not dead," he said. "You're sitting in the wolfswood, and you're cold, and you've lost my brother's cloak." He reached over and picked it up off the needles, the good grey wool with the Stark wolf worked small at the clasp, and held it out to her. "Here."
+
+She took it. Her fingers brushed his, and they were warm, as they had been all day, warm as a hearthstone. She said, "Thank you," and put the cloak round her shoulders, carefully, as though it were something fine she might spoil, and then she gathered the great mass of her hair out of the way with both hands and pulled it over one shoulder, and three red leaves fell out of it into her lap. She looked down at them.
+
+"Weirwood," Jon said. "From the tree. You were lying in its roots."
+
+"I don't know what that is." She picked one up and turned it by the stem. "It's pretty. It's like a hand."
+
+"It's a heart tree. A god's tree." He did not know why he told her. "The old gods watch through them. That's what the North believes."
+
+"Oh." She looked at the leaf with new respect, and then, carefully, put it inside her mail, against her chest, as though it might be rude to drop it. "Which old gods?"
+
+"The old gods. Of the North. Of the forest."
+
+"I don't know them," she said, apologetically, as though she had failed to recognise a neighbour in the street.
+
+She was looking about her now, properly, he could see her taking it in: the fire and the sleepers and the horses and the pines, and up, at the stars, a long look with her head tipped back and her mouth a little open. Then down again at him. She was small. He had known that, carrying her, but sitting up she was smaller still; even sitting he was half a head above her, and the mail sat on her as mail sits on a boy squire. A soldier's calluses. A child's face. Her eyes had faded nearly to ordinary now, or what passed for ordinary with eyes that colour, but in the dark they still held a little light, the way honey holds it.
+
+"Where is this?" she asked.
+
+"The wolfswood. A day's ride west of Winterfell."
+
+She waited, as though he would go on. When he did not, she said, uncertainly, "Is that near the Gate?"
+
+"What gate?"
+
+"Baldur's Gate." She said it the way you say the name of the sea. "The city."
+
+"I don't know it."
+
+"It's very big," she said, earnestly, as though he must have misheard. "It's the biggest city on the Sword Coast. There's the Upper City and the Lower City and the Outer City, and the harbour, and the walls go all the way round, and the Fist." She stopped. Something in his face had told her, he thought. "You don't know it."
+
+"I'm sorry. No."
+
+"Is this the Sword Coast?"
+
+"This is the North," Jon said. "Of the Seven Kingdoms. Westeros." He watched her face. "I've never heard of a Sword Coast. I've never heard of Baldur's Gate. The maester at Winterfell has maps of every land there is, and I've seen them, and there's no city by that name. There's no coast by that name either." He hesitated, and then, because she had told him she had died, and it seemed only fair: "We looked in your bag. I'm sorry. We were looking for a name. There was a map in it, and nobody could read it, and no one knew the shape of the land."
+
+She was quiet a long while.
+
+He did not know what he had expected. Tears. Anger. That she would call him a liar. Any of those would have been easier. Instead she drew her knees up under the cloak and put her arms round them and looked into the fire, and her face was perfectly still, and her eyes brightened again, very slowly, until they were bright as they had been at first, gold and burning in the dark. She did not cry. He thought she might be going to, and then she did not. Her jaw set. It was a small, soft jaw, and it set like a bolt shooting home.
+
+"All right," she said, after a while, to the fire. "All right."
+
+"Is it?"
+
+"No," she said, honestly. "But it's what it is." She looked at him. "That's what Cook used to say. When the bread didn't rise. *It's what it is, girl, now make the soup.*"
+
+Jon felt his mouth twitch and was surprised at it. "What's your name?"
+
+"Aviel."
+
+He waited for the rest. There was no rest. "Aviel what?"
+
+She looked puzzled. "Just Aviel. At the orphanage they called me Nell, but it wasn't my name, so I didn't answer to it, and after a while they gave up." She said it quite simply, a fact like any other. "What's yours?"
+
+"Jon Snow."
+
+"Snow," she said, and looked up through the pines at the stars, as though there might be some falling. "Like the cold white? Is it because you were born in the winter?"
+
+There it was. It was always there, sooner or later; the only question was how long it took and who asked. In the yard the boys had learned it before they could hold a wooden sword. In the hall the lords' sons learned it within an hour of arriving, and their fathers before that. Jon had learned to see it coming and to hold himself still, and to answer it plainly, so that no one should see that it touched him.
+
+"It's because I'm a bastard," he said. "In the North, bastards are called Snow. My father is Lord Eddard Stark of Winterfell. I'm his son. I'm not his heir."
+
+He waited for her face to change. It almost always did. Not much, sometimes; a flicker, a small closing-off, a recalculation. Even kind people did it, kind people more than most. He saw them put him in his place.
+
+Her face did not change. She only looked at him, considering, with her chin on her knees.
+
+"So you have a father," she said.
+
+"Yes."
+
+"That's good," said Aviel, and meant it; he could see she meant it. "I didn't. Have one, I mean. Or a mother. Nobody knew who they were." And then, as though it followed: "Is he kind? Your father?"
+
+Jon opened his mouth and found he did not know how to answer it. Nobody asked that. They asked whether Lord Eddard was just, or strong, or honourable, and the answer to all those was yes, and every man in the North could have told you so. Nobody asked whether he was kind. He thought of Father's hand on the back of his neck, once, in the godswood, years ago, when he had been crying over something he no longer remembered. He thought of Father's face at the high table, grave and still, and Lady Stark beside him, and Jon at the far end below the salt with the squires.
+
+"Yes," he said. "In his way."
+
+"Good," she said again, and seemed satisfied.
+
+Down by the horses, Desmond had turned fully round to watch them. Jon lifted a hand: *all's well.* After a moment Desmond lifted his in answer and turned back to the picket. Jon was aware that by morning every man in the camp would know the strange woman had woken in the night on Jon Snow's watch, and that they had sat and talked, and that Jon Snow had told no one; and he found he did not much care.
+
+"My brother found you," he said. "Robb. Robb Stark, my father's heir. It was his hunt. He means to take you to Winterfell in the morning so the maester can look at you. And so my father can decide—" *What to do with you,* he did not say. "He'll want to know who you are, and how you came to be there."
+
+"I don't know how I came to be there."
+
+"I know. He'll want to know anyway."
+
+She nodded slowly. "Is it far?"
+
+"A day."
+
+"All right. I'll come." She said it the way she had said *all right* to the fire; a door closing behind her, a decision made and not to be argued with. Then a small frown. "I can pay. I think. I have a purse, if it's still there. But the coins won't be the right ones, will they."
+
+"No."
+
+"Then I'll work," she said. "I can cook. I'm a good cook. And I sing, at night, and I can play. People always need a cook." She seemed to find this very comforting; her shoulders came down a little. "Is there a kitchen? At Winterfell?"
+
+Jon thought of the great kitchens, the bakehouse, the smokehouse, Gage the cook bawling at the scullions over the ovens. "Several."
+
+"Good." And then, as though the thought had reminded her of something: "I'm hungry. Are you hungry?"
+
+He had not thought about it. He found that he was. Before he could answer she had looked round for her bag, seen it lying by the litter with her shield and sword, and gone very still.
+
+"Is that—" She looked at him. "May I have my things?"
+
+He had been told nothing. Robb had given no order about her sword. Jory would have said keep it from her until she was known; Lady Stark would have said the same, with less courtesy. Jon looked at her sitting there under Robb's cloak with her knees drawn up and her hair everywhere, all five feet of her, and he thought, very clearly, that if she meant any man here harm she had had a long while to show it, and had spent it apologising for making a noise.
+
+"The bag," he said. "Not the sword. Not till my brother says."
+
+She did not argue. He had half thought she would. She nodded, as though that were only sensible, and said, "That's fair. I'd say that too," and he passed her the bag across the cold place where the litter had been.
+
+She put her hand into it, past the wrist, past the forearm, as easily as a woman reaches into a cupboard. Jon watched and made himself not say anything. She came out with a cloth bundle, and unwrapped it on her knee: a heel of dark bread, a wedge of hard yellow cheese, a twist of dried meat, and a little cloth sack that turned out to hold dried apples. She broke the bread in two with her hands, and the cheese, measuring with a careful eye, and held out the larger halves to him.
+
+"Your bag," Jon said, before he could stop himself. "Where did you get it?"
+
+"I bought it." She looked surprised to be asked. "From a wizard, in the Wide. It took me two years to save for. It's very useful," she added, with great seriousness, "you can carry a whole kitchen."
+
+*A wizard,* Jon thought. *In the wide.* He took the bread and the cheese. The bread was good, with seeds in the crust, and tasted of a hearth somewhere a long way from here.
+
+They ate in silence for a while, sitting by the dying fire, and Jon fed it two more sticks, and the light came up a little and showed him her face. She ate neatly, and fast, like someone who had been hungry often enough to take food seriously when it came, and when she was done she brushed the crumbs off the cloak into her palm and threw them into the fire, and held out the dried apples to him without a word, and he took one.
+
+He meant to ask her more. He had a great many questions, and he arranged them in his head as she ate: *How did you die. What is the Wide. Who taught you the sword. Why were you under the tree.* He would ask them in order, and he would watch her face as she answered, and he would know something by morning that Robb did not, that Theon did not; and there was a part of him, a small mean bastard's part, that liked that thought rather too well, and he was ashamed of it.
+
+But when he turned to her she was looking up through the pines again, at the stars.
+
+"I don't know any of them," she said softly. Not to him, he thought. "Not one."
+
+He did not ask his questions after all. He sat with her while the fire burned down, and after a long while her head began to nod against the pine, and she pulled Robb's cloak tighter, and her eyes, which had been bright all that time, slowly went dim and then closed.
+
+---
+
+**AVIEL**
+
+She was falling again.
+
+Only this time it was slow, and she knew it was a dream. The white branches went past her slowly now, slow as weed in a river, and the red leaves turned in the current, and the carved faces were there among them, watching. She was not frightened of them in the dream. Or she was, but in the far-off way you are frightened in dreams, as if the fear were someone else's coat she had been asked to hold.
+
+Then the light came.
+
+She knew it. She had always known it. She had seen it first when she was very small, smaller than she could remember being, and then again sometimes, not often, on the worst nights and the best ones: the night the fever went through the orphanage and took three of the babies, and the night she sang alone for the first time in the common room and the whole room went quiet to listen. A light in a dream, warm, gold at the edges and rose at the heart, like sunrise seen through closed eyelids. A voice in it, sometimes. Never words she could keep in the morning. Only the feeling of having been spoken to kindly.
+
+It came up through the white branches toward her, and the branches drew back from it, and the faces in the wood seemed to turn away.
+
+This time it had a shape.
+
+He was tall. Taller than any man, and made of the light rather than standing in it, though she could see him better than she had ever seen him: a face, long and fine and grave, beautiful the way a high window in a temple is beautiful, too bright to look at and too bright to look away from. His hair was pale as morning and moved as though there were wind. His eyes were gold. Not gold like hers. Gold like the sun is gold, with nothing behind it that could be hidden, and behind him, enormous, folded and half-open in the dark of the dream, there were wings. White, and shading at the tips to rose and to gold, every feather of them edged with light.
+
+He held out his hands, and she took them, because it was a dream and because it was him, and his hands were warm as hers were.
+
+"Aviel," he said.
+
+He said it as though it were the first word anyone had ever spoken. She had been waiting all her life for someone to say it like that and had not known.
+
+"It's you," she said. "It's the light. You're the light."
+
+"I am. I've always been." His voice was low and very clear, like a struck bell under water. "My name is Hesperiel. You've never asked it."
+
+"You never stayed long enough."
+
+Something passed over his face at that. She did not know what. It was gone before she could look at it.
+
+"I'm staying now," he said.
+
+The branches had stopped moving. Or she had stopped falling; it was hard to tell. They were standing, or floating, in the middle of the white tangle, and the red leaves hung still around them in the air like sparks that had forgotten to go out.
+
+"I died," she said. It was easier to say here. "Didn't I?"
+
+"Yes."
+
+"There was a cellar." She frowned. It was hard to see. She could smell it, the wet stone and the bad sweet rot, but when she reached for the rest it slid away from her, like a fish in a bucket. "There was a little girl. I heard her. She was going up the stairs."
+
+His hands tightened on hers. "She lived," he said. "She ran up the stairs and out into the street, and she lived. You did that."
+
+Aviel let out a breath she had not known she was keeping. "Good," she said, and then, because it was a dream and you could, she cried a little, not much, and he let her, and did not let go of her hands.
+
+"And then you came," she said, when she could. "At the end. I saw you. I thought—" She did not know what she had thought. "Weren't you supposed to take me somewhere? The light. Isn't that what happens?"
+
+He did not answer that. He looked at her a long moment, and his face in the light was very gentle and very sad, and he said, "You weren't finished. You said so. Do you remember?"
+
+She did. *Not yet. I'm not finished.* She nodded.
+
+"So you're not finished," Hesperiel said. "You're here."
+
+"Where's here? The man said Westeros. Jon. Jon Snow, he's a bastard, it means his name is Snow. He said there's no Baldur's Gate. He said nobody's heard of it."
+
+"He's right. No one here has." He drew her a little closer. The wings moved behind him, a great slow stir, and she felt the air of it on her face, warm, smelling of morning. "This is a world beyond the edge of yours, Aviel. Far beyond. No god of the Sword Coast can see into it. Not Lathander, not Tymora, not any of them. Not even—" He stopped. "No one from your world can reach you here. Except me."
+
+She thought about that for a while, slowly, the way she had to think about large things.
+
+"So I can't go home," she said.
+
+"No."
+
+"Not ever?"
+
+"I don't know," he said, and it was the first thing he had said that sounded less than certain. "I don't think so."
+
+"All right," she said, for the third time that night, and it was not all right, and he seemed to know that, because he put one hand to her cheek and held it there, very lightly, as though she might break.
+
+"Listen to me," he said. "I can't stay long. You'll wake soon. Will you listen?"
+
+She nodded.
+
+"This world is not kind," Hesperiel said. "It's colder than yours, and older, and crueller. The people here have their own gods and their own wars and their own reasons, and none of their reasons are you. They'll look at you and see a thing to use. Your face. Your hair. Your eyes. Your power, if they learn of it. They'll call you a witch, or a whore, or a gift, and they'll mean the same by all three." His voice had gone very low. "Some of them will be kind to you, and it won't save you. Do you understand?"
+
+"Jon was kind," she said. "He gave me back the cloak."
+
+"I know," Hesperiel said. "I saw." And again that flicker crossed his face, too fast to read. "Be careful with kindness, Aviel. Here more than anywhere. Don't give your heart where you don't know what will be done with it. Don't tell them what you are. Don't tell them about me."
+
+"Why not?"
+
+"Because they won't understand. Because it will frighten them, and frightened people do terrible things." His thumb moved across her cheekbone, once. "Promise me."
+
+She looked up at him, into the gold that hid nothing, or seemed to hide nothing, and she thought about it, because a promise was a promise and she did not make them lightly; and she found she did not know how to answer. Not because she did not trust him. She had trusted him all her life without knowing his name. But Jon had sat with her all night by the fire with his serious face and his kind, careful hands, and had given her the bag and not the sword and told her it was fair, and she did not know how to promise not to be kind back.
+
+"I'll be careful," she said at last. "I promise to be careful."
+
+He looked at her for a long moment, and she could not tell if it was enough.
+
+"That will do," Hesperiel said softly. "For now." And then, so quietly she was not sure she heard it: "You were always so stubborn."
+
+The light was going. Not all at once; it thinned, the way the dark thins before dawn, so slowly you could not say when it began. The white branches were coming back around them, and the red leaves had begun to fall again, slowly, through the air.
+
+"Will you come back?" she asked. "Will you stay longer, next time?"
+
+"Every night," he said. "Every night, if you want me. I'm here, Aviel. Whatever happens to you in this place, whatever they do, I'm here. I'll always find you."
+
+She held his hands as hard as she could. They were going thin as light in her fingers, thin as a sunbeam.
+
+"Wake up," he said, from very far away. "They're stirring. Wake up, my heart. And remember: you're not theirs."
+
+She opened her eyes to grey light, and pine needles, and the smell of a fire being kicked back to life, and someone, close by, saying her name.
+
+<!-- /exchange 0002 -->
+
+<!-- session resumed at 2026-11-30T13:05:07Z | marker-id: resume:74b1969c-5ab4-4cae-bcd3-90e403c41b5b | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

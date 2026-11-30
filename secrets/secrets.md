@@ -64,7 +64,7 @@
 
 | Plot | Instigator | Goal | Progress | Next step | Last advanced |
 |------|------------|------|----------|-----------|---------------|
-| Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | He has not yet spoken to her in Westeros | First dream on her first night in Westeros: comfort, her name, a warning that this world is cruel | Session Zero |
+| Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | First dream given (ch. 001, exch. 0002): named himself Hesperiel; told her Pip lived; said no god of the Sword Coast can reach her here, only he; evaded why he did not take her to the light ('you weren't finished'); warned her the world is cruel, to be careful with kindness, not to tell of what she is or of him; she promised only 'to be careful'. Called her 'my heart'. Has seen Jon's kindness and is wary of it | Nightly dreams; he will shade toward keeping her apart from those she grows close to, gently | Ch 001, day 1–2 night |
 | A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
 | The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival through the weirwoods | Watches through Winterfell's and the wolfswood's heart trees; after her first loops, begins to see echoes | Session Zero |
 
@@ -110,5 +110,7 @@
 | Hesperiel | Her angelic guide; deva of Lathander, psychopomp | Active Secrets |
 | Ormael | Her father (provisional), deva of Lathander | Active Secrets |
 | Wenna | Her mother (provisional), Lower City singer, died bearing her | Active Secrets |
+| Cook | The Lower City tavern's cook who raised her in the kitchen ('It's what it is, girl, now make the soup') | ch. 001 |
+| Old Garret | An old man who slept by the tavern kitchen hearth the winter his roof fell in | ch. 001 |
 | Bram Hollis | Dockhand of Baldur's Gate, Bhaal worshipper, her killer | Active Secrets |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |
