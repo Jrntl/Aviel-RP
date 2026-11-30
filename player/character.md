@@ -211,7 +211,7 @@ Hers alone, sworn to no god or order. Tenets:
 
 - **Oath of Redemption** (above), sworn to no one but herself.
 - **To Hesperiel:** "I promise to be careful." (not to keep from kindness)
-- **To Lord Eddard:** "I'll be good. I promise." Also promised not to speak or stay his hand at the deserter's justice (kept, ch. 001).
+- **To Lord Eddard:** of her sword, "I won't use it on anybody here." And "I'll be good. I promise." Also promised not to speak or stay his hand at the deserter's justice (kept, ch. 001).
 - **To Arya:** to ask Lord Eddard whether she may teach her the sword with a stick.
 - **Guest under Lord Eddard's roof:** his word that no one in Winterfell lays a hand on her.
 
