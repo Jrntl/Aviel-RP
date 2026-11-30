@@ -40,6 +40,7 @@ House Stark.
 | Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
 | Knows | She woke in the night and sat talking quietly with Jon Snow by the fire; Jon signalled all was well | Ch. 001, exch. 0002, from the horse picket | 1 |
 | Knows | Saw the tree's leaves move without wind when she thanked it | Ch. 001, exch. 0003 | 1 |
+| Knows | She sang on the ride home ('Wait for Me at the Gate' and more) | Ch. 001, exch. 0004 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 

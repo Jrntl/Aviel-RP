@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0003, 2026-11-30T13:43:23Z
+- **Last checkpoint:** Exchange 0004, 2026-11-30T14:10:56Z
 - **Gaps:** none
 
 ---
@@ -950,6 +950,241 @@ Jory turned away. He did not look back again. He waded the cold stream with his 
 <!-- /exchange 0003 -->
 
 <!-- session resumed at 2026-11-30T13:42:50Z | marker-id: resume:f50dafa4-8ad2-40ff-9a5c-d07e8611b591 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0004
+<!-- exchange: 4 | id: 5987df05-a1b4-4df9-a478-456ad5a7f59f | kind: transcribed | label: jsonl-match | sha256: a0ad7cf3ad667f9c4aa436c5527819c83ac66fd6c4e82c607870cfbc012cbc4e | time: 2026-11-30T13:45:43Z -->
+
+**Player:**
+
+> Go
+
+**GM:**
+
+((Event roll for the day's ride to Winterfell: a full day's travel through the wolfswood, 50%. d100 = **87**. Nothing of consequence happens on the road.))
+
+---
+
+**AVIEL**
+
+They gave her the packhorse.
+
+It was a brown mare with a white blaze and a patient, put-upon look, and she already carried the hunters' blankets and the empty game-hooks and the bag of oats, which was less full than it had been yesterday. Alyn lifted Aviel up onto the top of all that as easily as if she were a sack of flour, and settled her there with her legs to one side, and gave her the reins, and then took them back again with an apologetic grin and kept the lead-rein himself. Aviel did not mind. She had ridden before, a little, on the carters' horses that pulled the barrels up from the docks, and on the Fist's old remounts when the stablemaster was in a good mood, and she knew she was not good at it. Better to be led than to go the wrong way. She always went the wrong way.
+
+Her shield and sword went on Desmond's horse, behind his saddle. She looked at them sometimes as they rode, the gold eye on the pink and gold bouncing gently against the horse's flank, and it felt strange not to have them, like a missing tooth her tongue kept finding. But Robb had said *till my father has seen you*, and that was fair, and she had said so, and she meant to keep to it.
+
+The wolfswood went on and on.
+
+She had never been in a forest this big. There were woods outside the Gate, along the river, where people went to cut fuel and hunt rabbits and do things they did not want the Watch to see, but you could hear the city from anywhere in them, the bells, the carts on the Coast Way. Here there was nothing to hear but the horses and the wind in the pines and the birds. The trees were huge and dark and so close together that the light came down in long slanting columns, gold, full of floating dust and little white seeds, and the ground under them was soft with needles and the horses' hooves made almost no sound. It smelled of resin and cold earth and something green and sharp she did not have a name for. Twice she saw deer. Once, far off between the trunks, something big and grey moved and was gone, and the hounds at the front of the line all lifted their heads at once and went silent, and Harwin said *wolf*, and nobody else said anything at all.
+
+She looked at everything. She could not help it. Everything was new, and she did not know how long she would be allowed to look at it before someone told her what it was and what it meant and she had to stop seeing it for itself.
+
+*This world is not kind,* Hesperiel had said, in the dream. She thought about it for a long way. She had believed him, there, holding his hands; she believed him still. He had never lied to her, not once, not in all the years of the light. But the sun was warm on her face where it came down between the pines, and Alyn was humming something tuneless at the mare's head, and Jon was riding a little behind her and to one side, close enough that if she turned her head she could see him, his long serious face and his dark hair and the way he sat his horse as if he had been born there. And the forest was beautiful. She did not know how to make *not kind* and *beautiful* into the same thing yet. She thought she would probably have to learn.
+
+Around midday Robb sent Harwin ahead at a gallop, *to warn them we're coming*, he said, and *to tell my father*, and Aviel watched Harwin's back go away down the trail between the trees and felt something tighten under her breastbone that she did not much like.
+
+"Is your father going to be angry?" she asked Jon.
+
+He had come up beside her when they stopped to water the horses at a stream, and stood holding his mare while she drank. He thought about the question. He always did, she was learning. He did not just answer, the way most people did.
+
+"Not with you," he said at last.
+
+"With you?"
+
+"With Robb, maybe. For bringing you without asking. He won't show it." He glanced at her. "He doesn't show much."
+
+"And your lady mother?"
+
+Jon's face went still, the way water goes still when a cloud passes over it. "She's not my mother," he said. "She's Robb's. Lady Catelyn. She's a Tully, from the south. From Riverrun."
+
+Aviel did not know what a Tully was, or a Riverrun. She heard the other thing, though, the thing under it. She knew that voice. She had heard it in the orphanage often enough, in the bigger children who were old enough to know that the people who came to look at them were never going to take them home.
+
+"Will she be angry?"
+
+"She'll be careful," Jon said. And then, after a moment, as though he had decided to be fair: "She has reason. You'd be careful too, in her place."
+
+Aviel thought about that, and found it true, and nodded.
+
+In the afternoon, when the light was going long and golden and everyone had stopped talking because they were tired, Robb fell back along the line until he was riding beside her on her other side. He did not say anything for a while. Then he said, rather stiffly, looking straight ahead between his horse's ears:
+
+"Jon says you sing."
+
+"Yes."
+
+"Would you?" He coloured a little, she saw, high on his cheekbones, under the freckles she had not noticed till now. "It's a long road. The men would like it. I would."
+
+So she sang.
+
+She sang *Wait for Me at the Gate*, which was a dockside song about a sailor's wife who stands on the harbour wall every evening and watches the ships come in, and none of them are his, and she goes on standing there anyway; it had always been the song that made the common room go quietest. She did not have the harp, it was in the bag, but she did not need it for that one. She sang it plainly, the way Cook liked, not showing off, letting the words do it. Her voice went out between the pines and came back to her, softer, from very far away.
+
+When she finished, nobody said anything for a long moment. Then Cayn, at the back of the line, cleared his throat and said roughly, "Another, m'lady. If you would."
+
+So she sang another, and another after that, and by the time she ran out of the ones she knew best the light had gone red and slanting and the trees were thinning, and there were fields ahead of them, stubble and long grass going gold, and beyond the fields, grey against the reddening sky, there were walls.
+
+Big walls. Bigger than the Gate's. Two of them, one inside the other, grey granite gone almost purple in the evening light, with towers along them and banners on the towers, grey and white, too far to see the device. Behind the walls she could see roofs and more towers, one of them broken off at the top like a rotten tooth, and over all of it, rising up white and soft into the evening, there was steam. Great slow clouds of it, drifting up out of the castle into the cold air as if the whole place were a pot just come to the boil.
+
+"Winterfell," said Jon, beside her.
+
+She looked at it for a long time. She thought she ought to be frightened. She was a little frightened. But mostly she thought: *steam. They have hot water. They must have such a kitchen.*
+
+---
+
+**CATELYN**
+
+Harwin had come in at the gallop an hour past midday, his horse lathered to the hocks, and stood in Ned's solar with his cap crushed in his hands and told the most absurd tale Catelyn had ever heard from a grown man's mouth.
+
+She had listened to all of it without interruption. A grove no one had known was there. A heart tree, huge and old. The hounds on their bellies. A woman—a girl, Harwin kept saying, and then correcting himself, a woman—asleep in mail beneath it, who would not wake. Hair the colour of—Harwin had floundered there, and finally said *dawn, m'lady, like the sky at dawn,* and gone red to the ears. A bag that held more than it could. Eyes like gold, that lit in the dark, Jon Snow had seen it. Porridge.
+
+That last had seemed to weigh with Harwin more than all the rest. *She cooked for us, m'lady. For all of us. Cayn too, and he'd called her a witch the night before, to her face near enough. She thanked him for his oats.*
+
+Ned had heard him out in silence, as he heard out everything, and at the end had asked only, "Did she give a name?" and Harwin had said, "Aviel, m'lord. Only that. She says she's from a city called Baldur's Gate," and Ned had looked at Maester Luwin, and Luwin had slowly shaken his head.
+
+Now Catelyn stood in the yard with the long red light lying across the flagstones and the steam from the hot springs drifting over the walls, and waited for them to come in through the Hunter's Gate, and told herself she was not afraid.
+
+She was not. She was the daughter of Lord Hoster Tully of Riverrun, and the wife of the Lord of Winterfell, and the mother of five children, and she had stood in this yard and watched Ned ride out to war and ride home again with another woman's child in his arms; she did not frighten easily. But she was careful. She had learned to be careful in the North, where the gods had no faces but the ones men carved on trees, and the trees bled. She had never in fourteen years set foot in the godswood without feeling it looking at her. She did not like it, and she did not like this.
+
+*A woman found under a heart tree, who cannot be woken, and whose eyes give light.* Catelyn had heard Old Nan's stories too, though she had heard them late and from the edge of the room. She knew what the North said about the children of the forest and the old powers and what came out of the woods sometimes, wearing a lovely face. She had not believed any of it then. She was not sure what she believed now.
+
+Septa Mordane stood at her shoulder, with her lips pressed thin. Behind them, on the steps of the Great Keep, the girls: Sansa very straight and still in her blue gown, as she had been taught, trying not to look as though she were craning to see; Arya not even trying, half up on the mounting block in her muddied skirts until Catelyn looked at her. Bran was on the wall-walk above the gate. Catelyn did not need to look to know it. She looked anyway, and there he was, fourteen and long-legged and perched in an embrasure like a gargoyle, where she had told him a hundred times not to sit. She opened her mouth to call him down and the horn went at the gate.
+
+They came in out of the red evening light in a long line, tired horses and dusty men and the hounds slinking at the back, and Robb at the front, her son, sitting tall on his grey with his face set and serious the way he set it now when he was trying to be his father. Catelyn felt her heart ease at the sight of him, as it always did, and then she looked past him and saw the girl.
+
+She was sitting on the packhorse, high up on a heap of blankets with her feet hanging down, and Jon Snow was walking at her stirrup.
+
+He had dismounted at the gate. He walked beside her leading his own mare, one hand on the packhorse's bridle, steadying it on the cobbles, and he was looking up at her as they came, and saying something; Catelyn could not hear what. The girl bent her head down toward him to listen. Her hair came down with the motion, a great fall of it, over her shoulder and the horse's shoulder and nearly to Jon's head, and caught the last of the light coming in under the gate arch, and lit.
+
+Harwin had not been a fool after all. It was dawn-coloured. There was no other word for it. It was the colour the sky went on the clearest mornings of high summer at Riverrun, when Catelyn had been a girl and risen early to ride along the Tumblestone with Lysa before the heat; rose and gold and a sort of burning pale fire, all of it in one, and it moved like water. Catelyn heard a sound go round the yard, the grooms and the washerwomen and the guardsmen on the walls, not a word but a sort of indrawn breath, and from the steps behind her she heard Sansa say, very softly, "Oh."
+
+The girl looked up. She looked across the yard, past Robb, past the grooms running out, straight at the steps of the Great Keep. Catelyn felt it as a touch. The eyes were gold. Even at that distance, in that light, they were gold, and there was light in them.
+
+Then the girl smiled.
+
+It was a smile with nothing guarded in it at all. Not shy; not bold, either. It was the smile of a child who has been brought to a feast, and sees the lights and the people, and is simply glad. And then, as though she had caught herself, she ducked her head and looked down at her hands on the packhorse's withers, and her cheeks went pink, and Jon Snow said something else to her, and she nodded without looking up.
+
+Catelyn stood very still. She was aware of Septa Mordane breathing beside her. She was aware of Ned, who had come out of the solar door behind her, his footstep on the stone; she would have known it anywhere. She was aware, most of all, of Jon Snow standing at the girl's stirrup with his hand on the bridle and his face turned up to her, and of an expression on that face she had never seen there before, in fourteen years of seeing it every day across her husband's hall.
+
+She knew what that expression was. She had worn it herself, once, at Riverrun, looking at another man entirely.
+
+*No,* Catelyn thought. *Not that. Not with this.*
+
+---
+
+**NED**
+
+He received her in the solar, because it was not a matter for the hall.
+
+Not yet. Perhaps never; he did not know. He knew only that he would not have this girl stand before the high table in front of half Winterfell and be asked to explain herself, when by all accounts she could not; and that he would not decide anything about her until he had looked at her face and heard her voice. Jon Arryn had taught him that, long ago, in the Eyrie. *A man's words are worth less than the look in his eyes when he says them, Ned. Learn to watch the eyes.*
+
+So: the solar, with a fire laid, and the shutters closed against the evening, and the lamps lit. Maester Luwin, who had already seen her for the better part of an hour in his turret and come down with his chain clinking and his face more puzzled than Ned had seen it in years. Catelyn, at his side, because he would not have kept her from it and she would not have been kept. Robb, because it had been his hunt. And Jon, at the back by the door, because Robb had asked it, and because Ned had looked at his son's face when he asked it and seen that Jon would have been there in any case.
+
+"She's whole," Luwin had told him in the corridor beforehand, low. "Entirely whole, my lord. Not a mark on her but old ones: a scar on the knuckle, a burn on the wrist such as cooks get, calluses. The heart is strong. The lungs clear. She is warmer to the touch than she ought to be, a good deal warmer, and yet there's no fever in her. Her eyes, my lord—" He had stopped. "I held a candle to them, and then I took the candle away, and in the dark of the turret stair they were still lit. Not reflecting. Lit." He had looked at Ned with an old man's honest bafflement. "I have nothing in any book that answers it. Nothing. I'll look again. But I don't think I'll find it."
+
+Now she stood in front of Ned's table, in the lamplight, and Ned looked at her and watched her eyes.
+
+She was smaller than he had imagined from Harwin's telling. Very small, and slight, and she held herself straight as a pikestaff in her mail with her hands clasped in front of her, like a girl in a sept who has been told to stand still for her lesson. She had tried to put her hair up for this, he thought; it had been tied back with a strip of something, and the knot had given up. It lay over her shoulders and down her back and the lamplight was in it. Her face was soft and young and anxious and very open, and her skin had a warmth in it that was not the lamp, and her eyes, when she raised them to his, were exactly what Luwin had said.
+
+He waited until she was ready. He did not know how he knew she was not ready, only that she was not; and then she took a breath, and her shoulders came down a little, and he said:
+
+"My son tells me your name is Aviel."
+
+"Yes, my lord." Her voice was low and a little husky, and careful. Someone had told her how to address him. Jon, he supposed. "Only Aviel. I'm sorry. I haven't got another one."
+
+"Where are your people?"
+
+"I haven't got any people." She said it simply. "I'm an orphan. From the orphanage in the Lower City, in Baldur's Gate. Then I worked in a kitchen. In a tavern, by the Gate. I cooked and I sang."
+
+"And the mail? The sword?"
+
+"The Flaming Fist," she said, and then seemed to see that this meant nothing to him, and tried again. "They're soldiers. They keep the city. They drilled every morning, by the wall, and I went to watch, and I learned. And then one of them taught me properly, because I kept coming back." A small, rueful pause. "He said it was to make me stop."
+
+At the back of the room Ned heard Jon make a sound that might have been a laugh, swallowed.
+
+"Baldur's Gate," Ned said. "Maester Luwin tells me there's no such city in any book he has. Nor any Sword Coast. And he has a great many books."
+
+"I know." She looked down, and then up again, and met his eyes; and he saw what it cost her to do it, and that she did it anyway. "Jon told me. I don't know how it can be. But it's where I'm from. I'm not lying, my lord."
+
+"I didn't say you were."
+
+He watched her. She did not fidget. She did not look to Jon for help, or to Robb, or to Catelyn; she stood and was looked at, and bore it, and did not try to make him believe her. That was rarer than any colour of eyes. Ned had sat in judgement since he was nineteen, and in all that time he had found that liars always tried to make him believe them. They wanted it too much. This girl did not seem to want anything at all, except for him to know.
+
+"How did you come to be in my wood?"
+
+She was quiet a moment. When she spoke, it was slowly, choosing each word.
+
+"I died," she said. "In Baldur's Gate. In a cellar. I was hurt, and it was very cold, and then it was dark. And then there was a—" She stopped, and something passed over her face, and she seemed to put whatever she had been about to say away. "And then I woke up and it was night, and Jon was there, and the fire, and everyone sleeping. And he said you found me under the tree. That's all I know. I don't know how. I'm sorry."
+
+Catelyn's hand moved on the arm of her chair. Ned did not look at her. He did not need to.
+
+"You died," he said.
+
+"Yes, my lord."
+
+"And yet you stand in my solar."
+
+"Yes, my lord." She seemed to consider that this needed something more, and added, with great seriousness: "I know it doesn't make sense. It doesn't make sense to me either."
+
+There was a long silence in the solar. The fire cracked. Ned looked at her and she looked at him, and he found that, though every word she had spoken was impossible, he believed that she believed every one of them. Whether that made her mad or honest or something else he had no name for, he did not yet know.
+
+He thought of the tree. Harwin had told it, and Robb had told it again, more carefully, in the yard: the size of it, the age, the face. A heart tree no man of Winterfell had known stood in the wolfswood a day's ride off, and the old gods had laid a woman in its roots, and the hounds would not go near, and when she thanked it the leaves moved. Ned had kept the old gods all his life. He had prayed to them in the godswood since before he could walk, and he did not pray for answers, because the old gods did not give them. They gave silence, and the sound of the leaves, and sometimes, if you were very quiet, the feeling that you were not alone. He had never in his life heard of them giving anything else.
+
+"What would you have of us?" he asked.
+
+She blinked. It was plain she had not expected the question. She thought about it with her whole face, frowning a little, as she seemed to think about everything.
+
+"I'd like to work," she said finally. "If I can. I can cook. I'm a good cook, my lord, truly, you can ask your men. And I can sing, and play the harp. I don't want to be—" She searched for the word. "Kept. I don't want to be a burden. I'd like to earn my bread." A pause. "And I'd like my sword back, when you know me better. I won't use it on anybody here. But it's mine."
+
+Catelyn said, quietly, "Ned."
+
+He knew what she meant by it. He had known before she spoke. *You do not know her. You do not know what she is. She came out of the wood under the eyes of the old gods, and she says she was dead, and her eyes shine in the dark, and you have five children under this roof.* All of it true. All of it the sort of thing he would have said himself, of anyone else.
+
+He looked past the girl to the back of the room. Jon was standing by the door, very straight, his hands at his sides. He was not looking at his father. He was looking at the girl.
+
+Ned had seen that look before, though not on Jon's face. He had seen it in a mirror once, a long time ago, before the war; and on Brandon's face, more than once; and on Robert's, at Harrenhal, when a girl with a crown of winter roses had—
+
+He put that away. He had grown very good at putting it away.
+
+"You'll have a place in the guest house," he said to the girl. "There'll be a guard at the door. That is not because I think you mean us harm. It's because I don't yet know you, and I have a household to keep. Do you understand?"
+
+"Yes, my lord. That's fair."
+
+He had been told she said that. It was still strange to hear. "Your sword stays in my armoury until I'm satisfied. You may see it there whenever you like; Ser Rodrik will take you. As for work—" He glanced at Catelyn. Her face was very still. "Gage runs my kitchens. If he'll have you, he may have you. If he won't, you'll keep to the guest house and eat at my table like any other guest under my roof. Either way, you'll be fed, and no one in Winterfell will lay a hand on you while you're here. You have my word on it."
+
+She looked at him for a long moment. Her eyes, he saw, had brightened; not much, a little, the way a fire brightens when you open the door of the stove. Then she smiled. It was the smile Harwin had stammered over, and Robb had not mentioned at all, which had told Ned rather more than Harwin's stammering. It went up her whole face at once and lit it, and Ned, who was a man of five-and-thirty and had seen a great deal, found himself wishing for a moment that it would go on a little longer.
+
+"Thank you, my lord," she said. "Thank you. I'll be good. I promise."
+
+"I'm sure you will," said Ned. "Maester Luwin will see you to the guest house. Rest. We'll speak again tomorrow."
+
+They went. Luwin first, with his lamp; the girl after him, small and straight in her mail with her hair going down her back, pausing at the door to dip in a little bob of a curtsey that some kitchen-keeper must have taught her once, long ago; Robb after her, at a word from Ned, to see her settled; and Jon after Robb, before anyone had said anything to him at all. The door closed. Ned sat in the lamplight and looked at it.
+
+"Ned," Catelyn said again.
+
+"I know."
+
+"You don't. You can't. Nobody can." She had risen; she came round the table and stood by him, and put her hand on his shoulder, and he felt the tension in it. "You saw her eyes. Luwin saw them. A woman doesn't come back from the dead, Ned. Not in the Faith, not in your old gods' stories, not anywhere. Not unless something sends her back. And whatever sent her back, it put her under one of *those trees.*"
+
+"Yes."
+
+"And you've given her guest right."
+
+"I've given her a bed and a guard on the door and a place in the kitchen. And my word." He covered her hand with his own. "She's a girl, Cat. Whatever else she is, she's a girl alone in a strange country who woke up in the night among armed men and was more afraid of waking them than of them. I'll not turn that out into the wolfswood. Not until I've reason."
+
+Catelyn was quiet a while.
+
+"Did you see Jon's face," she said at last. It was not a question.
+
+Ned did not answer. After a while she took her hand away and went to the door, and paused there, as the girl had, and then went out without another word.
+
+He sat on alone by the fire for a long time. Then he took his cloak from its peg and went out, down the stairs and across the yard and through the iron gate into the godswood, where the night was coming down under the sentinel trees and the hot pools steamed in the dark. The heart tree stood where it had always stood, at the centre, by the black pool, its long red face looking out over the water. Ned sat down on the stone at its foot, where he had sat all his life, and laid his hand on the cold white bark.
+
+He did not ask the old gods anything. He never did. He sat with them, and listened to the leaves.
+
+They were moving. All of them, in the dark above him, the whole great canopy of red, slowly, steadily, like the breath of something very large and very old turning over in its sleep.
+
+There was no wind in the godswood. There never was.
+
+<!-- /exchange 0004 -->
+
+<!-- session resumed at 2026-11-30T14:10:02Z | marker-id: resume:7fa00295-7643-4534-bfa2-d836bfda7c18 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

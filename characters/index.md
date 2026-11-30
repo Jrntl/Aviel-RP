@@ -13,3 +13,10 @@
 | Alyn | alyn.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
 | Cayn | cayn.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
 | Desmond | desmond.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
+| Eddard Stark | eddard-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Catelyn Stark | catelyn-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Maester Luwin | maester-luwin.md | Winterfell | Alive | 001 | 001 | Canon |
+| Sansa Stark | sansa-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Arya Stark | arya-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Bran Stark | bran-stark.md | House Stark | Alive | 001 | 001 | Canon |
+| Septa Mordane | septa-mordane.md | Winterfell | Alive | 001 | 001 | Canon |

@@ -43,6 +43,7 @@ Himself; the Drowned God; an uneasy belonging at Winterfell.
 | Believes (possibly false) | She is Lyseni, a runaway pillow girl; or a witch | Ch. 001, exch. 0001 | 1 |
 | Knows | Her name is Aviel; she took his flirting literally ('Most of them are taller'), asked if he misses Pyke, worried whether he bumped her harp; she cooked spiced honey porridge for the camp | Ch. 001, exch. 0003 | 1 |
 | Believes | She doesn't know what she is or what she's worth; great lords would pay for such a thing | Ch. 001, exch. 0003 | 1 |
+| Knows | She sang on the ride home ('Wait for Me at the Gate' and more) | Ch. 001, exch. 0004 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 

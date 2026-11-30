@@ -96,7 +96,7 @@
 |------|-----------------|----------------------------------------|-------------|-------------------|---------------|
 | Jon Arryn is dead | King's Landing, before day 1 | Ravens; riders; court gossip | The south, the Vale, the Riverlands | "A fever took him"; in the Vale, whispers of more | Winterfell: by the king's raven (canon clock, about day 4) |
 | The king rides north | King's Landing, before day 1 | Raven to Winterfell; the progress itself; heralds | Lands along the kingsroad | That Robert comes to visit his old friend; that he means to name Ned Hand (rumour at court) | Winterfell, about day 4 |
-| A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | — | — | Winterfell on the party's return |
+| A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | Winterfell, day 2: the whole castle (Harwin's tale, then gossip of her arrival); Wintertown next | Grove, bleeding tree, hounds, eyes that shine, porridge | Wintertown and nearby holdfasts within days |
 
 ## Revealed Secrets [persists]
 
@@ -114,4 +114,5 @@
 | Cook | The Lower City tavern's cook who raised her in the kitchen ('It's what it is, girl, now make the soup') | ch. 001 |
 | Old Garret | An old man who slept by the tavern kitchen hearth the winter his roof fell in | ch. 001 |
 | Bram Hollis | Dockhand of Baldur's Gate, Bhaal worshipper, her killer | Active Secrets |
+| Wait for Me at the Gate | A Baldur's Gate dockside song: a sailor's wife watches every evening for ships, none his | ch. 001 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

@@ -46,6 +46,8 @@ House Stark; Robb above all.
 | Knows | Her eyes glow from within when she is frightened or moved | Ch. 001, exch. 0002 | 1 |
 | Believes | 'No one's looking for her' — said aloud without knowing why | Ch. 001, exch. 0001 | 1 |
 | Knows | She thanked the heart tree; its leaves moved without wind | Ch. 001, exch. 0003 | 1 |
+| Knows | She sang dockside songs on the ride ('Wait for Me at the Gate'); her account in Ned's solar ('I died… in a cellar'); Ned gave her guest house, guard, kitchen work if Gage will have her, his word | Ch. 001, exch. 0004 | 1 |
+| Knows | Told her Lady Catelyn is 'not my mother… She'll be careful… she has reason' | Ch. 001, exch. 0004 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 
@@ -65,3 +67,4 @@ House Stark; Robb above all.
 |---------|-----------------|-------|
 | 001 | Gave her back her bag but not her sword ('not till my brother says'); shared her bread; told her he is a bastard; she asked if his father is kind | exch. 0002 |
 | 001 | Found her in the grove; took second watch beside her; was by her when she woke | The hunt (exch. 0001) |
+| 001 | Walked at her stirrup into Winterfell; followed her out of the solar unbidden | exch. 0004 |

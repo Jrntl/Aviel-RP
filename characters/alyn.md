@@ -39,6 +39,7 @@ House Stark.
 | Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
 | Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
 | Knows | Her name is Aviel; she cooked honey porridge for the men with Cayn's oats and thanked them | Ch. 001, exch. 0003 | 1 |
+| Knows | She sang on the ride home ('Wait for Me at the Gate' and more) | Ch. 001, exch. 0004 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 

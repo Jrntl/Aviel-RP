@@ -1,0 +1,56 @@
+# Maester Luwin
+
+- **Full name / titles:** Maester Luwin
+- **House / affiliation:** Citadel; serves Winterfell
+- **Canon or original:** Canon
+- **Age:** old (book canon)
+- **Status:** Alive
+- **Current location:** Winterfell
+- **First appeared:** Chapter 001
+- **Last appeared:** Chapter 001
+
+## Appearance
+
+Small, grey, chain of many metals (book canon).
+
+## Personality
+
+Kind, learned, sceptical of magic.
+
+## Voice and Mannerisms
+
+Patient, scholarly.
+
+## Motivations
+
+- **Current agenda:** Will search his books again for her eyes and her city; expects nothing.
+- **Agenda last updated:** Ch 001, day 2
+
+## Loyalties and Allegiances
+
+House Stark (and per book canon).
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | From Harwin (rode ahead at midday, day 2): the grove, heart tree, hounds, the woman asleep in mail, hair 'like the sky at dawn', the bag, eyes that light in the dark, the porridge; her name Aviel, from 'Baldur's Gate' | Ch. 001, exch. 0004 | 1 |
+| Knows | Examined her an hour in his turret: whole; old scar on a knuckle, cook's burn on the wrist, calluses; strong heart; warm without fever; eyes stay lit in the dark | Ch. 001, exch. 0004 | 1 |
+| Knows | No Baldur's Gate or Sword Coast in any of his books | Ch. 001, exch. 0004 | 1 |
+
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
+
+## Relationship to the PC
+
+- **Attitude:** Puzzled, kind
+- **Basis:** His examination
+
+## Secrets (GM-only)
+
+Per book canon.
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 001 | Examined her; escorted her to the guest house | exch. 0004 |

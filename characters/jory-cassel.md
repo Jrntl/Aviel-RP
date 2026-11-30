@@ -41,6 +41,7 @@ House Stark.
 | Believes (possibly false) | Her coin may be from an Essosi city (Qohor, Norvos) | Ch. 001, exch. 0001 | 1 |
 | Knows | She accepted the sword being kept; she thanked the heart tree aloud ('Thank you for keeping me… Nobody told me about you, where I'm from'); its leaves moved with no wind and she said 'You're welcome' | Ch. 001, exch. 0003 | 1 |
 | Knows | A raven sat unmoving in the weirwood and watched him go | Ch. 001, exch. 0003 | 1 |
+| Knows | She sang on the ride home ('Wait for Me at the Gate' and more) | Ch. 001, exch. 0004 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 
