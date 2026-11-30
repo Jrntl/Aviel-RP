@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0035, 2026-11-30T20:21:21Z
+- **Last checkpoint:** Exchange 0036, 2026-11-30T20:31:02Z
 - **Gaps:** none
 
 ---
@@ -2331,6 +2331,131 @@ He did not let go.
 <!-- /exchange 0035 -->
 
 <!-- session resumed at 2026-11-30T20:20:32Z | marker-id: resume:5dd1d274-357e-4bda-ad08-1e4c385df068 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0036
+<!-- exchange: 36 | id: 79ee7aa0-5771-4349-abaa-e0875a9f8f06 | kind: transcribed | label: captured | sha256: 0be61fd5f942415c1be9cea7188c291ffa9afeae8e6440192bf2f6e086d16e58 | time: 2026-11-30T20:22:22Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+She slept until past noon, and the light came, and he was frightened.
+
+She had never seen him frightened. Not once, not in all the years of the light. He was there as soon as her eyes closed, as he always was, but he did not hold her; he took her by the shoulders instead, at arm's length, and looked into her face, and his own face was not still and grave and beautiful as it always was. It was white. Even in the dream, even made of light, it was white.
+
+"You showed them," he said. "Aviel. You showed them all."
+
+"He was dying."
+
+"I know he was dying. I saw." His hands tightened on her shoulders. "I saw you kneel down in that yard with half the castle watching, and the queen's man among them, and pour yourself out into him like water out of a jug, every drop, until there was nothing left of you. Nothing. If someone had put a knife in you as you knelt there, you'd not have had the strength to lift your hand." His voice cracked. "I couldn't have done anything. Do you understand? Nothing. I'd have had to watch."
+
+She looked at him. She thought about it, slowly.
+
+"He was dying," she said again. "He's fourteen. He promised me he'd hold on with both hands, and he did, and he fell anyway. And I could help. So I helped." She paused. "I'd do it again."
+
+He let go of her shoulders. He turned away, a little, so that she saw his face side-on, the long fine line of the jaw and the gold eyes looking at nothing; and his wings, behind him, were drawn in tight and close, the way a bird draws in its wings in the cold.
+
+"I know you would," he said, very quietly. "That's what frightens me."
+
+She went to him then, and put her arms round him from behind, as far as they would go, and laid her face against his back between the wings. He was warm. He was always warm.
+
+"I'm sorry I frightened you," she said.
+
+He was quiet a long time. Then he put his hand over hers, where it lay on his chest.
+
+"The bastard held you," he said. "At the bottom of the stair."
+
+"Jon," she said. "His name is Jon. Yes. He'd been there all night."
+
+Hesperiel did not say anything else. He held her hand against his chest, and she felt his heart, or what was a heart in the dream, beating under her palm, very fast; and then the light thinned and she woke, and the room was full of grey afternoon, and Harwin was knocking at the door.
+
+"M'lady," he said, through it. His voice was strange. "M'lady, you're to come. The king's asked for you."
+
+---
+
+**NED**
+
+He had held Robert off for a day and a night. He had known he could not hold him off any longer.
+
+*Your cook, Ned,* Robert had said, at the high table last night, when the news had gone round the hall like fire and the whole room was buzzing with it, *your cook put your boy back together with her hands? And you kept her in the kitchens making cakes?* He had laughed, but there had been something under the laugh, something hungry and wondering; Ned knew it of old. *I want to see her. Tomorrow. No, don't give me that face. Not in the hall, then, if you like. Your solar. But I'll see her, Ned. I'm the king. I'll see a miracle when there's one in the house.*
+
+So: the solar, in the grey afternoon, with a fire built up high against the cold and wine on the table, and Robert in Ned's own chair, too big for it, with his belly pushing at his doublet and his face already red from the morning's drinking. Ser Jaime Lannister at the door in his white cloak, as the Kingsguard on duty, leaning on the frame with his arms folded and his golden face perfectly bored. Ned standing at Robert's shoulder, because there was nowhere else to stand. Catelyn was not there. Ned had asked her not to be. He did not think he could do this with Catelyn's eyes on him.
+
+Harwin brought the girl to the door, and Ser Jaime looked at her, and stood aside, and she came in.
+
+She had not covered her hair. Ned saw it at once. Whether she had forgotten, or whether no one had thought to bring her a kerchief from the kitchens, or whether, after yesterday, there was no longer any point, he did not know. She came in with it loose down her back, all of it, to her hips, rose and gold and pale fire, and the grey light from the window took it as she crossed the room and did something to it, so that for a moment the whole solar seemed brighter. She was in the plain rose gown with the gold over it. She looked as though she had slept, a little; there was colour back in her face, and her eyes were lit again, faintly, gold and deep, and there was a faint shine still on her cheekbones and her temples that Ned did not remember seeing before, like the gilt on an old book catching a candle. She stopped before the table and dropped her kitchen girl's bob of a curtsey, and stood, with her hands folded.
+
+Robert looked at her.
+
+Ned had known Robert Baratheon for thirty years. He had known him as a boy in the Eyrie, all laughter and fists and appetite; as a young lord at Storm's End, with a girl in every tavern from there to the Wolfswood; as a warrior on the Trident, with his warhammer red to the haft. He had seen Robert look at a great many women. He had seen him look at Lyanna, once, at Harrenhal, when she rode past the stands in her grey cloak with her hair flying, and he had never forgotten Robert's face that day. It had been the face of a man who has been hungry all his life and has just seen bread.
+
+He saw that face again now. Older, and redder, and blurred by wine. But the same.
+
+"Gods," said Robert softly. "Gods be good."
+
+The girl looked at him. She did not look at the floor, as Catelyn had told her to. She looked at the king, steadily, with her gold eyes, and waited; and Ned saw that she was frightened, very slightly, at the corners of her mouth, and that she was not going to let it stop her looking.
+
+"You're the cook," said Robert.
+
+"Yes, Your Grace."
+
+"You made my cakes."
+
+"Yes, Your Grace."
+
+"And yesterday you put Ned's boy back together with your bare hands." Robert leaned forward in the chair, his elbows on the table. "Is that true? They're saying it in the hall, in the yard, every whore in the Wintertown's saying it by now. Light out of your palms, they say. Bones moving. Is it true?"
+
+The girl hesitated. Ned saw her hesitate. He saw something go across her face, a shadow, the look she had worn in this same room a month ago when she stopped herself on the edge of saying something and put it away; and then he saw her decide.
+
+"Yes, Your Grace," she said. "But not all of him. His back's still broken. I couldn't mend that. I didn't have enough."
+
+"Enough what?"
+
+She thought about it. "Light," she said finally. "I don't know what else to call it."
+
+Robert sat back. He looked at Ned, over his shoulder, a long look, with his blue eyes bloodshot and bright; and then back at the girl.
+
+"Where did you learn it?"
+
+"I didn't learn it, Your Grace. I've always had it." She paused. "A little. More, since I took my oath."
+
+"What oath?"
+
+"My own. To myself." She said it simply. "To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't."
+
+Robert stared at her. At the door, Ser Jaime Lannister had stopped leaning on the frame. Ned saw it from the corner of his eye. The Kingslayer was standing straight now, with his arms at his sides, looking at the girl with a face that was not bored any longer. Ned could not read it.
+
+"Can you heal anything?" said Robert.
+
+"No, Your Grace. Only hurts. Wounds. Broken things, if they're broken and not gone." She looked at him, and her gaze went down, briefly, and came up again; and Ned, who had been watching Robert's face, realised with a cold shock that she had looked at the king's belly, and his red cheeks, and the wine on the table, and the way he sat; and that she had seen something there, the way Luwin saw things. "I can't heal drink, Your Grace," she said gently. "If that's what you mean. Nobody can."
+
+There was a terrible silence.
+
+Then Robert laughed. Great and booming, a laugh like a thunderclap in the small stone room, so that the fire leapt and Harwin in the doorway jumped and Ser Jaime's hand went, by reflex, to his hilt. Robert laughed until he was red and wheezing, with his fist banging on Ned's table, and the wine jumping in the cups.
+
+"Ha! Ha! *Can't heal drink!* Gods, Ned, did you hear her? Did you hear her? Not one of my maesters has had the stones to say that to my face in fifteen years. Not Pycelle, not any of them. And this—" He waved a hand at her, helplessly, still laughing. "This little scrap of a thing walks in here and looks me up and down and says it to me plain, the way my old wet-nurse used to." He wiped his eyes. "By the gods. By the gods, I like her."
+
+Ned did not laugh. He had seen the girl's face while Robert roared. She had not smiled. She had stood very still, with her hands folded, and watched the king laugh with an expression Ned had seen on Luwin's face at the bedsides of dying men: grave, and patient, and quite without fear. And now that Robert had stopped laughing, and was leaning forward again, and looking at her, she was still watching him so.
+
+"Listen to me, girl," said Robert. His voice had gone lower. Rougher. "I've a court full of maesters who can't heal a hangnail, and septons who pray over my sores and pocket my silver, and a queen who—" He stopped. "Never mind the queen. I've a whole city of a million souls who die of the flux and the pox and the summer fevers in their thousands every year while my Grand Maester drinks his milk of the poppy and writes treatises on leeches. And here you are. Making cakes. In a kitchen at the arse-end of the world." He spread his hands on the table. "That's a waste. A sin, the septons would call it. And I'll not have it."
+
+Ned felt it coming. He had felt it coming since the moment Robert's face changed. He opened his mouth.
+
+Robert did not look at him. Robert was looking at her.
+
+"Come south," said the king. "With me. When we leave. I'll make you the King's healer, the first ever, in my own household, above the Grand Maester, and gods help him if he squeals about it. You'll have a tower in the Red Keep of your own, and a hundred servants, and gold enough to buy Winterfell twice over, and all the sick of King's Landing to heal if you want them." He smiled, then, broad and warm through his beard, the old smile, the one that had made half the girls of the Stormlands fall into his bed and the other half wish they had. "And you'll have me to keep you safe, little healer. No one in the Seven Kingdoms will lay a finger on you. Not one. Not while I'm king."
+
+He held out his hand to her across Ned's table. A great broad hand, scarred and calloused from the warhammer, with the rings on it glinting gold in the firelight.
+
+And the girl looked at it.
+
+<!-- /exchange 0036 -->
+
+<!-- session resumed at 2026-11-30T20:30:33Z | marker-id: resume:201061dc-356d-46ad-bbac-bfe15f831486 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

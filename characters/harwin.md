@@ -45,6 +45,7 @@ House Stark.
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
 | Knows | From Desmond: her eyes lit in the dark when she woke | Ch. 001, day 2 | 1 |
 | Knows | Second guard on her door from day 34; saw Jon hold her at dawn | Ch. 002, exch. 0035 | 1 |
+| Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert: 'I can't heal drink, Your Grace… Nobody can.' Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

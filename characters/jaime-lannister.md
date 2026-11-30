@@ -32,6 +32,7 @@ Mocking, lazy grace.
 | Knows | Cersei spoke to him about the cook (content GM-only) | Ch. 002, exch. 0021 | 1 |
 | Knows | He pushed Bran (day 33). From Cersei: the girl's light mended him; he sleeps; she was asleep in Bran's chair. From Ryman: light from her palms, bones moving, prayer in an unknown tongue, 'not enough for his back' | Ch. 002, exch. 0035 | 1 |
 | Suspects | Cersei wants the girl dead | Ch. 002, exch. 0035 | 1 |
+| Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert: 'I can't heal drink, Your Grace… Nobody can.' Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
 
 ## Relationship to the PC
 

@@ -58,6 +58,7 @@ House Stark (and per book canon).
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | Told Benjen everything about her (day 31 morning); deflected Robert's wish to have the cake-maker fetched | Ch. 002, exch. 0021 | 1 |
 | Knows | Luwin's account in the yard of the healing; saw her in Bran's room; did not question her yet | Ch. 002, exch. 0035 | 1 |
+| Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert: 'I can't heal drink, Your Grace… Nobody can.' Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

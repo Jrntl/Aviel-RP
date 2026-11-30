@@ -21,7 +21,7 @@ Booming, coarse, laughing.
 
 ## Motivations
 
-- **Current agenda:** Make Ned his Hand; betroth Joffrey and Sansa; hunt, drink. Ate a platter of her cakes and wanted the cook fetched ('Is she pretty, Ned?'); let it go at Ned's word — for now.
+- **Current agenda:** Make Ned his Hand; betroth Joffrey and Sansa; hunt, drink. Ate a platter of her cakes and wanted the cook fetched ('Is she pretty, Ned?'); let it go at Ned's word. Day 34: saw her; 'By the gods, I like her'; offered her the post of King's healer with a tower and his protection.
 - **Agenda last updated:** Ch 002, day 31
 
 ## Knowledge
@@ -29,6 +29,8 @@ Booming, coarse, laughing.
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |-----------------------------|--------|----------------------|------|
 | Knows | At the feast, day 31: the sun-shaped honey cakes were made by 'one of Gage's cooks… she'; Ned kept her from being fetched | Ch. 002, exch. 0021 | 1 |
+| Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert: 'I can't heal drink, Your Grace… Nobody can.' Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
+| Knows | The whole castle's tale of the healing (hall, night of day 33) | Ch. 002, exch. 0036 | 1 |
 
 ## Relationship to the PC
 
