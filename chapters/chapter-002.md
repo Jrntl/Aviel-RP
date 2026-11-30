@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0023, 2026-11-30T18:35:35Z
+- **Last checkpoint:** Exchange 0024, 2026-11-30T18:37:37Z
 - **Gaps:** none
 
 ---
@@ -1440,6 +1440,35 @@ Cersei had waited twenty-two years. She could wait a little longer.
 <!-- /exchange 0023 -->
 
 <!-- session resumed at 2026-11-30T18:35:06Z | marker-id: resume:5c4cf368-fc4f-451f-8501-853165703943 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0024
+<!-- exchange: 24 | id: 135d14fd-b827-4d3c-8646-bf9fbc6d8c8d | kind: ooc | label: captured | sha256: 001fd47907d3c848997f7061ad74eee2f3286b6be92025ee2e44281ea75fd6c8 | time: 2026-11-30T18:36:06Z -->
+
+**Player:**
+
+> ((No, Aviel is an extreme beauty. Not sharp, but lovely and angelic. Soft and celestial, her face would be so. Her body as well. She is petite but absolutely feminine under her clothes))
+
+**GM:**
+
+((OOC: You're right. That was a slip on my part, and it isn't the only one. Her dossier already says "entirely feminine" and that her beauty is "a danger as well as a gift". Two POV passages understated it, so I've drafted corrections for both. As always, the saved transcript stays untouched: each correction is logged as a retcon, and the corrected wording is what counts from now on.
+
+**Chapter 002, exchange 0023 (Cersei):**
+- "She had not imagined a child." → **"She had not imagined this."**
+- "past the girl's shoulders and her small breasts" → **"past the girl's shoulders and the soft swell of her breasts"**
+- "that face, which was not a great beauty's face at all… too round, too soft, too open" → **"that face, which was the most beautiful face Cersei had ever seen that was not her own, and nothing like a court beauty's: soft, open, lit from within, like an angel's in a sept window, without one particle of artifice in it."**
+
+**Chapter 001, exchange 0005 (Sansa at supper), the same slip:**
+- "Sansa was not sure she was [prettier]… so plain in her plain dress, and her face was round and soft as a child's" → **"It was not even that she was prettier, though she was; Sansa had known it the moment she saw her close, and hated knowing it. She was so small, in her plain dress, and her face was soft and lovely as a carved angel's in a sept window."**
+
+This also makes Cersei's fear of the prophecy land properly: she isn't looking at a rival she can dismiss. She's looking at the first girl in twenty-two years who frightens her.
+
+**Dossier addition, so it doesn't drift again:**
+- **Build:** petite, but absolutely a woman under her clothes: a soft, fully feminine body, not a child's.
+- **Her beauty:** extreme. Not sharp or courtly, but lovely and angelic: soft, celestial, the kind of face painted on a sept's windows. Every POV that sees her perceives it, whatever else they feel about it.
+
+The four changes are staged: the notes for each chapter, the two retcons in `world/canon.md`, and the dossier. Reply "approve" to apply them all, or adjust the wording. Then the story continues from Cersei sending for Tyrion.))
+
+<!-- /exchange 0024 -->
 
 ---
 
