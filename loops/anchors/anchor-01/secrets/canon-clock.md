@@ -1,0 +1,41 @@
+# Canon Clock — GM ONLY
+
+> Upcoming book-canon events relevant to the campaign, tracked by their **causes**, not just their dates (`CLAUDE.md` §6). An event proceeds only while its causal preconditions hold. Re-evaluate affected entries after every divergence and at the end of every chapter.
+>
+> Prepared in Session Zero, 2026-11-30, for the start at 298 AC, 8th moon, 1st day (campaign day 1). Book canon gives no calendar dates for these events; campaign-day estimates are working figures, and events move with their causes.
+
+## Status Key
+
+- **On track** — preconditions hold; expected roughly as in canon.
+- **Shifted** — preconditions hold but timing or form has changed.
+- **At risk** — one or more preconditions weakened; outcome uncertain.
+- **Prevented** — preconditions no longer hold; note what the actors do instead.
+- **Occurred** — happened in the campaign (link chapter or timeline entry).
+
+## Upcoming Events
+
+| Canon event | Canon timing | Causal preconditions | Key actors | Status | Last re-evaluated | Notes / campaign replacement |
+|-------------|--------------|----------------------|------------|--------|-------------------|------------------------------|
+| Deserter of the Night's Watch caught and beheaded by Lord Eddard; the direwolf pups found on the way home (AGOT Bran I) | About day 4 | Gared flees south and is taken in Stark lands; Ned holds his own justice; the dead direwolf and her pups lie on the party's road home | Eddard, Robb, Jon, Theon, Jory, Bran, Gared | On track | Session Zero | If Aviel is with the party, she is present for it |
+| Raven reaches Winterfell: Jon Arryn is dead, the king is coming (AGOT Catelyn I) | About day 4, evening | Robert's progress on the kingsroad; Maester Luwin's rookery | Robert, Ned, Catelyn, Luwin | On track | Session Zero | Winterfell prepares for the court through the month |
+| Viserys sells Daenerys to Khal Drogo; their wedding in Pentos (AGOT Daenerys I–II) | Days 1–30 | Illyrio's plan; Viserys's need of an army | Daenerys, Viserys, Drogo, Illyrio, Jorah | On track | Session Zero | Far from her; reaches the North only as rumour much later |
+| King Robert's court arrives at Winterfell; Benjen Stark arrives from the Wall; the welcome feast (AGOT Eddard I, Jon I) | About day 30 | The progress continues north; Benjen comes south to meet the king | Robert, Cersei, Jaime, Tyrion, Joffrey, Myrcella, Tommen, Sandor Clegane, Benjen | On track | Session Zero | Provisional anchor 2 is the morning after the feast |
+| Lysa's secret letter reaches Catelyn: the Lannisters murdered Jon Arryn (AGOT Catelyn II) | About day 30–31 | Lysa's fear; a raven hidden in a lens case via Maester Luwin | Catelyn, Ned, Luwin | On track | Session Zero | |
+| Ned agrees to be Hand; Sansa–Joffrey betrothal (AGOT Eddard II, Catelyn II) | About days 31–33 | Robert's offer; Lysa's letter; Ned's sense of duty | Ned, Catelyn, Robert | On track | Session Zero | |
+| Bran climbs the broken tower, sees Jaime and Cersei, and is pushed (AGOT Bran II) | About day 33–35, the day of the king's hunt | Bran's climbing; Jaime and Cersei's affair; their secrecy | Bran, Jaime, Cersei | On track | Session Zero | Provisional anchor 3 follows it |
+| The king's party leaves; Ned, Sansa and Arya south; Jon north with Benjen and Tyrion (AGOT Eddard III, Jon II, Tyrion II) | About day 36–40 | Ned's acceptance; Jon's choice of the Watch | Ned, Jon, Benjen, Tyrion, Robert | On track | Session Zero | |
+| The catspaw tries to kill the comatose Bran; Catelyn saved by Summer (AGOT Catelyn III) | About a week after the party leaves | Bran unwaking; a Valyrian steel dagger and a paid killer | Catelyn, Bran, Summer | On track | Session Zero | |
+
+## Emergent Events
+
+> New events arising from changed conditions that have no canon counterpart.
+
+| Event | Cause (divergence) | Key actors | Expected timing | Status |
+|-------|--------------------|------------|-----------------|--------|
+|       |                    |            |                 |        |
+
+## Re-evaluation Log
+
+| Chapter / campaign day | Trigger (divergence or chapter end) | Entries affected | Change |
+|------------------------|-------------------------------------|------------------|--------|
+|                        |                                     |                  |        |

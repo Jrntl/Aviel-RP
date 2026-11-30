@@ -39,11 +39,14 @@
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-|           |                                           |       |
+| Aviel | Just woken by the fire | in mail, under Robb's cloak; sword, shield, bag beside the litter |
+| Jon Snow | Awake, on second watch, kneeling by her | |
+| Robb, Theon, Jory, Cayn, Harwin, Alyn | Asleep | |
+| Desmond | Second watch at the horse picket | |
 
 ## Current Situation
 
-<!-- What is happening right now, in a few sentences, as the PC experiences it. Where did the last checkpoint stop? -->
+Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen Harwin, Alyn, Cayn, Desmond) found Aviel unconscious under a heart tree in a hidden grove, carried her on a litter to their camp 200 paces away, and plan to ride for Winterfell at first light. She has just woken with Jon beside her.
 
 ## Pending Player Decision
 

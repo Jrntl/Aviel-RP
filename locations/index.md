@@ -5,3 +5,4 @@
 | Location | File | Region | Controlled by | Visited? | First appeared |
 |----------|------|--------|---------------|----------|----------------|
 |          |      |        |               |          |                |
+| Heart-tree grove (wolfswood) | weeping-grove.md | the North | — | Yes | 001 |
