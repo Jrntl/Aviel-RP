@@ -111,7 +111,8 @@ The PC's one extraordinary power. Its rules are in `world/rules.md` → **Return
 
 - **A death is final for the world, not for her.** Lethality is never softened because she will return (§3 above). Her death is written in full, and the turn ends on it (§2).
 - **Anchors.** When she first wakes after being found, and at each turning point the GM has set in advance in `secrets/`, run `campaign.py anchor <label>`: it snapshots the world records (`campaign/state.md`, `chronicle/timeline.md`, `characters/`, `factions/`, `locations/`, `secrets/`, and the dossier's body) into `loops/anchors/`. Anchors move only forward. Labels and snapshots are GM-only.
-- **A death.** On the next turn, run `campaign.py loop <how she died>` instead of `save`. It saves the death exchange, archives the erased loop's records in `loops/erased/`, restores the world records to the current anchor, logs the loop in `loops/log.md` (player-visible), opens the loop's list in `loops/divergences.md`, and heads the transcript `### Loop N — waking again: …`. Transcripts stay append-only: nothing that happened is deleted.
+- **Aftermath.** After a death, the erased timeline is first explored in aftermath turns (`world/rules.md` → Return by Death → Aftermath of a death): true-omniscient NPC segments, player knowledge only, saved with `save` under a transcript scene heading. `campaign/state.md` keeps the date and place of her death until `loop` runs; the erased timeline's later events go in `loops/aftermaths.md`. The aftermath ends when the player says so.
+- **A death.** On the turn that begins her new cycle (after the aftermath), run `campaign.py loop <how she died>` instead of `save`. It saves the death exchange, archives the erased loop's records in `loops/erased/`, restores the world records to the current anchor, logs the loop in `loops/log.md` (player-visible), opens the loop's list in `loops/divergences.md`, and heads the transcript `### Loop N — waking again: …`. Transcripts stay append-only: nothing that happened is deleted.
 - **What survives.** Her mind: `player/character.md` keeps her Knowledge, precedents and history, and she remembers everything. Her body does not: `loop` stages a proposal restoring Condition and Possessions to the anchor, which the player approves like any dossier change (§8). Among NPCs, only those the GM-only records say remember keep their memory: their file holds `<!-- loop: persists -->`, or a section heading holds `[persists]`. Every other NPC's Knowledge returns to the anchor.
 - **Knowledge rows** carry the loop they were learned in (`characters/_template.md`). After a reset, the GM checks `world/canon.md` for facts and divergences that belonged only to the erased loop and raises them OOC; concrete inventions (an inn, a name) stay binding across loops unless the player rules otherwise.
 - **She acts on what she remembers.** Across loops she may use what she learned in earlier ones (her Knowledge, §5). NPCs never do, unless they persist.
@@ -445,7 +446,7 @@ A reminder of the rules above; the sections themselves govern.
 - [ ] Did narration stay within the PC's perception and reveal no GM-only information? (§5)
 - [ ] Did I contradict campaign records or canon, or invent anything I now need to record? (§6, §7)
 - [ ] Is a checkpoint due? (§8)
-- [ ] If she died last turn: did I run `loop` instead of `save`, and is the world I write the anchor's, not the erased loop's? (§3, Return by Death)
+- [ ] If she died: is this an aftermath turn (omniscient, erased timeline, `save`, death date kept in state) or the start of her new cycle (`loop` instead of `save`, and the world I write is the anchor's, not the erased loop's)? (§3, Return by Death)
 - [ ] In play: did I run `save` before narrating, and is the narration one final block with no tool call after it? (§8)
 
 ## 12. Repository Map
@@ -468,6 +469,7 @@ A reminder of the rules above; the sections themselves govern.
 | `secrets/secrets.md` | Hidden truths, plots, off-screen developments, news in transit | GM-only |
 | `secrets/canon-clock.md` | Upcoming canon events and their causal preconditions | GM-only |
 | `loops/log.md` | Return by Death: one row per death, what she learned | Player-visible |
+| `loops/aftermaths.md` | What happened in each erased timeline after her death (aftermath turns) | Player-visible |
 | `loops/divergences.md` | What she changed in each loop | GM reference |
 | `loops/anchors/`, `loops/erased/` | Anchor snapshots and the records of erased loops (written only by `campaign.py`) | GM-only |
 | `campaign/session.md` | Cooperative marker for the one active play session | GM reference |
