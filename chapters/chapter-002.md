@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0033, 2026-11-30T20:03:00Z
+- **Last checkpoint:** Exchange 0034, 2026-11-30T20:04:03Z
 - **Gaps:** none
 
 ---
@@ -2132,6 +2132,28 @@ So after each death: the death is written in full and the turn ends on it. Then 
 We're back in Bran's chamber, with Catelyn holding out her hand. Say "Continue".))
 
 <!-- /exchange 0033 -->
+
+#### Exchange 0034
+<!-- exchange: 34 | id: 53c85a2f-fd1c-457f-a7ee-c22d2b3cbc39 | kind: ooc | label: captured | sha256: aa564aa375995f9b94cc65e8a1f5880ab4123f632d23f877ad2c61d7736306c4 | time: 2026-11-30T20:03:11Z -->
+
+**Player:**
+
+> ((And knowledge from the aftermath of death won't bleed through into her actual life cycles?))
+
+**GM:**
+
+((OOC: Correct, nothing bleeds through into her. Several safeguards keep it that way:
+
+1. **The rule says so outright.** Aftermath knowledge is player knowledge only. Her Knowledge in the dossier is limited to what she herself perceived before dying, plus whatever she learns later through play.
+2. **The world forgets.** `loop` archives the erased timeline's records and restores every NPC file to the anchor. Anything an NPC learned or did in the aftermath disappears from their Knowledge and survives only in `loops/erased/` and `loops/aftermaths.md`, for us to read.
+3. **Knowledge rows are tagged by loop.** Every row carries the loop it was learned in. That makes a bleed easy to spot, at the end-of-chapter check or whenever something looks off.
+4. **The usual rule binds me in the next cycle too.** She acts only on her own Knowledge. If her behaviour ever seems to rest on something only the aftermath showed, that's a slip; flag it, and we correct or adopt it like any other.
+
+**One honest caveat, so you aren't surprised later.** Our rules already allow that some beings remember across loops; their records are marked GM-only. If such a being witnessed an aftermath, *they* would remember it. They could then act on it, or even tell her, in the story, on the page, as a character's choice. That isn't bleed. It's a character with a memory, and it would reach her only as something said or done to her, never through narration.
+
+If you'd rather rule even that out, so that no one carries anything out of an aftermath, say so and I'll add it to the rule. Otherwise, back to Bran's chamber whenever you're ready.))
+
+<!-- /exchange 0034 -->
 
 ---
 
