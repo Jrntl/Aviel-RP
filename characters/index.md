@@ -20,3 +20,6 @@
 | Arya Stark | arya-stark.md | House Stark | Alive | 001 | 001 | Canon |
 | Bran Stark | bran-stark.md | House Stark | Alive | 001 | 001 | Canon |
 | Septa Mordane | septa-mordane.md | Winterfell | Alive | 001 | 001 | Canon |
+| Gage | gage.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
+| Porther | porther.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
+| Hodor | — | Winterfell | Alive | 001 | 001 | Canon |

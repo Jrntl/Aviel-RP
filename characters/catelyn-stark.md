@@ -37,6 +37,7 @@ House Stark (and per book canon).
 | Knows | From Harwin (rode ahead at midday, day 2): the grove, heart tree, hounds, the woman asleep in mail, hair 'like the sky at dawn', the bag, eyes that light in the dark, the porridge; her name Aviel, from 'Baldur's Gate' | Ch. 001, exch. 0004 | 1 |
 | Knows | Her account in the solar, incl. 'I died' | Ch. 001, exch. 0004 | 1 |
 | Believes | Jon looks at her as Catelyn once looked at a man she loved | Ch. 001, exch. 0004 | 1 |
+| Knows | She sang in the hall at supper, day 3, at Robb's request; the hall banged cups; she works in Gage's kitchen | Ch. 001, exch. 0005 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

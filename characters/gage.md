@@ -1,0 +1,37 @@
+# Gage
+
+- **Full name / titles:** Gage, cook of Winterfell
+- **House / affiliation:** Winterfell household
+- **Canon or original:** Canon (minor)
+- **Status:** Alive
+- **Current location:** Winterfell kitchens
+- **First appeared:** Chapter 001
+
+## Appearance
+
+Big, red, bald, forearms like hams, a bull's voice (campaign detail).
+
+## Personality
+
+Gruff; runs his kitchen hard.
+
+## Motivations
+
+- **Current agenda:** feed Winterfell; watching the new cook.
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | She showed calluses and a cook's burn; does onions, rolls fine pastry, made spiced apple pies; he tasted and said 'Hm' | Ch. 001, exch. 0005 | 1 |
+
+## Relationship to the PC
+
+- **Attitude:** Grudging, softening
+- **Basis:** her work
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 001 | Called her 'a lordling's pet'; let her work | exch. 0005 |

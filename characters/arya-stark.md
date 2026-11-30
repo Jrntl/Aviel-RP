@@ -36,6 +36,7 @@ House Stark (and per book canon).
 |-----------------------------|--------|----------------------|------|
 | Knows | Saw her ride in through the Hunter's Gate at sunset, day 2, on a packhorse beside Jon; her hair, gold eyes, smile | Ch. 001, exch. 0004 | 1 |
 | Believes | Castle gossip from Harwin's tale (grove, tree, eyes) | Ch. 001, day 2 | 1 |
+| Knows | Met her in the kitchens, day 3: she learned the sword from the Flaming Fist's Sergeant Brask (one ear) by watching drill for nearly two years; had no septa, only 'Cook'; says she's 'not a lady… a cook'; Jon told her Arya would rather have a sword, looks like Father; promised to ask Lord Eddard about teaching Arya with a stick | Ch. 001, exch. 0005 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 
@@ -53,3 +54,4 @@ Per book canon.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 001 | Half up the mounting block in muddy skirts, watching her arrive | exch. 0004 |
+| 001 | Skipped breakfast to find her; asked to be taught; dragged off by Septa Mordane | exch. 0005 |

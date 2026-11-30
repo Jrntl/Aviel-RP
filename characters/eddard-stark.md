@@ -39,6 +39,7 @@ House Stark (and per book canon).
 | Knows | Luwin: wholly unhurt, warm without fever, eyes lit in darkness, nothing in any book | Ch. 001, exch. 0004 | 1 |
 | Suspects | Jon is drawn to her (saw his look) | Ch. 001, exch. 0004 | 1 |
 | Believes | She believes every word she says; mad, honest or something else | Ch. 001, exch. 0004 | 1 |
+| Knows | She sang in the hall at supper, day 3, at Robb's request; the hall banged cups; she works in Gage's kitchen | Ch. 001, exch. 0005 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

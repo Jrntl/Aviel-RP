@@ -43,6 +43,7 @@ House Stark.
 | Knows | Met her awake: gold eyes lit from within; says she is 'not a lady, a cook'; folded and returned his cloak, warm through ('I'm never cold'); accepted his keeping her sword till Lord Eddard sees her ('that's fair'); thanked the heart tree | Ch. 001, exch. 0003 | 1 |
 | Knows | She sang dockside songs on the ride ('Wait for Me at the Gate'); her account in Ned's solar ('I died… in a cellar'); Ned gave her guest house, guard, kitchen work if Gage will have her, his word | Ch. 001, exch. 0004 | 1 |
 | Knows | He asked her to sing; she did | Ch. 001, exch. 0004 | 1 |
+| Knows | She sang in the hall at supper, day 3, at Robb's request; the hall banged cups; she works in Gage's kitchen | Ch. 001, exch. 0005 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 

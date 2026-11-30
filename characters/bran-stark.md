@@ -36,6 +36,7 @@ House Stark (and per book canon).
 |-----------------------------|--------|----------------------|------|
 | Knows | Saw her ride in through the Hunter's Gate at sunset, day 2, on a packhorse beside Jon; her hair, gold eyes, smile | Ch. 001, exch. 0004 | 1 |
 | Believes | Castle gossip from Harwin's tale (grove, tree, eyes) | Ch. 001, day 2 | 1 |
+| Knows | Heard her sing at supper; Father will take him to the deserter's justice | Ch. 001, exch. 0005 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

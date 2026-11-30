@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0007, 2026-11-30T14:55:09Z
+- **Last checkpoint:** Exchange 0008, 2026-11-30T14:56:05Z
 - **Gaps:** none
 
 ---
@@ -1471,6 +1471,23 @@ Reply "approve", or tell me what to change. The drafts expire after 30 minutes; 
 <!-- /exchange 0007 -->
 
 <!-- session resumed at 2026-11-30T14:55:00Z | marker-id: resume:724abab9-ef86-4479-8823-40b1b7eac628 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0008
+<!-- exchange: 8 | id: a5c785ca-b78e-4e01-9c74-ff9441090775 | kind: transcribed | label: jsonl-match | sha256: 7f4c6e9373f69b2c9c869ade4ea71393257ae2e284429d29cf3951cc4892ad05 | time: 2026-11-30T14:55:16Z -->
+
+**Player:**
+
+> Approve
+
+**GM:**
+
+((OOC: All three changes are applied and pushed: the radiant/undead ruling in `world/rules.md`, the divergence in `world/canon.md`, and the undead knowledge and precedent in her dossier. The integrity check passed.
+
+The story waits where it stopped: supper in the Great Hall. The Glover rider has just reported a raving Night's Watch deserter held on the Stony Way. Lord Eddard will ride at first light with Robb, Jon and Bran. Aviel sits on the dais step with her harp, looking up at him, and her eyes are brightening.
+
+Send "continue" or any direction when you're ready.))
+
+<!-- /exchange 0008 -->
 
 ---
 

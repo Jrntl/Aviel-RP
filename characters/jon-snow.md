@@ -48,6 +48,7 @@ House Stark; Robb above all.
 | Knows | She thanked the heart tree; its leaves moved without wind | Ch. 001, exch. 0003 | 1 |
 | Knows | She sang dockside songs on the ride ('Wait for Me at the Gate'); her account in Ned's solar ('I died… in a cellar'); Ned gave her guest house, guard, kitchen work if Gage will have her, his word | Ch. 001, exch. 0004 | 1 |
 | Knows | Told her Lady Catelyn is 'not my mother… She'll be careful… she has reason' | Ch. 001, exch. 0004 | 1 |
+| Knows | She sang in the hall at supper, day 3, at Robb's request; the hall banged cups; she works in Gage's kitchen | Ch. 001, exch. 0005 | 1 |
 
 - **Does not know:** her name, origin, how she came there; anything of Return by Death, her guide, the old gods' binding
 

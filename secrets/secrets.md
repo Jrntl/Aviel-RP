@@ -86,6 +86,7 @@
 |---------------------|-------------|-----------|--------------|
 | Before day 1 (298 AC) | Jon Arryn dies in King's Landing (book canon: poisoned with the tears of Lys by Lysa Arryn at Littlefinger's urging). Lysa flees with her son to the Eyrie. Robert sets out north with his court. | Canon per book; Lysa, Littlefinger | The royal progress north |
 | Before day 1 | Beyond the Wall, Ser Waymar Royce and Will are killed by the Others (AGOT prologue); Gared flees south, deserting | Gared | Canon clock |
+| Day 3, evening | A Glover rider reaches Winterfell: a Night's Watch deserter (Gared) taken on the Stony Way, held at a holdfast half a day north-east | Winterfell's hall | Canon clock |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
@@ -115,4 +116,5 @@
 | Old Garret | An old man who slept by the tavern kitchen hearth the winter his roof fell in | ch. 001 |
 | Bram Hollis | Dockhand of Baldur's Gate, Bhaal worshipper, her killer | Active Secrets |
 | Wait for Me at the Gate | A Baldur's Gate dockside song: a sailor's wife watches every evening for ships, none his | ch. 001 |
+| Sergeant Brask | Flaming Fist sergeant with one ear who taught her the sword after nearly two years of her watching | ch. 001 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |
