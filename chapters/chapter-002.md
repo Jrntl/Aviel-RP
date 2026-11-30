@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0038, 2026-11-30T21:02:08Z
+- **Last checkpoint:** Exchange 0039, 2026-11-30T21:44:24Z
 - **Gaps:** none
 
 ---
@@ -2748,6 +2748,48 @@ He came into the room.
 <!-- /exchange 0038 -->
 
 <!-- session resumed at 2026-11-30T20:58:29Z | marker-id: resume:3923d5b2-f80e-4963-b4cc-3ed252aba740 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0039
+<!-- exchange: 39 | id: 74c56a95-730d-4893-af24-208958a1b5a2 | kind: ooc | label: captured | sha256: 7b769b58d69d111cc5ab80c15ede1c11323ab1adcf8171448af84cc5a8a1bb13 | time: 2026-11-30T21:02:26Z -->
+
+**Player:**
+
+> ((Did aviel use all her spell slots trying to heal bran again? What does she have? She isn't in her armor, doesn't have her swords nor shield either))
+
+**GM:**
+
+((OOC: No, she didn't touch her spell slots today. This morning she only used **Lay on Hands**, and only part of it. She slept the night of day 34 in the guest house, a full long rest, so she woke this morning with everything back. As she stands at the window right now:
+
+**What she has:**
+- **Spell slots: 3 of 3** (1st level). Prepared:
+  - ***sleep*** (oath spell): 5d8 hit points' worth of creatures fall asleep, no save.
+  - ***sanctuary*** (oath spell): bonus action on herself, Lady Catelyn or Bran. Anyone who tries to attack the warded creature must pass a Wisdom save (DC 13) or choose another target.
+  - ***shield of faith***: +2 AC.
+  - ***bless***.
+  - ***cure wounds***.
+  - ***detect magic*** (no use here).
+- **Lay on Hands:** 10 of 15 hit points left. She poured in 5 this morning to feel for him.
+- **Healing Hands:** unused (3 hit points).
+- **Radiant Soul:** unused. An action to unfurl her wings: flight, and extra radiant damage on one hit each turn for a minute.
+- **Channel Divinity:** unused. *Rebuke the Violent* fits this room exactly: if he wounds Lady Catelyn or Bran, he takes back the damage he dealt as radiant (Wisdom save for half).
+- **Divine Sense:** 4 uses (no use here; he's only a man).
+- **Darkvision,** a reflex that has always been there, and her body, which is fine.
+
+**What she doesn't have:**
+- **No armour.** She's in her day clothes, so AC 10 (she's no quicker than average).
+- **No sword, no Sentinel Shield.** Both are locked in Ned's armoury. That also means no advantage on initiative, and no Divine Smite, which needs a weapon.
+- **Her bag of holding** is at her hip, where she always keeps it. The plain knife in her survival gear is somewhere inside: digging it out costs her a moment she may not have.
+- **Hit points:** 25, as a guideline. Against a professional knife with no armour on, a couple of good cuts can end her.
+
+**The room:** Lady Catelyn by the bed, unarmed. Bran asleep and helpless. One candle. The stranger in the doorway with the long thin knife, moving like a man who has done this before. Smoke is coming in, and the bells are ringing. The guards are all at the fire.
+
+**How I'll run it:** I'll roll everything openly, initiative first. He gets no surprise, because she's awake and facing the door. Then her spells against his saves, his knife against her AC 10, and so on. Some of his numbers stay hidden, the way they would for her, but every roll that decides anything is shown.
+
+So: let me write it, with her choices made in character and the dice deciding? Or do you want to steer her tactics first (which spell, who she protects, whether she goes for the knife)?))
+
+<!-- /exchange 0039 -->
+
+<!-- session resumed at 2026-11-30T21:43:46Z | marker-id: resume:358371c6-ed1f-4a51-ad5d-37410128a3a9 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
