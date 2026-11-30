@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
-**Last checkpoint:** Exchange 0019, 2026-11-30T17:38:36Z
-**Last saved exchange:** 19
+**Last checkpoint:** Exchange 0020, 2026-11-30T17:40:26Z
+**Last saved exchange:** 20
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 8th moon, 27th day
+- **Moon / day:** 9th moon, 1st day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 27
+- **Campaign day:** 31
 - **Time of day:** evening
 
 ## Current Location
@@ -50,7 +50,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Day 16: after Theon's refused offer (day 13) and Jon's lost bout with Theon over it (day 15), Lady Catelyn came to the bakehouse, told her to keep to the kitchens with her hair covered while the court is here, and that Jon will take the black. She promised not to make it harder for him, and told Catelyn she loves Jon 'a bit too'. Day 20: Luwin copied her map and (day 24) wrote to Archmaester Marwyn. Day 27: royal outriders came (king four days off); on the step Jon told her she makes it harder and he'd rather it was hard; she will keep sitting there until he goes.
+Day 16: after Theon's refused offer (day 13) and Jon's lost bout with Theon over it (day 15), Lady Catelyn came to the bakehouse, told her to keep to the kitchens with her hair covered while the court is here, and that Jon will take the black. She promised not to make it harder for him, and told Catelyn she loves Jon 'a bit too'. Day 20: Luwin copied her map and (day 24) wrote to Archmaester Marwyn. Day 27: royal outriders came (king four days off); on the step Jon told her she makes it harder and he'd rather it was hard; she will keep sitting there until he goes. Day 31 (event roll 70%, d100 81: quiet days): King Robert's court arrives; the welcome feast that night.
 
 ## Thread Register
 

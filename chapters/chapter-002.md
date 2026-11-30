@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0019, 2026-11-30T17:38:36Z
+- **Last checkpoint:** Exchange 0020, 2026-11-30T17:40:26Z
 - **Gaps:** none
 
 ---
@@ -866,6 +866,21 @@ There are two details I've set as defaults. Change either if you see it differen
 Reply "approve", or adjust either default. The story picks up after that: the outriders came in today, and the king is four days off.))
 
 <!-- /exchange 0019 -->
+
+#### Exchange 0020
+<!-- exchange: 20 | id: e7c91a75-4470-4a8e-896f-70cbff61e53e | kind: transcribed | label: jsonl-match | sha256: e9d1c7e41c92b9afdb54f39fa893fb5251fdb33fdf3279dab13cf56f54bf75a6 | time: 2026-11-30T17:39:55Z -->
+
+**Player:**
+
+> Approve
+
+**GM:**
+
+((OOC: Applied and pushed. Her dossier now records the gift of tongues as speech only, unnoticed by her. It will surface only when the story gives it reason.
+
+The story is waiting on the evening of day 27. The outriders have come, the king is four days off, and Aviel and Jon sit on the kitchen step with the white wolf asleep across his boots. Say "Continue" when you're ready.))
+
+<!-- /exchange 0020 -->
 
 ---
 
