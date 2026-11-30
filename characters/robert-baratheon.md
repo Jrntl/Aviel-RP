@@ -31,6 +31,7 @@ Booming, coarse, laughing.
 | Knows | At the feast, day 31: the sun-shaped honey cakes were made by 'one of Gage's cooks… she'; Ned kept her from being fetched | Ch. 002, exch. 0021 | 1 |
 | Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert: 'I can't heal drink, Your Grace… Nobody can.' Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
 | Knows | The whole castle's tale of the healing (hall, night of day 33) | Ch. 002, exch. 0036 | 1 |
+| Knows | She refused the king 'not now': wants to try to wake Bran every day; promised someone to stay 'until he goes'. Ned stood between ('For my sake'); Robert: 'I'll ask again… before we ride south… I'm not used to asking twice.' She told Robert to bind his left knee before the hunt | Ch. 002, exch. 0037 | 1 |
 
 ## Relationship to the PC
 

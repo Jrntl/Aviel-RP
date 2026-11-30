@@ -21,7 +21,7 @@ Cool, cutting.
 
 ## Motivations
 
-- **Current agenda:** Suspects Theon Greyjoy is her 'he'. Remove the girl quietly: sent Senelle for Tyrion (to use him); nothing in the open in Ned's castle; 'girls who went out alone into [the woods] did not always come home'.
+- **Current agenda:** Sent Senelle to hire a nameless camp-follower sellsword to kill the girl (and, if he can, see the Stark boy never wakes) before the court rides; Jaime is not to know the details.
 - **Agenda last updated:** Ch 002, day 31
 
 ## Knowledge
@@ -34,6 +34,8 @@ Cool, cutting.
 | Believes | She may be the 'younger and more beautiful' queen of Maggy's prophecy | Ch. 002, exch. 0023 | 1 |
 | Believes (false) | From Tyrion: the girl's 'he' is probably Theon Greyjoy (he asked her to be his salt wife); she is a cook off a ship from the east | Ch. 002, exch. 0026, day 32 | 1 |
 | Knows | Visited Bran's room at night (day 33): Luwin says he's mended but won't wake; the girl asleep in his chair, hair uncovered. Told Catelyn of her lost son | Ch. 002, exch. 0035 | 1 |
+| Knows | From Jaime: Robert's offer and her 'not now… until he goes' | Ch. 002, exch. 0037 | 1 |
+| Believes | The 'he' is Jon Snow (saw them at dawn); Tyrion lied about Greyjoy; she means to come south once Jon goes and Bran wakes, and Robert means to have her | Ch. 002, exch. 0037 | 1 |
 
 ## Relationship to the PC
 

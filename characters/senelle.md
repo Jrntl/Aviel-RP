@@ -14,6 +14,7 @@ Tall, thin, pale; grey silk with a small crimson lion; hair netted tight.
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |---|---|---|---|
 | Knows | Summoned the cook; saw her unkerchiefed before the queen; the refusal | Ch. 002, exch. 0023 | 1 |
+| Knows | Cersei's order (day 34): find a camp follower who will kill the cook for gold and a horse | Ch. 002, exch. 0037 | 1 |
 
 ## History in Campaign
 

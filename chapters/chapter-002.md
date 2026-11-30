@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0036, 2026-11-30T20:31:02Z
+- **Last checkpoint:** Exchange 0037, 2026-11-30T20:40:07Z
 - **Gaps:** none
 
 ---
@@ -2456,6 +2456,135 @@ And the girl looked at it.
 <!-- /exchange 0036 -->
 
 <!-- session resumed at 2026-11-30T20:30:33Z | marker-id: resume:201061dc-356d-46ad-bbac-bfe15f831486 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0037
+<!-- exchange: 37 | id: 777edd42-d74a-4f56-a06b-67b8cffd4daa | kind: transcribed | label: captured | sha256: da8f6b515648e4ae1e6b19dea3bf9794eef67104bcbe26c87f3f1dcb6f9638b9 | time: 2026-11-30T20:31:52Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**NED**
+
+She did not take it.
+
+She did not draw back from it, either. She stood before Ned's table with her hands folded and looked at the king's great scarred hand held out across the wood, and her face did what it did when she was thinking: the small frown between the brows, the mouth pressed a little to one side. Ned had seen her do it over a question about the old gods, and over a dish of honey cakes, and over a dying man in the mud of a holdfast yard. She did it now over a king's hand, and took her time.
+
+Then she looked up at Robert, and said:
+
+"Thank you, Your Grace. That's very kind. But not now."
+
+Robert's hand stayed where it was. "Not now?"
+
+"No, Your Grace." She said it gently, the way she said everything, as if it were Robert she was sorry for. "Bran hasn't woken up. I mended everything I could find in him, and he still won't wake, and nobody knows why. I want to try again. Every day, until he does. I can't do that from King's Landing." She paused. "And I promised someone I'd stay here until he goes. I keep my promises. I'm sorry."
+
+Robert looked at her. His hand was still held out across the table, and Ned watched it begin, slowly, to close.
+
+He had seen this too. He had seen it at Storm's End, when a tavern-keeper's daughter laughed in Robert's face; and at the Eyrie, once, when Jon Arryn's steward told him there was no more wine; and in a pavilion on the Trident, when a messenger came to say the prince he had just killed had carried a woman's ribbon into the battle. Robert's face went red, and then darker than red, and something came up into his eyes that was not laughter, and not hunger, and not anything Ned wished to see turned upon a girl in his solar.
+
+"Robert," said Ned.
+
+The king did not look round.
+
+"Robert. She's my guest. She's under my roof and my word. I gave it to her the night she came." Ned kept his voice level. "She's given you her answer. Let it be."
+
+"Her answer." Robert's hand came back across the table, slowly, and lay flat on the wood beside his cup. "I'm the king, Ned. I don't get *answers.* I get *yes, Your Grace.*"
+
+"Then you'll have to make do with one of the other kind, for once." Ned met his eyes. "For my sake."
+
+They looked at each other for a long moment. Thirty years. The Eyrie, and the Trident, and the tower in Dorne, and Lyanna. Ned did not look away.
+
+Then Robert laughed. It was not the great bellow of a moment ago. It was short and rough and had very little laughter in it, and he picked up his cup and drained it, and wiped his beard with the back of his hand.
+
+"For your sake," he said. "You always did ask a great deal for your sake, Ned Stark. Very well. *Not now.*" He looked at the girl over the rim of the empty cup. "But I'll ask again, little healer. Before we ride south. Mark it. When the boy wakes, or when your *someone* goes, whoever he is." He set the cup down hard. "And I'm not used to asking twice."
+
+"Yes, Your Grace," she said.
+
+She dropped her little bob of a curtsey, and turned, and went to the door, where Harwin was waiting and Ser Jaime Lannister had stepped aside to let her pass. At the door she stopped, and looked back at Robert, and Ned saw her eyes go to him: to his face, red, and his hands on the table, and the empty cup.
+
+"Your Grace," she said. "Your knee. The left one. You were favouring it when I came in." She hesitated. "It'll hurt worse when you hunt tomorrow, if you ride as hard as they say you did today. Bind it before you mount."
+
+Then she was gone, and Harwin with her, and the door closed behind them.
+
+Robert sat in Ned's chair and stared at the door for a long time. Then he looked down at his own left knee, under the table, as though he had never seen it before.
+
+"Seven hells," said the king of the Andals and the Rhoynar and the First Men, softly. "Seven bloody hells, Ned. Where did you find her?"
+
+---
+
+**JAIME**
+
+The king talked about her all the way back across the yard to the Great Keep. Jaime walked behind him, as the Kingsguard did, half a pace back and to the left, and listened, and said nothing.
+
+*Did you see her, Lannister? Did you see her eyes? Gods. And the hair. I've had girls from every corner of this realm and Lys and Tyrosh besides and never once seen hair like that. And did you hear her? Bind your knee, Your Grace. Can't heal drink, Your Grace. As cool as you like. Not now, Your Grace.* Robert laughed again, a gust of wine and anger. *Not now. Ha. I'll have her south, Lannister, mark me. If Ned Stark has to carry her down the kingsroad on his own back. A healer like that in the Red Keep. Think what she could do.*
+
+Jaime thought about what she could do. He thought about little else.
+
+He had seen her now. Properly, at last; not a glimpse across the yard, but standing in Stark's solar in the grey light with her hair down, three paces from him, for the space of a quarter hour. He had not expected her to be beautiful. He did not know why he had not expected it. Cersei had told him, after a fashion, last night, in her chamber, with her nails in his arm: *a girl from a stable with hair like a sunset and eyes like coins.* That had been Cersei's way of saying it, and Jaime knew his sister's ways. It had not prepared him.
+
+She was not beautiful the way Cersei was beautiful. Nothing was. Cersei's beauty was a blade, gold and green and sharp, and you knew always that it could cut you; that was half its fascination, and Jaime had been fascinated by it since before he could walk. This girl's was the other thing. Soft. Warm. Lit. The face of a carved maiden in the window of a sept, the kind the light comes through at morning prayers; the kind of face septons painted on the Maiden to make little girls want to be good. He had looked at it across Stark's solar and felt something he had not felt since he was a boy of fifteen, kneeling in the snow at Harrenhal to take his white cloak: as though he were being looked at by something that expected better of him.
+
+*To keep the peace if I can. To believe people can be good. To be patient.*
+
+*And to know when they can't.*
+
+She had said it to Robert. But she had said it in a room where Jaime Lannister stood at the door, and he had felt the words go into him like a dagger slid under the ribs, very quietly, and stay there.
+
+He had thrown a boy of fourteen out of a window yesterday for love. And she had come running across the yard with her hair down and knelt in the weeds where he fell and put him back together with her hands. And then she had stood in front of the king, unafraid, and told him *not now*, because she wanted to stay and try to wake the boy Jaime had tried to kill.
+
+*Know when they can't.*
+
+He left Robert at the door of the royal chambers, where Ser Boros Blount took the watch, and went along the passage and round the turn of the stair to his sister's rooms, and knocked twice, and went in without waiting.
+
+Cersei was at the window. She did not turn.
+
+"Well?" she said.
+
+"He asked her to come south. As his healer. With a tower and a hundred servants and his royal protection." Jaime closed the door behind him. "She said no."
+
+Now Cersei turned.
+
+"She said *no*."
+
+"She said *not now*. She wants to stay and try to wake the boy." He watched his sister's face. "And she's promised someone she'll stay until he goes. She didn't say who. Robert didn't ask. He was too busy turning purple."
+
+Cersei laughed. It was a strange laugh, high and thin. "Until he goes. The same words she said to me. The very same." She came away from the window. "It's the bastard. Ned Stark's bastard. I watched them this morning from the window, at the foot of the boy's tower, in the mist. He held her like— " She stopped. "The dwarf lied to me. He told me Greyjoy. It's the bastard, and the bastard's going north to the Wall with his uncle when we ride south. *Until he goes.*" Her green eyes were very bright. "She means to come, Jaime. When the bastard's gone, and the boy wakes. She means to come south. And Robert means to have her."
+
+"Robert means to have every girl he looks at for longer than a heartbeat."
+
+"Not like this." Cersei's voice dropped. "You saw his face. I know you did, you were standing right there. I've seen that face once before, Jaime. Once. At Harrenhal, when Lyanna Stark rode past." She came close to him, very close, and put her hand flat on his chest, over his heart, the way she had since they were children. "A healer in the Red Keep. In his own household. With his ear, every day, and his trust, and the whole city calling her a saint. Who knows what she sees, with those eyes? She looked at Robert's knee and knew it pained him. What would she see if she looked at Joffrey? At Myrcella? At *us*?"
+
+Jaime did not answer.
+
+"And the boy," Cersei said, softer still. "The Stark boy. She wants to wake him. Every day, she says, until he does. If anyone can, it's her. And when he wakes—"
+
+"He may not remember."
+
+"May." She pressed her hand harder against his chest. "*May*, Jaime."
+
+He looked down at her. At her face, which he had loved all his life, which he had killed a king for and thrown a child from a window for; gold and green and beautiful, and afraid. He had seen his sister afraid perhaps four times in their lives. He did not like it any better now than he had the first time.
+
+"I don't kill kitchen girls," he said. He heard how it sounded as soon as he said it, after yesterday. He said it anyway.
+
+Cersei looked at him a long moment. Then she took her hand away from his chest.
+
+"I didn't ask you to," she said.
+
+She went to the door, and opened it, and Senelle was there in the passage in her grey silk, as Senelle was always there; and Cersei said something to her, too low for Jaime to hear. Senelle's thin face did not change. She curtsied, and went away down the stair, quickly, her slippers whispering on the stone.
+
+Cersei closed the door again and turned back to him, and smiled, the bright terrible smile she had worn at Joffrey's naming-day feast, at their mother's funeral, at Robert's wedding.
+
+"The North is a hard country, brother," she said. "There's a great deal of wilderness. A great many wolves. And the camp followers of a royal progress are such a mixed lot: sellswords and horse-thieves and men with no names at all, from the gods know where, who'll do a great many things for a purse of gold and a horse to ride away on. No one counts them. No one would miss one, after." She came back to him and straightened the clasp of his white cloak, very gently, with her long fingers. "You'll not need to soil your hands, sweet brother. You'll not even need to know."
+
+Jaime stood in his sister's chamber with her fingers on his cloak and her breath on his face, and said nothing at all.
+
+*Know when they can't.*
+
+<!-- /exchange 0037 -->
+
+<!-- session resumed at 2026-11-30T20:39:32Z | marker-id: resume:2577f9b7-4693-40eb-86e0-f2dac318768a | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

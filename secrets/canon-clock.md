@@ -24,7 +24,7 @@
 | Ned agrees to be Hand; Sansa–Joffrey betrothal (AGOT Eddard II, Catelyn II) | About days 31–33 | Robert's offer; Lysa's letter; Ned's sense of duty | Ned, Catelyn, Robert | **Occurring** day 32: Ned accepts; word spreads by evening | Ch 002, day 32 | |
 | Bran climbs the broken tower, sees Jaime and Cersei, and is pushed (AGOT Bran II) | About day 33–35, the day of the king's hunt | Bran's climbing; Jaime and Cersei's affair; their secrecy | Bran, Jaime, Cersei | **Occurred** day 33 (ch. 002, exch. 0027); Aviel reached him first | Ch 002, day 33 | Provisional anchor 3 follows it |
 | The king's party leaves; Ned, Sansa and Arya south; Jon north with Benjen and Tyrion (AGOT Eddard III, Jon II, Tyrion II) | About day 36–40 | Ned's acceptance; Jon's choice of the Watch | Ned, Jon, Benjen, Tyrion, Robert | On track | Session Zero | |
-| The catspaw tries to kill the comatose Bran; Catelyn saved by Summer (AGOT Catelyn III) | About a week after the party leaves | Bran unwaking; a Valyrian steel dagger and a paid killer | Catelyn, Bran, Summer | On track | Session Zero | |
+| The catspaw tries to kill the comatose Bran; Catelyn saved by Summer (AGOT Catelyn III) | About a week after the party leaves | Bran unwaking; a Valyrian steel dagger and a paid killer | Catelyn, Bran, Summer | **Altered**: Robert's 'mercy' remark less likely (Bran is mended, only sleeping); instead Cersei's hireling Sarro comes, sooner, while the court is still here, for the girl and the boy | Ch 002, day 34 | Emergent |
 
 ## Emergent Events
 
