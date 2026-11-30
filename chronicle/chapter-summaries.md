@@ -26,7 +26,7 @@
 -
 -->
 
-## Chapter 001 — <Title>
+## Chapter 001 — For Snow
 
 - **In-world date / campaign days:** 298 AC, 8th moon, days 1–4
 - **Locations:** the wolfswood (the heart-tree grove; the hunting camp); Winterfell (guest house, glass gardens, kitchens, Great Hall, solar, godswood); a Glover holdfast on the Stony Way; the road home
