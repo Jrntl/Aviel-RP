@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0006, 2026-11-30T14:45:51Z
+- **Last checkpoint:** Exchange 0007, 2026-11-30T14:55:09Z
 - **Gaps:** none
 
 ---
@@ -1438,6 +1438,39 @@ Second question: should her Divine Sense pick up wights at all? It would mean th
 Once you answer, I'll draft the changes to `world/rules.md`, `world/canon.md` and her dossier, show them to you, and apply them only after you approve. Then play resumes at the supper table, with the deserter news just in and her eyes brightening.))
 
 <!-- /exchange 0006 -->
+
+#### Exchange 0007
+<!-- exchange: 7 | id: 89a9e11a-39d8-40c5-a994-5075727fb722 | kind: transcribed | label: jsonl-match | sha256: 87e0b0438b23420aeb3502495507f695d86285472250705ab1d9b56f3683b5c3 | time: 2026-11-30T14:50:21Z -->
+
+**Player:**
+
+> 1. Only against the undead, whxih would be the wights
+> 2. Yes it would
+
+**GM:**
+
+((OOC: Noted: radiant is extra effective against the undead only, which means wights. The Others aren't undead, so radiant hurts them like any other damage, Smite gets no extra die against them, and Divine Sense doesn't detect them as undead. Divine Sense does pick up wights.
+
+I've drafted three changes. Nothing is applied until you approve.
+
+**1. `world/rules.md` → Magic and the Supernatural → Notes**
+> **Radiant energy and the dead:** Westeros has no radiant power of its own, which is why its lore holds fire as the way to hurt the dead. Radiant energy is especially effective against the undead, more than fire. In this campaign wights are undead under the PC's 5e rules: her radiant damage harms them, Divine Smite deals its extra 1d8 against them, and Divine Sense detects them. The Others are not undead: radiant damage affects them only as ordinary damage, Divine Smite gets no extra die against them, and Divine Sense does not detect them as undead. What kills the Others stays as in book canon.
+
+A matching line is also added to the change log in that file.
+
+**2. `world/canon.md` → Divergences**
+> **Radiant energy and wights.** In the books: fire, dragonglass and Valyrian steel are the known ways to destroy wights, and Westeros has no radiant power. In this campaign: radiant energy, which comes only from outside Westeros (from her), is especially effective against wights, which count as undead. The Others are not undead and take radiant damage only as ordinary damage. Westerosi lore is unchanged: nobody in Westeros knows this.
+
+**3. Her dossier, `player/character.md`** (this one needs your explicit OK on the wording)
+- A new line under **Knowledge**:
+  > **The undead:** from Baldur's Gate and her training with the Flaming Fist she has real history with, and knowledge of, the undead of Faerûn: what they are, how they are put down, and that radiant light is what they fear most. As a paladin she is well versed in destroying them. She knows Faerûn's undead, not Westeros's: on meeting a wight she will recognise what kind of thing it is, not its local name or lore.
+- A new row under **Precedents**, recording the ruling above.
+
+Reply "approve", or tell me what to change. The drafts expire after 30 minutes; if they lapse I'll redraft them. Once these are settled, the story picks up at the supper table, with the Glover rider's news just in and her eyes beginning to brighten.))
+
+<!-- /exchange 0007 -->
+
+<!-- session resumed at 2026-11-30T14:55:00Z | marker-id: resume:724abab9-ef86-4479-8823-40b1b7eac628 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
