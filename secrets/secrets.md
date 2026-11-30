@@ -4,7 +4,9 @@
 >
 > New campaign: no secrets, plots, or off-screen developments from any other campaign (including Aeralith-RP, Raya-RP) carry over. Prepared in Session Zero, 2026-11-30 (brief §8, step 5).
 
-## Active Secrets
+## Active Secrets [persists]
+
+> Kept across loops: these truths do not reset with the world. What changes in a loop and must reset goes under Plots in Motion or Off-Screen Developments.
 
 ### The source: why she loops (the core secret)
 
@@ -44,7 +46,7 @@
 - **Conditions, all required:** she has learned (1) how she died in Faerûn, (2) that Hesperiel stole her soul, (3) that the old gods hold the loop, and (4) the truth of her name; then she kneels at a heart tree and speaks the whole truth to it, and the tree answers. Not before most of the story has passed.
 - **Hesperiel's reaction:** he will fear it, because the person she chooses will share what until then only he shared with her.
 
-## Return by Death — Anchors (GM-only)
+## Return by Death — Anchors (GM-only) [persists]
 
 > The rules are in `world/rules.md` → Return by Death. Anchors are fixed here; she learns where she wakes only by dying. Anchor snapshots go in `loops/` once the engine exists.
 
@@ -56,15 +58,22 @@
 
 - An anchor moves only forward, and only at turning points the GM sets here before they are reached.
 
+## Plots Beyond the Loop [persists]
+
+> The powers that remember every loop. Advanced across loops; never reset.
+
+| Plot | Instigator | Goal | Progress | Next step | Last advanced |
+|------|------------|------|----------|-----------|---------------|
+| Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | He has not yet spoken to her in Westeros | First dream on her first night in Westeros: comfort, her name, a warning that this world is cruel | Session Zero |
+| A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
+| The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival through the weirwoods | Watches through Winterfell's and the wolfswood's heart trees; after her first loops, begins to see echoes | Session Zero |
+
 ## Plots in Motion
 
 > Schemes NPCs and factions are advancing off-screen, threads the PC does not know about, and pending delayed consequences of the PC's actions. Advanced at each chapter end and time skip (`CLAUDE.md` §4).
 
 | Plot / consequence | Instigator | Goal | Progress | Next step | Last advanced |
 |--------------------|------------|------|----------|-----------|---------------|
-| Keep Aviel | Hesperiel | Her love, her safety, and that she never learn what he did | He has not yet spoken to her in Westeros | First dream on her first night in Westeros: comfort, her name, a warning that this world is cruel | Session Zero |
-| A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
-| The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival through the weirwoods | Watches through Winterfell's and the wolfswood's heart trees; after her first loops, begins to see echoes | Session Zero |
 | The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | On the kingsroad, about a month from Winterfell | Raven to Winterfell announcing the king's coming (canon clock) | Session Zero |
 
@@ -88,13 +97,13 @@
 | The king rides north | King's Landing, before day 1 | Raven to Winterfell; the progress itself; heralds | Lands along the kingsroad | That Robert comes to visit his old friend; that he means to name Ned Hand (rumour at court) | Winterfell, about day 4 |
 | A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | — | — | Winterfell on the party's return |
 
-## Revealed Secrets
+## Revealed Secrets [persists]
 
 | Secret | Revealed in | How | Who learned it |
 |--------|-------------|-----|----------------|
 |        |             |     |                |
 
-## Invented Names (GM-only, binding)
+## Invented Names (GM-only, binding) [persists]
 
 | Name | What | Where recorded |
 |------|------|----------------|
