@@ -67,7 +67,7 @@
 
 ## Return by Death
 
-> The PC's one extraordinary power (brief §4). **Decided 2026-11-30.** The engine support it needs (`loops/` records and a `campaign.py loop` command) is not built yet: it is the last setup step, done under a maintenance grant before play begins.
+> The PC's one extraordinary power (brief §4). **Decided 2026-11-30.** Engine support built on 2026-11-30: `campaign.py anchor` and `campaign.py loop`, with the `loops/` records (`CLAUDE.md` §3, Return by Death).
 
 - **Trigger:** every death of the PC returns her to the current **return point (anchor)**. There is no other way back.
 - **Anchors:** fixed, GM-only, and held in `secrets/`. Her first anchor is the moment she wakes after being found. An anchor moves forward only at turning points the GM sets; she learns where she wakes only by dying.
@@ -76,7 +76,7 @@
 - **Body:** injuries that do not kill her stay until she dies; her body resets on death. Only her mind keeps everything.
 - **World reset:** the world returns to the anchor exactly. Every NPC forgets, lovers included. Only she remembers; relationships are rebuilt each loop.
 - **The source** of the power, and a **late-game power** unlocked only when enough truths about the loop have been uncovered, are GM-only and revealed only through play.
-- **Records:** transcripts stay append-only; each loop gets a heading in the chapter ("Loop 3 — waking on day 1 again"). Anchor snapshots, the loop log and per-loop divergence lists live in `loops/` once built (brief §4, Records). NPC Knowledge rows carry the loop they belong to.
+- **Records:** transcripts stay append-only; each loop gets a heading in the chapter ("Loop 3 — waking on day 1 again"). Anchor snapshots, the loop log and per-loop divergence lists live in `loops/` (brief §4, Records). NPC Knowledge rows carry the loop they belong to.
 
 ## Magic and the Supernatural
 
@@ -222,3 +222,4 @@
 | 2026-11-30 | Session Zero: premise and starting location: she is found unconscious, with her gear, by a Winterfell hunting party (Jon, Robb, Theon, Jory and company) in the wolfswood, about a day's ride from the castle (`campaign/state.md` → Campaign Setup). | Player |
 | 2026-11-30 | Session Zero: all remaining defaults confirmed by the player (resolution system; combat and danger; Return by Death; magic; content and tone; spoilers; canon additions, mysteries policy and age rule; secrets visibility; interactive novel from chapter 001; narrative preferences; romance; delegations; chapter titles; drinking contests; OOC in full). Campaign title: Aviel-RP. Age roster kept unchanged for the 298 AC start. | Player |
 | 2026-11-30 | Session Zero: campaign infrastructure deployed set to Yes by the player. Session Zero complete. | Player |
+| 2026-11-30 | Return by Death engine built (`campaign.py anchor` and `loop`, `loops/` records, tests) under a maintenance grant the player approved. | Player |

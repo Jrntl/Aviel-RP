@@ -18,3 +18,4 @@
 | 2026-11-30T07:37:26Z | `secrets/secrets.md` | d95d40665822 |
 | 2026-11-30T07:37:28Z | `secrets/canon-clock.md` | 9b4f6eb775af |
 | 2026-11-30T07:46:35Z | `secrets/secrets.md` | 4f954c69a0be |
+| 2026-11-30T07:46:37Z | `world/rules.md` | 55ade21248e7 |
