@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
-**Last chapter played:** Chapter 001 (closed)
+**Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
 **Last checkpoint:** Exchange 0014, 2026-11-30T16:03:14Z
 **Last saved exchange:** 14
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -50,7 +50,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Chapter 001 closed. Chapter 002 opens on the evening of day 4 or after, at Winterfell.
+Chapter 002 opens on the evening of day 4 at Winterfell, the party just home.
 
 ## Thread Register
 
