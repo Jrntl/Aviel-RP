@@ -1,0 +1,4 @@
+# Local transcript-capture buffer (CLAUDE.md §8, Capture). Never committed:
+# scripts/campaign.py save moves its contents into chapters/.
+.capture/
+__pycache__/

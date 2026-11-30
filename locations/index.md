@@ -1,0 +1,7 @@
+# Location Index
+
+> Places visited or relevant to the campaign. Create a file per location from `_template.md`, named `winterfell.md`, `kings-landing.md`, etc., and add a row here.
+
+| Location | File | Region | Controlled by | Visited? | First appeared |
+|----------|------|--------|---------------|----------|----------------|
+|          |      |        |               |          |                |

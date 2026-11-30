@@ -1,0 +1,21 @@
+# Approved Protected-File Changes
+
+> Written only by `scripts/campaign.py apply` after the player approved each change (CLAUDE.md §8, Protected files).
+
+| Time (UTC) | File | Proposal |
+|------------|------|----------|
+| 2026-11-30T07:22:42Z | `world/rules.md` | ae1293f49fb5 |
+| 2026-11-30T07:22:51Z | `player/character.md` | dc785c469562 |
+| 2026-11-30T07:22:57Z | `world/rules.md` | 3f16ab116b83 |
+| 2026-11-30T07:25:52Z | `world/canon.md` | 4953e7768d0a |
+| 2026-11-30T07:25:55Z | `world/rules.md` | f1f65b641a01 |
+| 2026-11-30T07:27:54Z | `campaign/state.md` | 6928d835f4d9 |
+| 2026-11-30T07:27:56Z | `world/rules.md` | f539a1fb7822 |
+| 2026-11-30T07:33:27Z | `world/rules.md` | 287c9171dbe5 |
+| 2026-11-30T07:33:28Z | `world/canon.md` | 685cd5a29e46 |
+| 2026-11-30T07:33:30Z | `campaign/state.md` | d74d55385884 |
+| 2026-11-30T07:35:01Z | `world/rules.md` | 30e7c907ba34 |
+| 2026-11-30T07:37:26Z | `secrets/secrets.md` | d95d40665822 |
+| 2026-11-30T07:37:28Z | `secrets/canon-clock.md` | 9b4f6eb775af |
+| 2026-11-30T07:46:35Z | `secrets/secrets.md` | 4f954c69a0be |
+| 2026-11-30T07:46:37Z | `world/rules.md` | 55ade21248e7 |
