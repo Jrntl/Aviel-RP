@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 001 (in progress)
-**Last checkpoint:** Exchange 0010, 2026-11-30T15:21:44Z
-**Last saved exchange:** 10
+**Last checkpoint:** Exchange 0011, 2026-11-30T15:44:55Z
+**Last saved exchange:** 11
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.

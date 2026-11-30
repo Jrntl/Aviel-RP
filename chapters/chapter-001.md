@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0010, 2026-11-30T15:21:44Z
+- **Last checkpoint:** Exchange 0011, 2026-11-30T15:44:55Z
 - **Gaps:** Exchanges 0010 (see gap notes)
 
 ---
@@ -1690,6 +1690,217 @@ She held it up against her chest, inside her cloak, and turned to look back at t
 > **[GAP — NOT VERBATIM]** The GM response to this message was not captured (no Stop event (turn interrupted)). Part or all of a GM response may have been visible in the app, but it was not captured and has not been reconstructed here.
 
 <!-- /exchange 0010 -->
+
+#### Exchange 0011
+<!-- exchange: 11 | id: 39fc5117-5d65-460c-8767-797ba20b4019 | kind: transcribed | label: jsonl-match | sha256: 5c61146c73b19e6dfe12474c17fec006f781b784a5cde2ec662c51e753f01860 | time: 2026-11-30T15:23:05Z -->
+
+**Player:**
+
+> When they find ghost, she will say something along the lines of "white like snow, for snow"
+>
+> Continue
+
+**GM:**
+
+**JON**
+
+There were five of them.
+
+She found them all. She went on her knees in the snow beside the dead beast, as heedless of the cold as she had been of the stream two days ago, and pushed her small hands into the matted fur of its belly, and came out with one after another, blind and squirming and mewling, and passed them back without looking to whoever was nearest. Robb took one. Bran took one, his face gone soft and wondering, holding it against his chest as though it were made of glass. Jory took one, frowning. Theon, after a moment, took one too, and held it out from himself at arm's length, like a man holding a bag of something that might bite. She kept the last herself, the first she had found, tucked inside her cloak against her heart, where it had stopped crying.
+
+Then she sat back on her heels in the snow, and looked at the dead mother, and put her hand on the great grey head between the ears. She did not say anything. She did not need to. Jon had seen her face at the holdfast when the old man said *I thought I saw him get up*; he had seen it at the block, when she went down on her knees and sang. He did not know her well. He did not think anyone did. But he was beginning to know that face.
+
+"She was dead before they were weaned," said Ser Rodrik. "They'll not live without her."
+
+Theon had already found his voice. "Mercy, then. Give them a clean end. Let me do it, my lord." He set the pup in his hands down on the snow, not gently, and put his hand to his knife. "A direwolf in the King's Wood—"
+
+"This isn't the King's Wood," Robb said sharply.
+
+"No. Nor is it any place a direwolf has a right to be, and that's the point. That's a stag's tine in her throat." Theon's smile had come back, thin. "A stag killed a wolf. That's not a thing I'd want to hang about the neck of House Stark, if I were you. It's an omen. Ask anyone."
+
+He was not wrong, Jon thought. He hated that Theon was not wrong. The stag was Robert Baratheon's sigil; every child in the Seven Kingdoms knew that, and the wolf was Father's. A dead direwolf with a stag's antler in her throat, lying in a drift of snow that had no business being there in summer: Old Nan would have had a week of tales out of it.
+
+Father stood over the carcass, very still, with his hand on Ice. Jon looked at his face, and saw that Father was thinking the same.
+
+"No," said Father slowly. "No. Theon's right. They'll not live. Better a swift end than starving—"
+
+Bran made a sound, small and stricken, and pulled the pup against his chest. Robb's jaw had set. And the girl, still kneeling in the snow with her hand on the dead wolf's head, had turned to look up at Father, and Jon saw her mouth open, and saw her close it again, and remember. *I won't stay your hand. I promise.*
+
+He did not know he was going to speak until he had.
+
+"Lord Stark."
+
+Father looked at him. They all did.
+
+Jon could feel the heat coming up into his face. He made himself go on. "There are five pups," he said. "Three male, two female. You have five trueborn children. The direwolf is the sigil of your House." He swallowed. "Your children were meant to have these pups, my lord."
+
+He heard Theon snort. He did not look round. He was watching Father's face, and he saw something change in it, just as it had changed last night in the hall, when the girl told him which children were listening. Not much. Only a sort of loosening at the corners, a question being turned over.
+
+The girl had turned to look at Jon. He felt it more than saw it. He did not look at her, because if he looked at her he did not think he could go on looking at Father.
+
+"You want no pup for yourself, Jon?" Father said quietly.
+
+"The direwolf graces the banners of House Stark," said Jon. "I am no Stark, Father."
+
+It was the truth. He had said it before, in other words, to other people, a hundred times; *I'm a Snow,* he said, and *I'm only the bastard,* and *Robb is the heir, not me.* He had learned to say it so that it sounded like nothing. It came out now sounding like nothing. And then the silence went on too long, and he wished he had not said it at all.
+
+Robb was looking at him. Father was looking at him. And the girl in the snow was looking at him with her gold eyes gone dim and steady, and something in her face that he could not read and did not much want to.
+
+Then Father said, "They'll be trained, and they'll be fed by your own hands, all of you. If they die, they die. I'll not hear a word of it." And to the rest: "Mount up. We've far to go."
+
+Bran let out a breath that was half a sob. Robb grinned at Jon over his pup's head. Theon picked his up again from the snow without a word. And Jon turned his mare's head toward the bridge, and was halfway there before he heard it.
+
+A sound. Faint, behind him, from the brush on the far bank where the ground rose under the trees. Not the whimper of the pups. Something smaller, fainter, almost nothing.
+
+He reined in. Robb said, "Jon?" He did not answer. He got down from his horse and went back across the bank, past the dead wolf, past the pups and his brothers and the girl in the snow, up to where the bracken grew thick and brown at the edge of the trees, and he knelt and pushed it aside with his hands.
+
+The sixth pup was there.
+
+It had crawled away. Jon did not know how; its eyes were sealed shut like the others, and it was the smallest of them, so small it would have fit in his two cupped hands with room over. Its fur was white. Not grey, as the others were grey, as the dead mother had been grey: white, white as the summer snow it lay half-buried in, so white that Jon had not seen it at all until he was nearly on top of it. It had not cried, or not much. It lay there in the snow with its blind face lifted, and when Jon put his hand down beside it, it turned toward the warmth.
+
+Its eyes, when he lifted it, were open. Just. A slit of red, like blood in the snow.
+
+"Jon," said Robb, from behind him, very quietly. "Gods."
+
+Jon got to his feet with the white pup cradled against him, and turned, and they were all looking at him: Robb, and Bran, and Father, and Theon, and Jory and Ser Rodrik and the men; and the girl, who had risen too, and come halfway across the snow toward him without his hearing it, and stood there with the grey pup in her cloak and the dead direwolf behind her.
+
+"An albino," Theon said. "That one'll die faster than the others."
+
+"I don't think so," said Jon, and his voice was not quite steady, and he did not care.
+
+The girl came the rest of the way across the snow. She stopped in front of him, so close he could have reached out and touched her, and looked down at the white thing in his arms. It had put its blind nose into the crook of his elbow and gone still. She looked at it for a long time. Then she looked up at him, all the way up, with her eyes gone bright again, gold and burning in the grey day; and her face was perfectly grave, and perfectly open, the way it had been by the fire in the wolfswood when she told him she had died.
+
+"White," she said softly. "White like snow." She put out one small warm finger, and touched the pup's head, between the folded ears, just as she had touched its dead mother's. "For Snow."
+
+Jon could not say anything.
+
+He had been the bastard all his life. He had been Snow since the day he was born; it was the name they gave you in the North when your father would not give you his. He had heard it said with contempt and with pity and with laughter and with that careful, kind politeness that was worse than either; he had heard Lady Stark not say it, across Father's hall, every day for twenty years. Nobody had ever said it like that. As if it were a gift. As if it were the name of something that had been waiting for him, a long way off, in the snow, all this while, and had not cried for fear of being found by the wrong person.
+
+*For Snow.* As though it were obvious. As though it could not possibly have been for anyone else.
+
+He looked at her, and she looked back at him, and the white pup stirred in his arms and opened its red eyes a little wider.
+
+Behind them, somebody coughed. Theon, Jon thought. He did not turn round. He heard Father, after a long moment, say, very quietly, "Mount up," again; and heard the creak of saddles, and the horses blowing; and still he stood there in the snow with the white wolf in his arms and her finger resting on its head, and did not want to move at all.
+
+---
+
+**AVIEL**
+
+The pup slept inside her cloak all the way home.
+
+It was Bran's. Or it was going to be. Lord Eddard had said the trueborn children, five of them, and there were five grey pups and one white one, and the white one was Jon's, so she was only carrying it. She knew that. She had known it as soon as Jon said *five trueborn children,* and she had felt a small, foolish pang, like when you see a cake you've made carried off to somebody else's table. That was all right. It was not her house and not her wolf. She would give it to Bran in the yard. But for now it was warm against her chest, and its heart was going fast and light under her palm, and every so often it made a tiny sound in its sleep and pushed its blind face against the place where her own heart was beating, and she held it there and did not think about the old man at all.
+
+She thought about him anyway.
+
+She had sat with dying people before. In the fever winter, at the orphanage, when she was eleven; the sisters had been so tired, and there were so many of the little ones, and somebody had to. You held their hands. You sang, if they liked singing. You did not tell them it would be all right, because it would not; you told them they were not alone, because that, at least, was true. She had been good at it. She had not cried until afterward, when she was by herself. She had not cried today either.
+
+But she had never sat with somebody who was going to be killed. Not by a sickness. By a man, with a sword, on purpose, while she watched and had promised not to stop it.
+
+She had kept her promise. She had knelt in the mud and sung *Little Lantern* under her breath, the song the sisters sang to the babies, and the old man had turned his eyes toward her at the end, and then the great dark sword had come down. She had not looked away. You did not look away. That was the one thing the sergeant had told her, the first time they went down into the crypts under the Outer City: *Whatever you see down there, girl, you look at it. You don't look away. The moment you look away is the moment it gets you.* She had seen what Lord Eddard's sword did to the old man's neck, and she had not looked away, and now she could not stop seeing it.
+
+*Wisdom: some must be ended. Weigh it, then carry it through.*
+
+Lord Eddard had weighed it. She had seen him do it, in the hall last night and in the yard this morning, and she did not think he had liked it. And then he had carried it through, with his own hands, and cleaned his own sword after, and not said a word. She did not know if she could have done that. She did not know if she should have. The tenets did not tell you that part. They only told you what to weigh.
+
+And the old man had said: *I thought I saw him get up.*
+
+She had believed him. She had told him so. She had not said it only to be kind; she had looked into his frightened red eyes and seen the thing behind them, and she knew that thing. She had seen it in the sergeant's eyes when they came back up out of the Outer City crypts the second time, with two of their men missing and the third with his arm hanging off. *Not dead,* the old man had said, of the pale things in the trees. *Never men.* She did not know what those were. She did not know anything about this place. But the boy lord, who had gone to them with a sword and been killed and then got up—
+
+She knew what that was.
+
+"You're thinking about him," said Jon.
+
+He had come up beside her again. He did it quietly, she was learning; you did not hear Jon coming. He had the white pup inside his own cloak, against his chest, the way she had the grey one, and he rode with one hand on the reins and the other flat over the place where it lay, as if he were afraid it might stop breathing if he took his hand away. His face was quiet. It had been quiet since the stream, a different quiet from before. Softer at the edges.
+
+"Yes," she said.
+
+"What he said. About the boy lord."
+
+"Yes."
+
+Jon was silent a while. The horses' hooves went on, steady, on the muddy road.
+
+"My uncle's on the Wall," he said at last. "Benjen. My father's brother. He's First Ranger of the Night's Watch. That's—he goes beyond the Wall, with the rangers. Where the old man went." Another silence. "I'm going to join them. The Watch. Some day. Soon."
+
+Aviel looked at him. She did not know what to say to that, so she waited.
+
+"In your city," Jon said. "When the dead got up. What did you do?"
+
+She thought about how to tell him. She thought about Hesperiel. *Don't tell them what you are.* She was not going to tell him what she was. She was only going to tell him what she knew. It was not the same thing.
+
+"You put them back down," she said. "There are ways. It's hard. They don't feel pain, and they don't stop, and they don't get tired, and if they were strong when they were alive they're stronger now. Cutting doesn't do much, unless you cut a lot. Fire's better. The Fist used fire, mostly. And oil. And—" She stopped. She did not know if there were priests here who could do what the priests of the Morninglord did at home. She did not know if there was anyone in this whole world who could do what she could do, with her hands and the light. "And other ways," she said. "Light. Some kinds of light."
+
+"Light," Jon said.
+
+"Yes."
+
+He looked at her sidelong. His eyes were very dark in the grey light; she still could not tell if they were grey or black. She thought he was going to ask what she meant. She thought she might tell him, if he did.
+
+He did not ask. He only looked at her for a long moment, and then back at the road.
+
+"The old tales say fire," he said. "And dragonglass. Old Nan says. The children of the forest fought the Others with blades of dragonglass, and the dead men burned." He made a sound that was not quite a laugh. "I used to think it was a story to frighten Bran."
+
+"It might be," said Aviel. "It might be a story. And it might be real." She held the pup a little tighter. "Mostly stories start because something was real, once."
+
+Jon did not answer. But when they came over the last rise, at dusk, and saw Winterfell below them with its two grey walls and its towers and the steam going up white into the cold blue evening, he turned his head and looked at her again, and she saw he was going to say something; and then he did not say it after all. He only put his heels to his mare and rode on ahead to his father's side, with the white wolf inside his cloak.
+
+---
+
+**CATELYN**
+
+She found Ned in the godswood, as she had known she would.
+
+She did not like the godswood. Fourteen years in the North had not changed that. She had built a sept for herself inside the walls of Winterfell, with seven faces carved on seven walls and the smell of incense and beeswax candles, and she prayed there, and felt the Seven listen. The godswood had no faces but one, and that one bled, and she never felt it listen. She felt it watch.
+
+But Ned was here, after a beheading. He always was. And she had news that could not wait.
+
+She went down the path under the sentinels and the ironwoods with the letter in her hand, through the warm wet dark where the hot springs steamed and the moss grew thick and green as velvet on the stones, and came out into the clearing by the black pool, and there he was: sitting on the stone at the foot of the heart tree, with Ice across his knees, cleaning the blade. The oilcloth went up and down, slow and patient. The tree's red face looked out over the water above him. The leaves were moving, she noticed. There was no wind.
+
+"Ned," she said.
+
+He looked up. His face was tired, and grave, and gentle, the way it was only here. "Cat. The children?"
+
+"Clamouring for supper. And for milk, for those creatures." She came and sat beside him on the root, though it was damp and she would ruin her gown. "Bran told me all of it. All of it, twice. The deserter, and the wolf, and the pups." She paused. "And the girl."
+
+"Yes."
+
+"He says she knelt in the mud and sang to the man while you killed him."
+
+"She did."
+
+"He says she was the one who found the pups. That she was off her horse and on her knees in the snow before any of you had moved." Catelyn kept her voice even. "And that when Jon found the white one, she put her hand on it and said something to him. *For Snow.* Bran says nobody spoke for a long time after."
+
+Ned did not answer. The oilcloth went up and down.
+
+"Ned," she said, "I've watched Jon Snow at your table every day for twenty years. I know what he looks like when he's angry, and when he's proud, and when he's hurt and won't show it. I've never seen him look as he looked at that girl in the yard tonight. Never. Not once."
+
+"No," Ned said quietly. "Nor have I."
+
+She had not expected that. She looked at him, and he looked back at her, and for a moment there was nothing in his face at all that she could read; and then he looked down again at Ice.
+
+"She's a strange creature, Cat. I'll not pretend she isn't. I don't know what she is or where she comes from, and Luwin doesn't, and I'm not sure she does herself. But I watched her at that holdfast. I watched her with a frightened old man who'd broken his vows and was about to die for it, and I tell you there are septons in Oldtown who couldn't have done what she did." He was silent a moment. "She asked me if she could come, and she gave me her word she'd not stay my hand. She kept it. It cost her. I saw what it cost her."
+
+"That doesn't make her safe."
+
+"No," said Ned. "It doesn't."
+
+Catelyn looked at the letter in her hand. She had almost forgotten it. The wax was blue, and the seal was a falcon.
+
+"There's a raven," she said. "From King's Landing. Luwin brought it to me; I've not opened it. I'm sorry, my love. I wanted you to have it before supper." She held it out. "It's Lysa's seal."
+
+Ned set Ice aside and took the letter and broke the seal, there under the heart tree, with the last of the light going and the leaves moving above them in a wind that was not there. Catelyn watched his face as he read. She saw it change. Not much; he never let it change much. But she had been his wife for fifteen years, and she saw the grief go into it like water into sand.
+
+"Jon Arryn is dead," Ned said.
+
+She reached for his hand. He let her take it.
+
+"There's more," he said, after a moment, in a voice she did not know. "Robert is coming north. The king. To Winterfell. With the queen and all his court, and the Lannisters with them." He folded the letter, slowly, very carefully, as though it were something that might break. "He'll be here within the month."
+
+Above them, the leaves of the heart tree went on rustling, slow and long and steady in the dark, like the breath of some great sleeping thing that was beginning, at last, to wake.
+
+<!-- /exchange 0011 -->
+
+<!-- session resumed at 2026-11-30T15:44:50Z | marker-id: resume:f3a6ede5-2b6d-4554-aeb5-3c88da3396ff | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
