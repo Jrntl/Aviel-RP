@@ -33,3 +33,4 @@
 | 2026-11-30T18:37:32Z | `chapters/chapter-002.md` | 1461a61c3b3b |
 | 2026-11-30T18:37:34Z | `world/canon.md` | 07952654832a |
 | 2026-11-30T18:37:35Z | `player/character.md` | 32a20c249ad3 |
+| 2026-11-30T19:17:19Z | `player/character.md` | bca3adb39f10 |

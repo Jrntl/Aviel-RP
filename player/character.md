@@ -142,10 +142,12 @@ Hers alone, sworn to no god or order. Tenets:
 | Chapter | Attempt | Outcome | Basis |
 |---------|---------|---------|-------|
 | 001 (ruling, OOC) | Her radiant abilities against the dead of Westeros | Wights are undead: her radiant damage harms them and is more effective than fire; Divine Smite gets its extra 1d8 against them; Divine Sense detects them. The Others are not undead: ordinary radiant damage only, no extra Smite die, not detected as undead | Player decision, 2026-11-30; `world/rules.md` → Magic and the Supernatural |
+| 002 (ruling, OOC, 2026-11-30) | Healing Bran after his fall (Healing Hands, Lay on Hands, *cure wounds*) | **Her healing restores what damage took** (wounds close, bleeding stops, skulls and bones knit, the dying come back) **but does not restore what is destroyed** (a severed spine, a lost limb or eye, a mind gone): those are lasting injuries, beyond her. Bran lives, his skull and bones knit; his legs stay dead. Whether *lesser restoration* (paladin level 5) could reach such an injury is an open question, ruled only when she has it | Player agreed (refined option a); `world/rules.md` → Combat and Danger (lasting injury) |
 
 ### Open Questions
 
 - Her parentage, the source of her aasimar blood (open, to develop in play).
+- Whether *lesser restoration* (at paladin level 5) could mend a lasting injury such as a broken spine (ruled when she gains it).
 
 ## Skills and Training
 
