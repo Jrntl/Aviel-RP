@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0004, 2026-11-30T14:10:56Z
+- **Last checkpoint:** Exchange 0005, 2026-11-30T14:39:06Z
 - **Gaps:** none
 
 ---
@@ -1185,6 +1185,229 @@ There was no wind in the godswood. There never was.
 <!-- /exchange 0004 -->
 
 <!-- session resumed at 2026-11-30T14:10:02Z | marker-id: resume:7fa00295-7643-4534-bfa2-d836bfda7c18 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0005
+<!-- exchange: 5 | id: 247bca91-0e1a-462f-b107-4187dff6bc75 | kind: transcribed | label: jsonl-match | sha256: ffd09d28887ec4f9afc318b4f425a321335d81125561358ce87b529b1856a597 | time: 2026-11-30T14:12:54Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+**AVIEL**
+
+The guest house had a bed in it.
+
+A real one, with posts at the corners and a straw mattress with a feather one on top of that, and furs, grey and brown and one white one, soft as a cat, piled at the foot. There was a hearth with a fire already lit, and a basin and a jug of water on a stand, and the water was warm. She put her hand in it and kept it there, she could not help it, and the maester, who had brought her across the yard with his lamp, smiled at her through his grey beard and told her it came up from the springs under the castle, hot, all the year round. They had pipes in the walls for it. The whole of Winterfell was warmed by it, like blood in a body.
+
+"Even in winter?" she said.
+
+"Especially in winter, child."
+
+She thought that was the most wonderful thing she had ever heard, and said so, and he laughed, a small dry pleased laugh, and went away and left her there with Robb and Jon in the doorway.
+
+They stood in it together, not quite side by side. Robb said, rather formally, that she should send for anything she needed, and that Porther would be at the door all night, and that Porther was a good man and she need not be afraid of him; and Porther, who was large and had a broken nose and was standing just outside in the dark, said "M'lady" and touched his brow. Then Robb seemed to run out of things to say. He looked at her, and at the bed, and at the floor, and went red under his freckles again, and said good night, and went.
+
+Jon stayed a moment longer. He did not say anything. He looked at her, standing there by the hearth with her hand still in the jug, and something in his face eased a little, and he nodded, once, as if she had passed some test she did not know about. Then he went too.
+
+She took her mail off, which took a long time on her own, and hung it on the stand where the maester had shown her. She washed in the warm water, all of her, slowly, with her eyes closed. She looked at the place under her ribs where there was nothing, and the place lower down where there was nothing, in the light of the fire, for a long time. Then she got into the bed in her shift with the white fur pulled up to her chin, and lay looking at the ceiling, which had beams in it, dark with old smoke, and listened to Porther shift his feet outside the door, and the wind going over the roofs, and very faintly, very far off, a sound like leaves.
+
+She was asleep before she could think about it.
+
+---
+
+He was there. He was there at once, as if he had been waiting just on the other side of her eyelids, and she went into his arms in the dream the way you go into warm water.
+
+"You're safe," Hesperiel said into her hair. "You're safe tonight. Good."
+
+"There's a bed," she told him. "And hot water. In the *walls,* Hesperiel. All year round."
+
+He laughed. She had never heard him laugh. It was like the light coming through a window on a dusty floor, all at once, gold everywhere. "I saw."
+
+"Do you see everything?"
+
+"I see you." He held her away from him a little, and looked at her, the gold eyes that hid nothing, or seemed to. "The lord was fair to you. He is a just man, I think. Be grateful to him; be careful of him. Just men do terrible things for the sake of justice, more often than cruel men do them for pleasure."
+
+"He gave me his word."
+
+"He did." A pause. "The lady will not."
+
+Aviel thought of the woman on the steps. The cool blue eyes, the auburn hair, the stillness. She had not been unkind. She had only watched, all the time, the way the Fist sergeants watched the market on feast days for cutpurses.
+
+"Jon says she's careful. He says she has reason."
+
+"Jon says a great deal, for a man who says so little." Something went across his face and was gone. "Sleep, Aviel. Rest. Tomorrow you'll want to find the kitchens, and you'll get lost."
+
+"I won't."
+
+He only smiled, and kissed her forehead, very lightly, so that she felt it like warmth from a hearth; and the light went soft and gold and closed over her, and she did not dream anything else at all.
+
+---
+
+She got lost.
+
+She had meant to go straight to the kitchens. She had asked Porther where they were, first thing, standing in the guest house door in her clean pink shirt from the bag and her grey wool skirt and her hair braided as well as it would braid, which was not well; and Porther had pointed, and told her: across the yard, past the Great Keep, round the back of the Great Hall, you'll smell the bread. She had thanked him and gone. And then there had been a covered bridge between two towers, and she had wanted to see what was on the other side of it, and on the other side there had been a stair, and the stair had gone down instead of up, and at the bottom there was a long passage with windows of thick greenish glass that let in a strange watery light, and at the end of the passage there was a door, and when she opened the door it was warm and wet and green and smelled like summer.
+
+Glass. A whole roof of it, panes and panes of it, leaded together, and under it rows and rows of growing things: beans on poles, and squash, and lemon trees in tubs, and herbs, so many herbs, and a fig tree, and something with purple flowers she had never seen, and the air so thick and warm and damp it was like walking into a bathhouse. An old man with a dirty apron and a watering can looked up at her from among the beans and dropped the can.
+
+She apologised. She asked him what the purple flowers were. He told her, staring. She asked him if she could have some thyme for the kitchen, if the cook wanted it, and he said yes, staring. She asked him where the kitchen was. He pointed. Porther, who had followed her the whole way at ten paces with a look of great patience, sighed heavily, and showed her.
+
+The kitchens of Winterfell were the biggest she had ever seen.
+
+They went on and on. There was a great vaulted room with three hearths in it, each big enough to stand in, and spits turning, and a long table down the middle scarred with knife-cuts and black with years, and copper pots on hooks all along one wall catching the firelight; and off that room there were others, a bakehouse with ovens built into the wall, and a cold room, and a scullery, and a buttery, and a door to a yard where she could see chickens and a boy plucking a goose in a storm of feathers. There were people everywhere. Scullions and spit-boys and girls kneading and an old woman sitting on a stool doing something very fast with a knife and a heap of onions. It was loud and hot and full of smoke and steam and swearing and the smell of bread and bacon and onions and woodsmoke, and Aviel stood in the doorway with her thyme in her hands, and every bit of her that had been tight since she woke up under the pines went loose all at once.
+
+*Oh,* she thought. *Oh, there you are.*
+
+The man at the middle of it all was big and red and bald, with forearms like hams and a voice like a bull, and he was bawling at a spit-boy about the fire. When he saw her in the doorway he stopped. Everyone stopped. One by one, round the whole kitchen, the noise went out like candles.
+
+"You'll be her," said the big red man. "The one from the wood."
+
+"Yes," said Aviel. "I'm Aviel. Are you Gage? Lord Eddard said you'd let me work if you would." She held out the thyme. "I brought this. From the glass garden. I got lost. I'm sorry I'm late."
+
+Gage looked at the thyme. Then at her. Then, slowly, all the way down and all the way up, the way a man looks at a horse he has been told he must buy and does not want to.
+
+"I've a kitchen to run," he said. "Not a mummer's show. I've no use for a lordling's pet with hair like a sunset and hands like a babe."
+
+Aviel looked down at her hands. Then she held them out, palms up, so he could see the calluses, and the old burn on the inside of her wrist from the summer the big stockpot had slipped.
+
+"They're not like a babe's," she said. "Can I do the onions?"
+
+---
+
+**ARYA**
+
+Everyone was talking about the witch, and nobody would let Arya see her.
+
+It was the stupidest thing. She had seen her come in, last night, through the Hunter's Gate on a packhorse, and then Mother had looked at her and Arya had had to get down off the mounting block and go and stand by Sansa, and by the time she could get away again the witch was in Father's solar with the door shut, and then in the guest house with Porther in front of it, and Old Nan said little girls who went looking at witches got their eyes taken. Arya was fifteen. She was not a little girl, and Old Nan said that about everything.
+
+So in the morning she skipped breakfast in the hall, which would mean trouble later, and went round by the kennels to see if Porther was still at the guest house door. He wasn't. Nobody was. And then she heard Hullen in the stables telling one of the grooms that the witch had gone to the kitchens, and Gage had tried to throw her out and she had asked to do the onions instead, and now she was making something with apples and Gage had stopped shouting, and nobody had ever seen Gage stop shouting before noon.
+
+Arya went to the kitchens.
+
+She went in the back way, through the yard with the chickens, where she had gone a hundred times to steal lemon cakes. She went quietly, the way Jon had taught her to move when they were small, playing outlaws in the godswood. Nobody noticed her. Nobody in the kitchen was looking at anything except the long table.
+
+The witch was at the long table.
+
+She had her sleeves rolled to the elbow, and her hair was coming down out of a braid that had never been much of a braid, in great curling pink-gold loops that kept falling forward into her face so that she had to push them back with her wrist, because her hands were floury to the knuckle. She was rolling out pastry. Fast, and very thin, and even, the way Arya had seen Gage do it and nobody else. Beside her on the table there was a heap of apples, peeled and cored and sliced so thin you could have read through them, and a crock of something brown and sticky, and Gage was standing over her with his arms folded, watching, and not saying anything, and the scullions and kitchen girls were standing round in a ring watching too, like boys watching a fight in the yard.
+
+The witch was singing. Under her breath. Not a song Arya knew, and Arya knew all the songs, because Sansa sang them at her all the time to be annoying; this was quick and bouncing and in the Common Tongue but with words in it that didn't mean anything, *hey-a-down-and-the-Chionthar-runs*, and it was in time with the rolling pin.
+
+She didn't look like a witch. Arya had to admit that. She looked like a girl. Small, smaller than Arya was, and soft-faced, and the skin of her bare forearms where the sun came through the high window had a sort of shine on it, like a pearl. She didn't look like a lady, either. Ladies didn't sweat, Septa Mordane said. The witch was sweating. There was a smear of flour on her nose.
+
+Then she looked up, quite suddenly, straight at the door to the yard, and Arya realised the witch had known she was there all along.
+
+Her eyes were gold. Everybody had said so and Arya had thought they were all being stupid, the way people were always stupid about pretty things, but they were. Not yellow. *Gold,* like the gold on the hilt of the king's sword in the tapestry in the Great Hall, gold like the bottom of a goblet of Arbor wine with the sun in it, with lighter lines in them like the sun's rays drawn by a child. They looked at Arya, and the witch smiled.
+
+"Hello," she said. "Are you hungry? It'll be a while yet. They have to bake."
+
+"I'm Arya Stark," said Arya, coming in, because there was no point skulking now. "Lord Eddard is my father."
+
+"Oh! Jon's sister." The witch's whole face lit up. "He told me about you."
+
+Arya stopped. "What did he say?"
+
+The witch thought about it. She did it with her whole face, frowning, with her lower lip pushed out a little, like Rickon working out a sum. "He said you'd rather have a sword than a needle," she said at last. "And that you're the only one of them who looks like your father. And that you'd come looking for me, sooner or later, so I wasn't to be frightened if you did." She considered Arya, head on one side. "You do look like him. Lord Eddard. Around the eyes."
+
+Arya felt her face go hot. She did not know what to do with her hands. Nobody said she looked like Father. They said she was *Arya Horseface*, and that Sansa had all the beauty; Jon was the only one who ever said otherwise, and he only said it when nobody else was there. She was going to have to kill Jon. Later.
+
+"You've got a sword," she said, instead, to say something. "Harwin says you've got a sword and a shield with an eye on it, and Father's put it in the armoury."
+
+"Yes."
+
+"Can you really use it?"
+
+"Yes," said the witch, simply, and went back to her pastry.
+
+Arya waited. Nobody ever just said *yes.* Theon would have bragged and Robb would have been modest and Jon would have shrugged and said *well enough*, and the men in the yard would have laughed and said *a girl? with a sword?* The witch said *yes* the way she would have said the sky was up. Then she laid the thin pastry over the edge of a pie dish with her floury fingers, quick and neat, and started to fill it with the apple slices, overlapping them in rings.
+
+"Who taught you?" Arya asked.
+
+"Some soldiers. The Flaming Fist." She said it as though everyone knew who they were. "Well. One of them. Sergeant Brask. He had one ear and he shouted all the time, but he was good. I used to go and watch them drill, every morning before the kitchen opened, by the wall. And I copied them. And he kept chasing me off, and I kept coming back, and in the end he said if I was going to keep doing it wrong in front of his men he'd better show me how to do it right."
+
+"How long did it take? Before he gave in?"
+
+"Two years," said the witch. "Nearly."
+
+Arya stared at her. She had been asking Ser Rodrik since she was eight. She had been asking Father. She had been asking Jon, who sometimes, when nobody was looking, would show her how to hold a stick; she had been asking Robb, who laughed. For seven years. She had never once thought of simply going to the yard every morning, and standing there doing it wrong in front of everyone until they couldn't bear it any more.
+
+"Did your septa let you?" she said.
+
+"I didn't have a septa." The witch looked puzzled. "What's a septa?"
+
+"A sort of—" Arya couldn't think how to explain Septa Mordane to someone who didn't know. "A woman. Who teaches you to sew. And sit up straight. And be a lady."
+
+"Oh." The witch thought about it. "I didn't have one of those. I had Cook. She taught me to sew, a bit. But only to mend things." She pressed the edge of the pastry down with a fork, all the way round, little neat lines. "I'm not a lady," she added, as if Arya might have been misled about it. "Everyone keeps calling me one. I'm not."
+
+"No," said Arya. "You're not." She said it before she thought, and it came out sounding rude, the way things always came out, and she waited for the witch to be hurt.
+
+The witch smiled at her. "No," she agreed, cheerfully. "I'm a cook."
+
+Arya stood by the table a while longer, watching her make three more pies, and Gage stopped pretending not to watch and came and leaned over the crock of brown stuff and stuck his finger in it and tasted it, and said "Hm," and went away, and the kitchen girls all looked at each other. Arya ate a slice of apple off the table and nobody stopped her. She thought about Sergeant Brask with one ear. She thought about standing in the yard every morning in front of everyone.
+
+"Will you show me?" she said abruptly. "Some time. With a stick. How the Flaming Fist do it."
+
+The witch looked up from her pies. She did not laugh. She did not say *your lady mother would never allow it,* or *a sword's no thing for a girl,* or any of the hundred things Arya had heard every time she asked. She looked at Arya seriously for a long moment, as though Arya were a grown person who had asked her a grown person's question, and Arya felt her own face go still under it.
+
+"I'd have to ask your father," the witch said. "It's his house. I promised to be good." She thought about it a little more. "But I'll ask him. If you want."
+
+And then the kitchen door banged open behind them, and it was Septa Mordane, with her lips pressed so thin they had gone white, and Arya's name in her mouth like a curse; and that was the end of that.
+
+---
+
+**SANSA**
+
+The witch sang at supper.
+
+It was Robb who asked for it. Sansa saw him do it. She was sitting at the high table between Mother and Bran, very straight, in her grey silk with the embroidered collar that she had done herself, every stitch, and she saw Robb lean down from his seat at Father's right hand and say something to Father, low, and Father look at him a long moment and then nod. And then Robb sent a serving man down the hall, and the serving man went out through the far door toward the kitchens, and came back with her.
+
+She had changed. That was the first thing Sansa thought, and then was ashamed of herself for thinking it, because it was such a small thing; but it was true. She had put on a gown, or what passed for one: very plain, a simple fall of pale rose-pink wool to the floor, and over it a short sleeveless tunic of something gold, a dull, warm, old gold, laced up the sides. Nothing like a lady's gown. No embroidery, no slashed sleeves, no lace. It was cut, Sansa thought, the way the mummers dressed the maids in the plays, the honest milkmaids who turned out to be princesses in disguise. She had brushed out her hair, or tried, and it went down her back to her hips in a great soft burning fall, rose and gold and pale fire, and every man in the hall turned to watch her walk the length of it, and so did every woman.
+
+Sansa had been told all her life that she was the most beautiful girl in the North. Septa Mordane said it, and Old Nan, and the serving women, and the young lords' sons who came with their fathers to pay their respects and stammered at her. She had believed it. She still believed it. She had looked in her glass that very morning, at her own hair, which was the deep red-auburn of the Tullys, thick and shining from a hundred strokes of the brush, and her own eyes, which were Mother's, deep blue; and she had thought, with a little private satisfaction she would never have spoken aloud, that whatever the witch was, she could not be prettier than that.
+
+She watched the witch come up the hall, small and straight in her pink and gold with a little harp under her arm, and her hair moving behind her like a banner, and the light from the torches catching in the strange gold of her eyes; and Sansa thought, with a feeling she did not have a name for, *it isn't fair.*
+
+It was not even that she was prettier. Sansa was not sure she was. She was so small, and so plain in her plain dress, and her face was round and soft as a child's, and she did not hold herself as a lady should: she walked too quickly and looked about her too openly and smiled at people as she passed, at the guardsmen on the benches and the serving girls and old Hodor by the door, who smiled back, enormous and delighted, and said "Hodor." But it did not matter. Nobody in the hall was looking at anything else. Nobody in the hall had looked at anything else since the door opened.
+
+She stopped before the high table and dipped in a little bob of a curtsey, the kind a kitchen girl gives, not a lady's at all. Sansa saw Septa Mordane, at the end of the table, purse her lips.
+
+"My lord," the witch said. "Robb said you wanted a song."
+
+"If you'd be so kind," said Father.
+
+So she sat on the edge of the dais, on the step, with the harp on her knee, quite as if it were the most natural place in the world for her to sit, and tuned it, a little, frowning at it, and then began.
+
+Sansa had expected one of the old songs. *The Dornishman's Wife,* or *Jonquil and Florian,* or the one about the Bear and the Maiden Fair that Theon always called for when he was drunk. She had been ready to be gracious about it, and to listen politely, and to think privately that her own voice was sweeter. It was not one of the old songs. It was a song about a city.
+
+A great city by a river, at the edge of the sea, with walls round it and towers on the walls, and a harbour full of ships with sails of every colour, and a market where you could buy anything in the world. A city of rich men's houses on the hill and poor men's houses by the water, of thieves and priests and soldiers, of bells at dawn. Sansa had never heard of the city, and nobody else had either, she could see it on the faces round her. But by the end of the first verse she could see it: the light on the river, the gulls, the narrow streets going down to the water and the smell of fish and bread and rain. The witch's voice was low, and a little husky, and true as a struck glass, and she did not do any of the things Sansa had been taught to do when she sang, the little trills and the pauses for effect. She just sang. As though she were telling them about a place she loved, and missed, and was never going to see again.
+
+When she finished, the hall was perfectly silent. Then somebody at the low tables began to bang his cup on the board, and somebody else, and then they were all doing it, the whole length of the hall, guardsmen and grooms and smiths and kitchen girls, a great rolling thunder of wood on wood that made the torches shiver. Sansa looked along the high table. Father was not banging his cup, because Father did not; but there was something in his face, a sort of softening at the edges, that she had not seen there for a long while. Mother's face was very still. Bran was banging his cup and grinning. Robb was looking at the witch and not banging anything at all.
+
+Below the salt, at the end of the nearest of the low tables, among the squires, Jon was looking at her too.
+
+Sansa did not like Jon. She knew she was not supposed to say it, and she did not, and she was always courteous to him, as Septa Mordane said a lady must be to everyone, even bastards. But she did not like him. He was sullen and proud and he looked at her sometimes as though she were a fool, and he and Arya had secrets together, and it was not fair that he sat in Father's hall at all, with Mother's face going cold every time she saw him. So she did not much look at Jon, as a rule.
+
+She looked at him now. She could not help it. He was sitting with his cup in his hand, not drinking from it, not banging it, his long face very still in the torchlight; and he was looking at the witch on the step of the dais the way the knights looked at their ladies in the songs. Exactly the way. Sansa had imagined that look a thousand times, on a thousand faces, princes and heroes and the Knight of Flowers; she had imagined it turned upon herself. She had never once seen it on a real face. And now she had, and it was Jon Snow's, and it was not for her.
+
+She looked away quickly, and felt her cheeks burn, and did not know why.
+
+The witch sang three more. The last was a sad one, about a woman on a harbour wall waiting for a ship that did not come, and by the end of it one of the kitchen girls was crying and Theon Greyjoy, at Robb's elbow, was staring very hard into his wine. And then, just as she lifted her hands from the harp and the hall drew breath to roar, the door at the far end of the hall banged open, and a man came in out of the night.
+
+He was a rider, still in his cloak, mud to the thighs. One of the Glovers' men, by the badge. He came straight up the length of the hall, through the roar as it died, and went down on one knee before the high table; and the witch, still sitting on the dais step with the harp in her lap, had to lean aside to let him pass.
+
+"My lord," he said to Father. "Lord Glover's compliments. We took a man on the Stony Way. A deserter, my lord, from the Night's Watch. He's in black yet. He's raving; says he's seen—" The rider stopped. He glanced at the witch, at Sansa, at Bran, and swallowed. "He's raving, my lord. We hold him at a holdfast on the Way, a half day's ride north and east. Lord Glover asks what you would have done."
+
+Sansa felt Father go still beside her, the way he went still before he went to the godswood, or opened a letter with a black seal.
+
+"I'll come myself," Father said. "At first light. It's my justice, and I'll do it." He looked down the table. "Robb, you'll ride with me. Jon." And then, after a moment, more quietly: "And Bran. He's of an age."
+
+Beside Sansa, her little brother went white, and then red, and sat up very straight.
+
+And on the step of the dais, at Father's feet, with the harp still in her lap, the witch had turned her head to look up at him, and her gold eyes had begun, very slowly, to brighten.
+
+<!-- /exchange 0005 -->
+
+<!-- session resumed at 2026-11-30T14:38:54Z | marker-id: resume:1373e436-d0ab-4ef0-ac29-391800880ea2 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
