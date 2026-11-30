@@ -9,7 +9,7 @@
 
 ## Transcript Status
 
-- **Status:** in progress
+- **Status:** complete with gaps
 - **Last checkpoint:** Exchange 0014, 2026-11-30T16:03:14Z
 - **Gaps:** Exchanges 0010 (see gap notes)
 
