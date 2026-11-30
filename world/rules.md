@@ -16,7 +16,7 @@
 | The PC's background and origins | Yes | Decided 2026-11-30 (orphan, cook and singer; details left to the GM; parts GM-only by design) | `player/character.md` → Background |
 | The PC's starting possessions, condition, and Knowledge at campaign start | Yes | Decided 2026-11-30 | `player/character.md` |
 | Campaign start point (year AC, relation to book events) | Yes | Decided 2026-11-30 (298 AC, 8th moon, 1st day; about a month before the court reaches Winterfell) | `world/canon.md` → Campaign Start Point |
-| Premise, starting location, and political situation at start | Yes | Default (brief §2: found unconscious near Winterfell) | `campaign/state.md` → Campaign Setup; `world/canon.md` → Campaign Start Point |
+| Premise, starting location, and political situation at start | Yes | Decided 2026-11-30 (found by a hunting party in the wolfswood) | `campaign/state.md` → Campaign Setup; `world/canon.md` → Campaign Start Point |
 | Resolution system — general method | Yes | Default (to confirm) | Resolution System |
 | How the PC fits the resolution system | Yes | Default (to confirm) | Resolution System |
 | Player-character death | Yes | Default (brief §4: Return by Death) | Combat and Danger; Return by Death |
@@ -219,3 +219,4 @@
 | 2026-11-30 | Session Zero: reading copies on request only; knowledge backfill and character-record updates at every END CHAPTER; milestone levelling, mainly up to the GM; time-skip event roll on every skip unless the player asks otherwise. | Player |
 | 2026-11-30 | Session Zero: Aviel's dossier, background (details left to the GM) and starting possessions, condition and Knowledge recorded in `player/character.md` (prepared spells *bless*, *cure wounds*, *shield of faith*, *detect magic*; Sentinel Shield bearing her eye); items marked Decided. | Player |
 | 2026-11-30 | Session Zero: campaign start point confirmed (brief §2): 298 AC, about a month before the royal court reaches Winterfell; the GM set the date as 8th moon, 1st day (`world/canon.md` → Campaign Start Point). | Player |
+| 2026-11-30 | Session Zero: premise and starting location: she is found unconscious, with her gear, by a Winterfell hunting party (Jon, Robb, Theon, Jory and company) in the wolfswood, about a day's ride from the castle (`campaign/state.md` → Campaign Setup). | Player |
