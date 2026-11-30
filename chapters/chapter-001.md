@@ -2123,11 +2123,30 @@ Reply "approve" (or approve by number). Then I'll close the chapter: the transcr
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Where play stopped:** Day 4 evening (298 AC, 8th moon). The party is home at Winterfell with six direwolf pups; in the godswood Ned has read the raven: Jon Arryn is dead and King Robert comes north within the month (Aviel does not know).
+- **Files updated:** campaign/state.md, chronicle/chapter-summaries.md, chronicle/timeline.md, secrets/secrets.md, secrets/canon-clock.md, player/character.md (approved), characters/ (knowledge backfill; new files: Ser Rodrik, Gared, Glover's men, Hullen, Hodor, Hesperiel [GM-only]), characters/relationships.md, locations/ (heart-tree grove, Winterfell), world/canon.md (proposal).
+- **Gap:** exchange 0010 (an interrupted turn). The player confirmed on 2026-11-30 that no text was shown (recorded as the player's statement; unverified).
+- **Event rolls:** 0004 ride to Winterfell, 50%, d100 = 87; 0009 night and ride to the holdfast, 40%, d100 = 81. No events.
+- **Knowledge backfill:** done at chapter end by a delegated read of the whole chapter; rows cite exchange numbers (no reading copy: copies are made on request only).
 
 ### Corrections and Retcons
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+- **C1** (exch. 0011, agreed 2026-11-30): Years: under the age convention, canon history and dates stand. Catelyn has been Ned's wife fifteen years and in the North about fourteen; Jon has been at Winterfell about fourteen years. "Every day for twenty years" (Jon's section and Catelyn's speech in the godswood) reads **fourteen years**.
+- **C2** (exch. 0001, agreed 2026-11-30): Theon has been at Winterfell **nine years** (since the Greyjoy Rebellion, 289), not eleven (both mentions). Robb's line "You were nine then" reads **"You were a boy then."** "His brothers' blood still wet on the walls of Pyke" reads **"his brother Maron's blood"** (Rodrik died at Seagard).
+- **C3** (exch. 0003, agreed 2026-11-30): Jory was **not** at the Tower of Joy and brought back no bones (his father Martyn died there). Strike "He had been at the Tower of Joy… on a packhorse behind him"; read: **he had ridden south with Lord Eddard in the war**.
+- **C4** (exch. 0009, agreed 2026-11-30): "Two nights ago" (Jon, day 4) reads **three nights ago**.
+- **C5** (exch. 0011, agreed 2026-11-30): The grey pup Aviel carried home is **Rickon's**, not Bran's (Bran held his own). Read "It was Rickon's… She would give it to Rickon in the yard."
+- **C6** (exch. 0011, agreed 2026-11-30): Strike Theon's "A direwolf in the King's Wood—" and Robb's reply "This isn't the King's Wood"; Theon's speech goes straight to the stag's tine.
+- **C7** (exch. 0004 / 0011, agreed 2026-11-30): Catelyn "watched Ned ride out to war and ride home again with another woman's child in his arms" reads **watched Ned ride out to the Greyjoy war, and had lived with another woman's child under her roof**. "She had built a sept for herself" reads **Ned had built her a sept**.
+- **C8** (exch. 0002 / 0005, agreed 2026-11-30): Jon normally sits with the family at the high table until the royal visit. "Jon at the far end below the salt with the squires" (0002) and Sansa's "Below the salt… among the squires" (0005) read **at the end of the high table**.
+- **C9** (exch. 0011, agreed 2026-11-30): The letter came from King's Landing under the **king's seal** (the crowned stag), addressed to Ned, which is why Catelyn did not open it. "The wax was blue, and the seal was a falcon" and "It's Lysa's seal" read **the wax was gold and black, the seal a crowned stag** and **"It bears the king's seal."**
+
+**Adopted (become campaign fact; see `world/canon.md`):**
+
+- A1 (0005/0009): the holdfast belongs to a **Glover vassal**, on a minor road called the **Stony Way**, half a day north-east of Winterfell (campaign inventions).
+- A2 (0009): the deserter's account is his own, possibly confused, telling (he says he saw the white walkers and Ser Waymar get up); he lost **two** fingers of the left hand.
+- A3 (0004): Harwin knew her eyes lit in the dark through **Desmond**, who saw it from the horse picket.
+- A4 (0009/0011): her singing at the execution does not break her promise; Lord Eddard counts it kept.
+- A5 (0005): her spare clothes include a grey wool skirt alongside her pink and gold.
