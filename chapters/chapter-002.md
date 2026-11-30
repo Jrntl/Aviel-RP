@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0030, 2026-11-30T19:57:07Z
+- **Last checkpoint:** Exchange 0031, 2026-11-30T19:59:51Z
 - **Gaps:** none
 
 ---
@@ -2049,6 +2049,38 @@ The girl stared at her.
 <!-- /exchange 0030 -->
 
 <!-- session resumed at 2026-11-30T19:56:41Z | marker-id: resume:8764c474-f715-453c-9705-939c00d101d5 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0031
+<!-- exchange: 31 | id: 18915fe5-6184-4e98-b425-9f4a1c809f3a | kind: ooc | label: captured | sha256: 07e856bca1f7814c91a6e4bb42b25f2f87aa74301ce401e086cd1a905d496112 | time: 2026-11-30T19:57:38Z -->
+
+**Player:**
+
+> ((Do you have a plan for her first death?))
+
+**GM:**
+
+((OOC: Yes and no. I'll be as straight with you as I can without opening the screen.
+
+**No, there's no scripted death.** I haven't picked a time, a killer or a scene. That would be railroading, and it would break the rules we set: no softening, no protection, and no contrived ending either. Her first death will come the way any death comes here: from the fiction and the dice. Someone acts on what they want and know, she makes a choice that's true to her, and a roll goes the wrong way.
+
+**But I'm tracking the pressures that could kill her**, and several are now very sharp. Some you've seen in POV sections, so I can name those:
+
+- **Cersei** has decided, in her own head, that girls who go alone into Northern woods don't always come home. You read that in her section.
+- **Bran saw Jaime and Cersei.** The girl whose light just mended him is now someone who might help him wake, and remember.
+- **Half the castle saw that light today,** a Lannister guardsman among them. By tonight the whole court will be talking about it.
+- **Theon** is humiliated and holds a grudge. Tyrion has just pointed Cersei at him, so that could break in more than one direction.
+- **The court leaves within the fortnight.** Ned goes south, Jon goes north, and her promise to "sit until you go" runs out. The roads, the wolfswood and the people on them are all much less safe than Gage's kitchens.
+- **Right now she's empty.** She spent every drop of healing and every spell slot on Bran and won't have them back until she sleeps. If anything comes for her tonight, she meets it with a sword that's locked in Ned's armoury.
+
+Other threats exist that you haven't seen. Those stay behind the screen.
+
+**What I can promise:** when it happens it'll be written in full, with no fade-out. The turn ends on the death, and the next turn runs `loop` and wakes her at her anchor. Where that anchor sits is something she, and you, learn only by dying.
+
+**And you can steer.** This is interactive novel mode. If you want the first death to come sooner, say through a particular danger or a particular choice of hers, tell me. I won't force the dice, but I can point the story toward the danger, and the dice will decide from there.
+
+Shall I continue with Catelyn holding out her hand, or do you want to steer?))
+
+<!-- /exchange 0031 -->
 
 ---
 
