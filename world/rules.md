@@ -36,11 +36,12 @@
 | Turn length, style and pacing (including the record check and pacing rules from Aeralith's lessons) | No | Default (to confirm) | Narrative Preferences |
 | Romance | No | Default (brief §5) | Narrative Preferences → Romance |
 | Standing delegations | No | Default (to confirm) | Delegation |
-| Time-skip event roll, chapter titles, drinking contests | No | Default (to confirm) | Travel and Time; Other House Rules |
+| Time-skip event roll, chapter titles, drinking contests | No | Event roll Decided 2026-11-30; chapter titles and drinking contests Default (to confirm) | Travel and Time; Other House Rules |
 | OOC in transcripts — one-line markers or full text | No | Default (to confirm) | Out-of-Character Conventions |
 | Campaign infrastructure (transcript capture) | No | Default (to confirm) | Campaign Infrastructure |
-| Reading copies — at every chapter end, or only on request | No | Undecided (brief §7; the GM recommends on request only) | Other House Rules |
-| PC level advancement | No | Default (brief §3: slow, by milestones tied to what she survives) | Other House Rules |
+| End-of-chapter backfill — NPC Knowledge tables and character records | No | Decided 2026-11-30: at every END CHAPTER | Other House Rules |
+| Reading copies — at every chapter end, or only on request | No | Decided 2026-11-30: on request | Other House Rules |
+| PC level advancement | No | Decided 2026-11-30: milestones, mainly up to the GM | Other House Rules |
 
 ## Resolution System
 
@@ -90,8 +91,8 @@
 
 - **Travel speed reference:** <!-- e.g. a source or agreed rule of thumb; otherwise reasonable extrapolation, recorded when used -->
 - **Time skips:** See Delegation (`CLAUDE.md` §2).
-- **Event roll on every time skip (Default, to confirm):** Every time skip, whoever starts it, includes a d100 roll to see whether something **of consequence** happens during it. The roll is open, per the Resolution System: the GM states the chance first, set by the length of the skip and the circumstances (place, season, danger, who is looking for the PC), then rolls. On a success, the GM interrupts the skip at that event and hands control back where the PC would react or decide (`CLAUDE.md` §2). Hidden NPC rolls remain allowed only where disclosing them would reveal what the PC cannot know.
-  - **Chance scale (Default, to confirm):** "Of consequence" includes not only danger but visitors, messages, quarrels, NPCs acting on their own plans, beasts and news.
+- **Event roll on every time skip (decided 2026-11-30):** Every time skip, whoever starts it, unless the player asks for that skip to have none, includes a d100 roll to see whether something **of consequence** happens during it. The roll is open, per the Resolution System: the GM states the chance first, set by the length of the skip and the circumstances (place, season, danger, who is looking for the PC), then rolls. On a success, the GM interrupts the skip at that event and hands control back where the PC would react or decide (`CLAUDE.md` §2). Hidden NPC rolls remain allowed only where disclosing them would reveal what the PC cannot know.
+  - **Chance scale (decided 2026-11-30):** "Of consequence" includes not only danger but visitors, messages, quarrels, NPCs acting on their own plans, beasts and news.
 
     | Skip length | Safe, quiet place | Busy place (castle, town) | Wilderness / travel | Danger or someone searching for her |
     |---|---|---|---|---|
@@ -203,8 +204,9 @@
 ## Other House Rules
 
 - **GM-only secrets (Default, to confirm):** The player will not normally read `secrets/`. The GM independently maintains hidden continuity — NPC motivations, conspiracies, off-screen events, private plans, anchors and settled answers to mysteries — consults the existing records before advancing related events, and never silently rewrites an established secret to suit a new scene. Because commits and pull requests can show secret files, player-facing summaries, proposals and pull-request descriptions do not display their contents unnecessarily.
-- **Reading copies:** Undecided — Session Zero. Either at every chapter end (as in Aeralith-RP) or only on the player's request (the GM's recommendation: in Aeralith, applying every correction to a copy doubled the cost of each slip and made chapter end take about two hours). `CLAUDE.md` §8 → Reading copies follows this setting.
-- **Level advancement (Default, brief §3):** slow, by milestones tied to what she survives, judged by the GM and recorded with the milestone in `player/character.md`.
+- **Reading copies (decided 2026-11-30):** **only on the player's request**, not at every chapter end. When one is asked for, it is made per `CLAUDE.md` §8 → Reading copies. Backfill rows then cite the transcript's exchange numbers only, until a copy exists.
+- **End-of-chapter backfill (decided 2026-11-30):** at every END CHAPTER, the knowledge backfill builds every NPC's Knowledge table for the chapter (`CLAUDE.md` §9, step 1), and the character records are brought up to date: each NPC's record (`characters/`) and the PC's dossier (`player/character.md`, by proposal for the player's approval).
+- **Level advancement (decided 2026-11-30):** milestones, mainly up to the GM: slow, tied to what she survives, judged by the GM and recorded with the milestone in `player/character.md`.
 - **Oath (Default, brief §3):** small lapses keep her powers; a deliberate, unrepented betrayal of her oath's tenets puts her on the road to Oathbreaker, decided in play. Details in `player/character.md` once recorded.
 - **Chapter titles (Default, to confirm):** the GM titles each chapter at its end; the player may change a title.
 - **Drinking contests (Default, to confirm):** from the third cup each drinker rolls d20 + modifier against a target starting at 8 and rising 1 per cup; a failure is a drunk mark; at 3 marks slurring and −2; at 5, under the table. The PC's modifier is her Constitution modifier; any special tolerance is set by precedent. Rolls in the open; the player may stop or act between cups.
@@ -214,3 +216,4 @@
 | Date | Change | Agreed by |
 |------|--------|-----------|
 | 2026-11-30 | Repository set up as a new campaign from Aeralith-RP (paused at exchange 0761), following `notes/new-campaign-brief.md`: engine copied (CLAUDE.md made character-neutral: novel mode and reading copies follow this file; a record check added to the pre-turn checklist); empty records; Aeralith's table rules, interactive-novel rules and roleplay rules carried over as defaults to confirm; Aeralith-specific rules (her romance, spell list, lessons, druid levels) not carried over; the brief's proposals (format, Return by Death, romance, no veils, record check, pacing) added as defaults. Nothing from Aeralith-RP's story carries over. | Player (setup request) |
+| 2026-11-30 | Session Zero: reading copies on request only; knowledge backfill and character-record updates at every END CHAPTER; milestone levelling, mainly up to the GM; time-skip event roll on every skip unless the player asks otherwise. | Player |
