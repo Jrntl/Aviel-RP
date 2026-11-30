@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 001 (in progress)
-**Last checkpoint:** Exchange 0008, 2026-11-30T14:56:05Z
-**Last saved exchange:** 8
+**Last checkpoint:** Exchange 0010, 2026-11-30T15:21:44Z
+**Last saved exchange:** 10
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,16 +24,16 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 8th moon, 3rd day
+- **Moon / day:** 8th moon, 4th day
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 3
+- **Campaign day:** 4
 - **Time of day:** night
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** Winterfell
-- **Immediate surroundings:** the Great Hall at supper
+- **Place:** the road home from the Stony Way, half a day from Winterfell
+- **Immediate surroundings:** a stream and bridge, a drift of summer snow, the dead direwolf
 
 ## Present in Scene
 
@@ -46,7 +46,7 @@
 
 ## Current Situation
 
-Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen Harwin, Alyn, Cayn, Desmond) found Aviel unconscious under a heart tree in a hidden grove, carried her on a litter to their camp 200 paces away, and plan to ride for Winterfell at first light. She woke in the night, talked quietly with Jon (gave her name and origin, said she died), ate, slept again and dreamed of her guide Hesperiel. Day 2 morning: she met Robb, cooked for the camp, accepted that her sword is kept till Lord Eddard sees her, and thanked the heart tree. They reached Winterfell at sunset (day 2). Lord Eddard received her in his solar, gave her the guest house with a guard, kept her sword in the armoury, and offered work in Gage's kitchens if Gage will have her. Ned went to the godswood; the leaves moved without wind. Day 3: she got lost, found the glass gardens, then Gage's kitchens and was let work; met Arya; sang at supper. A Glover rider brought word of a Night's Watch deserter held on the Stony Way; Ned will ride at first light with Robb, Jon and Bran.
+Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen Harwin, Alyn, Cayn, Desmond) found Aviel unconscious under a heart tree in a hidden grove, carried her on a litter to their camp 200 paces away, and plan to ride for Winterfell at first light. She woke in the night, talked quietly with Jon (gave her name and origin, said she died), ate, slept again and dreamed of her guide Hesperiel. Day 2 morning: she met Robb, cooked for the camp, accepted that her sword is kept till Lord Eddard sees her, and thanked the heart tree. They reached Winterfell at sunset (day 2). Lord Eddard received her in his solar, gave her the guest house with a guard, kept her sword in the armoury, and offered work in Gage's kitchens if Gage will have her. Ned went to the godswood; the leaves moved without wind. Day 3: she got lost, found the glass gardens, then Gage's kitchens and was let work; met Arya; sang at supper. A Glover rider brought word of a Night's Watch deserter held on the Stony Way; Day 4: she rode with Jory, sat with the deserter and sang as Ned beheaded him; on the way home they found a dead direwolf and pups by a stream.
 
 ## Pending Player Decision
 

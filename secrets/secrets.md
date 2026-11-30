@@ -87,6 +87,7 @@
 | Before day 1 (298 AC) | Jon Arryn dies in King's Landing (book canon: poisoned with the tears of Lys by Lysa Arryn at Littlefinger's urging). Lysa flees with her son to the Eyrie. Robert sets out north with his court. | Canon per book; Lysa, Littlefinger | The royal progress north |
 | Before day 1 | Beyond the Wall, Ser Waymar Royce and Will are killed by the Others (AGOT prologue); Gared flees south, deserting | Gared | Canon clock |
 | Day 3, evening | A Glover rider reaches Winterfell: a Night's Watch deserter (Gared) taken on the Stony Way, held at a holdfast half a day north-east | Winterfell's hall | Canon clock |
+| Day 4, morning | Gared, deserter of the Night's Watch, beheaded by Lord Eddard at a Glover holdfast on the Stony Way; told Aviel he saw the white walkers and thought he saw Ser Waymar get up. On the way home the party finds a dead direwolf and her pups | Ned's party | Canon clock |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit

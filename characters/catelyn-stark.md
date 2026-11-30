@@ -38,6 +38,7 @@ House Stark (and per book canon).
 | Knows | Her account in the solar, incl. 'I died' | Ch. 001, exch. 0004 | 1 |
 | Believes | Jon looks at her as Catelyn once looked at a man she loved | Ch. 001, exch. 0004 | 1 |
 | Knows | She sang in the hall at supper, day 3, at Robb's request; the hall banged cups; she works in Gage's kitchen | Ch. 001, exch. 0005 | 1 |
+| Knows | In the hall, day 3, she asked to come to the deserter: 'Where I come from… men who came back raving… sometimes it was real'; the dead walking in the crypts under her city; she went down twice with the sergeant; sat with dying children in a fever winter. Ned let her ride with Jory, unarmed, promising not to stay his hand | Ch. 001, exch. 0009 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

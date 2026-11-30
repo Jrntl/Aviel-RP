@@ -10,8 +10,8 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0008, 2026-11-30T14:56:05Z
-- **Gaps:** none
+- **Last checkpoint:** Exchange 0010, 2026-11-30T15:21:44Z
+- **Gaps:** Exchanges 0010 (see gap notes)
 
 ---
 
@@ -1488,6 +1488,208 @@ The story waits where it stopped: supper in the Great Hall. The Glover rider has
 Send "continue" or any direction when you're ready.))
 
 <!-- /exchange 0008 -->
+
+#### Exchange 0009
+<!-- exchange: 9 | id: 2be22e32-4ee5-41fb-9bcd-f2675b7feadf | kind: transcribed | label: jsonl-match | sha256: 2e6bc7c526dbbbafc30ec919759edcf304580648f9b02ce6ec4048eeda7b23a0 | time: 2026-11-30T14:57:42Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Event roll for the night and the half-day ride to the holdfast: travel, half a day, 40%. d100 = **81**. Nothing of consequence on the road.))
+
+---
+
+**AVIEL**
+
+He had said *deserter,* and he had said *raving,* and he had looked at the children before he said the rest and not said it.
+
+Aviel sat on the step of the dais with the harp in her lap and the noise of the hall coming back up round her, benches scraping, men talking all at once, and she watched Lord Eddard's face. He had not changed it. She did not think he changed it often. But something had gone out of it, something that had been there while she sang, and something else had come in, and it was very heavy. She knew that look. It was the look the Fist sergeants wore on the mornings they went down to the Wide to hang somebody.
+
+She did not know what the Night's Watch was. She did not know what deserting it meant here, or what Lord Eddard would do, though she thought she could guess from the way Bran had gone white. But she knew what it was to be frightened so badly that the people round you called it madness. She had seen men come up out of the old crypts under the Outer City, the ones the Fist sent down after the bells rang at the wrong hours, and some of them had been raving too. Some of them had seen things that were real.
+
+She waited. She was good at waiting; she had waited two years by a wall. She waited until the rider had been taken away to be fed and the high table had begun to break up and the Lady Catelyn had risen with her daughters, and then she stood and went the three steps up to where Lord Eddard still sat, and stood in front of him with the harp held against her chest.
+
+"My lord," she said. "May I come?"
+
+He looked at her. Behind her she heard someone stop, a step on the stone; she thought it was the lady.
+
+"To the holdfast," Aviel said. "Tomorrow."
+
+"Why?"
+
+She had thought about how to say it. She was not good with words, not the kind that went round things, and so she said it straight.
+
+"Because he's frightened," she said. "The man. The rider said he was raving. People don't rave for nothing. Something frightened him so much he ran away from his oath, and now he's going to die for it, and I don't think anybody's going to listen to what it was. They'll say he was mad." She stopped. Then, because it was true and she had promised to be careful but not to lie: "Where I come from, sometimes when men came back raving about what they'd seen, it was real. Not always. Sometimes."
+
+The hall was still loud around them, but up here, by the high table, it had gone very quiet.
+
+"What did they see?" said Lord Eddard. "In your city."
+
+She thought of Hesperiel. *Don't tell them what you are.* This was not that. This was only what she knew.
+
+"The dead," Aviel said. "Walking. Under the city, in the old crypts. There are things that make them get up again. The Fist sent people down to put them back." She looked at him. "I went down, twice. With the sergeant. I know what it looks like when a man's seen that. And I know how to sit with somebody who's frightened. I used to sit with the little ones at the orphanage, in the fever winter, at the end. I'm good at it." Her voice had gone smaller than she meant. She made it bigger again. "I won't get in the way of your justice, my lord. I promise. I only want to hear him. And sit with him, if he wants someone to."
+
+Behind her, very low, the Lady Catelyn said, "Ned."
+
+Lord Eddard did not look at his wife. He looked at Aviel for a long time, the grey eyes very still, and she let him, and did not look away, though she wanted to. She could feel her own eyes burning, a little, the way they did. She did not try to stop them. She did not know how.
+
+"The dead walking," he said at last. Not mocking. Only saying it, as if to hear how it sounded in his own hall.
+
+"Yes, my lord."
+
+"In the North, we tell those tales to children."
+
+"We do too," said Aviel. "That's how you know which children are listening."
+
+He was quiet. Then something moved at the corner of his mouth; not a smile, not quite. Something that had been thinking of being one, a long time ago, and had forgotten how.
+
+"You'll ride with Jory," he said. "You'll stay by him. You'll not have your sword. And when I do what I must, you'll not speak, nor try to stay my hand. Can you promise me that?"
+
+Aviel thought about it. She thought about it properly, because it was a promise. She thought about a frightened old man and a sword, and about Lord Eddard's word given to her in the solar, and about the tenets, which were hers and nobody else's, and which said *Peace,* and *Patience,* and also, at the end, *Wisdom: some must be ended. Weigh it, and carry it through.* It was not her law. It was not her house.
+
+"Yes, my lord," she said. "I promise."
+
+---
+
+**BRAN**
+
+The holdfast stood on a low hill above the Stony Way, a squat round tower of grey stone with a ditch and a palisade, and the deserter was waiting for them in the yard.
+
+Bran had pictured him all the way there. Half a day's ride north and east through the morning cold, with the sun coming up thin and pale behind the clouds and the wind off the hills smelling of heather and rain, he had pictured a wildling, or a great hulking outlaw like the ones in Old Nan's stories, with a beard to his belt and an axe. He had pictured himself sitting very straight on his pony while Father did justice, not flinching, so that Father would look at him afterward and nod. He had been fourteen for half a year and nobody had ever taken him to see a man die.
+
+The deserter was an old man.
+
+They had his hands bound behind him with rope, and he was sitting on the ground against the palisade when they rode in, and two of Lord Glover's men stood over him with spears. He wore black. It was old black, rusty and stained and torn at the hem, and it hung on him as though he had been bigger once. His face was grey under the dirt and he was missing both ears. Bran saw it as the man raised his head: only the holes, and the scarred lumps of gristle round them, as if something had bitten them off. He was missing fingers too, on the bound hands; two on the left. Bran felt his stomach turn and was ashamed of it and sat up straighter on his pony.
+
+*Frostbite,* Robb said, low, beside him, as though he had seen Bran's face. *Beyond the Wall. That's what the cold does.*
+
+The old man was looking at them. At Father, getting down from his horse; at Ser Rodrik and Jory and the guardsmen; at Robb, and Jon, and Theon Greyjoy with his smile; and at Bran, for a moment, with eyes that were watery and red-rimmed and moved too fast. And then at her.
+
+She had ridden all the way at Jory's side on a quiet grey mare from the stables, wrapped in a plain brown cloak with the hood up, and nobody looking at her could have seen anything but a small person on a horse. Bran had looked at her a lot. He could not help it. When she had sung last night his chest had gone tight and his eyes had stung, and he had not known why, and he had banged his cup on the table louder than anyone to cover it. This morning, before they rode out, she had said *good morning, Bran,* as though they knew each other, and he had gone red to his ears.
+
+Now she pushed back her hood.
+
+Lord Glover's men had heard, Bran thought. Everybody in the North had heard by now, or would soon. But hearing was not the same. He saw both of the spearmen go still, and the old man in black stare, and stare, and his mouth fall a little open; and Bran looked at her too, the way she must look to them, coming out of the hood with the grey sky behind her and her hair all down her back in the wind, that colour, and her eyes. She was not looking at any of them. She was looking at the deserter.
+
+She got down off the mare. Jory said something sharp, and she stopped where he could reach her, and stood there, and waited, with her hands folded in front of her.
+
+Father spoke to Lord Glover's man. Bran did not hear what was said. He heard the old man in black begin to talk, suddenly, high and fast, to no one, to the air. *The white walkers,* he was saying. *I saw them. I saw them. They came out of the trees and the boy lord went to them with his sword and they— I saw them. I told the others. I ran. Gods forgive me, I ran. The white walkers. The cold. Tell them. Someone tell them.*
+
+Theon laughed, low, on his horse. Robb looked at him and he stopped.
+
+Bran knew about the white walkers. Everybody did. Old Nan told it on winter nights when the snow was coming down: the Others, who came in the Long Night, eight thousand years ago, on dead horses, with dead men at their backs. They were stories. They were what you told to make little children stay in bed. Bran looked at the old man babbling against the palisade with his bitten-off ears and his three fingers, and he wanted very badly for them to be stories.
+
+Father let him talk until he stopped. Then Father went and stood over him, and said something Bran could not hear, and the man shook his head, and wept, and said *yes, m'lord. Yes. I ran.*
+
+And then the girl looked at Father, and Father looked at her, and after a long moment, Father nodded.
+
+She went to the old man and knelt down in the mud in front of him.
+
+The spearmen moved. Jory said her name, hard. She did not look round. She knelt, there in the yard, in the wet, with her cloak dragging and her hair falling forward round her face; and Bran saw the old man shrink back against the palisade from her, the way a whipped dog shrinks, his eyes going white all round.
+
+"It's all right," she said. Her voice was low, and soft, and perfectly clear in the cold yard. "I'm not going to hurt you. I just want to hear. Will you tell me what you saw?"
+
+The old man stared at her.
+
+"You're one of them," he whispered. "You're— that hair. Those eyes. You're—"
+
+"No," she said. "I'm Aviel. I'm a cook." She held up her hands, empty, small, with the calluses on them. "See? I've been doing onions."
+
+Somebody in the yard made a sound, that might have been a laugh or a sob. Bran did not know who. The old man was still staring at her. Then, slowly, something in him gave way, Bran saw it go, the way ice goes on a pond in spring; and he began to talk. Not high and fast, this time. Low. To her.
+
+Bran could not hear most of it. He heard *cold,* and *the horses screaming,* and *pale, so pale, like milk-glass, like ice, and they moved like*— and then something he did not catch. He heard *the boy lord,* and *Will,* and *I didn't go back. I should have gone back. I didn't.* He saw the girl listening. She did not interrupt. She did not say *there, there* or *it's all right now,* the way Septa Mordane did when you were crying, so that you knew she wanted you to stop. She only listened, with her whole face, with her gold eyes on the old man's watery red ones, as though there were nothing in the world she would rather be doing.
+
+When he had finished, she said, quietly, "Were they dead? The ones you saw. Were they dead men, walking?"
+
+The old man shook his head. "Not dead," he said. "Not dead men. They were— they were never men. They were *cold.*" He shuddered all over, his whole body, the bound hands jerking. "But the boy lord. When they'd done with him. I was running, and I looked back, and I— I thought I saw him get up."
+
+Bran saw the girl go very still.
+
+"All right," she said, after a moment. "All right. Thank you for telling me. Thank you." And then, so softly Bran barely heard: "I believe you."
+
+The old man began to cry. Not loudly; a thin, worn-out weeping, like an animal. The girl reached out and put her hand on his shoulder, on the rusty black, and left it there. She did not say anything else. She stayed there with him in the mud until he stopped, which was a long time; and then she looked up at Father, and got to her feet, and went back to stand by Jory, with mud all down the front of her skirts and her hands folded in front of her again, as she had promised.
+
+They brought the old man to the block.
+
+Father had told Bran, on the ride, why he did it himself: that if you would take a man's life you owed it to him to look into his eyes and hear his last words, and that a lord who could not stomach the killing should not order it done. Bran had listened, and nodded, and thought he understood. He watched Father draw Ice from the sheath on Theon's horse. It was very long and very dark, smoke-dark, the steel rippled through with patterns like water running, and the edge on it was a line of light. Father held it in both hands. The old man knelt, and they pushed his head down, and he said something nobody heard, and Father said the words, *In the name of Robert of the House Baratheon, the First of his Name*—all the titles, the old ones, every one—and *I, Eddard of the House Stark, Lord of Winterfell and Warden of the North, do sentence you to die.*
+
+Bran wanted to look away. Robb had said *don't look away. Father will know.* Bran did not look away.
+
+But at the very last moment, before Ice came down, he saw from the corner of his eye that the girl had moved.
+
+Not toward the block. She had promised. She had only gone down on her knees again, where she stood, beside Jory, in the mud. And Bran saw her lips moving, and heard, for the space of a heartbeat, so faint it might have been the wind, a voice: singing. Very low. A tune he did not know, slow and plain, like something you would sing to a baby to make it sleep.
+
+The old man on the block, with his head pressed down on the wood and his eyes rolling, turned them toward the sound.
+
+And then Ice fell, and there was a great deal of blood, more than Bran had ever imagined, bright red on the wet grass, and the head rolled and fetched up against Greyjoy's boot, and Theon laughed and kicked it away. And Bran did not look away. He did not.
+
+Afterward, when Father had cleaned Ice on the grass and they were mounting up, Jon rode over to him and said, "You did well." Bran's hands were shaking on the reins. He looked past Jon at the girl, who was standing by her grey mare and not mounting it yet. She had her back to them. She was looking at the old man's body where they had laid it by the palisade, under his own torn black cloak. Her shoulders were very straight.
+
+"Was she crying?" Bran said. He did not know why he asked it.
+
+Jon looked at her for a long time.
+
+"No," he said. And then, as though he did not quite believe it himself: "She was singing him to sleep."
+
+---
+
+**JON**
+
+They were halfway home when they found the wolf.
+
+The day had turned colder. The clouds had come down over the hills and the wind had a bite in it, and they were riding hard to be back by dark, strung out along the road, Father and Ser Rodrik in front and Robb with them, then Theon and Jory and Bran on his pony, and then the rest. Jon had dropped back. He did not know why, or he did; she was at the back, on the grey mare, with Desmond and Harwin on either side of her, and she had not said one word since the holdfast.
+
+He had not tried to make her. He thought she would speak when she wanted to. He rode near her, not too near, and watched the road, and thought about what she had said to the old man. *I believe you.* And what the old man had said to her. *I thought I saw him get up.*
+
+Jon had heard the words; he had been close enough. He had seen her face when she heard them.
+
+He was a man grown, one-and-twenty, and he did not believe in grumkins or snarks or the Others. Old Nan's tales were tales. The Night's Watch was a great and honourable order of men who held the Wall against wildlings, and his uncle Benjen was its First Ranger, and Jon had wanted to be one of them since he was nine years old, and nobody at the Wall had seen a white walker in eight thousand years. He knew all that. And he had sat by a fire in the wolfswood two nights ago while a girl from a city that did not exist told him she had died, and he had believed her.
+
+He did not know what he believed any more. He found it was an uncomfortable feeling.
+
+At the bridge over the stream, Robb's horse shied. Then Father's.
+
+Jon heard Robb shout. He put his heels to his mare and came round the bend in the road, and the others came up behind him, and there on the far bank, in the snow that still lay in the shade of the trees—snow, in summer, a little drift of it under a lip of earth—there was something dead.
+
+It was a wolf. That was Jon's first thought, and then his second was *no,* because it was too big to be a wolf. It was the size of a pony. Its fur was shaggy and grey and matted with blood, and it lay on its side in the snow with its legs stretched out and its mouth open on a great row of yellow teeth, and its eyes were filmed over, and its belly had gone sunken and slack. Something stuck out of its throat. Something long and branching, like a piece of a tree.
+
+An antler. The broken tine of a great stag, driven a foot deep into the beast's neck.
+
+"A direwolf," Robb said. His voice had gone strange. "That's a direwolf. There haven't been direwolves south of the Wall in two hundred years."
+
+"There's one now," said Jory.
+
+Bran had come up beside Jon on his pony. Jon heard him draw breath. Somewhere behind them, Theon said something and nobody laughed. Father had swung down from his horse and was walking toward the carcass across the stream, with his hand on Ice's hilt, though there was nothing left there to need it.
+
+And then, from somewhere under the dead beast's belly, there came a sound. Thin and high and blind. A whimper.
+
+Jon heard someone get down from a horse behind him. He did not need to look. He knew who it was. He heard her boots in the snow, light and quick, going past him, past Bran, toward the dead wolf and the sound; and he heard Jory say her name, sharp; and then Father's voice, quieter, saying *let her be*; and he saw her go down on her knees beside the great grey body in the snow, and push her hands into the fur of its belly, and come up with something in them.
+
+Small. Grey. Blind. Wet-eyed and squirming and mewling, no bigger than a kitten, with its tiny jaws wide.
+
+She held it up against her chest, inside her cloak, and turned to look back at them all, at Father and Robb and Bran and Jon, standing in the road. Her eyes were very bright. In the grey of the day, with the dead wolf behind her and the snow under her knees and the little thing crying against her heart, they were brighter than Jon had ever seen them, burning gold, burning like twin candles in a dark chapel.
+
+"There are more," she said. "My lord. There are more of them."
+
+<!-- /exchange 0009 -->
+
+<!-- session resumed at 2026-11-30T15:20:19Z | marker-id: resume:6e34d990-0f66-473b-8797-6e2a96e5eb5a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0010
+<!-- exchange: 10 | id: 3757c01a-779a-46fe-8a38-061b7af3c4bb | kind: gap | label: gap | sha256: 5a3999c844bc2abd85c020c7775328b9a4462d8502cf60fbfb0800c00b6156f4 | time: 2026-11-30T15:21:19Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+> **[GAP — NOT VERBATIM]** The GM response to this message was not captured (no Stop event (turn interrupted)). Part or all of a GM response may have been visible in the app, but it was not captured and has not been reconstructed here.
+
+<!-- /exchange 0010 -->
 
 ---
 
