@@ -71,6 +71,7 @@ House Stark; Robb above all.
 | Knows | Day 32 dusk: she told him the queen made her unveil and offered her a Red Keep place, refused 'Because I promised you… And because I don't think she meant it to keep me safe'; she: 'You don't have to go… Nobody's making you' | Ch. 002, exch. 0026 | 1 |
 | Knows | Ned will be Hand and go south with Sansa and Arya; he has not yet asked Benjen (stood at his door and went away) | Ch. 002, exch. 0026 | 1 |
 | Knows | Waited all night at the foot of Bran's stair (Jory: 'She did it. He only sleeps'); at dawn she came down: 'Not his back. I didn't have enough'; he held her; 'You saved his life'. A fair-haired woman watched from a Great Keep window | Ch. 002, exch. 0035 | 1 |
+| Knows | Tyrion on the wall-walk (sunset day 35): he lied to Cersei that Theon was her sweetheart; Cersei watched Jon hold her; 'I've never in my life seen anyone so valuable as that girl, or anyone who knew it less'; 'keep that girl close… And I'd not go to the Wall a day before [the court's gone]' | Ch. 002, exch. 0038 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0037, 2026-11-30T20:40:07Z
+- **Last checkpoint:** Exchange 0038, 2026-11-30T21:02:08Z
 - **Gaps:** none
 
 ---
@@ -2585,6 +2585,169 @@ Jaime stood in his sister's chamber with her fingers on his cloak and her breath
 <!-- /exchange 0037 -->
 
 <!-- session resumed at 2026-11-30T20:39:32Z | marker-id: resume:2577f9b7-4693-40eb-86e0-f2dac318768a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0038
+<!-- exchange: 38 | id: be4c64e4-0aa3-4305-92f2-f10bbb35fc1b | kind: transcribed | label: jsonl-match | sha256: 53f6a120e42bb359176f42fae1868ea4f54ff5067235e2aac9814b949d004e76 | time: 2026-11-30T20:41:19Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+She went back to Bran in the morning, as she had told the king she would.
+
+Lady Catelyn's guards let her pass. She had not been sure they would. But the man at the foot of the stair looked at her, and at Porther and Harwin behind her, and stood aside without a word; and the two at the door did the same, and one of them, a grizzled old guardsman called Wyl with a white scar through one eyebrow, even opened the door for her, and ducked his head, and said, "M'lady," in a low voice, as though she were someone.
+
+Lady Catelyn was in the chair by the bed. She had been there all night; Aviel could see it in her face. She looked up when the door opened, and her blue eyes went to Aviel, and stayed there, and for a moment Aviel thought she was going to be sent away. Then Lady Catelyn looked back at her son, and said, without turning her head:
+
+"He hasn't stirred."
+
+"May I try again, my lady?"
+
+A long silence.
+
+"Yes," said Lady Catelyn.
+
+So she knelt on the other side of the bed, on the rushes, where she had knelt the night before, and put her hands on him.
+
+The pool had come back in the night, as it always did. She could feel it under her breastbone when she reached for it, warm and gold and full again, as though she had never emptied it at all. She poured some of it into him, slowly this time, carefully, a little at a time, the way the sergeant's priest had taught her; and she followed it down with her mind as it went, the way you follow a lantern down a dark stair, feeling for anything it could catch on. It went into him easily. It went everywhere. It found nothing. No hurt, no break, no wound; only a boy, whole, asleep, warm under her hands. And down low in his back, the one place, the cut rope, where it flowed and flowed and found nothing at all to hold.
+
+And something else.
+
+She did not know what it was. She had not felt it yesterday; she had been too frightened, too fast, pouring everything in at once. She felt it now. Not in his body. Somewhere past it, behind it, under it; as though when she followed the light down into him she came at the very bottom to a door, and the door was open, and beyond the door there was a great grey cold place, very far, very deep, with wind blowing through it, and the boy was there. Not here, in the bed. There. Very far away, in the grey, and falling.
+
+She took her hands away. She was shaking.
+
+"What is it?" said Lady Catelyn sharply. "What is it? What did you see?"
+
+"He's not here," Aviel said. She did not know how else to say it. "His body's here. It's all mended. But he isn't in it. He's—somewhere else. Far away." She looked across the bed at Lady Catelyn's white face. "I think he's dreaming, my lady. Something very big. I don't think it's a bad dream. I don't know. But he's not stuck, I don't think. He's going somewhere." She swallowed. "He has to finish getting there before he can come back."
+
+Lady Catelyn stared at her. Then she put her face in her hands.
+
+Aviel did not know what to do. She knelt on the rushes by the bed and looked at the lady of Winterfell crying silently into her hands, and she thought of the orphanage, of the fever winter, of sitting by the little cots with the sisters too tired to stand; and in the end she did the only thing she knew how to do in a sickroom. She sang.
+
+She sang *Little Lantern.* It was the song the sisters sang to the babies, low and plain and slow, about a lantern in a window that stays lit all night so that whoever is out in the dark can find their way home. She did not sing it well. Her voice was hoarse from yesterday. It did not matter. She sang it to Bran, with her hand on his, and to Lady Catelyn, who did not take her face out of her hands but whose shoulders slowly stopped shaking; and then she sang it again, because it was short, and because nobody told her to stop.
+
+When she finished, Lady Catelyn lifted her head. Her eyes were red. She did not wipe them.
+
+"My mother used to sing to us," she said. "At Riverrun. When we were small. Not that song." She looked at Bran. "I haven't thought of it in years."
+
+"Would you sing it to him? Your mother's song?"
+
+Lady Catelyn looked at her for a long time. Then she shook her head, very slightly. "I don't remember the words."
+
+"You might," said Aviel, "if you started."
+
+Lady Catelyn did not answer that. But a while later, when Aviel had got up off the rushes and gone to the window to let in a little air, she heard something behind her, very low, so low it might have been the wind: a woman's voice, unpractised and unsteady, humming a tune she did not know. Aviel did not turn round. She stood at the window looking out over the yards and the roofs and the godswood with its steam coming up white among the trees, and let it go on.
+
+Later, when the bells had rung noon and the hunt had gone out again, the king with his knee bound, the lady said, without looking up:
+
+"You'll sit with him tonight. With me. If you would." A pause. "I'll not leave him alone at night. Not now. And I'd sooner not sit alone."
+
+"Yes, my lady," said Aviel. "I'd like that."
+
+---
+
+**JON**
+
+The dwarf found him on the wall-walk above the godswood at sunset, where Jon had gone to be by himself.
+
+He had heard him coming, a long way off: an odd, scuffing, uneven step on the stone, and the jingle of something, and a rasp of breath. Jon did not turn round. He stood with his elbows on the parapet and Ghost sitting silent at his heel and looked out over the treetops of the godswood, which were going black against a sky like the inside of a forge, and waited.
+
+"Snow," said the dwarf, behind him. "You're Snow. The bastard. The one with the wolf."
+
+Jon turned round then, and looked down. A long way down. Tyrion Lannister stood on the wall-walk in a doublet of crimson and a cloak trimmed with fur, his big head cocked, his mismatched eyes, one green and one black, looking up at Jon with frank and unhurried interest. He had a wineskin in one hand.
+
+"I'm Jon Snow," said Jon.
+
+"And I'm Tyrion Lannister. The Imp, if you'd rather." The dwarf did not offer a hand. He leaned against the parapet beside Jon instead, or tried to; the top of it came to his chin, and he gave up and stood there instead, looking out through an embrasure at the godswood. "I've been looking for you since yesterday. You're a hard man to find. I'm told you sat at the foot of a tower all night."
+
+Jon said nothing.
+
+"The Stark boy's tower," said the dwarf. "Where the girl was."
+
+Jon felt his face go stiff. He kept his eyes on the treetops.
+
+"Oh, don't trouble to deny it." The dwarf took a pull from his wineskin. "Half the castle knows, and the other half will by tomorrow. You and the little cook on the kitchen step every evening, till dark. And then you holding her at the foot of the stair this morning in the mist with half the guard looking on." He wiped his mouth. "It was very touching. My sister watched the whole of it from her window. I'm told she didn't blink once."
+
+Jon turned his head and looked at him.
+
+The dwarf looked back. In the red light his ugly face was quite serious.
+
+"I lied to her," he said. "My sister. Yesterday. She asked me who the girl's sweetheart was, and I told her it was the Greyjoy boy. I thought it might keep her eyes off you. I thought, a bastard with no one to speak for him, going to the Wall to freeze in the dark; better Cersei think it was the ironborn, who's a lord's son and a hostage and has done enough to deserve a little of her attention." He shrugged. "Evidently I was wrong to think my sister so easily misled. She's always been cleverer than I give her credit for. It's a family failing."
+
+"Why are you telling me this?"
+
+"Because I like you," said the dwarf. "I've no notion why. You've barely said six words to me. Perhaps it's the wolf." He looked down at Ghost, who looked back at him with red eyes and did not move. "Or perhaps it's that I saw you at the feast, sitting below the salt among the squires, trying very hard to look as though you didn't mind, and I know that face. I've worn it at every feast I've ever been to." He drank again. "All dwarfs are bastards in their fathers' eyes, you know. Your lord father at least let you sit in his hall."
+
+Jon did not know what to say to that.
+
+"And because of her," said the dwarf, more quietly. "The girl. I went to the kitchens the night of the feast. Did she tell you?"
+
+"No."
+
+"No. She wouldn't. She'd think it was my secret to tell, and not hers." He was silent a moment. "I'll not tell you what I saw. That's hers. But I'll tell you this: I've been in a great many castles and a great many courts, Snow, and I've seen a great many people who were valuable. Rich men's daughters. Clever men. Men who knew things. I've never in my life seen anyone so valuable as that girl, or anyone who knew it less." He looked up at Jon. "And now everyone's seen her put a broken boy back together with her hands. And the king wants her. And my sister knows she's the girl the king wants, and she knows who the girl wants. And my sister—" He stopped. He did not finish.
+
+"Your sister what?"
+
+The dwarf turned his wineskin in his small thick hands, round and round.
+
+"My sister," he said, "has never once in her life let anyone have a thing she didn't want them to have. Not our father, not her husband, not me. I'd keep that girl close, Snow, if I were you. As close as you can. Until the court's gone south. And I'd not go to the Wall a day before it has."
+
+He pushed himself away from the parapet, and made Jon a small, ironic bow, and went away along the wall-walk with his odd scuffling step, into the dusk.
+
+Jon stood there a long time after, with his hands on the cold stone and the godswood going dark below him.
+
+Then he went down.
+
+---
+
+**SARRO**
+
+The gold was good. That was the first thing Sarro of Myr had thought, when the thin grey woman in the silk came to his fire among the wagons at the back of the camp and put the purse in his hand. Real gold. Dragons, not stags. More than he had ever held at once in his life, and the promise of as much again, and a good horse, saddled, at the postern gate by dawn.
+
+The second thing he had thought was that it was a great deal of gold for a cook.
+
+But the grey woman had not said *cook.* She had said *the healer.* And then, when he had looked at her, she had said *the Stark boy too, if you can manage it, and it can be made to look like the girl's doing; a witch who tried to finish what the fall began, and was caught at it.* And Sarro had thought about that, and about the gold, and about the cold thin face of the grey woman, who did not say whose gold it was and did not need to, since there was only one person in this whole long progress of knights and lords and lackeys who kept a lady's maid in grey silk with a crimson lion on her breast. And he had thought, *well, it's a great deal of gold for a cook. But not for a witch and a lord's son, both.* And he had taken it.
+
+He had done this sort of thing before. Not often. A merchant in Tyrosh, once, for a rival; a sellsword captain in the Disputed Lands, for his lieutenant. He was good at it because he was nobody. A crooked-nosed Myrman with a sword and a mule, who had attached himself to the tail of the king's progress at the Crossroads Inn for the sake of the scraps from the king's table and the chance of work; no one counted the camp followers, no one asked their names. He had spent three days in Winterfell already, drinking in the Wintertown and dicing with the grooms and walking the yards with a sack on his shoulder, looking like a man with an errand, and no one had looked at him twice.
+
+He had learned the castle. He had learned the tower above the bridge where the boy lay, and the stair, and the guards at the foot of it and at the door. He had learned the library tower beside it, old and stuffed with dry books and drier timber. He had learned which way the wind blew at night.
+
+He had a jar of lamp oil in his sack, and a tinder box, and a long thin knife that had been made in Lys for exactly this; and when the moon was down and the last of the feasting had died in the Great Hall and the yards were dark and quiet but for the guards' torches on the walls, he went up the stair of the library tower, in the dark, quietly, and splashed the oil across the old shelves and the dry wooden floor and the heaped scrolls in the corners. Then he struck a light.
+
+The fire went up faster than he had expected. That was dry books for you. It went roaring up the shelves and across the ceiling in a great rush of orange and a stink of burning leather, and the smoke came pouring out of the windows; and Sarro was down the stair and out the door at the bottom and across the dark little yard between the towers before the first shout went up from the walls. Then another. Then the bells.
+
+He stood in the shadow of the bridge, against the wall, with his knife under his cloak, and watched them come running. Men from everywhere, the barracks and the stables and the Great Keep, with buckets and blankets and torches. The guard at the foot of the boy's stair ran past him to the fire, shouting. Then the two from the door above, clattering down, one after the other. *The library! The library's afire!*
+
+Sarro waited until their footsteps were gone into the noise and the red light. Then he went up the stair.
+
+It was a narrow stair, turning, dark. The bells were very loud. Smoke was coming in through the arrow slits from the library tower, thin and grey, stinging his eyes. At the top there was a door, half open, with candlelight behind it, and voices: a woman's, high and frightened, saying *what is it, what's happening;* and another, low and husky, answering *I don't know, my lady, there's smoke, stay by him.*
+
+He drew the knife from under his cloak, very quietly, and pushed the door open with his foot.
+
+---
+
+**AVIEL**
+
+The bells had woken her. She had not known she was asleep; she had been sitting on the rushes by Bran's bed with her back to the wall and her hand on his, while Lady Catelyn dozed in the chair, and then the bells were ringing, all of them, wildly, and there was a smell of smoke, and Lady Catelyn was on her feet, white, and the guards' boots were going away down the stair. Aviel had got up and gone to the window and seen the red glow on the next tower, and the sparks going up into the dark, and heard the shouting in the yard.
+
+She was turning from the window to say *it's the tower next door, my lady, the one with the books* when the door opened.
+
+A man stood in it. Not one of Lady Catelyn's guards. Nobody she knew. A thin man with a crooked nose and a dirty brown cloak, and smoke behind him on the stair, and in his hand, held low and easy along his thigh the way the Fist's sergeants held their daggers in the crypts, a long thin knife that caught the candlelight.
+
+He looked at Lady Catelyn by the bed. He looked at Bran. Then he looked at Aviel, by the window, and his eyes went over her hair, and her face, and he smiled.
+
+"There you are," he said, in the Common Tongue, with an accent she did not know. "The witch."
+
+He came into the room.
+
+<!-- /exchange 0038 -->
+
+<!-- session resumed at 2026-11-30T20:58:29Z | marker-id: resume:3923d5b2-f80e-4963-b4cc-3ed252aba740 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

@@ -35,6 +35,7 @@ Wry, self-mocking, quick.
 | Knows | Cersei offered her a place and was refused ('until he goes'); Cersei wants to know who | Ch. 002, exch. 0026 | 1 |
 | Knows | From Theon at the feast: 'Snow sniffs round her'; stable gossip: Jon sits with her each evening and goes to the Wall | Ch. 002, exch. 0026 | 1 |
 | Knows | He lied to Cersei: pointed her at Theon Greyjoy, and called the girl a lost ship-girl from the east | Ch. 002, exch. 0026 | 1 |
+| Knows | Warned Jon (day 35) of Cersei; did not tell him what he saw in the kitchens | Ch. 002, exch. 0038 | 1 |
 
 ## Relationship to the PC
 
