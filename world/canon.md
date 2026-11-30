@@ -82,7 +82,7 @@
 
 | Divergence | Canon version | Campaign version | Cause | Chapter |
 |------------|---------------|------------------|-------|---------|
-|            |               |                  |       |         |
+| Radiant energy and wights | Fire (and dragonglass, Valyrian steel) are the known ways to destroy wights; there is no radiant power in Westeros | Radiant energy, which comes only from outside Westeros (the PC), is especially effective against wights, which count as undead; the Others are not undead and take radiant damage only as ordinary damage. Westerosi lore is unchanged: nobody in Westeros knows this | Player decision (OOC), 2026-11-30 | 001 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
 

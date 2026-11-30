@@ -20,3 +20,4 @@
 | 2026-11-30T07:46:35Z | `secrets/secrets.md` | 4f954c69a0be |
 | 2026-11-30T07:46:37Z | `world/rules.md` | 55ade21248e7 |
 | 2026-11-30T14:55:04Z | `world/rules.md` | 5e5cd2eff527 |
+| 2026-11-30T14:55:06Z | `world/canon.md` | ad98639a24f8 |
