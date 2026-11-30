@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0005, 2026-11-30T14:39:06Z
+- **Last checkpoint:** Exchange 0006, 2026-11-30T14:45:51Z
 - **Gaps:** none
 
 ---
@@ -1408,6 +1408,36 @@ And on the step of the dais, at Father's feet, with the harp still in her lap, t
 <!-- /exchange 0005 -->
 
 <!-- session resumed at 2026-11-30T14:38:54Z | marker-id: resume:1373e436-d0ab-4ef0-ac29-391800880ea2 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0006
+<!-- exchange: 6 | id: d4f5a7b5-cc45-4d35-9e43-762864f06066 | kind: ooc | label: captured | sha256: cd4fac4fb29444a13444c440860d51c52e1137eaf3d0e1fda39ccf8e6f219fe7 | time: 2026-11-30T14:39:18Z -->
+
+**Player:**
+
+> ((A detail, Aviel, coming from Faerun has history and knowledge with the undead. And her being a paladin with radiant dmg, is well versed in killing them. The book say fire is the way to hurt them, but I have decided that is because Westeros doesn't have radiant energy available, which would be even more effective))
+
+**GM:**
+
+((OOC: Agreed, and it fits her. Here's how I'd record it. One part needs your ruling first.
+
+**What I'll record**
+
+1. **Her past (your call as the PC's player).** Growing up in Baldur's Gate and training with the Flaming Fist, she learned a lot about the undead: what they are, how they're put down, and that radiant light is what they fear most. This goes in her dossier as background knowledge. She knows Faerûn's undead, not Westeros's: when she first meets a wight she'll recognise the kind of thing it is, not its local name or lore.
+2. **World fact (accepted).** Westerosi wisdom says fire is the way to hurt the dead because Westeros has no radiant power of its own. Radiant energy works on them, and works better than fire. Wights are undead under her rules: her radiant damage hurts them, Divine Smite deals its extra 1d8, and Divine Sense picks them up. This is recorded as a campaign divergence and a precedent in her Abilities.
+
+**The ruling I need: what about the Others themselves?**
+
+In the books the White Walkers aren't really undead. They're living creatures of ice and cold that *raise* the dead, and dragonglass and Valyrian steel kill them. Choose one:
+
+- **(a)** Radiant is especially effective against both: Others as well as wights.
+- **(b)** Others are vulnerable to radiant the way they are to fire, but they aren't "undead" in her rules. So no extra 1d8 from Divine Smite, and Divine Sense doesn't detect them as undead. Wights still count as undead in full.
+- **(c)** Something else you have in mind.
+
+Second question: should her Divine Sense pick up wights at all? It would mean that within 60 ft she could sense a wight hidden among the living dead. I'm assuming yes, since that's how the ability is written.
+
+Once you answer, I'll draft the changes to `world/rules.md`, `world/canon.md` and her dossier, show them to you, and apply them only after you approve. Then play resumes at the supper table, with the deserter news just in and her eyes brightening.))
+
+<!-- /exchange 0006 -->
 
 ---
 
