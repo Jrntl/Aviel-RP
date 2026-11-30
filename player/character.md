@@ -14,7 +14,7 @@
 - **Born (place):** Baldur's Gate, on the Sword Coast of Faerûn. Not of this world.
 - **Race:** aasimar (Protector), *Volo's Guide to Monsters*
 - **Religion / faith:** none sworn. Her oath is her own, sworn to no god or order (Abilities → Oath of Redemption).
-- **Languages:** Faerûnian Common; Celestial; and the **Common Tongue of Westeros**, which she understands and speaks from her arrival, given her by whatever sent her. She does not know why she can.
+- **Languages:** Faerûnian Common; Celestial; and **every spoken tongue of this world** (player addition, 2026-11-30), given her by whatever sent her: the Common Tongue, Valyrian high and low, Dothraki, the Old Tongue of the First Men, the tongues of Essos, and the oldest and strangest, including the speech of the Others. **She does not know it.** She knows only that she understands the Common Tongue and does not know why. See Abilities → The gift of tongues.
 - **Social station:** none. A kitchen girl and tavern singer from Baldur's Gate's Lower City; in Westeros, a foreigner with no name, house or patron.
 
 ## Appearance
@@ -108,6 +108,12 @@
 | **Channel Divinity: Rebuke the Violent** | Once per short rest (shared), as a reaction when an attacker within 30 ft damages someone other than her: the attacker makes a Wisdom save or takes radiant damage equal to the damage it dealt (half on a success). | Redemption 3 |
 | **Sentinel Shield** (magic item) | While she holds it: advantage on initiative rolls and on Wisdom (Perception) checks. No attunement. | DMG; player, Session Zero |
 | **Hearth and Song** (background feature) | Any kitchen or common room will take her in for work, and people tend to talk to her while she cooks or sings. | Custom background; Session Zero |
+
+### The gift of tongues (player addition, 2026-11-30)
+
+- She understands and speaks every **spoken** language of this world from her arrival. She does **not** read this world's scripts (the letters look "almost" familiar; ch. 002).
+- **She does not know she has it.** Speech in any tongue simply comes to her as meaning. When she is addressed in a tongue, she answers in it without noticing, unless someone points it out or she has cause to notice.
+- It comes up only in play, naturally and with reason. Its source and purpose are GM-only.
 
 - **Prepared spells** (player, Session Zero 2026-11-30): *bless*, *cure wounds*, *shield of faith*, *detect magic*. Paladins have no ritual casting, so *detect magic* uses a spell slot.
 
