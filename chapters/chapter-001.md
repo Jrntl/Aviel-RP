@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0013, 2026-11-30T16:01:38Z
+- **Last checkpoint:** Exchange 0014, 2026-11-30T16:03:14Z
 - **Gaps:** Exchanges 0010 (see gap notes)
 
 ---
@@ -2065,6 +2065,59 @@ The agent also suggested adding "I won't use it on anybody here" (said of her sw
 Reply "approve dossier", or tell me what to change. The staged draft expires in 30 minutes; if it lapses I'll stage it again.))
 
 <!-- /exchange 0013 -->
+
+#### Exchange 0014
+<!-- exchange: 14 | id: 83a191c7-e847-428b-9e7a-e33efaf420be | kind: transcribed | label: jsonl-match | sha256: d245486ba2aa957d8e0fe11d8d6467bf689efca456e9378d355451f4175d996a | time: 2026-11-30T16:01:53Z -->
+
+**Player:**
+
+> 1. No text
+>
+> Slips
+> 1. If we adopt, that changes a lot of dates. What we have been doing with the caharacter that have been aged up is leaving their birth dates as they were in canon but aging them. Making it a bit blurry. 14-15 years would probably be the correct thing to say. I await your judgement on that and what is easier to keep consistent 
+> 2. Correct both
+> 3. Correct
+> 4. Correct
+> 5. Correct
+> 6. Correct
+> 7. Adopt
+> 8. Adopt
+> 9. Correct
+> 10. Correct, he should sit where he normally does until the royal visit
+> 11. Correct, the letter came from king's Landing, someone else. If it was from Lysa, Catelyn would have opened it instead of passing it to ned
+> 12. Adopt
+> 13. Adopt
+>
+> Approve dossier
+
+**GM:**
+
+((OOC: Your rulings are recorded and the knowledge records are updated. Three last changes need your approval before I close the chapter.
+
+**My call on slip 1:** keep the canon numbers. Catelyn has been Ned's wife fifteen years and in the North about fourteen; Jon has been at Winterfell about fourteen years; Theon has been a ward nine years. This matches how we already handle aged-up characters: canon birth dates and history stay put, and the gap between those and their adjusted ages is left blurry and never narrated. It's the easiest to keep consistent because every in-world date stays as the books have it. The two "twenty years" lines become "fourteen years". I've recorded this as a standing rule in `world/canon.md` so it binds later chapters.
+
+**Done (GM records):** the knowledge records are fixed for more than 20 characters. Theon, Harwin and Desmond no longer "know" Gared's quiet words. Catelyn knows the holdfast only through Bran. Ned and Catelyn now know the raven's news. New files for Ser Rodrik, Gared, Glover's men, Hullen, Hodor, and a GM-only file for Hesperiel. Relationships and current agendas are brought up to date.
+
+**Waiting for your approval:**
+
+1. **End-of-Chapter Notes, chapter 001.** These log nine corrections:
+   - C1: years (canon numbers)
+   - C2: Theon's nine years, "You were a boy then", Maron's blood
+   - C3: Jory wasn't at the Tower of Joy
+   - C4: three nights, not two
+   - C5: the pup she carried is Rickon's
+   - C6: "King's Wood" struck
+   - C7: Catelyn's memory; Ned built her sept
+   - C8: Jon at the end of the high table
+   - C9: the raven came under the king's seal, a crowned stag, so Catelyn didn't open it
+
+   They also log the five adopted slips, the gap in 0010 (with your statement that nothing was shown), and the two event rolls.
+2. **`world/canon.md`.** The "canon dates and spans" rule, the established facts from this chapter (the grove, Gage, the Stony Way, Gared's telling, the king's seal and so on), the nine retcons, and the five adopted errors.
+3. **Dossier follow-up.** Under her promises to Lord Eddard, add the line she spoke about her sword: *"I won't use it on anybody here."*
+
+Reply "approve" (or approve by number). Then I'll close the chapter: the transcript is marked complete, capture turns off and the session pauses. Reading copies are only made on request, so tell me if you'd like one for chapter 001. Chapter 001 still has no title, so name it whenever you like.))
+
+<!-- /exchange 0014 -->
 
 ---
 
