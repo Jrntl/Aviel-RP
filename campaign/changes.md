@@ -5,3 +5,4 @@
 | Time (UTC) | File | Proposal |
 |------------|------|----------|
 | 2026-11-30T07:22:42Z | `world/rules.md` | ae1293f49fb5 |
+| 2026-11-30T07:22:51Z | `player/character.md` | dc785c469562 |
