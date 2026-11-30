@@ -12,9 +12,9 @@
 
 | Item | Required | Status | Decided in section |
 |------|----------|--------|--------------------|
-| The PC's character dossier received and recorded: identity, appearance, personality, skills, any magical abilities, documented limitations | Yes | Undecided (drafted in the brief §3, for the player's approval) | `player/character.md` |
-| The PC's background and origins | Yes | Undecided (brief §3; parts GM-only to develop by design) | `player/character.md` → Background |
-| The PC's starting possessions, condition, and Knowledge at campaign start | Yes | Undecided (gear list open, brief §3) | `player/character.md` |
+| The PC's character dossier received and recorded: identity, appearance, personality, skills, any magical abilities, documented limitations | Yes | Decided 2026-11-30 | `player/character.md` |
+| The PC's background and origins | Yes | Decided 2026-11-30 (orphan, cook and singer; details left to the GM; parts GM-only by design) | `player/character.md` → Background |
+| The PC's starting possessions, condition, and Knowledge at campaign start | Yes | Decided 2026-11-30 | `player/character.md` |
 | Campaign start point (year AC, relation to book events) | Yes | Default (brief §2: 298 AC, about a month before the royal court reaches Winterfell) | `world/canon.md` → Campaign Start Point |
 | Premise, starting location, and political situation at start | Yes | Default (brief §2: found unconscious near Winterfell) | `campaign/state.md` → Campaign Setup; `world/canon.md` → Campaign Start Point |
 | Resolution system — general method | Yes | Default (to confirm) | Resolution System |
@@ -217,3 +217,4 @@
 |------|--------|-----------|
 | 2026-11-30 | Repository set up as a new campaign from Aeralith-RP (paused at exchange 0761), following `notes/new-campaign-brief.md`: engine copied (CLAUDE.md made character-neutral: novel mode and reading copies follow this file; a record check added to the pre-turn checklist); empty records; Aeralith's table rules, interactive-novel rules and roleplay rules carried over as defaults to confirm; Aeralith-specific rules (her romance, spell list, lessons, druid levels) not carried over; the brief's proposals (format, Return by Death, romance, no veils, record check, pacing) added as defaults. Nothing from Aeralith-RP's story carries over. | Player (setup request) |
 | 2026-11-30 | Session Zero: reading copies on request only; knowledge backfill and character-record updates at every END CHAPTER; milestone levelling, mainly up to the GM; time-skip event roll on every skip unless the player asks otherwise. | Player |
+| 2026-11-30 | Session Zero: Aviel's dossier, background (details left to the GM) and starting possessions, condition and Knowledge recorded in `player/character.md` (prepared spells *bless*, *cure wounds*, *shield of faith*, *detect magic*; Sentinel Shield bearing her eye); items marked Decided. | Player |
