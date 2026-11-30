@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0022, 2026-11-30T18:21:57Z
+- **Last checkpoint:** Exchange 0023, 2026-11-30T18:35:35Z
 - **Gaps:** none
 
 ---
@@ -1263,6 +1263,183 @@ Then she got up, and washed in the warm water, and tied her hair up under the fa
 <!-- /exchange 0022 -->
 
 <!-- session resumed at 2026-11-30T18:21:32Z | marker-id: resume:b43b3b87-9449-4726-88c8-51517a3636f0 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0023
+<!-- exchange: 23 | id: 543765eb-c508-431a-a541-7260171c066c | kind: transcribed | label: jsonl-match | sha256: e144ddc2c21010bcf275415a0b25662259b87a627bb7ec33c05bb02616a8a491 | time: 2026-11-30T18:23:14Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+The summons came an hour after sunrise, while she had her arms in a trough of dough to the elbow.
+
+It came in the person of a woman Aviel had never seen: tall and thin and pale, in grey silk with a crimson lion stitched small at the breast, her hair scraped back under a net so tight it pulled at the corners of her eyes. She stood in the kitchen doorway and looked at the kitchens of Winterfell the way Aviel had once seen a fine lady from the Upper City look at the Lower City fish market: holding her skirts a little off the floor, though there was nothing on the floor, and breathing through her mouth. The kitchen went quiet round her, one person at a time, the way a pond goes still when a heron lands.
+
+"The cook who made the honey cakes," the woman said. Her voice was very clear and carried. "Which of you is she?"
+
+Nobody said anything. Gage, at the big hearth, had gone a dark, unhealthy red. Sara, beside Aviel at the trough, had stopped breathing. Aviel looked at the woman, and at Gage, and at the dough on her arms, and then took her arms out of it, and wiped them on her apron, and said, "Me."
+
+The woman looked at her. Down, and then up. She did not seem impressed by anything she saw.
+
+"Her Grace the queen requests that you bring a dish of them to her chambers," she said. "Now."
+
+"There aren't any," said Aviel. "The king ate them all last night. There were two left, but I gave them to the little lord." She thought about it. "I could make more. It takes a while. They have to rise."
+
+The woman's thin mouth went thinner. "Then you will make more," she said, "and bring them. Her Grace will expect you before noon. I am Senelle, Her Grace's maid; ask for me at the door of the Great Keep." She turned to go. Then she turned back, and looked once more at Aviel, at the faded kerchief, at the floury apron; and something went across her face that might have been pity, or might have been curiosity, or might have been both. "Make yourself clean first," she said, more quietly. "Her Grace does not like to be kept waiting, and she does not like dirt."
+
+She went. The kitchen stayed quiet a moment longer. Then everyone began to talk at once.
+
+"You'll not go," said Gage, over all of them. He had come across from the hearth and was standing over her, huge and red and furious, with his cleaver still in his hand; she did not think he knew he was holding it. "Lord Eddard said. Lady Catelyn said. You keep to the kitchens."
+
+"It's the queen," said Sara, in a small voice. "You can't say no to the queen."
+
+"I can say no to any bloody southron—"
+
+"Gage," said Aviel.
+
+He stopped.
+
+"I'll go," she said. "It's only cakes. She wants cakes, and I'll bring her cakes, and then I'll come back." She looked up at him. "Lord Eddard said I'm not to sing in the hall or serve at the high table. He didn't say I can't bring cakes to the queen if she asks. And she asked. If I say no, it's you who'll get in trouble. Not me."
+
+Gage looked at her for a long moment. Then he swore, comprehensively, in a way she had not heard even the Flaming Fist's drill sergeants swear, and turned round and bellowed for Porther.
+
+---
+
+She went at the hour before noon, with a covered dish of honey cakes in her hands, still warm from the oven, and Porther at her back like a large and unhappy wall.
+
+She had washed. She had changed out of her flour-crusted apron into the plain rose-pink gown from her bag, because it was the cleanest thing she had, and put the gold over-tunic on top because the gown looked bare without it; and she had brushed her hair, a long time, and then tied it up again under the kerchief, carefully, every curl, so that nothing showed. Lady Catelyn had said. She had promised.
+
+The yard was full of strangers. Lannister men in crimson cloaks, lounging by the stables and dicing on the steps of the armoury. Baratheon men in gold. Grooms she did not know and squires and somebody's hounds and a great many horses, and three knights in white armour standing together by the gate of the godswood, talking. Two of them looked round as she went past. She did not look back. She kept her eyes on the dish, as Lady Catelyn had said, and her feet going, and Porther's heavy tread behind her; and they came to the door of the Great Keep, and there was Senelle, waiting, in her grey silk.
+
+"You," said Senelle to Porther, "will wait here."
+
+"M'lady—"
+
+"Her Grace receives no armed men in her bedchamber but her own Kingsguard. You will wait here." Senelle did not look at him again. She looked at Aviel. "Come."
+
+Aviel looked back at Porther. His broken face was very unhappy. She gave him the smallest smile she had, the one that meant *it's all right,* and went up the stairs after Senelle with the dish of cakes held in front of her like a shield.
+
+---
+
+**CERSEI**
+
+The girl was smaller than she had expected.
+
+That was the first thing, and it was something. Cersei had imagined, lying awake in the night beside Robert's snoring bulk with the reek of Ned Stark's wine on his breath, a great many things about the cook who had made her husband roar for more. She had imagined a Northern milkmaid, broad and rosy and bovine, with great soft breasts and a great soft smile; the sort of thing Robert liked best when he was drunk, which was always. Or a tavern slut, sly and painted, who knew exactly what she was doing with her honey and her ovens. She had imagined a dozen faces. She had not imagined a child.
+
+Not a child. Senelle had said so, and Cersei saw it herself, as the girl came in through the door of the solar with her dish: a woman grown, by her face, by the set of her mouth, by the hands on the dish, which were small and work-hardened and quite steady. But so small. So slight. Head and shoulders shorter than Senelle, shorter even than Myrcella, who was fourteen; she came in like a little bird and stopped just inside the door and stood there, with her covered dish, and dropped a curtsey that was not a lady's curtsey at all but a kitchen girl's bob, quick and awkward and sincere.
+
+"Your Grace," she said. "I brought the cakes."
+
+Her voice was low, and a little husky. Not Northern. Not anything Cersei could place.
+
+"Put them there," said Cersei. She did not rise. She sat in the window seat of the chamber the Starks had given her, which was the best in the Great Keep and still a damp stone box with a hearth that smoked, with the grey Northern light behind her and a cup of watered Arbor gold in her hand, and she watched the girl cross the room and set the dish down on the table by the hearth and lift the cloth from it. The smell of the cakes came across the chamber, honey and some warm foreign spice. Cersei did not look at them. She looked at the girl.
+
+"Take off your kerchief," she said.
+
+The girl went still.
+
+It was a very small stillness. Cersei saw it only because she had been looking for it; she had spent her whole life looking for it, in the faces of everyone who came before her, and she had become very good at seeing it. A hesitation. A thing withheld.
+
+"Lady Catelyn asked me to keep it on, Your Grace," the girl said. "While the court is here."
+
+"Did she." Cersei sipped her wine. "Lady Catelyn is not your queen."
+
+The girl looked at her for a long moment, with her eyes, which were—
+
+Cersei had been told about the eyes. Jaime had told her, and Senelle, and the steward who had brought her the gossip of the kitchens with her morning bread; and she had not believed it. She believed it now. She had been looking at her own eyes in a glass for thirty years, and Jaime's, and Joffrey's; she knew the most beautiful eyes in the Seven Kingdoms when she saw them, because she saw them every morning. These were not those. These were gold. Pure gold, unalloyed, like the gold in the deepest seams of Casterly Rock before it was ever smelted, gold with fire still in it, and lit from behind, and ringed with fine pale rays like the sun on a Targaryen tapestry. They were not human eyes. Cersei did not know what they were.
+
+Then the girl reached up, slowly, and untied the kerchief, and drew it off.
+
+The hair came down.
+
+Cersei had been told about the hair, too.
+
+She sat in the window seat with her cup in her hand and did not move. She was aware of Senelle, by the door, going rigid. She was aware of the light from the window behind her falling across the room and catching the hair as it fell, and of the hair taking the light and doing something to it, something Cersei had no word for: it was rose, and gold, and a pale burning colour like the sky above the sea at Casterly Rock in the first moments before dawn, all in one, and it fell and fell, in great soft unruly curls, past the girl's shoulders and her small breasts and her waist and her hips, and stopped there, finally, and lay, and moved a little when she breathed. It was too much hair. It was absurd. No woman on earth had hair like that.
+
+The girl stood in the middle of the chamber with the kerchief crumpled in her hand, and her eyes downcast, as Lady Catelyn had no doubt told her to keep them, and waited.
+
+*Queen you shall be,* said a voice in Cersei's head. An old voice, a cracked and wheezing voice that smelled of mud and toads and blood. *Until there comes another, younger and more beautiful, to cast you down and take all that you hold dear.*
+
+She had been ten years old. She had gone with Melara Hetherspoon and Jeyne Farman to the tent of the witch in the woods below Lannisport, on a dare, and the witch had tasted her blood and told her what she would be, and what she would lose. Melara had drowned in a well within the year. Cersei had made sure of it. And for twenty-two years since, Cersei Lannister had looked at every girl who came to court, every lord's daughter, every lovely wide-eyed creature in a new gown, and asked herself: *is it you?*
+
+She had never once been afraid. Not truly. They were nothing, all of them. Rosy little fools with their mothers' jewels and their fathers' hopes, and none of them could hold a candle to her. And this one was a cook. A kitchen girl from the Northern woods, with no name, with flour still in the creases of her knuckles, standing in Cersei's chamber in a gown a Lannisport fishwife would have been ashamed of.
+
+Cersei looked at her, and felt something she had not felt in twenty-two years, cold and small and sharp, at the very bottom of her belly.
+
+"Look at me," she said.
+
+The girl looked up.
+
+"How old are you?"
+
+"Two-and-twenty, Your Grace."
+
+Ten years younger. Ten years, and that hair, and those eyes, and that face, which was not a great beauty's face at all, not by the standards of the court: too round, too soft, too open, without one particle of artifice in it. Robert would not care. Robert had never cared for artifice. He had loved a wild Northern girl with flowers in her hair who rode like a man and laughed at him, and he had never forgiven Cersei for not being her.
+
+"His Grace was much taken with your cakes," Cersei said.
+
+"Thank you, Your Grace."
+
+"He asked to see you. Last night. Lord Stark would not let him." Cersei sipped her wine and watched the girl's face. Nothing changed in it. Not a flicker. "Did you know that?"
+
+"No, Your Grace."
+
+"You are Lord Stark's guest, I'm told. Not a servant. Found in his woods. And he has given you his protection."
+
+"Yes, Your Grace."
+
+"Why?"
+
+The girl thought about it. Cersei watched her do it; it was quite extraordinary. She did not hide it at all. She simply stood there in the middle of the queen's chamber and frowned, very slightly, and looked inward, as though Cersei had asked her a difficult sum.
+
+"Because he's kind," the girl said at last. "And because he's just. He says I'm a girl alone in a strange country, and he won't turn me out." She paused. "I think that's why, Your Grace. You could ask him."
+
+*Kind. Just.* Cersei almost laughed. Ned Stark, with his long grim face and his long grim honour and the bastard he had brought home from the war and set at his own table in front of his lady wife. Ned Stark was not kind. He was a fool, which looked the same from below.
+
+She set down her cup.
+
+"I'm going to make you an offer," she said. "Listen well, because I'll not make it twice." She leaned forward a little, into the light from the window, so the girl could see her face. Cersei knew exactly how her face looked in that light. She had studied it for years. "When the court goes south, you'll come with it. In my household. As my cook. You'll have a chamber of your own in the Red Keep, and silk to wear instead of that, and a hundred gold dragons a year, which is more than most knights in my husband's service see in five. And my protection." She smiled. "Which is somewhat greater than Lord Stark's."
+
+The girl looked at her. Her gold eyes had brightened, Cersei saw, very slightly. Not with greed; Cersei knew greed. With something else.
+
+"Thank you, Your Grace," the girl said. "That's very kind. But I can't."
+
+Cersei's smile did not move.
+
+"Can't," she said.
+
+"No, Your Grace. I'm sorry." She said it gently, as though it were Cersei she was sorry for. "I promised someone I'd stay here. Until he goes."
+
+*He.* Cersei filed it away. "And who is he?"
+
+The girl's face did something then, for the first time; something small, and private, and quickly hidden. It did not matter. Cersei had seen it.
+
+"A friend," the girl said. "Your Grace."
+
+Cersei leaned back into the window seat, and picked up her cup again, and looked at her for a long, long moment over the rim of it: at the hair, burning in the grey light, and the gold eyes, and the small soft open face that did not know how to hide anything except, it seemed, a name.
+
+"Very well," she said. "Put your kerchief back on. You may go."
+
+The girl tied her hair up again, quickly, with practised hands, and bobbed her little bob of a curtsey, and went to the door. At the door she turned, and said, "I hope you like the cakes, Your Grace," and then she was gone, and Senelle closed the door behind her, and Cersei was alone with the smell of honey and the smoke from the bad hearth.
+
+She sat a long while without moving.
+
+Then she rose, and crossed the room, and took one of the honey cakes off the dish, and looked at it. A little golden sun. She turned it over in her fingers. Then she dropped it on the floor of the chamber, and put her slippered heel on it, slowly, and ground it into the stones until it was crumbs.
+
+"Senelle," she said, without looking round. "Find my brother. Not Jaime. The other one."
+
+She would need to think about this carefully. She was Lord Stark's guest, and she was in Lord Stark's castle, and Robert loved Lord Stark better than his own brothers; she could not move in the open. Not here. But the North was a hard country. Its winters were cold and its roads were long and its woods were full of wolves, and girls who went out alone into them did not always come home.
+
+Cersei had waited twenty-two years. She could wait a little longer.
+
+<!-- /exchange 0023 -->
+
+<!-- session resumed at 2026-11-30T18:35:06Z | marker-id: resume:5c4cf368-fc4f-451f-8501-853165703943 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

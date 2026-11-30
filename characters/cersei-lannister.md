@@ -21,7 +21,7 @@ Cool, cutting.
 
 ## Motivations
 
-- **Current agenda:** Watching Robert's interest in the kitchen girl; spoke low to Jaime about it.
+- **Current agenda:** Remove the girl quietly: sent Senelle for Tyrion (to use him); nothing in the open in Ned's castle; 'girls who went out alone into [the woods] did not always come home'.
 - **Agenda last updated:** Ch 002, day 31
 
 ## Knowledge
@@ -30,6 +30,8 @@ Cool, cutting.
 |-----------------------------|--------|----------------------|------|
 | Knows | At the feast, day 31: the sun-shaped honey cakes were made by 'one of Gage's cooks… she'; Ned kept her from being fetched | Ch. 002, exch. 0021 | 1 |
 | Knows | Robert wanted the cook fetched; looked at the kitchen door | Ch. 002, exch. 0021 | 1 |
+| Knows | Day 32, her solar: saw the girl unkerchiefed (hair, eyes); 22; Ned's guest because 'he's kind… just'; refused a place as queen's cook in the Red Keep (100 dragons a year) because 'I promised someone I'd stay here. Until he goes'; 'A friend' | Ch. 002, exch. 0023 | 1 |
+| Believes | She may be the 'younger and more beautiful' queen of Maggy's prophecy | Ch. 002, exch. 0023 | 1 |
 
 ## Relationship to the PC
 

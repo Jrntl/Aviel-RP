@@ -29,6 +29,7 @@ Gruff; runs his kitchen hard.
 | Knows | Her sun-shaped honey cakes; told the bakehouse to do as she says | Ch. 002, exch. 0016 | 1 |
 | Knows | She wears a faded blue kerchief over her hair since day 15 | Ch. 002, exch. 0017 | 1 |
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
+| Knows | The queen summoned her with cakes; she went | Ch. 002, exch. 0023 | 1 |
 
 ## Relationship to the PC
 

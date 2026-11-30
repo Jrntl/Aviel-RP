@@ -38,3 +38,4 @@
 | Joffrey Baratheon | joffrey-baratheon.md | Crown prince | Alive | 002 | 002 | Canon |
 | Sandor Clegane | sandor-clegane.md | Joffrey's shield | Alive | 002 | 002 | Canon |
 | Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 002 | Canon |
+| Senelle | senelle.md | Queen's maid | Alive | 002 | 002 | Canon (minor) |

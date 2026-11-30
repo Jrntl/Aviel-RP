@@ -83,7 +83,7 @@
 |--------------------|------------|------|----------|-----------|---------------|
 | The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | (advanced to day 4: unchanged) In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
 | Her worth | Theon Greyjoy | Revenge and profit | She refused his salt-wife offer (night of day 13, ch. 002, exch. 0016) | When the court arrives, sell what he knows of her (the tree, the bag, the eyes, 'back from the dead') to Jaime or Tyrion Lannister | Ch 002, day 13 |
-| The cook who pleased the king | Cersei Lannister | Know what Robert wants before he takes it | Saw Robert praise the cakes and ask 'is she pretty'; spoke to Jaime | Have someone look at the kitchen girl | Ch 002, day 31 |
+| The cook who pleased the king | Cersei Lannister | Be rid of her (Maggy's prophecy) | Day 32: interviewed her; offer refused ('until he goes'); ground a cake underfoot; sent for Tyrion | Use Tyrion to learn who 'he' is; arrange an 'accident' outside Ned's walls when she can | Ch 002, day 32 |
 | Theon's debt | Theon / Tyrion | Theon: a Lannister owes him | Told Tyrion all at the feast | Tyrion decides what to do with it | Ch 002, day 31 |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | Raven arrived day 4; the court is on the kingsroad, under a month away | Arrives about day 30 | Ch 001, day 4 |
 
