@@ -2144,6 +2144,7 @@ Reply "approve" (or approve by number). Then I'll close the chapter: the transcr
 - **C8** (exch. 0002 / 0005, agreed 2026-11-30): Jon normally sits with the family at the high table until the royal visit. "Jon at the far end below the salt with the squires" (0002) and Sansa's "Below the salt… among the squires" (0005) read **at the end of the high table**.
 - **C9** (exch. 0011, agreed 2026-11-30): The letter came from King's Landing under the **king's seal** (the crowned stag), addressed to Ned, which is why Catelyn did not open it. "The wax was blue, and the seal was a falcon" and "It's Lysa's seal" read **the wax was gold and black, the seal a crowned stag** and **"It bears the king's seal."**
 
+- **C10** (exch. 0005, agreed 2026-11-30): Sansa's supper section understated her beauty. "It was not even that she was prettier. Sansa was not sure she was. She was so small, and so plain in her plain dress, and her face was round and soft as a child's" reads: **"It was not even that she was prettier, though she was; Sansa had known it the moment she saw her close, and hated knowing it. She was so small, in her plain dress, and her face was soft and lovely as a carved angel's in a sept window"**. Her appearance is an extreme, soft, celestial beauty (player, 2026-11-30).
 **Adopted (become campaign fact; see `world/canon.md`):**
 
 - A1 (0005/0009): the holdfast belongs to a **Glover vassal**, on a minor road called the **Stony Way**, half a day north-east of Winterfell (campaign inventions).
