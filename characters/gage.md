@@ -25,6 +25,7 @@ Gruff; runs his kitchen hard.
 |-----------------------------|--------|----------------------|------|
 | Knows | She showed calluses and a cook's burn; does onions, rolls fine pastry, made spiced apple pies; he tasted and said 'Hm' | Ch. 001, exch. 0005 | 1 |
 | Knows | She came by way of the glass garden with thyme: 'I got lost'; he called her 'a lordling's pet with hair like a sunset' | Ch. 001, exch. 0005, day 3 | 1 |
+| Knows | Day 5: the king is coming with ~300; she said yes to 'a pie for three hundred' and did geese (forty) | Ch. 002, exch. 0015 | 1 |
 
 ## Relationship to the PC
 

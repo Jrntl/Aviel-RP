@@ -28,3 +28,6 @@
 | Glover's men | glover-men.md | Glover vassal | Alive | 001 | 001 | Original |
 | Hullen | hullen.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
 | Hesperiel (GM-only) | hesperiel.md | — | Bound | 001 | 001 | Original |
+| Rickon Stark | rickon-stark.md | House Stark | Alive | 002 | 002 | Canon |
+| Old Nan | old-nan.md | Winterfell | Alive | 002 | 002 | Canon |
+| Sara | sara.md | Winterfell kitchens | Alive | 002 | 002 | Original |

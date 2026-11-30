@@ -1,0 +1,22 @@
+# Sara
+
+- **Full name / titles:** Sara, kitchen girl of Winterfell (freckled)
+- **Canon or original:** Original
+- **Status:** Alive
+- **First appeared:** Chapter 002
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|---|---|---|---|
+| Knows | The king's coming; claims her da fought on the Trident in Lord Stark's host; plucked geese beside Aviel and saw Jon with her | Ch. 002, exch. 0015 | 1 |
+
+## Relationship to the PC
+
+- **Attitude:** Friendly, gossipy
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---|---|---|
+| 002 | First on-page | exch. 0015 |

@@ -29,7 +29,9 @@ Low, clear, "like a struck bell under water"; tender, possessive; calls her "my 
 | The girl she saved lived | 0002 | 1 |
 | This world is beyond any Sword Coast god's reach; only he can reach her; she probably can't go home | 0002 | 1 |
 | The world is cruel; be careful with kindness; don't tell them what she is or about him. She promised only 'to be careful' | 0002 | 1 |
+| Third dream (night of day 4): held her while she wept for the deserter: 'You did well. You did what you could.' | 0015 | 1 |
 | Ned is just: be grateful and careful; 'the lady will not' be fair; jealous aside about Jon | 0005 | 1 |
+
 
 ## History in Campaign
 

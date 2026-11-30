@@ -49,6 +49,10 @@ House Stark (and per book canon).
 | Knows | Six pups: she found five, Jon the white one; Jon's 'I am no Stark'; her 'White like snow… For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
 | Believes | She kept her word at the holdfast (counts the singing as kept), and it cost her; did what septons could not | Ch. 001, exch. 0011 | 1 |
 | Knows | Raven from King's Landing under the king's seal: Jon Arryn is dead; Robert comes north with his court, within the month | Ch. 001, exch. 0011, day 4, godswood | 1 |
+| Knows | From Aviel in the solar (day 5): Gared's full account (cold; horses screaming; pale things 'never men'; Ser Waymar Royce went to them and got up); in her city the dead are put down with fire, oil, cutting, the head; 'other things' she would not name; she thinks Gared saw what he said | Ch. 002, exch. 0015, day 5 | 1 |
+| Knows | Benjen's last letter (before the campaign): wildlings moving in numbers, some running from something they would not name | Before day 1 | 1 |
+| Knows | She asked leave to teach Arya with a stick; he said 'Not now… Ask me again, when they've gone' | Ch. 002, exch. 0015 | 1 |
+| Knows | Catelyn's warning: Robert's way with women; she will be in the castle; 'Do you mean to keep it? Against the king?' | Ch. 002, exch. 0015 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

@@ -43,6 +43,7 @@ House Stark (and per book canon).
 | Knows | Via Ned: she kept her word and it cost her; Ned has never seen Jon look so either | Ch. 001, exch. 0011 | 1 |
 | Knows | Saw Jon's look at her in the yard on the return, day 4 | Ch. 001, exch. 0011 | 1 |
 | Knows | The raven: Jon Arryn dead; the king coming within the month | Ch. 001, exch. 0011 | 1 |
+| Knows | She spent the better part of an hour in Ned's solar after supper, day 5 | Ch. 002, exch. 0015 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

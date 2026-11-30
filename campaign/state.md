@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
-**Last checkpoint:** Exchange 0014, 2026-11-30T16:03:14Z
-**Last saved exchange:** 14
+**Last checkpoint:** Exchange 0015, 2026-11-30T16:31:39Z
+**Last saved exchange:** 15
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 8th moon, 4th day
+- **Moon / day:** 8th moon, 5th day
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 4
+- **Campaign day:** 5
 - **Time of day:** evening
 
 ## Current Location
@@ -50,7 +50,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Chapter 002 opens on the evening of day 4 at Winterfell, the party just home.
+Day 5 night: Catelyn has asked Ned whether he will keep his word to Aviel against the king.
 
 ## Thread Register
 
@@ -62,8 +62,9 @@ Chapter 002 opens on the evening of day 4 at Winterfell, the party just home.
 | Hesperiel's warnings | 001 | active | Hesperiel | 001 | Be careful with kindness; don't tell what she is or of him |
 | The deserter's tale: white walkers; the boy lord got up | 001 | active | Jon, Ned | 001 | She believes it; told Jon of fire and light |
 | Her sword in the armoury | 001 | active | Ned, Ser Rodrik | 001 | Returned when Ned is satisfied |
-| Arya's sword lessons | 001 | active | Arya, Ned | 001 | She promised to ask Lord Eddard |
-| The direwolf pups | 001 | active | Stark children, Jon | 001 | She carried Bran's pup home |
+| Arya's sword lessons | 001 | active | Arya, Ned | 002 | Ned: 'Not now… ask me again when they've gone' |
+| The direwolf pups | 001 | active | Stark children, Jon | 002 | She carried Rickon's pup home |
+| The king's coming (she knows: the Hand is dead, the king arrives within the month) | 002 | active | Ned, Gage | 002 | Kitchens preparing the feast |
 | Lady Catelyn's wariness | 001 | active | Catelyn | 001 | |
 
 ## Resolved Threads

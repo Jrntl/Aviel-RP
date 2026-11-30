@@ -58,6 +58,8 @@ House Stark; Robb above all.
 | Knows | 'White like snow… For Snow' | Ch. 001, exch. 0011 | 1 |
 | Knows | He told her Lady Catelyn is a Tully of Riverrun | Ch. 001, exch. 0004 | 1 |
 | Knows | (off-page) He told her of Arya: would rather a sword than a needle, looks like Father | before exch. 0005 | 1 |
+| Knows | He told her he means to ask Benjen to take him to the Watch; she: 'That's not enough… Not if they're getting up' (a thousand men for three hundred miles) | Ch. 002, exch. 0015, day 5, kitchen yard | 1 |
+| Knows | She gave Rickon his pup; she laughed aloud | Ch. 002, exch. 0015 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
