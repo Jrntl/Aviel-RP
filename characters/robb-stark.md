@@ -49,6 +49,7 @@ House Stark.
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
 | Knows | The pups: each carried one; Jon's 'five trueborn children' speech; the white pup; her 'For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
 | Knows | From Jon: Theon went to her bakehouse at night with the salt-wife offer; he spoke to Theon; told Catelyn | Ch. 002, exch. 0017, day 15 | 1 |
+| Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

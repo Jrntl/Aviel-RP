@@ -28,6 +28,7 @@ Gruff; runs his kitchen hard.
 | Knows | Day 5: the king is coming with ~300; she said yes to 'a pie for three hundred' and did geese (forty) | Ch. 002, exch. 0015 | 1 |
 | Knows | Her sun-shaped honey cakes; told the bakehouse to do as she says | Ch. 002, exch. 0016 | 1 |
 | Knows | She wears a faded blue kerchief over her hair since day 15 | Ch. 002, exch. 0017 | 1 |
+| Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 
 ## Relationship to the PC
 

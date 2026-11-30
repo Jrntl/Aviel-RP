@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0017, 2026-11-30T17:20:47Z
+- **Last checkpoint:** Exchange 0018, 2026-11-30T17:38:01Z
 - **Gaps:** none
 
 ---
@@ -699,6 +699,145 @@ Catelyn stood in the hot bakehouse with her hand on the door, and could not, for
 <!-- /exchange 0017 -->
 
 <!-- session resumed at 2026-11-30T17:20:22Z | marker-id: resume:6cb6986d-f34f-4b62-b202-a923a25cb8ad | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0018
+<!-- exchange: 18 | id: f741a0af-0672-4c49-a2cd-293d9725e62b | kind: transcribed | label: jsonl-match | sha256: 9392da57bccdcace14effd6f9b8dd9f7fe0be6ba57775087aab89b6061c4c42a | time: 2026-11-30T17:22:00Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((The d100 of 27 is a second roll for the same remaining stretch, under the same 90% chance: something else happens before the court arrives.))
+
+---
+
+**LUWIN**
+
+The girl came to the turret on the twentieth day of the moon, in the grey hour after the kitchens' midday rush, with her hair in a faded kerchief and a rolled map under her arm.
+
+Luwin had asked for her through Gage. He had not asked Lord Eddard. He told himself that was because Lord Eddard had a dead foster-father to grieve and a king to prepare for, and need not be troubled with an old man's curiosities; and that was true. It was also true that Luwin had a fair idea what Lord Eddard would have said, and what Lady Catelyn would have said after him, and that he had served House Stark long enough to know when it was wiser to ask forgiveness than leave.
+
+He was not a credulous man. Forty years at the Citadel and at Winterfell had seen to that. He had forged eleven links of his chain, and one of them was Valyrian steel, the link of the higher mysteries, which he had studied for three years in Oldtown under Archmaester Marwyn in the days when he was young and foolish enough to think there might be something in them. There had not been. He had spent three years with candles that would not light and spells that would not answer, and come away with a grey link and a cold certainty: whatever magic had once been in the world, it was gone. The dragons had taken it with them when they died. What remained was hedge-wizards and mummers' tricks and the credulity of frightened men.
+
+He had believed that for thirty years. He had held a candle to this girl's eyes in this very turret, and taken the candle away, and watched them go on burning in the dark of his stair.
+
+"Sit," he said, "please, child," and she sat, on the stool across his table, among the scrolls and the jars and the bones of a wolf's paw he had been articulating with wire for Bran, and looked about her with frank, delighted interest, as though she had been brought into a treasure-house.
+
+"You've so many books," she said.
+
+"Not so many. You should see the Citadel." He found he was smiling at her. People did, he had noticed; he had noticed it in himself and in Gage and in the guardsmen, and had made a note of it, privately, among his other notes. "Can you read, child?"
+
+"A bit. Slowly. Cook taught me my letters so I could read the receipts, but I'm not good at it." She looked at the nearest scroll, upside down, frowning. "I can't read that. Is it in another tongue?"
+
+Luwin looked at the scroll. It was an inventory of Winterfell's stores of salt fish, in his own neat Common hand.
+
+"No," he said slowly. "It's the Common Tongue. The same we're speaking now."
+
+She looked at it again, harder. Her brows drew together. "It isn't," she said, puzzled. "I mean—I know it's what you're speaking. I can hear it's the same. But the letters aren't the same letters. They're—" She tilted her head. "They're almost. Like when you see someone across the market you think you know, and then they turn round."
+
+Luwin was quiet a moment. Then he took a clean sheet and a quill and dipped it and pushed them across the table to her.
+
+"Write your name," he said. "However you write it."
+
+She did. Slowly, carefully, with her tongue a little between her teeth, the way Rickon did his letters. Five marks, which were not letters Luwin knew, though they looked as though they ought to be; they had the shape of letters, the strokes and the curves, and his eye kept sliding across them looking for a foothold and finding none. Then she pushed the sheet back.
+
+"Aviel," she said.
+
+He looked at it a long time. Then he unrolled the map she had brought, and laid it flat with the wolf's-paw bones to hold the corners, and looked at that.
+
+He had seen it once already, briefly, the night she came, when Robb brought it to him. He had not had time then to study it. He studied it now, with his lens, for the best part of an hour, while the girl sat across from him and did not fidget, and answered every question he asked. That was the coast, there, the Sword Coast. That was the city, Baldur's Gate, on the river, the Chionthar. That was Waterdeep, to the north, which was even bigger, though she had never been. That was the High Moor, and those were the Cloud Peaks, and that was the sea, the Trackless Sea, which went on to the edge of the world, or so they said. She named every place he pointed to, though she could not read the names, and she named them without hesitation, as a child names the streets of the town it was born in.
+
+It was a good map. That was what troubled him most. It was not a mummer's prop or a madwoman's scribble. It was a working map, worn at the folds, with a merchant's notes in the margins and a ring left by somebody's wet cup in one corner; it was drawn to a scale, with care, by someone who knew the craft. The rivers ran downhill. The mountains threw the rivers the right way. The coast had the ragged, honest look of a coast that someone had sailed along and measured. There was no such coast in the world. Luwin had seen every map the Citadel possessed, of Westeros and of Essos and of the Summer Isles and of the edges of Sothoryos, and the rumoured shores of Ulthos, and the coasts of the Shivering Sea. There was no such coast.
+
+"Child," he said at last. He put down the lens. "Would you let me copy this? Not keep it. Only copy it. I'll take great care. And the letters on it, and your name."
+
+She considered him. "Why?"
+
+He thought about how to answer. He had been a maester for forty years, and he had learned that most people asked *why* in order to be told something that would make them feel safe. This girl did not, he thought. She asked because she wanted to know.
+
+"Because I don't understand it," he said honestly. "And I'd like to. And there is a man at the Citadel, in Oldtown, far away in the south, who might. He was my teacher once. He knows things about the world that most maesters think are foolishness." He paused. "I'd like to write to him. About the map. About the letters. And about your eyes, if you'll allow it."
+
+She was quiet. He saw something cross her face, a shadow, gone again; he did not know what. Then she said, slowly, choosing it: "Will it hurt anyone? If you write to him?"
+
+"I don't believe so."
+
+"Will he come here?"
+
+"I very much doubt it. He's an old man, and Oldtown is a thousand leagues off."
+
+She thought about that too. Then she nodded.
+
+"All right," she said. "You can copy it. Only be careful at the fold, there, by the Gate. It's nearly worn through."
+
+---
+
+He spent three days on it, by candlelight in the evenings, when the castle had gone to its beds; he had nothing else to give the work, with the king coming, but those hours. He copied the coast and the rivers and the mountains and every one of the strange near-letters, each in its place, and the five marks of her name. He wrote a letter to go with it. It was a long letter, and he rewrote it four times, and in the end it said much less than he knew, because he did not know how to say the rest without sounding like a fool or a madman. He wrote of the grove and the tree. He wrote of the eyes. He wrote of the warmth of her hands and the absence of any fever, and that she said, plainly, that she had died. He did not write of the bag. He did not know how.
+
+On the twenty-fourth day of the moon, in the grey before dawn, he climbed to the rookery himself and chose the strongest of the Oldtown ravens, and tied the oilcloth packet to its leg with his own fingers.
+
+*To Archmaester Marwyn, of the Citadel. From Luwin, maester of Winterfell, who was once your student. I would be grateful for your thoughts.*
+
+He stood at the rookery window a long time after the bird had gone, watching the dark speck of it go south over the walls and the wolfswood and the white curls of steam rising from the springs, until he could not see it any more. Then he went down to break his fast, and found himself, for no reason he could name, uneasy all that day.
+
+---
+
+**AVIEL**
+
+She asked him on the twenty-seventh night of the moon, on the kitchen step.
+
+She had been carrying it for eleven days. Since the bakehouse, and the Lady Catelyn's face, very white, with her hand on the door. *If you are his friend, you'll not make it harder for him.* Aviel had promised. She had meant it. And then she had gone back to her ovens and her pies and her bread and thought about it, every day, for eleven days, slowly, the way she had to think about anything that mattered: turning it over, and over, looking at all its sides.
+
+She did not know what made it harder for Jon. That was the trouble. Lady Catelyn had seemed to think Aviel would know, and Aviel did not. She did not know if it was her sitting on the step with him in the evenings, or her singing, or her taking the wooden wolf, or her being here at all. She did not know if it was anything she could stop doing. She did not want to guess wrong. Guessing wrong about people was how you hurt them.
+
+So in the end she did what she always did, when she did not know a thing. She asked.
+
+"Jon," she said. "Do I make it harder for you?"
+
+He had been looking at the white wolf. It was asleep across his boots, as it often was now; it had grown so much in the weeks since the stream that it was the size of a hound puppy and still growing, still silent, white as new snow in the dusk. He looked up at her. There was a pink scar above his ear now, where the cut had been, half-hidden by his hair. He looked at her for a long time, and she saw him not understand, and then understand.
+
+"Who said that to you?" he said quietly.
+
+"Your lady—Lady Catelyn." She did not think it was a secret. "She said you're going to the Wall. That your father's decided it. And that I shouldn't make it harder for you, if I'm your friend. I promised I wouldn't." She looked at him. "But I don't know what makes it harder. So I'm asking. Is it me sitting here? Should I stop?"
+
+Jon was quiet so long that she thought he was not going to answer at all.
+
+The yard was nearly dark. Somewhere out beyond the kitchen wall a dog was barking, and someone was shouting at it, and over by the Great Keep somebody had lit the torches already, early, though the court was not yet come; the outriders had ridden in that afternoon, two of them, in gold and black, to say the king was four days off, and the whole castle had been in a fever since. The steam from the springs went up white against the purple sky. In her apron pocket, under her fingers, the little wooden wolf sat with its tail round its feet.
+
+"Yes," Jon said at last.
+
+She had expected it. She found it hurt anyway, under her breastbone, in a small sharp way she had not felt before. She nodded, and started to get up.
+
+"No—Aviel. Wait." His hand had come out and closed round her wrist. Not hard. He was not holding her there; she could have pulled away. He did not seem to know he had done it. "Sit. Please. Let me—I'm saying it wrong."
+
+She sat.
+
+"Yes," Jon said again. He was looking at his own hand on her wrist, as if it belonged to someone else. "It makes it harder. Everything about you makes it harder." He let go of her, slowly. "I've wanted the Wall since I was nine years old. I've never wanted anything else. There's nothing for me here. You know that. Robb will be lord, and I'll be the bastard, at the end of the table, and then below the salt, and then nowhere. On the Wall a man can be something. On the Wall nobody asks whose son you are." He stopped. "And now I sit on this step every evening, and I don't think about the Wall at all."
+
+Aviel did not say anything. She did not know what to say. She sat very still.
+
+"That's what makes it harder," Jon said. "Not anything you do. You don't do anything. You just—" He made a small, helpless movement with his hand. "You just sit here."
+
+"I could not sit here," she offered.
+
+He laughed. It was not much of a laugh; it came out of him short and rough, as if it surprised him. He looked at her then, properly, and his face in the dusk was very tired and very young, younger than she had seen it, and his eyes were grey. She saw it now, close to. Grey, dark grey, like the sea under clouds.
+
+"No," he said. "Don't. Please. I'd rather it was hard."
+
+She looked back at him. She thought about the Lady Catelyn's face. She thought about her promise. She thought about Hesperiel, in the light, every night, saying *don't give it to him, don't give it to anyone who's going away.* She thought about the old man in black in the mud of the holdfast, and the boy lord who got up, and a thousand men to hold three hundred miles. She did not know how to make all of them into one thing. She was not clever enough. She had never been clever enough.
+
+But Jon had asked her, plainly, as she had asked him. And she had never in her life known how to give anything but a plain answer back.
+
+"All right," said Aviel. "Then I'll keep sitting here. Until you go."
+
+The white wolf woke between them, and lifted its head, and looked at the two of them, first at one and then the other, with its red eyes; and then, for the first time any of them had heard, it made a sound. Not a whine, not a yelp. A low, soft, contented rumble, deep in its narrow chest, like a cat by a fire.
+
+Then it put its head back down across Jon's boots, and went to sleep again.
+
+<!-- /exchange 0018 -->
+
+<!-- session resumed at 2026-11-30T17:37:28Z | marker-id: resume:3290da87-974e-4f24-8945-5e445691c962 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

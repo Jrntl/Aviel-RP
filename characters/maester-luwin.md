@@ -39,6 +39,8 @@ House Stark (and per book canon).
 | Knows | No Baldur's Gate or Sword Coast in any of his books | Ch. 001, exch. 0004 | 1 |
 | Knows | Showed her the guest house; told her the springs heat Winterfell all year | Ch. 001, exch. 0005 | 1 |
 | Knows | A raven from King's Landing under the king's seal came; he gave it to Lady Catelyn unopened | Ch. 001, exch. 0011 | 1 |
+| Knows | Turret, day 20: she cannot read Westerosi letters ('almost… like someone across the market'), though she speaks the Common Tongue; wrote her name in unknown script; named every place on her map (Sword Coast, Baldur's Gate, Chionthar, Waterdeep, High Moor, Cloud Peaks, Trackless Sea); a true working map of no known coast. Copied it with her leave | Ch. 002, exch. 0018 | 1 |
+| Knows | Sent the copy and a letter (grove, tree, eyes, warmth, 'she says she died'; not the bag) to Archmaester Marwyn by raven, dawn of day 24 | Ch. 002, exch. 0018 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

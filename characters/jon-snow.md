@@ -64,6 +64,8 @@ House Stark; Robb above all.
 | Knows | He carved and gave her a small wooden direwolf sitting with its tail round its feet (day 12) | Ch. 002, exch. 0016 | 1 |
 | Knows | She told him (day 14 evening) of Theon's salt-wife offer; asked 'Please don't'; he said 'All right' | Ch. 002, exch. 0017 | 1 |
 | Knows | Lost a practice bout to Theon (day 15), cut above the ear; Theon: 'Is that what she's paying you with?… she said no to me'; banned from the yard three days; Robb: 'Not yours, Jon' | Ch. 002, exch. 0017 | 1 |
+| Knows | Day 27, kitchen step: she asked 'Do I make it harder for you?'; told him Catelyn said so; he said yes, 'Everything about you makes it harder… I sit on this step every evening, and I don't think about the Wall at all… I'd rather it was hard'; she: 'Then I'll keep sitting here. Until you go.' Ghost rumbled for the first time | Ch. 002, exch. 0018 | 1 |
+| Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

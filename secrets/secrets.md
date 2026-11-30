@@ -89,6 +89,7 @@
 | Day 3, evening | A Glover rider reaches Winterfell: a Night's Watch deserter (Gared) taken on the Stony Way, held at a holdfast half a day north-east | Winterfell's hall | Canon clock |
 | Day 4, morning | Gared, deserter of the Night's Watch, beheaded by Lord Eddard at a Glover holdfast on the Stony Way; told Aviel he saw the white walkers and thought he saw Ser Waymar get up. On the way home the party finds a dead direwolf and her pups | Ned's party | Canon clock |
 | Day 4, evening | A raven reaches Winterfell: Jon Arryn is dead; King Robert rides north with his court and will arrive within the month. Ned and Catelyn read it in the godswood | Ned, Catelyn, Luwin | The royal progress north |
+| Day 24, dawn | Maester Luwin sends a raven to Archmaester Marwyn at the Citadel: a copy of her map, her written name, and a letter on the grove, tree, eyes, warmth and her claim to have died | Luwin | Luwin's letter |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
@@ -101,6 +102,7 @@
 | The king rides north | King's Landing, before day 1 | Raven to Winterfell; the progress itself; heralds | Lands along the kingsroad | That Robert comes to visit his old friend; that he means to name Ned Hand (rumour at court) | **Reached Winterfell day 4 evening**; the household and Wintertown within days |
 | A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | Winterfell, day 2: the whole castle (Harwin's tale, then gossip of her arrival); Wintertown next | Grove, bleeding tree, hounds, eyes that shine, porridge | Wintertown and nearby holdfasts within days; Glover's men saw her on day 4, so Deepwood Motte within a week or two |
 | A deserter's tale: white walkers beyond the Wall; the dead lord 'got up' | Gared, Stony Way, day 4 | Ned's party; Glover's men; gossip | Winterfell, a Glover holdfast | Mad talk to most; Aviel believes it | Wintertown and Deepwood within days; Benjen when he comes south |
+| Luwin's letter: a girl from no known land, eyes that burn, a map of no known coast | Winterfell, day 24 | Raven to Oldtown | In flight | Plain account to Marwyn | Oldtown in about two weeks; Marwyn's interest, and possibly Citadel gossip, after |
 
 ## Revealed Secrets [persists]
 

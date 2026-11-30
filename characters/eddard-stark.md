@@ -55,6 +55,7 @@ House Stark (and per book canon).
 | Knows | Catelyn's warning: Robert's way with women; she will be in the castle; 'Do you mean to keep it? Against the king?' | Ch. 002, exch. 0015 | 1 |
 | Knows | Decided (night of day 5): keep his word; she keeps to the kitchens, no singing in hall nor serving at the high table while the court is here, Porther at her door; he will ask Robert himself if needed. Refused to send her to White Harbor or the Mollens' holdfast. Will speak to Benjen about Jon taking the black | Ch. 002, exch. 0016 | 1 |
 | Knows | The fight and its cause (Theon's offer), day 15: 'Gods, Cat. You were right.' | Ch. 002, exch. 0017 | 1 |
+| Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
