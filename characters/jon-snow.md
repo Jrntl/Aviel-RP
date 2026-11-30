@@ -60,6 +60,8 @@ House Stark; Robb above all.
 | Knows | (off-page) He told her of Arya: would rather a sword than a needle, looks like Father | before exch. 0005 | 1 |
 | Knows | He told her he means to ask Benjen to take him to the Watch; she: 'That's not enough… Not if they're getting up' (a thousand men for three hundred miles) | Ch. 002, exch. 0015, day 5, kitchen yard | 1 |
 | Knows | She gave Rickon his pup; she laughed aloud | Ch. 002, exch. 0015 | 1 |
+| Knows | Evenings on the kitchen step, days 6–13: he told her of Winterfell, the crypts, the Wall (700 ft of ice) and the Watch's vows; she told him of Pip, the little girl whose voice she heard going up the cellar stairs ('I think so… It's what I would do') | Ch. 002, exch. 0016 | 1 |
+| Knows | He carved and gave her a small wooden direwolf sitting with its tail round its feet (day 12) | Ch. 002, exch. 0016 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

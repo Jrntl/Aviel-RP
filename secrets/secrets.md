@@ -75,7 +75,7 @@
 | Plot / consequence | Instigator | Goal | Progress | Next step | Last advanced |
 |--------------------|------------|------|----------|-----------|---------------|
 | The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | (advanced to day 4: unchanged) In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
-| Her worth | Theon Greyjoy | Undecided: he sees her as priceless to a great lord, and thinks of his father, who sends no letters | A thought only (ch. 001, exch. 0003) | Watches; may speak of her in letters or to anyone who would pay; nothing yet | Ch 001, day 2 |
+| Her worth | Theon Greyjoy | Revenge and profit | She refused his salt-wife offer (night of day 13, ch. 002, exch. 0016) | When the court arrives, sell what he knows of her (the tree, the bag, the eyes, 'back from the dead') to Jaime or Tyrion Lannister | Ch 002, day 13 |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | Raven arrived day 4; the court is on the kingsroad, under a month away | Arrives about day 30 | Ch 001, day 4 |
 
 ## Off-Screen Developments
@@ -120,4 +120,5 @@
 | Bram Hollis | Dockhand of Baldur's Gate, Bhaal worshipper, her killer | Active Secrets |
 | Wait for Me at the Gate | A Baldur's Gate dockside song: a sailor's wife watches every evening for ships, none his | ch. 001 |
 | Sergeant Brask | Flaming Fist sergeant with one ear who taught her the sword after nearly two years of her watching | ch. 001 |
+| The Mollens' holdfast | A Mollen holdfast at the edge of the wolfswood (named by Catelyn) | ch. 002 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

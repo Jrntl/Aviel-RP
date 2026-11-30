@@ -44,6 +44,8 @@ House Stark (and per book canon).
 | Knows | Saw Jon's look at her in the yard on the return, day 4 | Ch. 001, exch. 0011 | 1 |
 | Knows | The raven: Jon Arryn dead; the king coming within the month | Ch. 001, exch. 0011 | 1 |
 | Knows | She spent the better part of an hour in Ned's solar after supper, day 5 | Ch. 002, exch. 0015 | 1 |
+| Knows | Ned's decision (above); his word that Jon will go to the Wall when Benjen comes | Ch. 002, exch. 0016 | 1 |
+| Believes | Robert never listened to anyone about a woman, not even Ned | Ch. 002, exch. 0016 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

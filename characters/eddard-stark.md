@@ -53,6 +53,7 @@ House Stark (and per book canon).
 | Knows | Benjen's last letter (before the campaign): wildlings moving in numbers, some running from something they would not name | Before day 1 | 1 |
 | Knows | She asked leave to teach Arya with a stick; he said 'Not now… Ask me again, when they've gone' | Ch. 002, exch. 0015 | 1 |
 | Knows | Catelyn's warning: Robert's way with women; she will be in the castle; 'Do you mean to keep it? Against the king?' | Ch. 002, exch. 0015 | 1 |
+| Knows | Decided (night of day 5): keep his word; she keeps to the kitchens, no singing in hall nor serving at the high table while the court is here, Porther at her door; he will ask Robert himself if needed. Refused to send her to White Harbor or the Mollens' holdfast. Will speak to Benjen about Jon taking the black | Ch. 002, exch. 0016 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

@@ -25,7 +25,7 @@ Glib, crude jests, ironborn pride; calls Jon 'bastard'.
 
 - **Wants:** to be taken seriously; women; to matter.
 - **Fears:** Ice; the heart trees (denied).
-- **Current agenda:** Watching her; weighing her worth; nothing acted on yet.
+- **Current agenda:** Humiliated by her refusal; means to sell what he knows of her to the queen's brothers (Jaime, or Tyrion 'very curious about anything strange') when the court comes.
 - **Agenda last updated:** Ch 001 end, day 4
 
 ## Loyalties and Allegiances
@@ -50,6 +50,7 @@ Himself; the Drowned God; an uneasy belonging at Winterfell.
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
 | Knows | The pups: each carried one; Jon's 'five trueborn children' speech; the white pup; her 'For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
 | Knows | Made the 'a stag killed a wolf… an omen' speech and offered to kill the pups | Ch. 001, exch. 0011 | 1 |
+| Knows | Offered to take her as his salt wife for 'protection' in the bakehouse, night of day 13; she refused: 'I don't want to be anybody's… I'm just mine… I think you mean it because you want to'; 'Then I'll say no myself… I've said it before. To worse than a king'; her eyes blazed | Ch. 002, exch. 0016 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

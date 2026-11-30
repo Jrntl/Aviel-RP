@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
-**Last checkpoint:** Exchange 0015, 2026-11-30T16:31:39Z
-**Last saved exchange:** 15
+**Last checkpoint:** Exchange 0016, 2026-11-30T17:02:01Z
+**Last saved exchange:** 16
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 8th moon, 5th day
+- **Moon / day:** 8th moon, 13th day
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 5
+- **Campaign day:** 13
 - **Time of day:** evening
 
 ## Current Location
@@ -50,7 +50,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Day 5 night: Catelyn has asked Ned whether he will keep his word to Aviel against the king.
+Night of day 13: Theon offered to make her his salt wife; she refused and sent him out of the bakehouse. Ned has resolved to keep her in the kitchens while the court is here.
 
 ## Thread Register
 
@@ -66,6 +66,8 @@ Day 5 night: Catelyn has asked Ned whether he will keep his word to Aviel agains
 | The direwolf pups | 001 | active | Stark children, Jon | 002 | She carried Rickon's pup home |
 | The king's coming (she knows: the Hand is dead, the king arrives within the month) | 002 | active | Ned, Gage | 002 | Kitchens preparing the feast |
 | Lady Catelyn's wariness | 001 | active | Catelyn | 001 | |
+| Theon's offer refused | 002 | active | Theon | 002 | He left angry |
+| Jon's carving; Hesperiel's jealousy | 002 | active | Jon, Hesperiel | 002 | |
 
 ## Resolved Threads
 

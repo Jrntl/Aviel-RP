@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0015, 2026-11-30T16:31:39Z
+- **Last checkpoint:** Exchange 0016, 2026-11-30T17:02:01Z
 - **Gaps:** none
 
 ---
@@ -304,6 +304,187 @@ He sat in the lamplight with Robert's letter on the table before him, blotted an
 <!-- /exchange 0015 -->
 
 <!-- session resumed at 2026-11-30T16:31:02Z | marker-id: resume:b583df7e-c80a-4092-91b1-68d0046211d4 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0016
+<!-- exchange: 16 | id: 293f2f28-7612-4be4-b007-915fd9fe7ec8 | kind: transcribed | label: jsonl-match | sha256: 5b00b7c77654e1d709b6735bcaaf88b76b41ffc773e86bd31a6e1dfe42883432 | time: 2026-11-30T16:33:21Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Time-skip roll for the days of preparation after the raven: Winterfell is busy, a week or more, 80%, plus 10% because several people have plans in motion that involve her: 90%. d100 = **60**. Something happens: the skip is interrupted.))
+
+---
+
+**CATELYN**
+
+"Yes," said Ned.
+
+He said it to the letter on the table, not to her. Then he turned in his chair, so that her hands slid from his shoulders, and looked up at her, and said it again.
+
+"Yes. I mean to keep it."
+
+"Against the king."
+
+"Robert is my friend, Cat. He's the best friend I have in the world. He'll not take what I ask him to leave." Ned's voice was very level. It was the voice he used in the hall, for judgements. "He's a great many things. He's a drunk and a whoremonger and he can't keep a coin in his purse for a day. But he's not a thief, and I'll not insult him by acting as though he were, before he's so much as come through the gate."
+
+Catelyn looked at him. Fifteen years she had been his wife. She knew every line of his face, every silence, every way he had of not saying a thing. And she knew, as she had known on the steps of the Great Keep on the day the girl rode in, that he did not believe it either. Not entirely. He wanted to.
+
+"He's not a thief," she said. "No. He doesn't need to be. He's the king. He doesn't steal things, Ned, they're given to him. Men give him their daughters, and their wives, and their sisters, and thank him for the honour. Who will give him this one? No one. She has no one to give her. She'll simply be there." She heard her own voice and made it softer. "And she'll smile at him. She smiles at everyone. You've seen it. She'll not know what she's doing, and he'll think he does."
+
+Ned was quiet.
+
+"Send her to White Harbor," Catelyn said. "Lord Wyman would take her, for your asking. Or to the Mollens' holdfast at the edge of the Wolfswood. Somewhere away from the kingsroad, for the month, until the court has come and gone. Tell her it's for her own sake. It is."
+
+"Alone? Among strangers? With that hair, on the road, with no sword and no one who knows her?" He shook his head slowly. "No. She's under my roof and my word. If I send her off, I give her to whoever's on the road. Here, at least, I can see her."
+
+"And Jon?"
+
+He went still. She had known he would.
+
+"Jon is one-and-twenty," Catelyn said. "And I've never seen him look at any woman as he looks at her. You said so yourself, two nights ago. Robert will see that too. So will the queen, and the queen's brothers, and every knight in the court with a tongue in his head. A bastard in love with a witch from the woods, at the Lord of Winterfell's own table, before the king." She held his gaze. "What will they make of that?"
+
+Ned did not answer for a long time. When he did, it was very low.
+
+"Jon will go to the Wall," he said. "He's asked me. He's asked me since he was a boy. When Benjen comes, I'll speak to him."
+
+Catelyn had wanted to hear that for fourteen years. She had prayed for it, in her sept, to the Mother and the Stranger both, some nights, and been ashamed of the prayer and prayed it anyway. Now Ned had said it, sitting in his solar with Robert's letter on his knee, and she found she was not glad. She found she was thinking of the boy's face in the yard on the day of the wolves, and the girl's small hand on the white pup's head. *For Snow.*
+
+"And the girl?" she said. "When the king comes?"
+
+"She'll keep to the kitchens," said Ned. "She'll not sing in the hall. She'll not serve at the high table. Gage will keep her by the ovens and Porther at her door, and when Robert's here she'll be nothing but one more cook among twenty. He'll be drunk by the second night and he'll not go into the kitchens. He never has, anywhere." He reached up and took her hand. "And if it comes to it, Cat, I'll stand between them. I'll ask him. He's my friend. He'll listen."
+
+She let him hold her hand. She did not say what she was thinking, which was that Ned Stark had stood between a great many things in his life, and had always believed that standing there would be enough; and that Robert Baratheon had never in his life listened to anyone about a woman, not even Ned, not even about Lyanna.
+
+---
+
+**AVIEL**
+
+The days went by in flour.
+
+There was more of it than she had ever seen. Wagons of it came up from the mills along the White Knife and the stores in Wintertown, and the bakehouse ovens burned day and night, and she stood at the long table with her sleeves rolled up from before dawn until long after dark and made things. Pies, of venison and of goose and of pork with apples. Pasties, with mutton and onion and barley. Bread, a hundred loaves a day, brown and white and seeded, so that her arms ached from the kneading and she slept, at night, with the shapes of loaves going on and on behind her eyelids. Gage roared and swore and threw a ladle at a spit-boy and once, on the fourth day, came and stood behind her for a long time watching her make honey cakes in the little moulds she had brought from the bag, shaped like suns, and then went away without a word and told the bakehouse they were to do whatever she said.
+
+She was happy. She noticed that, on the third day, standing at the oven door with the heat on her face and the long paddle in her hands, sliding loaves out onto the rack. It surprised her. She had not thought she would be happy here; she had thought she would be frightened, and lost, and sad, and she was those too, sometimes, at night. But in the day there was the kitchen. There was always the kitchen. Kitchens were the same everywhere, she was finding, under all the differences: the heat and the noise and the shouting and the smell of bread, and people tired and cross and doing their best, and if you worked hard and did not complain, after a while they stopped looking at your hair.
+
+Arya was cross. Aviel had told her what her father had said, *not now; after; ask me again*, and Arya had gone red and then white and said *that's what he always says*, and stamped off, and not come back to the kitchens for two days. On the third she came back, scowling, and sat on the end of the long table eating apple slices, and said nothing, and Aviel said nothing either and went on making pastry. On the fourth Arya asked her what the Flaming Fist's sergeants shouted at the recruits, and Aviel told her, and Arya laughed so hard she fell off the table and Gage threw her out.
+
+Sansa came on the fifth day. She came in a blue gown with her hair brushed to a shine and Septa Mordane two steps behind her, and she stood in the kitchen doorway looking at the flour and the heat and the spit-boys as though she had come into a stable by mistake, and then she came across to the long table, very straight, and said, in a careful, courteous voice:
+
+"The song you sang. In the hall. About the city. Would you teach it to me?"
+
+Aviel looked up from her pasties. Sansa was very lovely, she thought; lovelier than anyone she had seen in the Upper City at the Duke's feasts, with her red-gold hair and her blue eyes and her skin like milk, and she held herself the way a fine glass holds wine. She looked as if she had practised saying it. She looked, under the practice, as if she had been afraid Aviel would laugh at her.
+
+"Yes," said Aviel. "Of course. Now?"
+
+So she sang it to Sansa, there at the long table with her hands in the pastry, and Sansa sang it back to her, one line at a time, in a sweet high clear voice that was better than she seemed to know; and Septa Mordane stood in the doorway with her lips pressed thin, and the kitchen girls stopped to listen, and Gage did not throw anybody out.
+
+And Jon came every evening.
+
+He came when the light went red and slanting across the kitchen yard and she went out to sit on the step for a while, to breathe air that was not full of smoke. He came with the white pup inside his cloak, or later, when it could walk, padding at his heel; it was growing very fast, faster than the others, and it never made a sound, not once. He did not always say much. Sometimes he only sat on the step beside her, not too near, with the pup between them, and they watched the steam go up from the springs over the walls into the darkening sky. Sometimes she sang. Sometimes he told her things: about Winterfell, its crypts and its towers and its tunnels; about Robb, and how they had fought with wooden swords in the yard since they could walk; about the Wall, which was seven hundred feet high and made of ice, and how the wind there could freeze a man's eyelids shut. Once, on the sixth evening, she told him about Pip.
+
+She had not meant to. It came up out of her the way things did, sometimes, when she was tired. She told him about the little girl from the orphanage, who had been five when Aviel left it and had followed her round like a duckling, and who had come to the tavern kitchen door sometimes for scraps. She told him she had heard Pip's voice, at the end, in the cellar. Going up the stairs. She did not tell him more because there was no more, only the smell of wet stone and the cold and the light; but she told him that.
+
+Jon was quiet a long time after.
+
+"You went down after her," he said finally. "Into the cellar."
+
+"I think so," said Aviel. "I don't remember. But I think so. It's what I would do."
+
+He looked at her. In the dusk his eyes were very dark; she still had not decided whether they were grey. He did not say anything else. But the next evening, when he came, he had brought her something: a little wooden carving, rough and plain, of a direwolf sitting up with its tail around its feet. He gave it to her without a word, and went red, and she held it in her floury hands and turned it over and over and did not know what to say either, so she did not say anything. She put it in her apron pocket. It was there still.
+
+At night she dreamed of the light.
+
+He was always there now. Every night, as he had promised. He held her and listened while she told him about the day, the loaves and the pies and Arya falling off the table, and he laughed with her, and told her stories of his own: of the Morninglord's temples in the east, where the priests sang the sun up every day; of a city of brass on another plane where it was always noon. He was so beautiful, in the dream. She did not know how to look at him and think about anything else.
+
+But on the seventh night, when she told him about the carving, he was quiet for a while.
+
+"The bastard," he said at last. "He gave you that."
+
+"Jon," said Aviel. "His name's Jon."
+
+"He's going to the Wall." Hesperiel's voice was very gentle. "You know that. He told you so himself. He'll take the black and swear to have no wife and hold no lands and father no children, and he'll go north into the cold, and you'll never see him again." His hand moved in her hair. "I only don't want you hurt, my heart. Don't give it to him. Don't give it to anyone who's going away."
+
+She lay against his shoulder in the warm gold light, and thought about it, and did not answer. In her apron pocket, in the waking world, the little wooden wolf sat with its tail around its feet.
+
+---
+
+**THEON**
+
+He found her in the bakehouse, late, on the ninth night after the raven.
+
+He had been waiting for it. Watching for it, the way he watched the tides off Pyke as a boy for the turn: patiently, from the corner of his eye, not seeming to. For nine days she had been surrounded. Gage and his scullions in the kitchens from dawn till dark; Porther at her door at night; Arya on the end of the long table and Sansa with her septa and every evening, regular as a bell, Jon Snow on the kitchen step with his white wolf and his long, mournful, besotted face. Theon had walked past that step more than once, on one errand or another, and seen them sitting there in the dusk, the bastard and the witch, not touching, not speaking, the white pup between them, and had felt something turn over in his gut that he did not care to name.
+
+But tonight Gage had gone to his bed, and the scullions to theirs, and Porther was at the guest house door waiting for a woman who was not in it; and she was alone in the bakehouse, by the last oven, in the glow of the banked coals, making bread for the morning.
+
+He stood in the doorway a while and watched her. She had her back to him. She was kneading on the long board under the single lamp, with her sleeves up and her whole small body leaning into it, folding and pushing, folding and pushing, and singing something low under her breath in time. Her hair was down. She must have taken it out of its braid when the others went, for comfort; it fell all down her back in the lamplight, rose and gold and that strange burning paleness, to below her hips, and it swayed as she worked, and caught the light from the coals. The bakehouse was very warm. There was flour on the back of her neck.
+
+He thought about what it would be to put his mouth there.
+
+Then he stepped in, and let his boot scuff on the flags so she would hear, because he did not want to frighten her. Not yet.
+
+She turned. She did not start, as most girls would have. She only looked round, and saw him, and her face did what it always did, opened and lit with something that was not quite a smile. As though he were a pleasant surprise. As though she had no idea what a man came looking for, alone, at midnight, in an empty bakehouse.
+
+Perhaps she did not. That was the maddening thing. Perhaps she truly did not.
+
+"Theon," she said. "Are you hungry? There's bread from this afternoon, and there's some of the honey cakes."
+
+"I'm not hungry." He came and leaned against the end of the board, close, closer than was proper, and folded his arms and smiled at her. His best smile, the one that worked on the Winter Town girls. "I came to talk to you."
+
+"Oh." She went back to her kneading. "What about?"
+
+"About the king."
+
+That made her look at him. Good.
+
+"You know he's coming," Theon said. "Everyone knows. Two weeks, three; his outriders are past the Neck by now, or will be soon. Robert Baratheon, First of His Name, with his queen and his court and all his Lannister good-brothers." He watched her face. "Do you know what Robert Baratheon is, little cook?"
+
+"The king," she said.
+
+"A king who's fucked every pretty girl between Storm's End and the Wall," said Theon pleasantly. "And a great many who weren't pretty, when he was drunk enough. He's got bastards in every inn on the kingsroad. And he'll be here, in this castle, for a fortnight at the least, with nothing to do but hunt and eat and drink and look about him." He let that sit. "And there you'll be. With that hair. Those eyes. No father, no brothers, no house, no name. Nobody to say no for you."
+
+She had stopped kneading. Her hands rested on the dough. She looked at him seriously, the way she looked at everything, with that small frown between her brows.
+
+"Lord Eddard gave me his word," she said. "That nobody would lay a hand on me. Under his roof."
+
+"Lord Eddard," said Theon, "is the king's man. He fought for Robert. He'll go wherever Robert tells him." He leaned in a little. "When it comes to it, little cook, do you think he'll set himself against his king, for a kitchen girl from the woods? I've lived here nine years. I know him. He's an honourable man. He'll weep for you after. But he'll not stop it."
+
+He did not know if it was true. He suspected it was not quite. But he said it well, and he saw it go into her, the way a knife goes in: not deep, but in. Her eyes changed. They brightened, faintly, in the dark of the bakehouse, the way they did. Fear, he thought. Good.
+
+"So," he said, softer. "You need someone to say no for you. Someone the king will listen to, a little. A lord's son. A man with a name." He smiled. "In the Iron Islands, where I come from, a man may take a salt wife. Did you know that? Not a rock wife, not the lady of his hall; a second wife, a wife of his own taking. She has his protection, and his name, after a fashion. No one touches what's a Greyjoy's." He let his hand rest on the board, beside hers, close enough that his fingers brushed the dough. "Be mine, little cook. Say you're mine, and I'll say it too, to Robert himself if need be. And no one in this castle will lay a finger on you but me."
+
+She looked at his hand on the board. Then at him.
+
+He waited for it. The blush, the giggle, the lowered lashes, the slap, the tears. Anything. He had laid it out for her as plain as he knew how, and it was a fair offer, more than fair, and he had not made it to any woman before.
+
+"No," she said. "Thank you."
+
+Theon stared at her.
+
+"I don't want to be anybody's wife," she said. She said it quite kindly, and quite simply, as though he had offered her a second helping and she had already had enough. "Salt or the other kind. I want to cook. And I don't want to be anybody's. I'm just mine." She thought about it, frowning a little, and added, as if for fairness: "And I don't think you mean it to protect me. I think you mean it because you want to. That's all right. People want things. But it's not the same, and you shouldn't say it is."
+
+He felt the heat go up his face. All the way up, to the roots of his hair; he could feel it burning. It had been a long time since a woman had made him feel that. It had been a long time since anyone had.
+
+"You little fool," he said. It came out low and ugly and he did not care. "You stupid little fool. Do you think *they'll* say no for you? Snow? Snow's going to the Wall to freeze his cock off with the rest of the bastards and the rapers. Robb? Robb'll do what his father says. And his father will do what the king says. You've no one here, do you understand that? No one. And when the king comes—"
+
+"Then I'll say no myself," she said.
+
+She had not raised her voice. She was standing very straight by the board, with her floury hands at her sides and her chin up and her eyes, now, burning: not faintly any longer, but bright, bright as two coals, gold and fierce in the dark bakehouse, so bright the shadows on the walls behind her moved. She was a head and more shorter than he was, and as slight as a child, and she was looking up at him as though he were the small one.
+
+"I've said it before," she said. "To worse than a king. I'll say it again, if I have to." A pause. "I'd like you to go now, Theon. Please. I've got bread to make."
+
+He stood there. He did not know for how long. The coals ticked in the oven. Then he turned on his heel and went out, into the cold dark of the yard, and did not look back; and it was only when he was halfway across the yard, with the stars hard and white above him and his breath smoking, that he found his hands were shaking.
+
+*No one,* he thought. *She has no one. And when the king comes, she'll find out what that means.*
+
+He stopped by the well in the middle of the yard and stood there in the cold until his hands were still. Then he thought, very clearly, of the queen's brothers. Ser Jaime, the Kingslayer, whom every squire in the realm wanted to be. And the other one, the dwarf, Tyrion, the Imp, who was said to be very clever, and very rich, and very curious about anything strange.
+
+Theon Greyjoy had always been good at knowing what people would pay for.
+
+<!-- /exchange 0016 -->
+
+<!-- session resumed at 2026-11-30T17:01:30Z | marker-id: resume:782289f4-f844-4525-b6f4-10c4b1f0764a | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
