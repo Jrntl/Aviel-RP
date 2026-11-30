@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0034, 2026-11-30T20:04:03Z
+- **Last checkpoint:** Exchange 0035, 2026-11-30T20:21:21Z
 - **Gaps:** none
 
 ---
@@ -2154,6 +2154,183 @@ We're back in Bran's chamber, with Catelyn holding out her hand. Say "Continue".
 If you'd rather rule even that out, so that no one carries anything out of an aftermath, say so and I'll add it to the rule. Otherwise, back to Bran's chamber whenever you're ready.))
 
 <!-- /exchange 0034 -->
+
+#### Exchange 0035
+<!-- exchange: 35 | id: 84a34330-9599-4159-8230-1d4311d71aa4 | kind: transcribed | label: captured | sha256: 3c80d05a007538162cbccca18ed0bf3bb4435ab176c748e38ef1632e065612b6 | time: 2026-11-30T20:05:18Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**CATELYN**
+
+The girl took the chair.
+
+She did it the way she seemed to do everything: slowly, carefully, as though she were not sure it was allowed. She got up off the rushes, with one hand on the wall, and Catelyn saw her sway as she stood, and saw her catch herself, and saw her stand there a moment with her eyes closed until the swaying stopped. Then she came across the room and sat down in the chair by the hearth, the good one with the wolf carved on the back that Ned had sent up for Bran's name-day three years ago, and sat in it very straight, with her hands in her lap. They were shaking. She looked down at them, and folded them together, and they went on shaking.
+
+Catelyn went back to the stool by the bed, and took up Bran's hand again.
+
+Neither of them spoke for a long time.
+
+Outside the window the light went from grey to gold to red as the sun went down over the wolfswood, and somewhere out in the yards the hunt came home. Catelyn heard it: the horns, and the hounds, and the iron gate going up, and a great clatter of horses on the cobbles; and then the noise changing, rising, as the news went through them like fire through dry grass. She heard a man shout, and another. She heard Robb's voice, high and cracked, calling her name from the bottom of the tower stair, and Ned's after it, lower, saying something to him. And then boots on the stair, many of them, and the door.
+
+Ned came in first. He came across the room in three strides and stood over the bed and looked down at their son, and Catelyn watched his face. It did not change. It never changed. But she saw his hand, at his side, close into a fist so tight the knuckles went white, and stay like that.
+
+"Luwin told me," he said. His voice was very quiet. "In the yard. All of it."
+
+"Then you know."
+
+"I know what he told me." Ned looked up, past her, across the room. At the chair by the hearth. The girl had risen when the door opened, and was standing beside the chair now, small and grey-faced, with her hands folded in front of her and her eyes on the floor, as though she expected to be sent out. "I'd hear it from her."
+
+"Ned," Catelyn said. "Not now."
+
+He looked at her. Then he looked at the girl again, a long look, the long grave look he gave men in his hall when he was weighing something; and then he nodded, slowly, and did not ask. He sat down on the edge of the bed instead, very carefully, so as not to jar it, and put his hand on Bran's forehead, and left it there.
+
+Robb had come in behind him. Robb went white and then red and then white again, and went to the foot of the bed, and stood there, and did not seem to know what to do with his hands. Jon was not with them. Catelyn noticed it, and did not know why she noticed it, and did not care. And Arya, who had come up the stair at a dead run behind everyone and been caught at the door by Septa Mordane, stood in the doorway with her face crumpling, and then saw the girl by the hearth, and tore herself out of the septa's hands, and went across the room, and threw her arms round her.
+
+The girl stood very still. Then, slowly, she put her arms round Arya too.
+
+Catelyn looked away.
+
+---
+
+The queen came after dark.
+
+Catelyn heard her before she saw her: the rustle of silk on the stair, and a murmur of voices at the door, and then the door opening without a knock. The queen stood there in the doorway in green and gold, with her hair loose on her shoulders and a single candle in her hand, and her two Kingsguard behind her on the stair. She was very beautiful. She always was. She looked into the room with her green eyes, slowly, from the bed to Catelyn to the chair by the hearth, where the girl was sitting, asleep at last, with her head fallen sideways against the carved wolf and her mouth a little open and her hair, uncovered, all down over the arm of the chair and onto the floor.
+
+The queen's eyes stopped on the girl, and stayed there.
+
+"Lady Stark," she said. Her voice was low and gentle, full of sympathy; it was the voice of one mother to another. "I came as soon as I heard. Forgive me for intruding. I couldn't sleep, thinking of you."
+
+Catelyn rose. She had to. "Your Grace is kind."
+
+"How is he?"
+
+"Sleeping," said Catelyn. "Maester Luwin says he's mended. All his bones whole. But he won't wake."
+
+"Mended." The queen came a little way into the room, and stood by the foot of the bed, and looked down at Bran in the candlelight. Her face was soft with pity. "They told me in the hall. That he fell from the old tower, and broke himself terribly, and that he would surely die. And then that he didn't. That some woman of yours came and put her hands on him and he was healed." She lifted her eyes, and they went past Catelyn, across the room, to the chair. "That one?"
+
+"Yes, Your Grace."
+
+"The cook." The queen said it very softly. "The one who made Robert's cakes. Who came to me this morning." She looked at the sleeping girl a long moment. "I had no notion she was a healer."
+
+"Nor had we."
+
+"No." The queen turned back to the bed, and to Catelyn, and her face was all sympathy again. "Well. The gods are good, sometimes. Your boy lives. And when he wakes—" She paused. "Will he wake, do you think? What does your maester say?"
+
+"He doesn't know."
+
+"Ah." The queen bowed her head, gracefully. "Then I'll pray that he does. Soon. And that he's himself when he does; sometimes, after such falls, they aren't, you know. They forget things." She laid her hand on Catelyn's arm, briefly. Her fingers were cool. "I lost a son, Lady Stark. My first. A little black-haired boy, so beautiful. A fever took him. I know what it is to sit by a bed like this, and wait, and not know." She took her hand away. "I'll leave you to your vigil. If there's anything you need, anything at all, you have only to send to me."
+
+She went. At the door, she paused, and looked back once more, not at Catelyn, not at Bran, but at the girl asleep in the chair by the hearth, with her hair spilling down onto the floor like light.
+
+Then the door closed behind her, and her footsteps went away down the stair.
+
+Catelyn stood for a long time without moving. She did not know why her heart was going so fast. The queen had been kind. Nothing she had said was anything but kind. She had lost a son, and she had come at night with a candle to sit by another woman's son, and she had been kind.
+
+*Will he wake, do you think?*
+
+*They forget things.*
+
+Catelyn looked at the girl in the chair. She was still asleep, deeply, the sleep of someone who has been emptied out to the bottom. Her face in the firelight was very young, and very soft, and very lovely; and there was something on it, some trace, a shine at the temples and along the cheekbones, faint as gilt on an old book, that had not been there when she sat down.
+
+Catelyn went to the door and opened it. Jory was on the stair below, with two of the household guard; she had not known he was there.
+
+"Jory," she said. "I want a man at this door tonight. Two. Our own. And another at the foot of the stair." She looked back into the room. "And when she wakes, I want her taken back to the guest house with Porther, and a second man with him at her door. Not the kitchens. The guest house."
+
+Jory looked at her, and at the girl in the chair, and did not ask why. He only nodded.
+
+---
+
+**JAIME**
+
+He did not go to the boy's room. Cersei went; Cersei was better at that sort of thing. He went to the yard instead, at the hour of the owl, when the feasting had died down at last in the Great Hall and the drunk had been carried to their beds, and found the Lannister guardsman who had seen it.
+
+The man's name was Ryman, a Lannisport man, a cooper's son. Jaime had seen him in the line for ten years and never spoken to him. He was sitting on the edge of a horse trough with a skin of ale, looking at nothing, and when Jaime came out of the dark in his white cloak he went grey and tried to stand, and dropped the skin.
+
+"Sit," said Jaime. "Tell me."
+
+Ryman told him. He told it badly, the way such men told things, all in a heap, going back and forth. The wolves howling. The little yard at the foot of the tower, all weeds and old cobbles. The boy lying there with his legs going the wrong way and the blood under his head, and Ryman thinking *he's dead, that one's dead, no one gets up from that.* And then the girl coming, running, with her hair down. Kneeling. Putting her hands on him.
+
+"And then it come out of her," Ryman said. He was not looking at Jaime. He was looking at his own hands. "The light, m'lord. Pink like, and gold. Out of her hands, the palms of 'em, like a lantern. I seen it go into him. I seen it, m'lord, I swear by the Seven." He swallowed. "And then his bones. You could hear 'em. Moving. Going back. Like when a horse's leg is set, but slow, and no one setting it." He shuddered. "And the colour come back in his face. And he breathed. And she was talking, the whole time, in some tongue I never heard, low, like praying. And then it stopped, and she said she'd not had enough. Not enough for his back. And she was crying."
+
+Jaime said nothing for a while. He stood in the dark of the yard with his hand on the hilt of his sword and listened to the wind going over the walls, and thought about it.
+
+He had thrown the boy out of a window. That was what he had done. He knew it plainly. He did not lie to himself, as a rule; he lied to other people, often, but he had found long ago that lying to himself took more effort than it was worth. He had looked into the boy's frightened face at the sill, and seen that he was a boy, and that he was fourteen, and that he had seen; and then he had thought of Cersei, and of the children, and of Robert's warhammer, and he had pushed. It had taken a moment. Less. And then the boy had been gone, and Cersei had been white and shaking against the wall, and Jaime had gone to the window and looked down and seen the small broken shape on the cobbles below, and said to himself, *well. That's done.*
+
+It was not done.
+
+*Mended,* Cersei had said, an hour since, in her chamber, with her nails digging into his arm. *Mended, Jaime. His bones whole. That woman put her hands on him and put him back together. And now he only sleeps. Luwin doesn't know why. Luwin doesn't know if he'll wake.* Her face in the candlelight had been the face of the girl she was at twelve, the night their mother died. *And if he wakes, Jaime—*
+
+*If he wakes,* Jaime had said, *he'll likely not remember. They often don't. Not the last moments, before a fall.*
+
+*Likely. Often.* She had laughed, terribly. *Our children's lives on likely, and often? And her. She'll be at his bedside. She was there tonight, asleep in his chair, I saw her with my own eyes. And if she can put a broken boy's bones back together with her hands, what else can she do? Can she wake him? Can she make him remember?* Her nails had gone in deeper. *Who is she? What is she?*
+
+He had not had an answer.
+
+He thought about it now, in the yard. He had never seen the girl. Not properly; only a glimpse, this morning, crossing the yard with her covered dish and the Stark guardsman behind her, small and quick and hooded, so that he had marked nothing but that she walked like a dancer. He did not know what she looked like. He did not know what she was. He only knew that she had been kneeling beside the boy he had killed, and that the boy was not dead, and that every hour he lived was an hour closer to his waking up.
+
+And he knew Cersei. He knew what Cersei wanted now. She had not said it; she had not needed to.
+
+*I don't kill kitchen girls,* he thought. And then, with the cold clear honesty that was the one thing he had kept since the throne room: *But you throw boys out of windows. So what is it you don't do, exactly, Kingslayer?*
+
+"Ryman," he said.
+
+The man jumped. "M'lord."
+
+"You'll not speak of this. Not to anyone. Not to your mates in the barracks, not to the whores in the Wintertown, not to the septon. If anyone asks you what you saw at the tower, you saw the Stark boy lying on the ground, and a girl from the kitchens weeping over him, and then the maester came. Do you understand?"
+
+"Yes, m'lord."
+
+"Good." Jaime tossed him a silver stag, and the man fumbled it, and caught it, and stared at it.
+
+Then Jaime walked away across the yard in the dark, his white cloak pale behind him, and did not look up at the window of the tower above the bridge where a single candle burned, and did not let himself think about it any more that night. He was very good at not thinking about things. He had been practising for seventeen years.
+
+---
+
+**JON**
+
+She came out of the tower at dawn, with Porther and Harwin on either side of her, and Jon was waiting at the foot of the stair.
+
+He had been there all night. He had not meant to be. He had heard the news in the stables, from Hullen, with the hunt still coming in through the gate, and he had gone white and cold and run to the tower and found Lady Stark's guards on the stair, two of them, and Jory, who would not let him up. *Lady Stark's orders. Family only.* Jon was not family. He had stood at the foot of the stair and looked up at Jory's face, and Jory had looked back at him, and something had gone across Jory's face that might have been pity, and Jory had said, quietly, *He's alive, Jon. He's mended. Bones and all. She did it. He only sleeps.* And Jon had stood there, and then sat down on the bottom step, with Ghost beside him, and stayed.
+
+He had heard everything, sitting there through the night. The household going up and down the stair; Father, Robb, Arya, Sansa, the septa, Maester Luwin with his potions. The queen, after dark, with her candle and her Kingsguard, going up, and coming down again a long while after with a face like a carved saint. He had heard the guardsmen at the door talking in low voices about the light, and the bones, and the tongue she prayed in, and *witch,* and *the Seven's hand,* and *I seen it, I swear.* He had heard Theon go by, once, very late, and stop at the foot of the stair, and look at Jon sitting there, and say nothing at all, and go on.
+
+And now it was dawn, grey and cold, with mist coming up off the hot pools in the godswood and lying in the yards, and she came down the stair between Porther and Harwin, and saw him.
+
+She looked terrible. That was the first thing. Her face was grey under the gold, and her eyes were red-rimmed and swollen, and she was walking the way old Nan walked, carefully, with one hand on the wall. Her hair was all down and uncovered, tangled from the chair, and nobody had brought her a kerchief. She stopped on the last step, and looked at him, sitting there below her with Ghost.
+
+"Jon," she said. Her voice was hoarse. "You were here all night."
+
+"Yes."
+
+"Why?"
+
+He did not answer. He stood up, instead, slowly, because his legs had gone stiff on the stone, and stood in front of her. She was on the step and he was on the ground and they were nearly of a height, for once. He looked at her face, close. There was something on it, on the cheekbones and the temples, a faint shine like gilt; he had not seen it before. He did not know what it was.
+
+"They're saying you put him back together," he said. "Bones and all. With your hands."
+
+"Not all," she said. Her eyes filled. "Not his back. I didn't have enough. I tried, Jon, I gave him all of it, everything I had, and it wasn't enough. He'll not walk. Maester Luwin thinks he'll not walk. And he won't wake, and I don't know why, there's nothing left to keep him asleep, I mended everything I could find—"
+
+Her voice broke. She stood on the step with her hands at her sides and her face crumpling, and Porther and Harwin looked at each other, and away.
+
+Jon did not think about it. He put out his arms, and she came into them, off the last step, and he held her.
+
+She was so small. He had known that; he had carried her up out of the grove on a litter, the first day. But he had not held her, and he had not known. She came up only to his breastbone, and she was trembling all over, the whole length of her, like a bird held in two hands; and she was warm, warmer than anyone had a right to be, warm as a hearth, and her hair was all over his arms and his chest, soft as smoke, smelling of honey and woodsmoke and something under it, clean and bright, like linen dried in the sun. She did not make a sound. She only held on to the front of his doublet with both her fists, tight, and pressed her face against him, and shook.
+
+"You saved his life," Jon said into her hair. His own voice was not steady. "Do you understand that? He was dying, and you saved his life. Nobody else could have. Nobody. Not Luwin, not anybody in this castle, not anybody in the world."
+
+She did not answer. She only held on.
+
+Over her head, over the mist in the yard, Jon could see the windows of the Great Keep, grey in the dawn. In one of them, high up, there was a figure standing, looking down. He could not see who it was. A woman, he thought. Fair-haired. Watching.
+
+He did not let go.
+
+<!-- /exchange 0035 -->
+
+<!-- session resumed at 2026-11-30T20:20:32Z | marker-id: resume:5dd1d274-357e-4bda-ad08-1e4c385df068 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

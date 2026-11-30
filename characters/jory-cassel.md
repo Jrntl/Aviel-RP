@@ -48,6 +48,7 @@ House Stark.
 | Knows | The pups: each carried one; Jon's 'five trueborn children' speech; the white pup; her 'For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
 | Knows | Lord Eddard put her in his charge for the holdfast, unarmed; he heard her low talk with the deserter | Ch. 001, exch. 0009 | 1 |
 | Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0029 | 1 |
+| Knows | Kept Jon from Bran's stair (family only); Catelyn's guard orders | Ch. 002, exch. 0035 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

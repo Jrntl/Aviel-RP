@@ -21,7 +21,7 @@ Mocking, lazy grace.
 
 ## Motivations
 
-- **Current agenda:** The king's visit; his sister.
+- **Current agenda:** Silenced Ryman; torn over Cersei's unspoken wish to be rid of the girl; fears Bran's waking.
 - **Agenda last updated:** Ch 002, day 31
 
 ## Knowledge
@@ -30,6 +30,8 @@ Mocking, lazy grace.
 |-----------------------------|--------|----------------------|------|
 | Knows | At the feast, day 31: the sun-shaped honey cakes were made by 'one of Gage's cooks… she'; Ned kept her from being fetched | Ch. 002, exch. 0021 | 1 |
 | Knows | Cersei spoke to him about the cook (content GM-only) | Ch. 002, exch. 0021 | 1 |
+| Knows | He pushed Bran (day 33). From Cersei: the girl's light mended him; he sleeps; she was asleep in Bran's chair. From Ryman: light from her palms, bones moving, prayer in an unknown tongue, 'not enough for his back' | Ch. 002, exch. 0035 | 1 |
+| Suspects | Cersei wants the girl dead | Ch. 002, exch. 0035 | 1 |
 
 ## Relationship to the PC
 

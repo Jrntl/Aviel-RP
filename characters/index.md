@@ -39,4 +39,4 @@
 | Sandor Clegane | sandor-clegane.md | Joffrey's shield | Alive | 002 | 002 | Canon |
 | Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 002 | Canon |
 | Senelle | senelle.md | Queen's maid | Alive | 002 | 002 | Canon (minor) |
-| Lannister guardsman | lannister-guardsman.md | Lannister | Alive | 002 | 002 | Original |
+| Ryman | ryman.md | Lannister | Alive | 002 | 002 | Original |

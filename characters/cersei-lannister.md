@@ -33,6 +33,7 @@ Cool, cutting.
 | Knows | Day 32, her solar: saw the girl unkerchiefed (hair, eyes); 22; Ned's guest because 'he's kind… just'; refused a place as queen's cook in the Red Keep (100 dragons a year) because 'I promised someone I'd stay here. Until he goes'; 'A friend' | Ch. 002, exch. 0023 | 1 |
 | Believes | She may be the 'younger and more beautiful' queen of Maggy's prophecy | Ch. 002, exch. 0023 | 1 |
 | Believes (false) | From Tyrion: the girl's 'he' is probably Theon Greyjoy (he asked her to be his salt wife); she is a cook off a ship from the east | Ch. 002, exch. 0026, day 32 | 1 |
+| Knows | Visited Bran's room at night (day 33): Luwin says he's mended but won't wake; the girl asleep in his chair, hair uncovered. Told Catelyn of her lost son | Ch. 002, exch. 0035 | 1 |
 
 ## Relationship to the PC
 

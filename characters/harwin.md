@@ -44,6 +44,7 @@ House Stark.
 | Knows | At the holdfast, day 4: heard the deserter cry of 'the white walkers'; saw her kneel and listen to him, and kneel and sing as Ice fell (did not hear his low words to her) | Ch. 001, exch. 0009 | 1 |
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
 | Knows | From Desmond: her eyes lit in the dark when she woke | Ch. 001, day 2 | 1 |
+| Knows | Second guard on her door from day 34; saw Jon hold her at dawn | Ch. 002, exch. 0035 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

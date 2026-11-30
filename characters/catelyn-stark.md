@@ -52,6 +52,8 @@ House Stark (and per book canon).
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0029 | 1 |
 | Knows | Luwin's findings; the girl sat weeping in Bran's room, eyes dull; Catelyn told her to get up and take the chair | Ch. 002, exch. 0029 | 1 |
+| Suspects | The queen's interest in whether Bran will wake, and in the girl, is not kindness | Ch. 002, exch. 0035 | 1 |
+| Knows | Ordered two Stark guards on Bran's door, one at the stair's foot; the girl to the guest house with Porther and a second man | Ch. 002, exch. 0035 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
