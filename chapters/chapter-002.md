@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0028, 2026-11-30T19:14:21Z
+- **Last checkpoint:** Exchange 0029, 2026-11-30T19:17:21Z
 - **Gaps:** none
 
 ---
@@ -1839,6 +1839,47 @@ One more point, so you know the stakes. Whichever you pick, people will see the 
 Which do you choose?))
 
 <!-- /exchange 0028 -->
+
+#### Exchange 0029
+<!-- exchange: 29 | id: 8279d915-8fac-4ad8-bd39-b7dfbc21c1ce | kind: ooc | label: captured | sha256: 00791f38f2d77f73adcc7d30ef1e9f1615b71bb5591ea6c842c48fd7fee0c3a5 | time: 2026-11-30T19:14:35Z -->
+
+**Player:**
+
+> ((What do you think? Becayse then this would affect future healings. She also has cure wounds))
+
+**GM:**
+
+((OOC: Good point about *cure wounds*. Counting it, she can pour in far more than I first said:
+
+- **Lay on Hands:** 15 hit points.
+- **Healing Hands:** 3 hit points.
+- ***Cure wounds*** from all three of her 1st-level slots: 3 × (1d8+3), about 22 hit points.
+
+That's roughly **40 hit points** in total, which would leave her with nothing for the rest of the day: no healing, no smites, no spells.
+
+**What I think:** a refined version of (a). Since this sets the rule for every future healing, here's the line I'd draw.
+
+**Her healing restores what *damage* took.** Wounds close, bleeding stops, cracked skulls and broken bones knit, and the dying come back. So a sword cut, a broken arm, an arrow wound or a fractured skull are all hers to heal, fully. That's generous, and it keeps her abilities as strong as written.
+
+**It doesn't restore what is *destroyed*.** A severed spine, a lost limb, an eye put out, or a mind gone: those are *lasting injuries* under our table rule. In her rules system they belong to restoration-level magic she doesn't have yet.
+
+**For Bran, that means:**
+- He lives.
+- His skull, arm and leg bones knit straight.
+- With 40 points poured into a fourteen-year-old, he wakes within a day or two instead of lying lost for weeks.
+- He still can't feel or move his legs. The break in his back is beyond her.
+
+**Why I think it's right:**
+
+1. **It's consistent.** The line is simple enough to apply the same way every time, for anyone she heals, including herself.
+2. **Her gift still matters enormously.** She saves his life, and spares him weeks in the dark and his mother's vigil.
+3. **It stings, which suits this story.** She gives everything she has and it's still not enough. That's the world you chose: no softening.
+4. **It leaves room to grow.** Paladins gain *lesser restoration* at level 5, and her levels come by milestone. Whether that spell could ever reach an injury like Bran's is an open question I'd record now and rule on only when she gets there. It could become something she works toward.
+5. **The canon clock keeps moving, changed.** A Bran who wakes in a day, and who may remember what he saw on the tower, changes Catelyn, the catspaw, the Lannisters, everything. It's still a real divergence, just not an erasure of his story.
+
+If you agree, I'll record the precedent ("her healing restores damage; it doesn't undo lasting injury; restoration magic is the open question") and write the scene. Or choose (b) or (c) instead.))
+
+<!-- /exchange 0029 -->
 
 ---
 
