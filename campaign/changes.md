@@ -7,3 +7,4 @@
 | 2026-11-30T07:22:42Z | `world/rules.md` | ae1293f49fb5 |
 | 2026-11-30T07:22:51Z | `player/character.md` | dc785c469562 |
 | 2026-11-30T07:22:57Z | `world/rules.md` | 3f16ab116b83 |
+| 2026-11-30T07:25:52Z | `world/canon.md` | 4953e7768d0a |

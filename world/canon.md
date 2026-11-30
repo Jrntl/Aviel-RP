@@ -33,9 +33,11 @@
 
 ## Campaign Start Point
 
-- **Year (AC):** Undecided — Default proposed in the brief (§2): **298 AC**.
-- **Relation to book events:** Undecided — Default proposed in the brief: about **one month before the royal court arrives at Winterfell** (the opening of *A Game of Thrones*). Exact moon and day to set.
-- **State of the realm at start:** Undecided — book canon as of the chosen start point, with the age adjustments below, once decided
+> **Decided by the player in Session Zero, 2026-11-30** (brief §2, option A). Moon and day set by the GM at the player's request.
+
+- **Year (AC):** 298 AC. **Moon and day:** 8th moon, 1st day (campaign day 1). The books give no calendar date for these events; this date is a campaign convention, and the court's arrival is governed by the canon clock's causes, not by a date (`CLAUDE.md` §6).
+- **Relation to book events:** about **one month before King Robert's court arrives at Winterfell**, at the opening of *A Game of Thrones*. Jon Arryn has died in King's Landing; the news, and word that the king rides north, has not yet reached Winterfell. Robert I Baratheon is king; the long summer is ending.
+- **State of the realm at start:** book canon as of that point, with the age adjustments below (Age-Adjusted Continuity; Divergences).
 
 ## Age-Adjusted Continuity
 
