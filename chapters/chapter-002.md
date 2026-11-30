@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0025, 2026-11-30T18:38:20Z
+- **Last checkpoint:** Exchange 0026, 2026-11-30T18:54:23Z
 - **Gaps:** none
 
 ---
@@ -1484,6 +1484,217 @@ The four changes are staged: the notes for each chapter, the two retcons in `wor
 The story stands at noon on day 32. Cersei has ground a honey cake under her heel and sent Senelle for Tyrion. Say "Continue" when you're ready.))
 
 <!-- /exchange 0025 -->
+
+#### Exchange 0026
+<!-- exchange: 26 | id: 9ab24b75-c0ff-4a1e-bc24-61d7fbcc8c06 | kind: transcribed | label: captured | sha256: 153b082ba18223fb1fd9a1d2e43ca1075e8e5dac54e625dcc0c5d9a3422a0081 | time: 2026-11-30T18:39:37Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**TYRION**
+
+His sister received him in the same smoky chamber, in the same window seat, with the same cup of watered wine; and on the floor by the hearth, where the rushes had been swept back, there was a small golden stain of crumbs that nobody had yet cleaned up.
+
+Tyrion looked at the crumbs. Then at Cersei. Then he made her a bow, and climbed with what dignity he could onto the chair across from her, which was too high and had been placed there, he did not doubt, so that he would have to climb.
+
+"Sweet sister," he said. "You sent for me. I'm touched. It's been at least a year since you wanted me for anything but a target."
+
+"You went to the kitchens last night."
+
+"I did. I wanted cheese." He looked about for wine, saw none offered, and folded his hands on his belly. "The Starks' cheese is excellent, by the way. You should try it. It might sweeten you."
+
+"You spoke with the girl. The cook." Cersei's green eyes did not leave his face. "Senelle had it from one of the scullions, who had it from a kitchen maid who was there. You sat on a stool and ate and talked with her for the better part of an hour. In some gibberish, the maid says. Making mock of her."
+
+*Bless the kitchen maid,* Tyrion thought, *and her honest little ears.*
+
+"I make mock of everyone," he said. "You know that. It's my one talent. I'd have made mock of the king, if he'd been there, but he was busy with his wine."
+
+"What is she?"
+
+Tyrion considered his sister. She was very beautiful this morning, in green silk that matched her eyes, with the grey light behind her and her golden hair loose on her shoulders; she was always very beautiful. It was the first thing everyone noticed about her, and the last thing most of them ever thought about, and Tyrion had spent twenty-four years learning that it was the least important thing about her by a very long way. He had watched her grind men into the dirt with that beauty as easily as she had ground the honey cake into the floor. He had watched her do it to him.
+
+He thought about the small cook, sitting on the end of the long table with her hands pressed over her mouth. *Oh. Oh, that was different. That was another one.*
+
+"A cook," he said. "And a very good one. You've had her cakes; you know." He shrugged. "Odd-looking. Ned Stark found her in his woods. The Northmen are all half mad about it, heart trees and old gods and so on. They think she came out of a tree. I think she came off a ship from somewhere east, Lys or Myr or Qarth, and got lost, and Ned Stark is too much of an honest fool to send her packing. That's all."
+
+"That's all."
+
+"What else would there be?"
+
+Cersei set her cup down on the sill. The sound was very small, and very precise.
+
+"I offered her a place in my household," she said. "When the court goes south. A chamber in the Red Keep, and silk, and a hundred dragons a year. She refused me."
+
+Tyrion was genuinely surprised. He let it show. "Did she. To your face?"
+
+"To my face. She said she had promised someone she'd stay. *Until he goes,* she said." Cersei's eyes narrowed very slightly. "She wouldn't say who. But she knew. She went pink and looked at the floor, like a dairymaid. Who is it, Tyrion? You've been asking questions all over this castle since we rode in. Who is she so fond of, that she'd turn down the queen for him?"
+
+And there it was. Tyrion had known it was coming from the moment he saw the crumbs.
+
+He knew who it was. Any man with eyes would have known by now; the whole of Winterfell knew, if the gossip in the stables and the kennels was anything to go by. The Stark bastard, the solemn one with the long face and the white wolf, who had sat below the salt last night and stared at the kitchen door all through the feast as though it might open on paradise. Who was going to the Wall, the stableboys said, to take the black with his uncle; and who sat every evening on the kitchen step with the little cook till dark. The Greyjoy boy had told Tyrion that too, at the feast, with a twist to his mouth. *Snow sniffs round her like a hound round a bitch in heat. She lets him. Gods know why.*
+
+Tyrion liked the bastard. He had marked him at the feast: sitting alone among the squires with his wolf at his feet, very still, very proud, so clearly wanting to be anywhere else. Tyrion knew that look. He wore it at every feast he had ever attended. He had meant to go and find the boy, and say something to him, something with an edge to it, the way you say things to people you recognise. He had not yet.
+
+And he thought about what Cersei would do with the name. Not to the girl, at first; to the boy. A bastard, a nobody, with no one to speak for him but Ned Stark. There were a great many things that could happen to a nobody between Winterfell and the Wall. There were a great many things that could happen to a nobody at all.
+
+"I'm not certain," Tyrion said slowly, as though he were reluctant to say it, "but I can guess. You know the Greyjoy boy? Lord Eddard's ward. Pretty, sullen, thinks a great deal of himself?"
+
+Cersei's eyes moved. "The ironborn hostage."
+
+"The same. He came to me at the feast, all smiles, to tell me about her. He seemed to know her very well. Rather too well." Tyrion shrugged again. "He told me he'd asked her to be his salt wife. That's an ironborn custom, a sort of concubine with airs. I took it for a boast. But if she's promised to stay until some *he* goes, well. Greyjoy's a hostage. He'll go when Ned Stark lets him go, and not before." He spread his hands. "Who else? The Northmen are all married or monks. The Starks' own boys are children, or betrothed already, or will be."
+
+He watched his sister turn that over. He watched her not quite believe it, and then, slowly, begin to. It was a good lie. It had the great virtue of being nearly true: the Greyjoy boy had asked, and had told Tyrion so himself, and had been sullen and spiteful enough about the answer to make anyone wonder. And it had a second virtue, which Tyrion did not care to look at too closely: that if Cersei went looking for trouble, she would go looking for it in the direction of a young man who had tried to sell a kitchen girl to the Lannisters for the price of a favour.
+
+Tyrion was not a good man. But he was not, he found, entirely without a sense of what was fitting.
+
+"Greyjoy," said Cersei softly.
+
+"I may be wrong. I often am. Ask Father."
+
+She looked at him a long moment longer, with her green eyes, and he held her gaze, and smiled his crooked smile, and let her look. Then she picked up her cup again, and turned her face to the window.
+
+"Go away, Tyrion," she said. "You smell of last night's wine."
+
+He went. On the stair, out of sight of her door, he stopped and leaned against the cold stone of the wall for a moment, and closed his eyes, and let out a breath.
+
+*Every tongue in the world,* he thought. *And she doesn't know. And my sister wants her dead. And I've just set her on a Greyjoy.*
+
+He needed a drink. He needed several. And after that, he thought, he would go and find the Stark bastard, and say something to him with an edge on it, and see what sort of man he was.
+
+---
+
+**JON**
+
+By evening the whole castle knew that Father was going south.
+
+Jon heard it in the yard at the sixth hour, from a Baratheon man-at-arms talking to a Winterfell groom; and then from Theon, at the well, who said it with a grin that did not reach his eyes; and then from Robb, at last, in the armoury, in a voice that tried to be steady and was not. The king had asked, and Father had said yes. Lord Eddard Stark would be the Hand of the King. He would ride south with the court within the fortnight, to King's Landing, to sit in Jon Arryn's chair. And he would take Sansa, who was to marry Prince Joffrey, and Arya, who was to learn to be a lady at court. Robb would stay as lord in Winterfell, with Mother, and Bran, and Rickon.
+
+And Jon would go to the Wall with Uncle Benjen.
+
+Nobody said that last part. Nobody needed to. It was simply there, under all the rest of it, like the stone under the snow.
+
+He went to the kitchen step at dusk, as he always did. She was there, as she always was, with her apron on and her kerchief on and her hands in her lap. Ghost went and lay down at her feet before Jon had even sat. He had taken to doing that in the last few days. Jon did not know what to make of it.
+
+"Your father's going away," she said, before he had said anything. "Sara told me. To the king's city. To be the Hand."
+
+"Yes."
+
+"And your sisters."
+
+"Yes."
+
+"And you're going north." It was not a question. She was looking at the steam on the walls, not at him. "With your uncle. To the Wall."
+
+Jon did not answer at once. He had not gone to Benjen yet. He had meant to, today, and had not; he had stood outside his uncle's chamber in the guest house for a long time that afternoon with his hand raised to knock, and then gone away again. He did not know why. He knew exactly why.
+
+"I think so," he said.
+
+She nodded slowly. She did not say anything. He waited for her to say something. *I'll miss you,* or *don't go,* or *you'll be cold,* any of the things people said. She did not say any of them. She sat on the step with her small hands folded in her lap and her face turned to the steam and was quiet; and he saw, in the last of the light, that her eyes had brightened.
+
+"I went to see the queen this morning," she said at last.
+
+Jon went very still.
+
+"She sent for cakes. So I took her cakes. She made me take my kerchief off." Aviel's voice was quite level, quite plain, as though she were telling him about the price of flour. "And then she asked me to come with her. To the king's city. To be her cook. She said I'd have a room in the castle and silk to wear and a hundred dragons a year." She paused. "That's a lot of money, isn't it? A hundred dragons?"
+
+"Yes," said Jon. His voice did not sound like his own. "It's a great deal of money."
+
+"I said no."
+
+He turned his head and looked at her. She was still looking at the steam.
+
+"Why?" he said. And then, because he could not help it, harder: "Gods, Aviel. Why? You'd be safe. You'd be in the Red Keep with the queen's own protection, not in a kitchen at the end of the world with a guard on your door and Theon Greyjoy coming round in the night. Why would you say *no* to that?"
+
+She turned her head and looked at him. In the dusk her eyes were burning gold, like twin candles in a window.
+
+"Because I promised you," she said. "That I'd sit here. Until you go." A pause. "And because I don't think she meant it to keep me safe. I think she meant it the same as Theon did. Only she's better at saying it."
+
+Jon stared at her.
+
+He thought of the queen at the high table last night, looking down the hall at the kitchen door when the king held up his cake. He had seen that look and not understood it. He understood it now, all at once, the way you understand the drop under you when you have already stepped off the edge.
+
+"Aviel," he said. "Listen to me. You have to be careful of her. You have to stay in the kitchens and keep your hair covered and never go anywhere alone, not the godswood, not the yard, not anywhere, until the court is gone—"
+
+"I know," she said. "Lady Catelyn told me. And the little lord told me. And Lord Eddard told me." She looked at him, and something moved at the corner of her mouth; not quite a smile. "Everyone keeps telling me. I'm very careful. I'm being so careful I can hardly move."
+
+He laughed. He could not help it. It came out of him half strangled, and she smiled properly at it, quick and bright in the dusk; and then the smile faded and she looked at him with her burning eyes and said, very quietly:
+
+"You don't have to go, you know."
+
+He stopped laughing.
+
+"To the Wall," she said. "You don't have to. If you don't want to any more. Nobody's making you. Your uncle said you should think. I heard. Sara's cousin was serving at the feast and she heard, and she told Sara." She looked down at her hands. "I'm not asking you not to. I promised Lady Catelyn I wouldn't make it harder. I'm only saying. You don't have to."
+
+Jon did not answer. He could not. He sat on the step in the dark with the white wolf at her feet and her words in the air between them and the whole cold weight of the Wall at his back, seven hundred feet of ice, the one thing he had wanted his whole life; and he found that he did not know, for the first time in twelve years, what he wanted at all.
+
+Somewhere across the yard, a door banged. A boy's voice called out, high and excited, *Hodor! Hodor, wait, I'm coming!*
+
+"That's Bran," said Aviel, and looked round, and the moment broke.
+
+---
+
+**BRAN**
+
+He came to the kitchens because he wanted a cake, and because tomorrow was the hunt, and because he was not allowed to go on it.
+
+Father had said. *Not this time, Bran. You've ridden enough for one moon.* Which was not fair, because Robb was going, and Theon, and even Joffrey, who couldn't ride half as well as Bran could and complained about his saddle; and Jon wasn't, because Jon was a bastard and not asked, but Jon didn't seem to care, which was even less fair. Bran was fourteen. He was not a child. He had seen a man's head cut off.
+
+But there was a whole day tomorrow with nobody watching him. Mother would be in the sept or with Rickon, and Maester Luwin would be busy with the king's maester, and Septa Mordane would be with the girls, and Robb and Father and everyone would be out in the wolfswood till dark. And Bran had decided, lying awake last night, that he was going to climb the broken tower.
+
+He had been climbing in Winterfell since before he could walk properly. Mother hated it. Old Nan said he had been born climbing, that the walls of Winterfell were his mother's breast. He had climbed every tower in the castle, and the godswood sentinel trees, and the walls of the First Keep where the gargoyles were, and the roof of the Great Hall, and the glass gardens' frames. He knew every handhold and every crack. But the broken tower was the best. It had been struck by lightning a hundred years ago and burned, and the top of it had fallen in, and nobody went there any more except the crows. You could see everything from it. The whole of Winterfell and the Wintertown and the wolfswood going away and away, and the kingsroad, and if you were lucky the hunt coming home.
+
+He had not told anyone. He would not tell anyone. But he wanted a cake first, for courage, and the kitchens were warm, and *she* was there.
+
+She was on the step outside the kitchen door with Jon, in the dark. Bran saw them from across the yard, the two of them sitting side by side, not touching, with Ghost lying at her feet, and something in the way they sat made him stop running. He did not know what it was. It was like walking into Mother and Father's solar and finding them standing very close together, not saying anything, and both of them turning round too quickly.
+
+Then she looked round and saw him, and smiled, and it was all right again.
+
+"Bran," she said. "Are you hungry? There's some apple pasties left. And honey cakes, the king didn't find them all."
+
+"Can I have a honey cake?"
+
+"You can have two."
+
+She got up and went inside and came back with them in a cloth, still warm. Jon had got up too, and was standing on the step looking at nothing, with his hands at his sides. Bran thought he looked as though somebody had hit him. Bran took the cakes and said thank you and bit into one, and it was so good he forgot about Jon at once.
+
+"You're going on the hunt tomorrow?" she asked him. "Sara says the whole castle's going."
+
+"No." He said it with his mouth full, sulkily. "Father says I'm not to."
+
+"Oh." She seemed to think about that. "What will you do instead?"
+
+Bran looked at her. He had not meant to tell anybody. But she was looking at him with her gold eyes, kindly, waiting, the way she looked at everybody; and she was not Mother, or Septa Mordane, or Old Nan; and she had sung the deserter to sleep. He thought she would understand.
+
+"I'm going to climb," he said, low, so Jon would not hear. "The broken tower. You can see the whole wolfswood from the top. I'll watch the hunt come home." He looked at her anxiously. "Don't tell anyone."
+
+She looked at him for a long moment. Something crossed her face, very quickly; he did not know what. Then she crouched down a little, so that her face was level with his, which she did not need to do very far, because he was nearly as tall as she was now.
+
+"I won't tell," she said. "I promise. But will you promise me something too?"
+
+"What?"
+
+"Be careful." She said it very seriously. "Hold on with both hands. And if anything feels wrong, any of it, a stone or a crack or anything, come down. Even if you're nearly at the top. Come down and try again another day. Promise?"
+
+Bran rolled his eyes. That was what everyone said. He had heard it from Mother a thousand times. But she was looking at him so earnestly, with her gold eyes so bright in the dark, that he found himself nodding.
+
+"I promise," he said.
+
+"Good." She smiled, and stood up, and put her warm hand on his head for a moment, quickly, the way Old Nan did. "Then I'll make you a cake when you come down. A big one. With the honey on top that goes crisp."
+
+"A sun one?"
+
+"A sun one," she agreed.
+
+Bran went away across the dark yard with the honey cakes in his fist, toward the Great Keep and his bed and tomorrow. He looked back once, at the kitchen step. She had sat down again, with Ghost at her feet. Jon was still standing, looking down at her. Neither of them was saying anything at all.
+
+Above them, against the stars, black and jagged, rose the broken tower.
+
+<!-- /exchange 0026 -->
+
+<!-- session resumed at 2026-11-30T18:53:40Z | marker-id: resume:04b1b09a-68ec-4077-b58f-9ee60c5fda92 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

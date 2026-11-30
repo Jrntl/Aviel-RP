@@ -68,6 +68,8 @@ House Stark; Robb above all.
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | Benjen: wildlings moving west; Waymar's ranging lost; a riderless horse; 'think… ask me again'; Benjen knows of the step from Ned | Ch. 002, exch. 0021 | 1 |
 | Knows | Saw Theon whisper to Tyrion Lannister at the feast, and Tyrion smile toward the kitchen door | Ch. 002, exch. 0021 | 1 |
+| Knows | Day 32 dusk: she told him the queen made her unveil and offered her a Red Keep place, refused 'Because I promised you… And because I don't think she meant it to keep me safe'; she: 'You don't have to go… Nobody's making you' | Ch. 002, exch. 0026 | 1 |
+| Knows | Ned will be Hand and go south with Sansa and Arya; he has not yet asked Benjen (stood at his door and went away) | Ch. 002, exch. 0026 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

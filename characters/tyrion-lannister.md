@@ -21,7 +21,7 @@ Wry, self-mocking, quick.
 
 ## Motivations
 
-- **Current agenda:** Visit the Wall; keep what he saw to himself for now; watch Theon and Cersei around her.
+- **Current agenda:** Protect her secret; misdirected Cersei to Theon; means to seek out Jon Snow; visit the Wall.
 - **Agenda last updated:** Ch 002, day 31
 
 ## Knowledge
@@ -32,6 +32,9 @@ Wry, self-mocking, quick.
 | Knows | In the kitchens past midnight: her gold eyes; she gave him a stool, cheese, bread, honey cakes and milk ('You've had a lot of wine'); said she died, 'I don't know if it's back'; when addressed in High Valyrian she answered in flawless High Valyrian ('I don't know what a dragon's blood is… I'm from Baldur's Gate. I'm a cook') and then in Common, unaware | Ch. 002, exch. 0021 | 1 |
 | Knows | She cannot do it at will; answered his Lyseni in dockside Lyseni and noticed ('that was another one'); she does not know how. He told her to hide it and say 'I don't know what it was'; warned her off Theon; she told him Theon asked her to be his salt wife | Ch. 002, exch. 0022, night of day 31 | 1 |
 | Suspects | Cersei, Lord Tywin and worse would want her; Theon will tell others | Ch. 002, exch. 0022 | 1 |
+| Knows | Cersei offered her a place and was refused ('until he goes'); Cersei wants to know who | Ch. 002, exch. 0026 | 1 |
+| Knows | From Theon at the feast: 'Snow sniffs round her'; stable gossip: Jon sits with her each evening and goes to the Wall | Ch. 002, exch. 0026 | 1 |
+| Knows | He lied to Cersei: pointed her at Theon Greyjoy, and called the girl a lost ship-girl from the east | Ch. 002, exch. 0026 | 1 |
 
 ## Relationship to the PC
 

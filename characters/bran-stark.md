@@ -43,6 +43,8 @@ House Stark (and per book canon).
 | Knows | The pups: each carried one; Jon's 'five trueborn children' speech; the white pup; her 'For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
 | Knows | She said 'good morning, Bran'; at the holdfast he heard parts of the deserter's words to her ('the boy lord', 'I didn't go back') | Ch. 001, exch. 0009 | 1 |
 | Knows | He told Mother everything, twice | Ch. 001, exch. 0011 | 1 |
+| Knows | Told her (only her) he'll climb the broken tower during the hunt; she made him promise to hold on with both hands and come down if anything feels wrong; she'll make him a sun cake | Ch. 002, exch. 0026, night of day 32 | 1 |
+| Knows | Saw her and Jon on the step, not touching | Ch. 002, exch. 0026 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 
