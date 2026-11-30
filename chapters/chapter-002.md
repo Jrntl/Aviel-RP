@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0027, 2026-11-30T19:10:41Z
+- **Last checkpoint:** Exchange 0028, 2026-11-30T19:14:21Z
 - **Gaps:** none
 
 ---
@@ -1814,6 +1814,31 @@ She knelt on the cobbles with her hair all down around her, burning in the grey 
 <!-- /exchange 0027 -->
 
 <!-- session resumed at 2026-11-30T19:10:17Z | marker-id: resume:f0508d50-5e2b-4774-be0d-9fcd01451e43 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0028
+<!-- exchange: 28 | id: 283d1191-b906-4283-ab38-8bab8eeb7975 | kind: transcribed | label: jsonl-match | sha256: bd2311697fdc34d7bc932ff3255b915e0716b8b727f58dcbc9492fe27d814bf8 | time: 2026-11-30T19:10:52Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((OOC: Before I write it, I need one ruling. Under §3 I ask before deciding a power's reach when her records don't settle it, and this decides Bran's whole future.
+
+She'll use her healing. She's Aviel, and Bran is dying in front of her. That part is mine to write. What isn't settled is how far her magic reaches. Her records give her **Healing Hands** (3 hit points, once a day) and **Lay on Hands** (a 15-point pool), and both restore hit points. Separately, our table rules say wounds can leave *lasting injuries* beyond hit points. Nothing yet says whether her healing can mend a lasting injury. Bran has a fractured skull and a shattered spine and legs.
+
+Options:
+
+- **(a) Life, not legs (my recommendation).** Her light pulls him back from dying: the bleeding stops, the skull knits, the breath steadies, and he may wake within days instead of staying lost for weeks. The broken spine and legs are lasting injuries, which would take restoration-level magic she doesn't have, so he lives but is still crippled. This fits her level, our realism rule, and her abilities working exactly as written. It also sets a binding precedent: her healing restores hit points and saves lives, but doesn't undo permanent harm.
+- **(b) Full mending.** Hit-point healing heals all physical harm, as in default 5e. Bran walks again. This is a major divergence: his path in the books (the crippling, the dreams, the three-eyed crow) changes from here, with consequences I'd work out.
+- **(c) Let the dice decide.** I set a chance openly, for example a d20 against a high DC or a d100, and roll for whether her light reaches the deep damage.
+
+One more point, so you know the stakes. Whichever you pick, people will see the light come out of her hands: Luwin, the grooms, and soon the whole castle, including Catelyn. That's a consequence whatever happens, and I'll play it as it comes.
+
+Which do you choose?))
+
+<!-- /exchange 0028 -->
 
 ---
 
