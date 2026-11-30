@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0026, 2026-11-30T18:54:23Z
+- **Last checkpoint:** Exchange 0027, 2026-11-30T19:10:41Z
 - **Gaps:** none
 
 ---
@@ -1695,6 +1695,125 @@ Above them, against the stars, black and jagged, rose the broken tower.
 <!-- /exchange 0026 -->
 
 <!-- session resumed at 2026-11-30T18:53:40Z | marker-id: resume:04b1b09a-68ec-4077-b58f-9ee60c5fda92 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0027
+<!-- exchange: 27 | id: 36bac14a-82fb-43c3-aacb-36575a4b17ca | kind: transcribed | label: captured | sha256: c2c4291951ed87bad434d833bd2efb049f95f744e663053d3637f6267b4b447c | time: 2026-11-30T18:55:26Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+She did not sleep well. That had not happened before, not since the wolfswood; the light always came, and she always slept after. Tonight the light came, and Hesperiel held her, and she told him about the queen and the hundred dragons and Jon on the step, and he listened and stroked her hair. But she did not tell him about Bran. She did not know why. She had promised Bran, and it was Bran's secret, and Hesperiel was only a dream, so it should not have mattered; but she kept it anyway, the way you keep your hand over a candle flame in a draught. And when the light faded she lay awake in the guest house under the white fur, with Porther's feet shifting outside the door, and looked at the smoke-dark beams, and thought about the broken tower against the stars.
+
+*Hold on with both hands.*
+
+He was fourteen. She had been climbing walls at fourteen. She had climbed the Gate's own walls once, at night, on a dare, all the way up to the top of the Basilisk Gate tower to see the sea; she had been fifteen, and stupid, and nothing had happened, except that the sergeant had found out and made her run the wall circuit thirty times. Boys climbed. Girls too. That was what they did. You could not stop them. Cook used to say you could no more stop a child climbing than stop the river running downhill, and Aviel had believed her, and still believed her.
+
+But she lay awake.
+
+---
+
+The hunt went out at dawn. She heard it from the kitchens: the horns, and the hounds, and the great iron gate of the castle going up, and a long rolling thunder of hooves going out under it, horse after horse after horse, for a very long time, and the king's laugh booming over all of it like a bell. Then it was gone, and the castle was very quiet.
+
+She made the cake. She had promised. She made it the way Cook had taught her to make the big sun-cakes for name-days at the tavern, with the honey worked through the dough and more honey brushed on top that went crisp and dark and crackled in the oven, and spice, and dried apple; she made it as big as the biggest dish in Gage's kitchen, and crimped the edge into rays, a great many of them, all the way round, so that when it came out of the oven at noon it looked like a sun that had come down out of the sky to sit on Gage's table. The kitchen girls came to look at it. Sara said it was the most beautiful cake she had ever seen in her life, and could she have a piece, and Aviel said no, it was Bran's.
+
+Then she went to the kitchen door, and stood in it, and looked across the yards, over the roofs of the stables and the armoury and the old First Keep, to where the broken tower stood up against the grey sky.
+
+She could not see anything. It was too far. Just the tower, black and jagged at the top where the lightning had burned it, and the crows going round it, slowly, in the wind.
+
+She went back to her ovens. She did the bread. She did not go out. She had promised Lady Catelyn: not the yard, not the godswood, not the walls. She had promised Bran not to tell. She had kept both promises. She did the bread, and went to the door, and looked at the tower, and came back, and did more bread; and every time she went to the door her heart beat a little faster, though there was nothing to see, nothing at all, only the crows.
+
+It was the middle of the afternoon when the wolves began to howl.
+
+---
+
+**BRAN**
+
+The broken tower was easy. It was always easy, until the top.
+
+He had gone up the old way, the way nobody else knew: out of the window of the guard's walk on the First Keep, along the roofline past the gargoyles, across to the sentinel tree by the godswood wall, up the tree, and from the highest branch, with one long stretch and a jump, onto the slates of the armoury roof. From there it was only the long walk along the ridge, and the gap he had to jump, and then the old stones of the tower itself, rough and black, with handholds in every one where the mortar had crumbled, and the wind blowing his hair into his eyes and the whole of Winterfell going away beneath him, smaller and smaller, until the people in the yards looked like toy knights on a table.
+
+He loved it. He loved it more than anything. Up here nobody was telling him what to do, or not to do. Up here he was not a boy of fourteen who wasn't allowed to go on the hunt. He was a bird, a crow, a winged thing; he could go anywhere.
+
+*Hold on with both hands.*
+
+He did. He held on with both hands the whole way up, and every time he did it he thought of her crouching down in the dark to look him in the face with her gold eyes, and he felt a little foolish, and did it anyway. *If anything feels wrong, come down.* Nothing felt wrong. The stones were dry and good. The wind was steady. He went up the side of the broken tower like Old Nan said his great-great-grandfather had gone up the walls of the Dreadfort in the old wars, like a spider, and did not look down, and came at last to the ledge below the highest windows, under the burnt crown, where the crows nested.
+
+That was when he heard the voices.
+
+He stopped, with his hands on the sill and his feet on the ledge. He knew this tower. Nobody came here. The stair inside had fallen in a hundred years ago; you could only get to the top rooms from the old covered bridge on the far side, and that was locked, and anyway nobody wanted to. Old Nan said it was haunted. But there were voices. A man's, low. A woman's.
+
+He should have gone down. He knew it even then. He should have gone down and gone round and come up another way, or not come up at all. But he was a crow, a winged thing, and he wanted to see. And so he went along the ledge on his toes, with his fingers in the cracks, to the next window over, and pulled himself up very slowly, and looked in.
+
+They were in the room. A man and a woman. The woman was the queen.
+
+Bran knew her at once, though her hair was down and her gown was not on her properly and her face was a face he had never seen her wear at the high table. The man he knew too. The golden knight. The queen's brother. Ser Jaime. And they were—
+
+He did not understand, at first. Then he did. He had seen the horses in the stableyard, and the dogs. He had heard Theon talking with the guardsmen. He knew what it was that men and women did, though he had never seen it, and he knew, he *knew,* that a queen did not do it with her brother. His face went hot and cold and hot again and his fingers ached in the cracks of the stone and he could not move, he could not look away, he could only hang there on the side of the tower with the wind in his ears, staring.
+
+And the queen opened her eyes, over her brother's shoulder, and saw him.
+
+She screamed. It was a short, sharp sound, cut off. The golden knight turned round.
+
+Bran tried to go. He let go with one hand to reach for the next crack on the ledge, the way he had come, and his foot slipped on the wet stone where the rain had come in, and he was hanging by one hand, kicking, and then the golden knight was at the window. He had a hand round Bran's wrist. He was strong; he pulled Bran up and in, half into the window, so that Bran's chest was on the sill and his legs were dangling over the drop, and Bran could see his face up close: golden and beautiful and very calm.
+
+"He saw us," the queen was saying, behind him, high and frightened and furious. "Jaime, he *saw*—"
+
+"I know he saw." The golden knight looked at Bran, the way you look at a hound that has got into the larder. "How old are you, boy?"
+
+"Fourteen," said Bran. His voice came out a whisper.
+
+"Fourteen." The golden knight looked at him a moment longer. Then at the queen, over his shoulder. Then back at Bran. Something went across his face, something Bran could not read, and was gone. He said something under his breath, low and almost tender, as if it were a joke between himself and someone who was not there.
+
+And then he shoved.
+
+Bran felt the hand on his chest. He felt the sill go out from under him. He felt the air, cold and enormous, and the wind, and nothing to hold on to, nothing at all, and he reached for it anyway with both hands, as he had promised.
+
+He was falling.
+
+---
+
+**AVIEL**
+
+It was one wolf first. A thin, high, terrible sound, from the direction of the kennels, that went up and up and broke at the top like a child's scream. Then another, and another, until the whole yard rang with it: five voices, wild and grieving, and under them all the dogs of Winterfell going mad in their pens, barking, howling, throwing themselves at the gates.
+
+Ghost did not howl. Ghost never made a sound. But she saw him, as she ran out of the kitchen door into the yard: a white shape going across the cobbles like an arrow, toward the old part of the castle, toward the broken tower, faster than she had ever seen anything move.
+
+She did not decide to follow. She was simply running.
+
+Across the kitchen yard, through the gate, past the stables where the grooms were coming out with their mouths open, round the side of the armoury. Somebody shouted at her. She did not hear who. Her kerchief came off; she did not notice. She was running with her skirts in her fists and her hair coming down behind her and her heart going in great sick thuds against her ribs, and the wolves were howling and howling, and in her head a voice that was her own said, over and over, very calm and very clear: *you knew. You knew. You knew.*
+
+There was a little yard at the foot of the broken tower, cobbled and overgrown with weeds, where nobody ever went. Ghost was there. He was standing very still, with his red eyes on something on the ground, and his white fur all on end.
+
+And on the ground, on the cobbles, at the foot of the tower, there was Bran.
+
+He was lying on his back with one arm flung out and the other underneath him, at an angle arms did not go. His legs were wrong. That was the first thing she saw, before anything else. Both of them, wrong, twisted, one bent the wrong way at the knee. There was blood on the stones under his head, not much, a dark slow pool spreading out through the weeds. His eyes were closed. His face was white as the cake she had made him was gold.
+
+She was on her knees beside him. She did not remember getting there.
+
+"Bran," she said. "Bran."
+
+He did not move. She put her fingers to his throat, the way the sergeant had shown her in the crypts, under the jaw, and held her own breath, and waited; and there it was, under her fingertips, faint, so faint, fluttering and catching and fluttering again, like a moth against a window. He was breathing. Shallow, and slow, and rattling a little at the bottom of each breath, but breathing.
+
+She knew this. She had seen this, in the Gate: a mason who fell from the scaffolding on the new temple in the Upper City when she was seventeen. He had lain just like this, on the cobbles, with his legs wrong and the blood under his head. The priests of Lathander had come running from the temple with their hands already shining. And the mason had stood up, an hour later, and walked home.
+
+Her hands were warm. They were always warm. But they were warmer now, much warmer, burning, as though she had been holding them to the oven door; and there was light under the skin of her palms. Pink and gold. She could see it. It was coming up all on its own, the way it had always come when someone near her was hurt, faint and rosy, like the sky before sunrise, waiting.
+
+*Healing Hands.* Once a day, a touch, and the light would go into him. And the other: the deep well of it she carried inside her that the paladin's oath had given her, the warm golden pool she could pour out of her palms a little at a time until it was gone. All of it, if she wanted. She did not know if it would be enough. A fall like that, from that height. She did not know if anything would be enough. But she could try.
+
+*Don't tell them what you are,* said Hesperiel, in her head, very gently. *Not any of them. They'd take you apart to see how it works.*
+
+There were footsteps behind her. Running. A great many. Voices, shouting. Somebody screamed, high and broken, from a window of the Great Keep, a woman's scream that went on and on; she thought it was Lady Catelyn. The wolves were still howling. Ghost stood over her, very still, with his red eyes on Bran's white face. And over the shouting she heard one voice, nearer than the others, old and breathless, the clink of a chain as its owner ran: Maester Luwin, coming round the corner of the armoury with his robes in his fists, crying out *Bran, gods, Bran, don't move him, don't anyone touch him—*
+
+She knelt on the cobbles with her hair all down around her, burning in the grey afternoon, and her two small hands held out over Bran's broken body, an inch above his chest, shining.
+
+<!-- /exchange 0027 -->
+
+<!-- session resumed at 2026-11-30T19:10:17Z | marker-id: resume:f0508d50-5e2b-4774-be0d-9fcd01451e43 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
