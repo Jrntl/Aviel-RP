@@ -4,7 +4,7 @@
 
 ## Campaign Status
 
-**NEW — SESSION ZERO COMPLETE except campaign infrastructure (2026-11-30); play not yet started.** A fresh campaign set up on 2026-11-30 from the Aeralith-RP repository, following the hand-off brief in `notes/new-campaign-brief.md`. Nothing from Aeralith-RP's story carries over (`world/canon.md` → Campaign Baseline). The table rules below marked **Default** are carried over from Aeralith-RP as it stood at exchange 0761, or were proposed by the player in the brief; each is binding only once the player confirms it in Session Zero.
+**NEW — SESSION ZERO COMPLETE (2026-11-30); play not yet started.** A fresh campaign set up on 2026-11-30 from the Aeralith-RP repository, following the hand-off brief in `notes/new-campaign-brief.md`. Nothing from Aeralith-RP's story carries over (`world/canon.md` → Campaign Baseline). The table rules below marked **Default** are carried over from Aeralith-RP as it stood at exchange 0761, or were proposed by the player in the brief; each is binding only once the player confirms it in Session Zero.
 
 ## Session Zero
 
@@ -38,7 +38,7 @@
 | Standing delegations | No | Decided 2026-11-30 (defaults confirmed) | Delegation |
 | Time-skip event roll, chapter titles, drinking contests | No | Decided 2026-11-30 (defaults confirmed) | Travel and Time; Other House Rules |
 | OOC in transcripts — one-line markers or full text | No | Decided 2026-11-30 (defaults confirmed) | Out-of-Character Conventions |
-| Campaign infrastructure (transcript capture) | No | Default (to confirm) | Campaign Infrastructure |
+| Campaign infrastructure (transcript capture) | No | Decided 2026-11-30: Yes | Campaign Infrastructure |
 | End-of-chapter backfill — NPC Knowledge tables and character records | No | Decided 2026-11-30: at every END CHAPTER | Other House Rules |
 | Reading copies — at every chapter end, or only on request | No | Decided 2026-11-30: on request | Other House Rules |
 | PC level advancement | No | Decided 2026-11-30: milestones, mainly up to the GM | Other House Rules |
@@ -199,7 +199,7 @@
 
 > Transcript capture and the save/resume scripts (`CLAUDE.md` §8). Only the player changes this setting. While it is **No**, `scripts/campaign.py play` refuses to start and nothing is captured. Play also stays blocked while any required Session Zero item is undecided.
 
-- **Campaign infrastructure deployed:** No <!-- Default carried over from Aeralith-RP: Yes. The player confirms in Session Zero. -->
+- **Campaign infrastructure deployed:** Yes (set by the player in Session Zero, 2026-11-30)
 
 ## Other House Rules
 
@@ -221,3 +221,4 @@
 | 2026-11-30 | Session Zero: campaign start point confirmed (brief §2): 298 AC, about a month before the royal court reaches Winterfell; the GM set the date as 8th moon, 1st day (`world/canon.md` → Campaign Start Point). | Player |
 | 2026-11-30 | Session Zero: premise and starting location: she is found unconscious, with her gear, by a Winterfell hunting party (Jon, Robb, Theon, Jory and company) in the wolfswood, about a day's ride from the castle (`campaign/state.md` → Campaign Setup). | Player |
 | 2026-11-30 | Session Zero: all remaining defaults confirmed by the player (resolution system; combat and danger; Return by Death; magic; content and tone; spoilers; canon additions, mysteries policy and age rule; secrets visibility; interactive novel from chapter 001; narrative preferences; romance; delegations; chapter titles; drinking contests; OOC in full). Campaign title: Aviel-RP. Age roster kept unchanged for the 298 AC start. | Player |
+| 2026-11-30 | Session Zero: campaign infrastructure deployed set to Yes by the player. Session Zero complete. | Player |
