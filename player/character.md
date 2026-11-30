@@ -21,7 +21,8 @@
 
 > Binding, and a focal point in every turn in which she is seen. Never muted or toned down (`world/rules.md` → Narrative Preferences).
 
-- **Height and build:** 155 cm. Small, slender, delicate; soft and entirely feminine.
+- **Height and build:** 155 cm. Small, slender, delicate; soft and entirely feminine. **Petite but absolutely a woman under her clothes:** a soft, fully feminine body, not a child's (player, 2026-11-30).
+- **Her beauty:** **extreme.** Not sharp or courtly, but lovely and angelic: soft, celestial, the kind of face painted on a sept's windows. Every POV that sees her perceives it, whatever else they feel about it (player, 2026-11-30).
 - **Hair:** **pink gold**, like the sky before sunrise. Wild, soft curls to her **hips**, that no braid holds.
 - **Eyes:** **molten gold**, lit from within, with paler rays around the pupil like sunlight through honey. Long lashes with a gold sheen.
 - **Skin:** fair, with a warm morning glow and a faint golden shimmer in sunlight.
