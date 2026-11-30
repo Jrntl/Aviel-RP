@@ -5,7 +5,7 @@
 
 ## Campaign Baseline
 
-> **NEW CAMPAIGN — NOT YET STARTED.** Set up on 2026-11-30 from Aeralith-RP, following `notes/new-campaign-brief.md`.
+> Set up on 2026-11-30 from Aeralith-RP, following `notes/new-campaign-brief.md`. Chapter 001 played 2026-11-30.
 
 - This campaign is **not** a continuation of any other campaign. Nothing from Aeralith-RP or earlier campaigns (Raya-RP, Vaelyra-RP) (their events, characters, relationships, reputation, knowledge, facts, divergences or retcons) is campaign continuity here. Only the GM engine and the table rules recorded as defaults in `world/rules.md` were carried over.
 - **The player character:** a new character, defined entirely by the player in Session Zero (`player/character.md`).
@@ -44,6 +44,7 @@
 > **Confirmed by the player in Session Zero, 2026-11-30**, with Aeralith-RP's age roster.
 
 - Characters involved in adult romance, marriage or sexual relationships are at least 18.
+- **Dates and spans stay canon (ruling, 2026-11-30, chapter 001):** aged-up characters keep canon birth dates and canon history; spans of time are given as in canon (Ned and Catelyn married fifteen years; Catelyn and Jon at Winterfell about fourteen; Theon a ward nine years). The mismatch with adjusted ages is deliberately left blurry and is not narrated.
 - Characters already 18 or older keep their canonical ages unless a specific adjustment is necessary. Children are not aged up automatically.
 - An adjusted age is an explicit campaign convention: birth years are not recalculated and established history is preserved wherever possible. Every adjusted age is recorded under Divergences, and no revised age roster is adopted without the player first seeing and approving it.
 
@@ -74,7 +75,14 @@
 
 | Fact | Established in | Notes |
 |------|----------------|-------|
-|      |                |       |
+| A huge, unknown heart tree stands in a hidden oak-ringed grove in the wolfswood, about a day's ride west of Winterfell; hounds will not enter; its leaves move without wind | Ch. 001 | `locations/weeping-grove.md` |
+| Winterfell's Hunter's Gate opens toward the wolfswood; Aviel lodges in the guest house | Ch. 001 | `locations/winterfell.md` |
+| Gage (big, red, bald) runs Winterfell's kitchens; Porther (large, broken nose) guards her door; Hullen is master of horse; Brindle is a leash-hound of Farlen's | Ch. 001 | characters/ |
+| Jon normally sits with the family at the high table; the move below the salt comes only with the royal visit | Ch. 001 (C8) | |
+| The Stony Way: a minor road with a Glover vassal's holdfast (round tower, ditch, palisade) half a day north-east of Winterfell | Ch. 001 (adopted) | |
+| Gared lost both ears and two fingers of his left hand; his account (saw the white walkers; Ser Waymar got up) is his own telling | Ch. 001 (adopted) | Canon: Will saw it |
+| The raven of Jon Arryn's death came from King's Landing under the king's seal, addressed to Ned | Ch. 001 (C9) | |
+| Faerûn details from her life: Sergeant Brask of the Flaming Fist; Cook; old Garret; the songs "Wait for Me at the Gate" and "Little Lantern"; the Outer City crypts | Ch. 001 | `player/character.md` |
 
 ## Divergences from Book Canon
 
@@ -92,7 +100,11 @@
 
 | Error | Where it appeared | Contradicts | Flagged (date) | Status | Resolution |
 |-------|-------------------|-------------|----------------|--------|------------|
-|       |                   |             |                |        |            |
+| Glover holdfast north-east of Winterfell; 'Stony Way' | 0005, 0009 | Glover lands lie north-west | 2026-11-30 | Adopted | A Glover vassal's holdfast; invented road |
+| Gared saw the Others and Waymar rise; two fingers | 0009 | Canon: Will saw it; one finger | 2026-11-30 | Adopted | His own telling; two fingers |
+| Harwin knew of her glowing eyes | 0004 | Jon told no one | 2026-11-30 | Adopted | Via Desmond |
+| She sang at the execution though promising not to speak | 0009 | Her promise | 2026-11-30 | Adopted | Ned counts it kept |
+| Grey wool skirt | 0005 | Spare clothes 'in her pink and gold' | 2026-11-30 | Adopted | She also owns a grey skirt |
 
 ## Retcons
 
@@ -100,7 +112,15 @@
 
 | Date | Chapter | What changed | Reason |
 |------|---------|--------------|--------|
-|      |         |              |        |
+| 2026-11-30 | 001 | C1: Years: under the age convention, canon history and dates stand. Catelyn has been Ned's wife fifteen years and in the North about fourteen; Jon has been at Winterfell about fourteen years. "Every day for twenty years" (Jon's section and Catelyn's speech in the godswood) reads **fourteen years**. | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C2: Theon has been at Winterfell **nine years** (since the Greyjoy Rebellion, 289), not eleven (both mentions). Robb's line "You were nine then" reads **"You were a boy then."** "His brothers' blood still wet on the walls of Pyke" reads **"his brother Maron's blood"** (Rodrik died at Seagard). | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C3: Jory was **not** at the Tower of Joy and brought back no bones (his father Martyn died there). Strike "He had been at the Tower of Joy… on a packhorse behind him"; read: **he had ridden south with Lord Eddard in the war**. | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C4: "Two nights ago" (Jon, day 4) reads **three nights ago**. | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C5: The grey pup Aviel carried home is **Rickon's**, not Bran's (Bran held his own). Read "It was Rickon's… She would give it to Rickon in the yard." | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C6: Strike Theon's "A direwolf in the King's Wood—" and Robb's reply "This isn't the King's Wood"; Theon's speech goes straight to the stag's tine. | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C7: Catelyn "watched Ned ride out to war and ride home again with another woman's child in his arms" reads **watched Ned ride out to the Greyjoy war, and had lived with another woman's child under her roof**. "She had built a sept for herself" reads **Ned had built her a sept**. | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C8: Jon normally sits with the family at the high table until the royal visit. "Jon at the far end below the salt with the squires" (0002) and Sansa's "Below the salt… among the squires" (0005) read **at the end of the high table**. | Chapter-end check; player ruled correct |
+| 2026-11-30 | 001 | C9: The letter came from King's Landing under the **king's seal** (the crowned stag), addressed to Ned, which is why Catelyn did not open it. "The wax was blue, and the seal was a falcon" and "It's Lysa's seal" read **the wax was gold and black, the seal a crowned stag** and **"It bears the king's seal."** | Chapter-end check; player ruled correct |
 
 ## Unresolved Canon Questions
 
