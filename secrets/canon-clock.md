@@ -17,7 +17,7 @@
 | Canon event | Canon timing | Causal preconditions | Key actors | Status | Last re-evaluated | Notes / campaign replacement |
 |-------------|--------------|----------------------|------------|--------|-------------------|------------------------------|
 | Deserter of the Night's Watch caught and beheaded by Lord Eddard; the direwolf pups found on the way home (AGOT Bran I) | About day 4 | Gared flees south and is taken in Stark lands; Ned holds his own justice; the dead direwolf and her pups lie on the party's road home | Eddard, Robb, Jon, Theon, Jory, Bran, Gared | **Occurred** day 4 (ch. 001, exch. 0009); Aviel present, sat with Gared and sang as he died | Ch 001, day 4 | If Aviel is with the party, she is present for it |
-| Raven reaches Winterfell: Jon Arryn is dead, the king is coming (AGOT Catelyn I) | About day 4, evening | Robert's progress on the kingsroad; Maester Luwin's rookery | Robert, Ned, Catelyn, Luwin | On track | Session Zero | Winterfell prepares for the court through the month |
+| Raven reaches Winterfell: Jon Arryn is dead, the king is coming (AGOT Catelyn I) | About day 4, evening | Robert's progress on the kingsroad; Maester Luwin's rookery | Robert, Ned, Catelyn, Luwin | **Occurred** day 4 evening (ch. 001, exch. 0011), read in the godswood | Ch 001, day 4 | Winterfell prepares for the court through the month |
 | Viserys sells Daenerys to Khal Drogo; their wedding in Pentos (AGOT Daenerys I–II) | Days 1–30 | Illyrio's plan; Viserys's need of an army | Daenerys, Viserys, Drogo, Illyrio, Jorah | On track | Session Zero | Far from her; reaches the North only as rumour much later |
 | King Robert's court arrives at Winterfell; Benjen Stark arrives from the Wall; the welcome feast (AGOT Eddard I, Jon I) | About day 30 | The progress continues north; Benjen comes south to meet the king | Robert, Cersei, Jaime, Tyrion, Joffrey, Myrcella, Tommen, Sandor Clegane, Benjen | On track | Session Zero | Provisional anchor 2 is the morning after the feast |
 | Lysa's secret letter reaches Catelyn: the Lannisters murdered Jon Arryn (AGOT Catelyn II) | About day 30–31 | Lysa's fear; a raven hidden in a lens case via Maester Luwin | Catelyn, Ned, Luwin | On track | Session Zero | |
@@ -38,4 +38,4 @@
 
 | Chapter / campaign day | Trigger (divergence or chapter end) | Entries affected | Change |
 |------------------------|-------------------------------------|------------------|--------|
-|                        |                                     |                  |        |
+| Ch 001 end / day 4 | Chapter end | All | Deserter and raven occurred on schedule. Direwolves found as in canon (six; Ghost to Jon). Aviel present at both; no precondition broken. Court arrival, Lysa's letter, Bran's fall: on track |

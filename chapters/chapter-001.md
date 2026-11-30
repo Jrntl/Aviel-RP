@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0011, 2026-11-30T15:44:55Z
+- **Last checkpoint:** Exchange 0012, 2026-11-30T15:48:40Z
 - **Gaps:** Exchanges 0010 (see gap notes)
 
 ---
@@ -1901,6 +1901,10 @@ Above them, the leaves of the heart tree went on rustling, slow and long and ste
 <!-- /exchange 0011 -->
 
 <!-- session resumed at 2026-11-30T15:44:50Z | marker-id: resume:f3a6ede5-2b6d-4554-aeb5-3c88da3396ff | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0012 — control command, not transcribed
+<!-- exchange: 12 | id: 3ce4e9fe-2ff8-441b-951f-ace2a8521813 | kind: control | label: captured | sha256: | time: 2026-11-30T15:48:37Z -->
+<!-- /exchange 0012 -->
 
 ---
 
