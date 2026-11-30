@@ -84,6 +84,7 @@
 | The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | (advanced to day 4: unchanged) In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
 | Her worth | Theon Greyjoy | Revenge and profit | She refused his salt-wife offer (night of day 13, ch. 002, exch. 0016) | When the court arrives, sell what he knows of her (the tree, the bag, the eyes, 'back from the dead') to Jaime or Tyrion Lannister | Ch 002, day 13 |
 | The cook who pleased the king | Cersei Lannister | Be rid of her (Maggy's prophecy) | Day 32: interviewed her; offer refused ('until he goes'); ground a cake underfoot; sent for Tyrion | Tyrion pointed her at Theon Greyjoy (a lie); she half believes it | Watch Theon; arrange an 'accident' outside Ned's walls when she can | Ch 002, day 32 |
+| The boy who saw | Jaime and Cersei | Bran must not tell what he saw | Jaime pushed him (day 33); the girl's light mended him and he may wake soon | Learn whether he'll wake and what he remembers; the girl who healed him is now a danger to them twice over | Ch 002, day 33 |
 | Theon's debt | Theon / Tyrion | Theon: a Lannister owes him | Told Tyrion all at the feast | Tyrion decides what to do with it | Ch 002, day 31 |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | Raven arrived day 4; the court is on the kingsroad, under a month away | Arrives about day 30 | Ch 001, day 4 |
 
@@ -114,6 +115,7 @@
 | A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | Winterfell, day 2: the whole castle (Harwin's tale, then gossip of her arrival); Wintertown next | Grove, bleeding tree, hounds, eyes that shine, porridge | Wintertown and nearby holdfasts within days; Glover's men saw her on day 4, so Deepwood Motte within a week or two |
 | A deserter's tale: white walkers beyond the Wall; the dead lord 'got up' | Gared, Stony Way, day 4 | Ned's party; Glover's men; gossip | Winterfell, a Glover holdfast | Mad talk to most; Aviel believes it | Wintertown and Deepwood within days; Benjen when he comes south |
 | Luwin's letter: a girl from no known land, eyes that burn, a map of no known coast | Winterfell, day 24 | Raven to Oldtown | In flight | Plain account to Marwyn | Oldtown in about two weeks; Marwyn's interest, and possibly Citadel gossip, after |
+| The cook healed the fallen boy with light from her hands | Broken tower, day 33 afternoon | Grooms, guardsmen, kitchen girls, Hodor, a Lannister guardsman; then everyone | The whole castle by nightfall; the court (Cersei, Jaime, Robert, Tyrion) by evening | 'Witch', 'saint', 'the Seven's hand'; the Lannister telling: 'she put him back together' | Wintertown next day; south with the court |
 
 ## Revealed Secrets [persists]
 

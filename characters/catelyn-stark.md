@@ -51,6 +51,7 @@ House Stark (and per book canon).
 | Knows | Told her: keep to the kitchens, no hall, yard, godswood or walls; hair covered; eyes down to the king's people | Ch. 002, exch. 0017 | 1 |
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0029 | 1 |
+| Knows | Luwin's findings; the girl sat weeping in Bran's room, eyes dull; Catelyn told her to get up and take the chair | Ch. 002, exch. 0029 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
