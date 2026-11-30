@@ -40,3 +40,4 @@
 | Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 002 | Canon |
 | Senelle | senelle.md | Queen's maid | Alive | 002 | 002 | Canon (minor) |
 | Ryman | ryman.md | Lannister | Alive | 002 | 002 | Original |
+| Wyl | wyl.md | Stark guard | Alive | 002 | 002 | Canon (minor) |

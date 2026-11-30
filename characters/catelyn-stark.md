@@ -56,6 +56,7 @@ House Stark (and per book canon).
 | Knows | Ordered two Stark guards on Bran's door, one at the stair's foot; the girl to the guest house with Porther and a second man | Ch. 002, exch. 0035 | 1 |
 | Knows | Day 35: the girl tried again (Lay on Hands): 'He's not here… He's going somewhere. He has to finish getting there before he can come back'; she sang 'Little Lantern'; Catelyn hummed her mother's Riverrun song; asked her to sit the night with her | Ch. 002, exch. 0038 | 1 |
 | Knows | Night of day 35: fire in the library tower; guards ran; a crooked-nosed stranger with a knife came in calling her 'the witch' | Ch. 002, exch. 0038 | 1 |
+| Knows | (present) Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can… You can't ask a dead man'; 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

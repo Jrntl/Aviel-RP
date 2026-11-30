@@ -60,6 +60,8 @@ House Stark (and per book canon).
 | Knows | Luwin's account in the yard of the healing; saw her in Bran's room; did not question her yet | Ch. 002, exch. 0035 | 1 |
 | Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert: 'I can't heal drink, Your Grace… Nobody can.' Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
 | Knows | She refused the king 'not now': wants to try to wake Bran every day; promised someone to stay 'until he goes'. Ned stood between ('For my sake'); Robert: 'I'll ask again… before we ride south… I'm not used to asking twice.' She told Robert to bind his left knee before the hunt | Ch. 002, exch. 0037 | 1 |
+| Knows | Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can… You can't ask a dead man'; 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
+| Knows | Knelt and held her hands: 'You saved my son's life. Twice… I'll not forget it… Neither will my house' | Ch. 002, exch. 0040 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

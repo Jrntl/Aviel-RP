@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0039, 2026-11-30T21:44:24Z
+- **Last checkpoint:** Exchange 0040, 2026-11-30T23:35:56Z
 - **Gaps:** none
 
 ---
@@ -2790,6 +2790,157 @@ So: let me write it, with her choices made in character and the dice deciding? O
 <!-- /exchange 0039 -->
 
 <!-- session resumed at 2026-11-30T21:43:46Z | marker-id: resume:358371c6-ed1f-4a51-ad5d-37410128a3a9 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0040
+<!-- exchange: 40 | id: 714f72d4-2b11-4d2f-9d87-12fbfa78c0aa | kind: transcribed | label: jsonl-match | sha256: f1df628f7a2511c2b6d7b50dafeaeb429ee9ade964865aedf7b4c7f8293d0542 | time: 2026-11-30T21:45:23Z -->
+
+**Player:**
+
+> Write it, let the dice decide
+
+**GM:**
+
+((Rolls, all open. **Initiative:** Aviel 19, the stranger 14 + 3 = 17, Lady Catelyn 2. Aviel acts first and casts ***sleep*** from her first spell slot, using a pinch of the scouring sand in her apron pocket. It catches 5d8 hit points' worth of creatures: 4 + 7 + 7 + 4 + 7 = **29**, against his 27. He goes down.))
+
+---
+
+**AVIEL**
+
+He came into the room, and she was already moving.
+
+Not toward him. She had no sword. She had no shield, no mail, nothing but a grey wool skirt and a kitchen apron and her two hands, and she knew, the way the sergeant had taught her to know in the crypts, in the first heartbeat, with her whole body: *you cannot fight him. Not with your hands. He'll open you like a fish.* She had seen men hold knives like that. Low and loose and easy, the point turned up a little, the way you hold a thing you know. Men who held knives like that did not miss.
+
+So she did not fight him. She put her hand in her apron pocket.
+
+Sand. There was always sand in her apron pocket. She scoured the pots with it every night at the trough, a handful from the bucket by the bakehouse door, and it got everywhere, into her pockets and her shoes and the creases of her knuckles, so that Gage complained of grit in the bread. Her fingers closed on a pinch of it now. Fine and dry and cold. And she lifted her hand and opened it toward him, and the word came up out of her. Not a word in the Common Tongue, or in any tongue anybody in this castle would know. The old word. The one the light had taught her, long ago, in a dream she could not remember, for the times when the peace could be kept and nobody had to die.
+
+*Sleep.*
+
+The sand left her palm in a fine bright drift, as though someone had blown on it. It went across the room toward him, glittering in the candlelight, rose and gold, like dust in a sunbeam. He saw it coming. He had time to see it. His eyes went wide and his knife came up and he took one quick step toward her, a dancer's step, very fast, and she saw the point of the knife coming at her face—
+
+And then the glitter touched him, and his eyes rolled up, and his knees folded.
+
+He went down all at once, the way a puppet goes down when you cut the strings, in a sprawl across the rushes at the foot of Bran's bed, and the long thin knife slid out of his fingers and skittered away across the floor and fetched up against the hearthstone with a little ringing sound. He lay there on his face. His breath went in and out, slow and heavy. He was snoring.
+
+The bells went on ringing. The smoke came in at the window. Lady Catelyn stood by Bran's bed with her hands raised in front of her, as though she had been about to throw herself at the man's knife with nothing but her fingers, and stared down at him, and then at Aviel, and her face was perfectly white.
+
+"What," she said. "What did you—"
+
+"He's asleep." Aviel's voice came out high and shaking; she could not seem to help it. "He's only asleep. He'll wake if you hit him, or shake him, or in a little while on his own. We have to tie him. Now. Before he wakes." She was already on her knees, with her hand in her bag, up to the elbow, scrabbling. Bowls, harp, spare shift, her maps— "My lady, his knife. Please. Get his knife. Don't let him have it back."
+
+Lady Catelyn did not move. Then she did. She went across the room in three strides and bent and snatched the long thin knife up off the hearthstone, by the hilt, and held it in front of her in both hands, pointed at the snoring man, as though he were a snake.
+
+Aviel's fingers found the rope.
+
+Fifty feet of good hemp, from the chandler on the Wide, that she had never used for anything but a clothesline. She pulled it out, coil after coil, and fell on the man with it. She had never tied a man up in her life. She had trussed a great many geese. She did it the same way: wrists first, behind his back, crossed, and the rope round and round and pulled hard, and then up and round his throat, not tight, and down again to his ankles, and his ankles together, and back up to his wrists, so that if he pulled one he pulled them all and choked himself. Her hands were shaking so badly she could barely knot it. She knotted it anyway, three times over, the hardest knots she knew. He did not wake. He snored. His breath smelled of sour wine and onions, and there was smoke in his hair.
+
+When she had finished, she sat back on her heels on the rushes and looked at him, and found that she could not breathe properly.
+
+He had looked at her and smiled. *There you are. The witch.* He had come into the room with a knife held low and easy, and he had looked at Lady Catelyn, and at Bran, asleep and helpless in the bed, and he had smiled.
+
+*Bran too,* she thought, and the thought went through her like cold water. *He came for Bran too.*
+
+"Who is he?" said Lady Catelyn. She was still holding the knife out in front of her in both hands. Her voice was very thin. "Do you know him? Have you ever seen him?"
+
+"No, my lady. Never."
+
+"He called you a witch."
+
+"Yes." Aviel looked down at the man's face. It was an ordinary face. Thin, and weathered, with a nose that had been broken once and set crooked. Not a bad face. Not a good one. A face like a hundred faces on the docks of the Gate. "He came for me," she said slowly. "And for Bran. I think he was told to. I don't think he knows us at all. He just—came. For money, maybe." She swallowed. "Somebody set the fire, my lady. To make the guards go. So he could come up."
+
+Lady Catelyn looked at her. Something moved in her face, something cold and quick and very far down; Aviel saw it go, and did not know what it was.
+
+Then Lady Catelyn went to the door, with the knife still in her hand, and stood in it, and screamed down the stair for the guards.
+
+---
+
+**CATELYN**
+
+They came. Not soon enough; it was a long time, a terrible time, with the smoke thickening at the window and the bells going on and on and her own voice cracking on the stair, before anyone heard her over the roar of the fire next door. But they came. Wyl first, white-faced, with a bucket still in his hand; and then two more; and then Jory, running, with his sword out; and then, a long while after, when they had dragged the bound man down the stair and the fire in the library tower had been beaten down to a black smoking wreck and the bells had stopped at last, Ned.
+
+He came up the stair two at a time, in his shirt, with Ice in his hand. Catelyn had never seen him run before. He came through the door and stopped, and looked at her standing by Bran's bed with the stranger's knife still in her fist, because she found she could not open her fingers; and then at Bran, asleep and whole; and then at the girl, sitting on the floor by the window with her knees drawn up and her arms round them, shaking.
+
+"Cat," he said. "Cat. Are you—"
+
+"I'm not hurt." She heard her own voice, high and strange. "Bran's not hurt. She—" She stopped. She did not know how to say it.
+
+"Jory told me," said Ned. "On the stair. That she put him to sleep. With a word." He looked at the girl in the corner. "Is that so?"
+
+The girl looked up at him. Her eyes were very bright, burning gold in the candlelight, the way they went when she was frightened; Catelyn had learned that much of her by now. Her face was white and wet.
+
+"Yes, my lord," she said. "It's—a thing I can do. Sometimes. If someone means harm and I can stop them without hurting them." She swallowed. "I didn't want to hurt him. I didn't want anybody to die. So I made him sleep."
+
+Ned stood very still. Catelyn watched him take that in. She watched him weigh it, the way he weighed everything: grave and silent, with his long face giving nothing away. She did not know what he was thinking. She had been married to him for fifteen years, and there were still times she did not know what Ned Stark was thinking. This was one.
+
+"He'd have killed you," Ned said finally. "And my son. And my lady wife, likely, if she'd got between."
+
+"Yes, my lord."
+
+"And you made him *sleep*."
+
+"Yes, my lord." The girl looked down at her hands. "It's my oath. Peace, if you can. Nobody had to die." She looked up again. "You'll want to know who sent him. You can't ask a dead man."
+
+Ned looked at her for a long moment more. Then something happened to his face that Catelyn had seen perhaps a dozen times in fifteen years, and never once in front of anyone but her: it softened, all at once, as though something in it had given way. He went across the room, and knelt down on the rushes in front of the girl in the corner, Ice laid across his knees; and he took her small shaking hands in his own big calloused ones, and held them.
+
+"You saved my son's life," he said quietly. "Twice. In two days. And my wife's." He looked at her. "I'll not forget it. Not while I live. Neither will my house."
+
+The girl stared at him. Her eyes filled, and spilled over. She did not seem to know it.
+
+Catelyn turned away. She looked down at the knife in her hand, at last, and made her fingers open, one by one, and laid it on the table by Bran's bed. It was a long, thin, wicked thing, not much wider than a finger, with a plain steel hilt wrapped in cord, and an edge on it that caught the candlelight like a line of silver. A killer's blade. Lyseni work, Jory had said on the stair, when he saw it. A sellsword's knife, from across the narrow sea.
+
+*He came for me. And for Bran. I think he was told to.*
+
+Catelyn thought of the queen. The queen in this very room, two nights ago, in green and gold, with her candle and her soft sad voice. *Will he wake, do you think? What does your maester say? Sometimes, after such falls, they forget things.*
+
+She thought of Lysa's letter, the one Luwin had brought her in the dark on the night of the feast, hidden in the false bottom of a lens. The tiny cramped hand. The secret language of their girlhood at Riverrun. *The Lannisters murdered my husband. The Lannisters murdered Jon Arryn.*
+
+She thought of the girl saying, in her soft husky voice, sitting on the floor in her apron: *Somebody set the fire, my lady. To make the guards go.*
+
+"Ned," Catelyn said.
+
+He looked up at her from where he knelt.
+
+"Where have they taken him? The man?"
+
+"The cells under the First Keep. Jory's with him. He's still asleep, Jory says. Or was." Ned rose, slowly, letting go of the girl's hands. "I'll go to him now."
+
+"I'll come with you," said Catelyn.
+
+"Cat—"
+
+"I'll come with you." She looked at him, and he looked back, and after a long moment he nodded. Catelyn turned to the girl. "Stay with Bran. Wyl and the others will be at the door. Don't leave him."
+
+"No, my lady," said the girl. "I won't."
+
+---
+
+The cells under the First Keep were cold, and wet, and smelled of old stone and the river that ran somewhere underneath them in the dark. The man lay on the straw in the end cell where they had thrown him, still trussed in the girl's rope, still on his face. Jory stood over him with a torch. Two guardsmen stood at the door with spears.
+
+He was awake. Catelyn saw it at once: the tension in his back, the way his breath had changed. He had been awake for some time, she thought, and had been lying very still, listening.
+
+Ned did not draw his sword. He did not need to. He stood in the doorway of the cell with Ice in its sheath at his side and the torchlight on his face, and looked down at the bound man for a long time without speaking, until even Catelyn wanted to look away.
+
+"Turn him over," said Ned.
+
+Jory turned him. The man rolled onto his back in the straw, with the rope pulling tight across his throat, and looked up at them. His eyes went from Jory to the spearmen to Ned, and stopped on Ned, and narrowed. And then they went past Ned, to Catelyn, and narrowed further.
+
+"You know who I am," Ned said.
+
+"The Lord of Winterfell," said the man. His voice was rough. His accent was Myrish, or Tyroshi; Catelyn could not tell. "The new Hand."
+
+"Then you know I hold the king's justice in the North, and that I don't do it lightly, and that I do it with my own hand." Ned's voice did not rise. "You set fire to my library. You came into my son's chamber with a knife, while he lay helpless, and my wife beside him. You meant to kill him. And a girl under my protection." He paused. "You'll die for it. That's not in question. What's in question is how, and when, and whether I let you say anything first."
+
+The man said nothing.
+
+"Who sent you?" said Ned.
+
+The man looked up at him. In the torchlight his crooked face was very still, and quite without expression; the face of a man who has made his reckonings long ago and is making one more. Catelyn watched him make it. She watched his eyes go, once, very quickly, to the stair behind them, as though he were listening for something, or someone, coming down it.
+
+Then he wet his lips, and opened his mouth to answer.
+
+<!-- /exchange 0040 -->
+
+<!-- session resumed at 2026-11-30T23:35:20Z | marker-id: resume:07912cfe-afc0-402a-b81f-257a990479b4 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
