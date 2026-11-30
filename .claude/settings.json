@@ -80,6 +80,8 @@
       "Bash(python3 scripts/campaign.py propose *)",
       "Bash(python3 scripts/campaign.py integrity)",
       "Bash(python3 scripts/campaign.py revoke)",
+      "Bash(python3 scripts/campaign.py anchor *)",
+      "Bash(python3 scripts/campaign.py loop *)",
       "Edit(/campaign/state.md)",
       "Edit(/chronicle/**)",
       "Edit(/characters/**)",

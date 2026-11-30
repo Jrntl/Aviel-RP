@@ -36,6 +36,16 @@ class Sandbox(unittest.TestCase):
         self.work = os.path.join(self.tmp, "work")
         sh(["git", "init", "-q", "--bare", "-b", "main", self.remote], self.tmp)
         shutil.copytree(REPO, self.work, ignore=shutil.ignore_patterns(".git", ".capture", "__pycache__"))
+        # The tests start from a blank table: Session Zero undecided and the infrastructure off, whatever the
+        # real campaign has decided since.
+        rules = os.path.join(self.work, "world", "rules.md")
+        with open(rules, encoding="utf-8") as f:
+            t = f.read()
+        t = re.sub(r"\| Yes \| Decided[^|]*\|", "| Yes | Undecided |", t)
+        t = re.sub(r"\*\*Campaign infrastructure deployed:\*\*.*", "**Campaign infrastructure deployed:** No", t)
+        t = re.sub(r"\*\*OOC in transcripts[^*]*:\*\*.*", "**OOC in transcripts:** one-line markers", t)
+        with open(rules, "w", encoding="utf-8") as f:
+            f.write(t)
         self.env = dict(os.environ, CAMPAIGN_ROOT=self.work, CLAUDE_PROJECT_DIR=self.work,
                         GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t", GIT_COMMITTER_NAME="t",
                         GIT_COMMITTER_EMAIL="t@t")
@@ -850,13 +860,13 @@ class TestAuthorization(GuardSandbox):
         return re.search(r"PROPOSAL ([0-9a-f]{12})", r.stdout).group(1), r.stdout
 
     def test_propose_apply_is_single_use_committed_and_logged(self):
-        new = self.read("world/rules.md").replace("- **Lethality:**", "- **Lethality:** (sandbox decision)")
+        new = self.read("world/rules.md").rstrip("\n") + "\n- **Sandbox decision:** lethal\n"
         pid, out = self.proposal("world/rules.md", new)
-        self.assertIn("+- **Lethality:** (sandbox decision)", out)
+        self.assertIn("+- **Sandbox decision:** lethal", out)
         self.assertNotEqual(self.read("world/rules.md"), new)  # nothing written before apply
         self.cp("apply", pid, check=True)
         self.assertEqual(self.read("world/rules.md"), new)
-        self.assertIn("(sandbox decision)", self.remote_file("world/rules.md"))
+        self.assertIn("**Sandbox decision:** lethal", self.remote_file("world/rules.md"))
         self.assertIn(pid, self.remote_file("campaign/changes.md"))
         self.assertEqual(self.cp("apply", pid).returncode, 1)  # single use
         self.assertEqual(self.cp("integrity").returncode, 0)
@@ -962,7 +972,7 @@ class TestIntegrity(GuardSandbox):
     def test_session_zero_update_through_apply_while_not_deployed(self):
         self.assertIn("Campaign infrastructure deployed:** No", self.read("world/rules.md"))
         src = os.path.join(self.tmp, "r.md")
-        open(src, "w").write(self.read("world/rules.md").replace("- **Turn length:**", "- **Turn length:** short"))
+        open(src, "w").write(self.read("world/rules.md").rstrip("\n") + "\n- **Turn length:** short\n")
         pid = re.search(r"PROPOSAL ([0-9a-f]{12})", self.cp("propose", "world/rules.md", src).stdout).group(1)
         self.cp("apply", pid, check=True)
         self.assertIn("**Turn length:** short", self.remote_file("world/rules.md"))
@@ -982,6 +992,101 @@ class TestSettings(unittest.TestCase):
 
 
 @unittest.skipUnless(os.path.exists(BUILTIN_STOP_HOOK), "built-in Stop hook not present")
+class TestReturnByDeath(Sandbox):
+    """campaign.py anchor / loop (world/rules.md -> Return by Death)."""
+
+    def test_anchor_and_loop_refused_outside_play(self):
+        self.assertIn("only while play is active", self.cp("anchor", "waking").stdout)
+        self.assertIn("only while play is active", self.cp("loop", "fell").stdout)
+
+    def test_loop_refused_without_anchor(self):
+        self.start()
+        r = self.cp("loop", "an arrow")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("No anchor is set", r.stdout)
+
+    def set_body(self, condition):
+        d = self.read("player/character.md")
+        new = re.sub(r"(## Condition\n\n- \*\*Health / injuries:\*\*).*", r"\1 " + condition, d)
+        src = os.path.join(self.tmp, "d.md")
+        open(src, "w").write(new)
+        pid = re.search(r"PROPOSAL ([0-9a-f]{12})", self.cp("propose", "player/character.md", src).stdout).group(1)
+        self.cp("apply", pid, check=True)
+        self.dossier = self.digest("player/character.md")
+
+    def test_death_restores_world_and_keeps_her_mind(self):
+        self.set_body("whole")
+        self.start()
+        self.write("secrets/secrets.md", self.read("secrets/secrets.md") + "\n## Hesperiel [persists]\n\nRemembers loop 1.\n")
+        self.exchange("She wakes.", "Wolfswood, grey light.")
+        self.cp("save", check=True)
+        r = self.cp("anchor", "waking", "in", "the", "wolfswood")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertTrue(os.path.exists(os.path.join(self.work, "loops", "anchors", "anchor-01", "secrets", "secrets.md")))
+        self.assertNotIn("wolfswood", self.git("log", "-1", "--format=%s").stdout)  # anchor labels stay GM-only
+        # The loop goes on: the world changes, she is hurt, someone new is met.
+        self.write("secrets/secrets.md", self.read("secrets/secrets.md").replace(
+            "Remembers loop 1.", "Remembers loop 1, and what Theon did.").replace(
+            "## Plots in Motion\n", "## Plots in Motion\n\nPLOT ADVANCED IN LOOP 1\n"))
+        self.write("characters/new-npc.md", "# New NPC\n\nMet her in loop 1.\n")
+        self.write("characters/guide.md", "<!-- loop: persists -->\n# Guide\n")
+        self.set_body("an arrow in the side")
+        self.exchange("She runs.", "The arrow takes her under the ribs.")
+        r = self.cp("loop", "an arrow under the ribs")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("BODY RESET", r.stdout)
+        self.assertIn("PROPOSAL", r.stdout)
+        # The world is back at the anchor ...
+        sec = self.read("secrets/secrets.md")
+        self.assertNotIn("PLOT ADVANCED IN LOOP 1", sec)
+        self.assertFalse(os.path.exists(os.path.join(self.work, "characters", "new-npc.md")))
+        # ... except what persists ...
+        self.assertIn("Remembers loop 1, and what Theon did.", sec)
+        self.assertTrue(os.path.exists(os.path.join(self.work, "characters", "guide.md")))
+        # ... and nothing is lost.
+        erased = os.path.join(self.work, "loops", "erased", "loop-01")
+        self.assertTrue(os.path.exists(os.path.join(erased, "characters", "new-npc.md")))
+        with open(os.path.join(erased, "secrets", "secrets.md"), encoding="utf-8") as f:
+            self.assertIn("PLOT ADVANCED IN LOOP 1", f.read())
+        # Transcript, state and log.
+        self.assertEqual([e["head"] for e in self.entries()], [1, 2])
+        self.assertIn("**Last saved exchange:** 2", self.read("campaign/state.md"))
+        self.assertIn("### Loop 2 — waking again: waking in the wolfswood", self.read("chapters/chapter-001.md"))
+        log = self.read("loops/log.md")
+        self.assertIn("**Current loop:** 2", log)
+        self.assertIn("| 1 | — | 0002 | an arrow under the ribs | waking in the wolfswood | |", log)
+        self.assertIn("## Loop 2 — from anchor-01", self.read("loops/divergences.md"))
+        self.assertEqual(self.cp("check").returncode, 0)
+        self.assertIn("**Current loop:** 2", self.remote_file("loops/log.md"))
+        # Her body resets only through the proposal: the dossier is untouched until the player approves it.
+        self.assertIn("an arrow in the side", self.read("player/character.md"))
+        pid = re.search(r"PROPOSAL ([0-9a-f]{12})", r.stdout).group(1)
+        self.cp("apply", pid, check=True)
+        self.assertIn("**Health / injuries:** whole", self.read("player/character.md"))
+        self.dossier = self.digest("player/character.md")
+        # A second death opens loop 3 and archives loop 2.
+        self.exchange("Again.", "Again she falls.")
+        r = self.cp("loop", "drowned")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("**Current loop:** 3", self.read("loops/log.md"))
+        self.assertTrue(os.path.isdir(os.path.join(self.work, "loops", "erased", "loop-02")))
+        self.assertEqual(self.cp("integrity").returncode, 0)
+
+    def test_guard_protects_snapshots_but_not_the_log_in_play(self):
+        sys.path.insert(0, os.path.join(self.work, "scripts"))
+        os.environ["CAMPAIGN_ROOT"] = self.work
+        import importlib
+        import campaign
+        importlib.reload(campaign)
+        sys.path.pop(0)
+        self.assertTrue(campaign.is_protected("loops/anchors/anchor-01/secrets/secrets.md"))
+        self.assertFalse(campaign.authorized("loops/anchors/current.md"))
+        self.start()
+        importlib.reload(campaign)
+        self.assertTrue(campaign.authorized("loops/log.md"))
+        self.assertFalse(campaign.authorized("loops/anchors/current.md"))
+
+
 class TestBuiltinStopHook(Sandbox):
     def test_capture_buffer_does_not_trigger_builtin_stop_hook(self):
         self.start()

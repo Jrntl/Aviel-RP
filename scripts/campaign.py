@@ -25,6 +25,9 @@ Usage: python3 scripts/campaign.py <command> [args]
   force-unlock [--none-lost]
                          Clear a stale session marker from another session, recording a possible gap.
                          Only on the player's explicit FORCE UNLOCK.
+  anchor <label>         Return by Death: snapshot the world records as a new anchor (GM-only, play only).
+  loop <how she died>    Return by Death: save, archive the erased loop's records, restore the world to the
+                         current anchor, log the loop, head the transcript, stage the dossier's body reset.
 
 The session marker (campaign/session.md) is cooperative, not an atomic lock: it is
 pushed before capture starts so other sessions can see it, but two sessions started
@@ -33,6 +36,7 @@ at the same moment could both pass the preflight before either marker is pushed.
 
 import datetime
 import hashlib
+import shutil
 import json
 import os
 import re
@@ -42,11 +46,13 @@ import time
 
 ROOT = os.environ.get("CAMPAIGN_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAPTURE = os.path.join(ROOT, ".capture")
-CAMPAIGN_PATHS = ["campaign", "chapters", "chronicle", "characters", "factions", "locations", "secrets", "world", "player"]
+CAMPAIGN_PATHS = ["campaign", "chapters", "chronicle", "characters", "factions", "locations", "secrets", "world", "player",
+                  "loops"]
 # Protected files (CLAUDE.md §8, Protected files); .claude/hooks/guard.py enforces them on tool calls.
-PROTECTED = ("player/", "world/", "chapters/", "campaign/", "chronicle/", "secrets/",
+PROTECTED = ("player/", "world/", "chapters/", "campaign/", "chronicle/", "secrets/", "loops/",
              "CLAUDE.md", ".claude/", "scripts/", ".capture/")
-RECORDS = ("campaign/state.md", "chronicle/", "secrets/")  # the GM's own records, writable during play
+# The GM's own records, writable during play. Anchor snapshots and erased loops are written only by campaign.py.
+RECORDS = ("campaign/state.md", "chronicle/", "secrets/", "loops/log.md", "loops/divergences.md")
 DOSSIER = "player/character.md"
 AUTH = os.path.join(ROOT, ".capture", "auth")
 PROPOSAL_MINUTES = 30
@@ -1013,6 +1019,235 @@ def cmd_scene(label):
     print(f"Added Scene {n} heading.")
 
 
+# ---------- Return by Death (world/rules.md -> Return by Death) ----------
+
+LOOP_LOG = "loops/log.md"
+LOOP_DIVERGENCES = "loops/divergences.md"
+ANCHORS = "loops/anchors"
+CURRENT_ANCHOR = "loops/anchors/current.md"
+ERASED = "loops/erased"
+# What an anchor snapshots. A death restores all of it except the dossier, whose body sections are reset by a
+# proposal (her mind, Knowledge and history never reset).
+SNAPSHOT_SCOPE = ("campaign/state.md", "chronicle/timeline.md", "characters", "factions", "locations", "secrets",
+                  DOSSIER)
+BODY_SECTIONS = ("Condition", "Possessions")
+# campaign/state.md fields that track the transcript, not the world: never restored.
+STATE_KEEP = ("Campaign status", "Last updated", "Last chapter played", "Last checkpoint", "Last saved exchange")
+PERSIST_FILE = "<!-- loop: persists -->"  # a file holding this line is never restored or removed
+PERSIST_TAG = "[persists]"                # a section whose heading holds this tag keeps its current text
+LOG_HEAD = ("# Loop Log\n\n> Player-visible. One row per death (world/rules.md -> Return by Death). Written by "
+            "`campaign.py loop`; the GM fills in what she learned. Her mind keeps everything; the world does not.\n\n"
+            "**Current loop:** 1\n\n| Loop | Died (campaign day / date) | After exchange | How she died | Woke at | "
+            "What she learned |\n|------|----------------------------|----------------|--------------|---------|"
+            "------------------|\n")
+DIVERGENCE_HEAD = ("# Loop Divergences\n\n> GM reference. What she changed in each loop, so the world's baseline and "
+                   "her changes stay distinct. The baseline is the anchor's snapshot (`loops/anchors/`).\n\n"
+                   "## Loop 1 — from the start of play\n\n-\n")
+
+
+def scope_files():
+    """Every file in the snapshot scope that exists now, as repository-relative paths."""
+    out = []
+    for rel in SNAPSHOT_SCOPE:
+        full = path(rel)
+        if os.path.isfile(full):
+            out.append(rel)
+        elif os.path.isdir(full):
+            for d, _, files in os.walk(full):
+                out += [os.path.relpath(os.path.join(d, f), ROOT).replace(os.sep, "/") for f in files]
+    return sorted(out)
+
+
+def copy_rel(rel, dest_root):
+    dst = os.path.join(dest_root, rel)
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    shutil.copyfile(path(rel), dst)
+
+
+def sections(text):
+    """Split markdown into (heading line or None, block) pairs at ## and ### headings."""
+    parts, cur_head, cur = [], None, []
+    for line in text.splitlines(True):
+        if re.match(r"#{2,3} ", line):
+            parts.append((cur_head, "".join(cur)))
+            cur_head, cur = line.rstrip("\n"), [line]
+        else:
+            cur.append(line)
+    parts.append((cur_head, "".join(cur)))
+    return parts
+
+
+def section_key(head):
+    return re.sub(r"\s+", " ", head.replace(PERSIST_TAG, "")).strip().lower() if head else None
+
+
+def replace_sections(base, donor, wanted):
+    """base with every section `wanted(heading)` selects replaced by donor's same-named section (appended if new)."""
+    donor_map = {section_key(h): b for h, b in sections(donor) if h and wanted(h)}
+    out, used = [], set()
+    for h, b in sections(base):
+        k = section_key(h)
+        if h and k in donor_map:
+            out.append(donor_map[k] if donor_map[k].endswith("\n") else donor_map[k] + "\n")
+            used.add(k)
+        else:
+            out.append(b)
+    text = "".join(out)
+    for h, b in sections(donor):
+        k = section_key(h)
+        if h and wanted(h) and k not in used:
+            text = text.rstrip("\n") + "\n\n" + b
+    return text
+
+
+def anchor_dirs():
+    d = path(ANCHORS)
+    return sorted(x for x in os.listdir(d) if re.fullmatch(r"anchor-\d{2}", x)) if os.path.isdir(d) else []
+
+
+def current_anchor():
+    if not os.path.exists(path(CURRENT_ANCHOR)):
+        return None
+    v = field(read(CURRENT_ANCHOR), "Current anchor")
+    return v if re.fullmatch(r"anchor-\d{2}", v) and v in anchor_dirs() else None
+
+
+def current_loop():
+    if not os.path.exists(path(LOOP_LOG)):
+        return 1
+    v = field(read(LOOP_LOG), "Current loop")
+    return int(v) if v.isdigit() else 1
+
+
+def require_play(cmd):
+    if not play_scope():
+        raise Stop(f"`{cmd}` runs only while play is active on this branch with capture on.")
+
+
+def cmd_anchor(label):
+    require_play("anchor")
+    label = " ".join(label.split())
+    if not label or "|" in label:
+        raise Stop("Give the anchor a one-line label without '|'.")
+    n = len(anchor_dirs()) + 1
+    name = f"anchor-{n:02d}"
+    dest = path(ANCHORS, name)
+    files = scope_files()
+    for rel in files:
+        copy_rel(rel, dest)
+    st = read("campaign/state.md")
+    when = ", ".join(x for x in (field(st, "Year (AC)"), field(st, "Moon / day"),
+                                 ("campaign day " + field(st, "Campaign day")) if field(st, "Campaign day") else "",
+                                 field(st, "Time of day")) if x)
+    with open(os.path.join(dest, "ANCHOR.md"), "w", encoding="utf-8") as f:
+        f.write(f"# {name} — GM ONLY\n\n**Label:** {label}\n**Created:** {now()}\n**After exchange:** "
+                f"{last_saved():04d}\n**Loop:** {current_loop()}\n**In-world:** {when or '—'}\n**Files:** {len(files)}\n")
+    head = ("# Current Anchor — GM ONLY\n\n> Written by `campaign.py anchor`. She learns where she wakes only by dying "
+            "(world/rules.md -> Return by Death).\n\n**Current anchor:** —\n\n| Anchor | Label | Created | After exchange |"
+            "\n|--------|-------|---------|----------------|\n")
+    t = read(CURRENT_ANCHOR) if os.path.exists(path(CURRENT_ANCHOR)) else head
+    t = set_field(t, "Current anchor", name).rstrip("\n") + f"\n| {name} | {label} | {now()} | {last_saved():04d} |\n"
+    write(CURRENT_ANCHOR, t)
+    if not os.path.exists(path(LOOP_LOG)):
+        write(LOOP_LOG, LOG_HEAD)
+    if not os.path.exists(path(LOOP_DIVERGENCES)):
+        write(LOOP_DIVERGENCES, DIVERGENCE_HEAD)
+    commit_and_push(f"Anchor {n:02d} set")  # the label stays out of the commit message: anchors are GM-only
+    print(f"ANCHOR {name}: {len(files)} file(s) snapshotted after exchange {last_saved():04d}. Deaths now return here.")
+
+
+def cmd_loop(how):
+    require_play("loop")
+    how = " ".join(how.split())
+    if not how or "|" in how:
+        raise Stop("Say how she died, in one line without '|'.")
+    name = current_anchor()
+    if not name:
+        raise Stop("No anchor is set: run `campaign.py anchor <label>` when she first wakes.")
+    cmd_save("death")
+    snap = path(ANCHORS, name)
+    loop = current_loop()
+    meta = read(f"{ANCHORS}/{name}/ANCHOR.md")
+    st_before = read("campaign/state.md")
+    died = ", ".join(x for x in (field(st_before, "Year (AC)"), field(st_before, "Moon / day"),
+                                 ("campaign day " + field(st_before, "Campaign day"))
+                                 if field(st_before, "Campaign day") else "") if x) or "—"
+    # 1. Archive the erased loop's records: nothing is ever lost.
+    erased = path(ERASED, f"loop-{loop:02d}")
+    if os.path.exists(erased):
+        raise Stop(f"{ERASED}/loop-{loop:02d} already exists; the loop log and the archive disagree.")
+    current = scope_files()
+    for rel in current:
+        copy_rel(rel, erased)
+    # 2. Restore the world to the anchor.
+    snap_files = []
+    for d, _, files in os.walk(snap):
+        snap_files += [os.path.relpath(os.path.join(d, f), snap).replace(os.sep, "/") for f in files]
+    snap_files = sorted(f for f in snap_files if f != "ANCHOR.md")
+    restored, kept, removed = 0, [], []
+    for rel in snap_files:
+        if rel == DOSSIER:
+            continue
+        with open(os.path.join(snap, rel), encoding="utf-8") as f:
+            old = f.read()
+        now_text = read(rel) if os.path.exists(path(rel)) else None
+        if now_text is not None and PERSIST_FILE in now_text:
+            kept.append(rel)
+            continue
+        if now_text is not None:
+            old = replace_sections(old, now_text, lambda h: PERSIST_TAG in h)
+        if rel == "campaign/state.md" and now_text is not None:
+            for k in STATE_KEEP:
+                if field(now_text, k) or re.search(r"\*\*" + re.escape(k) + r":\*\*", now_text):
+                    try:
+                        old = set_field(old, k, field(now_text, k))
+                    except Stop:
+                        pass
+        os.makedirs(os.path.dirname(path(rel)), exist_ok=True)
+        write(rel, old)
+        restored += 1
+    for rel in current:
+        if rel not in snap_files:
+            if PERSIST_FILE in read(rel):
+                kept.append(rel)
+            else:
+                os.remove(path(rel))
+                removed.append(rel)
+    # 3. Log the death (player-visible) and open the new loop's divergence list.
+    label = field(meta, "Label")
+    log = read(LOOP_LOG) if os.path.exists(path(LOOP_LOG)) else LOG_HEAD
+    log = set_field(log, "Current loop", str(loop + 1)).rstrip("\n")
+    log += f"\n| {loop} | {died} | {last_saved():04d} | {how} | {label} | |\n"
+    write(LOOP_LOG, log)
+    dv = read(LOOP_DIVERGENCES) if os.path.exists(path(LOOP_DIVERGENCES)) else DIVERGENCE_HEAD
+    write(LOOP_DIVERGENCES, dv.rstrip("\n") + f"\n\n## Loop {loop + 1} — from {name}\n\n-\n")
+    # 4. Head the transcript: the chapter stays append-only, each loop under its own heading.
+    rel_ch = current_chapter()
+    insert(rel_ch, f"### Loop {loop + 1} — waking again: {label}\n")
+    if not check(verbose=False):
+        raise Stop("Check failed after the reset; nothing committed. The erased loop's records are in "
+                   f"{ERASED}/loop-{loop:02d}/.")
+    commit_and_push(f"Loop {loop + 1}: death after exchange {last_saved():04d}; world restored to {name}")
+    print(f"LOOP {loop} ended after exchange {last_saved():04d}. Loop {loop + 1} begins at {name} ({label}).")
+    print(f"  restored {restored} file(s); removed {len(removed)} made after the anchor; kept {len(kept)} marked "
+          f"to persist. The erased loop's records are in {ERASED}/loop-{loop:02d}/.")
+    # 5. Her body resets; her mind does not. Stage the dossier's body sections for the player's approval.
+    snap_dossier = os.path.join(snap, DOSSIER)
+    if os.path.exists(snap_dossier):
+        with open(snap_dossier, encoding="utf-8") as f:
+            body = f.read()
+        proposed = replace_sections(read(DOSSIER), body, lambda h: section_key(h) in
+                                    {b.lower() for b in ("## " + x for x in BODY_SECTIONS)})
+        if proposed != read(DOSSIER):
+            tmp = os.path.join(CAPTURE, "loop-dossier.md")
+            with open(tmp, "w", encoding="utf-8") as f:
+                f.write(proposed)
+            print("BODY RESET  Her Condition and Possessions return to the anchor's. Show the player this proposal:")
+            cmd_propose(DOSSIER, tmp)
+    print("NEXT  Fill in 'What she learned' in loops/log.md; check world/canon.md for facts or divergences that "
+          "belonged only to the erased loop and raise them OOC; then narrate her waking.")
+
+
 def cmd_confirm(n):
     for e in all_entries():
         if e["head"] == n:
@@ -1165,6 +1400,10 @@ def main(argv):
             cmd_revoke()
         elif cmd == "force-unlock":
             cmd_force_unlock("--none-lost" in args)
+        elif cmd == "anchor" and args:
+            cmd_anchor(" ".join(args))
+        elif cmd == "loop" and args:
+            cmd_loop(" ".join(args))
         else:
             print(__doc__)
             return 2

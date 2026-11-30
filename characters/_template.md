@@ -35,11 +35,11 @@
 
 - **Information sources:** <!-- spies, ravens, servants, gossip, none -->
 
-| Knows / suspects / believes | Detail | How and when learned |
-|-----------------------------|--------|----------------------|
-|                             |        |                      |
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+|                             |        |                      |      |
 
-<!-- "Believes" entries may be false; mark them so. -->
+<!-- "Believes" entries may be false; mark them so. Every row carries the loop it was learned in (Return by Death): a death restores this file to the anchor's snapshot, so rows from an erased loop disappear with it (they stay in loops/erased/). A character who remembers across loops marks a section heading [persists] or the whole file with <!-- loop: persists -->. -->
 
 - **Does not know:**
 

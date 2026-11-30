@@ -17,7 +17,7 @@ Authorizations, all narrow and expiring:
   - campaign.py authorize: player-approved, time-limited write access to named
     paths (never the character dossier or the authorization store)
   - an active play session on this branch: the GM's own records only
-    (campaign/state.md, chronicle/, secrets/)
+    (campaign/state.md, chronicle/, secrets/, loops/log.md, loops/divergences.md)
 
 Complete prevention is impossible: code run by an interpreter can build paths
 at run time. Such commands go to the player as `ask`, and `campaign.py

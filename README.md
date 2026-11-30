@@ -2,7 +2,7 @@
 
 A persistent interactive-novel campaign in the world of *A Song of Ice and Fire*. The player character is **Aviel**, a fragile aasimar paladin from Baldur's Gate whose only extraordinary power is Return by Death.
 
-> **Campaign status: NEW — NOT YET STARTED.** Set up on 2026-11-30 from Aeralith-RP (engine, table rules and interactive-novel rules carried over as defaults to confirm; nothing from Aeralith's story carries over). The plan for this campaign is in [`notes/new-campaign-brief.md`](notes/new-campaign-brief.md). Next: build the loop system (brief §4, §8 step 3), then Session Zero (`world/rules.md` → Session Zero).
+> **Campaign status: READY — chapter 001 not yet played.** Set up on 2026-11-30 from Aeralith-RP (engine, table rules and interactive-novel rules carried over as defaults to confirm; nothing from Aeralith's story carries over). The plan for this campaign is in [`notes/new-campaign-brief.md`](notes/new-campaign-brief.md). Session Zero is complete and the Return by Death engine is built; type **PLAY** to begin chapter 001.
 
 The Game Master rules live in [`CLAUDE.md`](CLAUDE.md). Campaign records are kept in Markdown:
 
@@ -23,6 +23,7 @@ factions/                     Houses, orders, and other powers
 locations/                    Places
 secrets/secrets.md            GM-only hidden information
 secrets/canon-clock.md        GM-only upcoming canon events and their causes
+loops/                        Return by Death: loop log (player-visible), divergences, anchors (GM-only)
 scripts/campaign.py           Save, check, and resume tool
 .claude/                      Capture hooks, permissions, table-command skills
 ```

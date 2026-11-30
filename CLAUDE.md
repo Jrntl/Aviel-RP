@@ -105,6 +105,17 @@ When the player attempts something whose possibility the records neither establi
 - Do not soften outcomes to protect the PC, and do not harshen them to balance a strong character.
 - **Player-character death** and other permanent outcomes follow the policy set in Session Zero (`world/rules.md`). If that policy is unset when such an outcome becomes plausible, pause OOC before resolving it.
 
+### Return by Death
+
+The PC's one extraordinary power. Its rules are in `world/rules.md` → **Return by Death**; the anchors and the truth behind it are GM-only in `secrets/secrets.md`.
+
+- **A death is final for the world, not for her.** Lethality is never softened because she will return (§3 above). Her death is written in full, and the turn ends on it (§2).
+- **Anchors.** When she first wakes after being found, and at each turning point the GM has set in advance in `secrets/`, run `campaign.py anchor <label>`: it snapshots the world records (`campaign/state.md`, `chronicle/timeline.md`, `characters/`, `factions/`, `locations/`, `secrets/`, and the dossier's body) into `loops/anchors/`. Anchors move only forward. Labels and snapshots are GM-only.
+- **A death.** On the next turn, run `campaign.py loop <how she died>` instead of `save`. It saves the death exchange, archives the erased loop's records in `loops/erased/`, restores the world records to the current anchor, logs the loop in `loops/log.md` (player-visible), opens the loop's list in `loops/divergences.md`, and heads the transcript `### Loop N — waking again: …`. Transcripts stay append-only: nothing that happened is deleted.
+- **What survives.** Her mind: `player/character.md` keeps her Knowledge, precedents and history, and she remembers everything. Her body does not: `loop` stages a proposal restoring Condition and Possessions to the anchor, which the player approves like any dossier change (§8). Among NPCs, only those the GM-only records say remember keep their memory: their file holds `<!-- loop: persists -->`, or a section heading holds `[persists]`. Every other NPC's Knowledge returns to the anchor.
+- **Knowledge rows** carry the loop they were learned in (`characters/_template.md`). After a reset, the GM checks `world/canon.md` for facts and divergences that belonged only to the erased loop and raises them OOC; concrete inventions (an inn, a name) stay binding across loops unless the player rules otherwise.
+- **She acts on what she remembers.** Across loops she may use what she learned in earlier ones (her Knowledge, §5). NPCs never do, unless they persist.
+
 ### Delayed and indirect consequences
 
 Consequences may arrive late and sideways: a debt called in moons later, a slight remembered by a house, a rumour that reaches the wrong ear. Record pending consequences in `secrets/secrets.md` → **Plots in Motion** so they are not forgotten.
@@ -277,10 +288,10 @@ While play is on (`campaign.py play` has succeeded), hooks in `.claude/settings.
 
 ### Protected files
 
-`player/`, `world/`, `chapters/`, `campaign/`, `chronicle/`, `secrets/`, `CLAUDE.md`, `.claude/`, `scripts/` and `.capture/` are protected. The `.claude/hooks/guard.py` hook refuses tool calls that write them without an authorization, and asks the player about commands whose effect it cannot determine. Never work around it.
+`player/`, `world/`, `chapters/`, `campaign/`, `chronicle/`, `secrets/`, `loops/`, `CLAUDE.md`, `.claude/`, `scripts/` and `.capture/` are protected. The `.claude/hooks/guard.py` hook refuses tool calls that write them without an authorization, and asks the player about commands whose effect it cannot determine. Never work around it.
 
-- **Transcripts and markers** are written only by `campaign.py` (`save`, `scene`, `review`, `recover`, `play`, `pause`, `end-chapter`).
-- **The GM's own records** — `campaign/state.md`, `chronicle/`, `secrets/` — may be edited directly only while a play session is active on this branch with capture on. `characters/`, `factions/` and `locations/` are not protected.
+- **Transcripts and markers** are written only by `campaign.py` (`save`, `scene`, `review`, `recover`, `play`, `pause`, `end-chapter`, `loop`); anchor snapshots and erased loops only by `anchor` and `loop`.
+- **The GM's own records** — `campaign/state.md`, `chronicle/`, `secrets/`, `loops/log.md`, `loops/divergences.md` — may be edited directly only while a play session is active on this branch with capture on. `characters/`, `factions/` and `locations/` are not protected.
 - **Everything else** (Session Zero decisions in `world/`, `world/canon.md`, End-of-Chapter Notes, the character dossier) changes through a proposal: write the new content to a file outside the repository, run `campaign.py propose <path> <file>`, show the player the change, and run `campaign.py apply <id>` only after they approve it; the permission prompt for `apply` is their approval. A proposal is single-use, expires after 30 minutes, and fails if the file changed in between. Chapter proposals may change only the End-of-Chapter Notes.
 - **The character dossier** (`player/character.md`) changes only by proposal, and only after the player has approved the proposed content itself in chat. It is never covered by a grant.
 - **Maintenance of the engine** (`scripts/`, `.claude/`, `CLAUDE.md`) needs a grant the player approves at the prompt: `campaign.py authorize <minutes> <reason> <path>…` (at most 120 minutes, named paths only). Commit the work before it expires; `campaign.py revoke` ends it.
@@ -434,6 +445,7 @@ A reminder of the rules above; the sections themselves govern.
 - [ ] Did narration stay within the PC's perception and reveal no GM-only information? (§5)
 - [ ] Did I contradict campaign records or canon, or invent anything I now need to record? (§6, §7)
 - [ ] Is a checkpoint due? (§8)
+- [ ] If she died last turn: did I run `loop` instead of `save`, and is the world I write the anchor's, not the erased loop's? (§3, Return by Death)
 - [ ] In play: did I run `save` before narrating, and is the narration one final block with no tool call after it? (§8)
 
 ## 12. Repository Map
@@ -455,8 +467,11 @@ A reminder of the rules above; the sections themselves govern.
 | `novel/` | Reading copies of closed chapters, every agreed correction applied (§8); rank below the transcripts (§7) | Player-visible |
 | `secrets/secrets.md` | Hidden truths, plots, off-screen developments, news in transit | GM-only |
 | `secrets/canon-clock.md` | Upcoming canon events and their causal preconditions | GM-only |
+| `loops/log.md` | Return by Death: one row per death, what she learned | Player-visible |
+| `loops/divergences.md` | What she changed in each loop | GM reference |
+| `loops/anchors/`, `loops/erased/` | Anchor snapshots and the records of erased loops (written only by `campaign.py`) | GM-only |
 | `campaign/session.md` | Cooperative marker for the one active play session | GM reference |
-| `scripts/campaign.py` | Save, check, preflight, play/pause tool (§8) | — |
+| `scripts/campaign.py` | Save, check, preflight, play/pause, anchor and loop tool (§8, §3) | — |
 | `.claude/` | Capture and protected-file guard hooks, permissions, and table-command skills | — |
 | `.capture/` | Local capture buffer; gitignored, never committed | — |
 | `campaign/changes.md` | Log of approved protected-file changes (`campaign.py apply`) | GM reference |

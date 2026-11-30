@@ -17,6 +17,7 @@ description: Use when the player types PLAY to begin or continue in-character pl
 2. Run `python3 scripts/campaign.py save`. It commits those updates and the previous exchange. If it prints STOP or check errors, report them OOC and do not narrate; for an inconsistent capture state, follow RECOVER in the `resume` skill.
    - If it prints RESUMED, or the hook reminded you of a restart or compaction, re-read `campaign/state.md`, the end of the current chapter and the records of NPCs present before narrating (`CLAUDE.md` §9).
    - If it reports an exchange needing review, raise it OOC at the next natural pause (for example at SAVE or PAUSE), never inside the narration block.
+   - **Return by Death** (`CLAUDE.md` §3, Return by Death): when she first wakes after being found, and at each later anchor turning point set in `secrets/secrets.md`, run `python3 scripts/campaign.py anchor <label>` after `save` (the label is GM-only). When the previous turn ended in her death, run `python3 scripts/campaign.py loop <how she died>` **instead of** `save`: it saves, restores the world to the anchor and heads the transcript. Raise its body-reset proposal OOC before narrating, fill in what she learned in `loops/log.md`, then re-read the restored records before writing her waking.
 3. Write no text before or between these tool calls. Write the narration as **one final block, with no tool call after it** (§8 Capture). Follow §2, §4, §5 and the §11 checklist.
 
 Never retype, reconstruct or "tidy" a past exchange. A missing response stays a gap (§8).
