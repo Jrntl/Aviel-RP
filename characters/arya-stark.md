@@ -38,6 +38,7 @@ House Stark (and per book canon).
 | Believes | Castle gossip from Harwin's tale (grove, tree, eyes) | Ch. 001, day 2 | 1 |
 | Knows | Met her in the kitchens, day 3: she learned the sword from the Flaming Fist's Sergeant Brask (one ear) by watching drill for nearly two years; had no septa, only 'Cook'; says she's 'not a lady… a cook'; Jon told her Arya would rather have a sword, looks like Father; promised to ask Lord Eddard about teaching Arya with a stick | Ch. 001, exch. 0005 | 1 |
 | Knows | Ned's answer: not now, ask again when the court has gone; she told Arya; also the Fist sergeants' shouts | Ch. 002, exch. 0016, days 6–9 | 1 |
+| Knows | Saw the court arrive from the wall-walk; her pup is Nymeria; Tyrion saluted her | Ch. 002, exch. 0021 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
 

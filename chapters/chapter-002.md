@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0020, 2026-11-30T17:40:26Z
+- **Last checkpoint:** Exchange 0021, 2026-11-30T18:06:19Z
 - **Gaps:** none
 
 ---
@@ -881,6 +881,241 @@ Reply "approve", or adjust either default. The story picks up after that: the ou
 The story is waiting on the evening of day 27. The outriders have come, the king is four days off, and Aviel and Jon sit on the kitchen step with the white wolf asleep across his boots. Say "Continue" when you're ready.))
 
 <!-- /exchange 0020 -->
+
+#### Exchange 0021
+<!-- exchange: 21 | id: 7eec452a-3e23-438a-8961-dbe23e6d0d47 | kind: transcribed | label: jsonl-match | sha256: 69972cf1c045546b9fa512e0b1f3edbdec1bffc796876df78910f3de7fee9d9e | time: 2026-11-30T17:42:32Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**ARYA**
+
+The king came on the first day of the ninth moon, in the middle of the afternoon, with the sun out and a cold wind blowing, and Arya missed it.
+
+Not all of it. She missed the beginning, the part where the column first came over the rise to the south and the horns blew from the walls and everybody in Winterfell ran to the yard, because she was in the godswood with Nymeria trying to teach her to fetch a stick, and Nymeria did not want to fetch a stick, and by the time Arya heard the horns and ran it was too late to get to her place on the steps of the Great Keep with Sansa and Bran and Rickon in their best clothes. Septa Mordane had laid out her grey wool for her that morning. It was still on her bed. Arya was in her riding breeches with mud to the knee and leaves in her hair and she could not possibly go and stand on the steps like that in front of the king, so instead she ran up the stair to the wall-walk above the Hunter's Gate and pushed in between two guardsmen and looked down.
+
+And there they were.
+
+She had never seen so many people. They filled the yard and spilled back out through the gate and down the road, a whole long river of them, horses and wagons and banners: the crowned stag of Baratheon in black on gold, and the lion of Lannister in gold on red, more lions than stags, she noticed, a great many more. Knights in plate with surcoats over it, and the plate shining so bright in the sun she had to squint. Ladies in litters with the curtains drawn back, all silks and furs. A huge house on wheels, painted gold and black and drawn by forty horses, that must have been the queen's; Arya had never seen anything so silly, it was the size of the kennels, how could it even get through the gate. Men-at-arms with spears. Squires. Servants. Dogs. Everyone was shouting at once.
+
+And in front of them all, on a great black warhorse, a fat man with a black beard.
+
+She knew it was the king because everyone was kneeling. Father had come out to the foot of the steps to meet him and gone down on one knee in the dirt, and Mother beside him, and Robb, and the others, and all the household in rows; and the fat man swung down off his horse, heavily, and came stamping across the yard in a black doublet with a gold stag on the chest, and said something to Father in a voice like a great bell, and pulled him up off his knee and hugged him so hard Arya thought she heard something crack.
+
+That was the king. Robert Baratheon, First of His Name. Who had killed the Mad King's son on the Trident with his warhammer and won the crown, and who Old Nan said had been the strongest knight in all the realm, taller than anyone and broad as a door. He was tall, still. He was broad, too, but not in a good way: his belly pushed out over his belt, and his face was red, and his beard was thick and black and ragged and there was gravy, or something, in it. Arya was disappointed. She had wanted him to be like the songs.
+
+The others were more like the songs. That was the trouble with them.
+
+There was the queen, getting down from the wheelhouse, slender and golden in green silk with her hair done up in a net of jewels, so beautiful it made your teeth ache. And behind her two children, a golden girl a bit younger than Arya and a plump golden boy younger than that, and a third, older, a young man in crimson and gold with golden curls and a sulky mouth, who looked at everything in the yard as though it smelled. *Prince Joffrey,* said one of the guardsmen beside her, under his breath, and the other one said something back that Arya did not catch and they both laughed.
+
+And there were the queen's brothers.
+
+The first one was all gold. Gold hair and gold armour and a white cloak streaming behind him, white as Jon's wolf, and he sat his horse like he had been born on it and he was the most beautiful man Arya had ever seen, more beautiful than the queen even, beautiful the way a sword is beautiful. Ser Jaime Lannister. The Kingslayer. He had put his sword in the Mad King's back in the throne room while the city burned, and everyone hated him for it, and nobody said so to his face. He was looking round the yard as he rode in, lazily, as if none of it was worth his time; and then his eyes went across to the steps, where Sansa was, and stopped there for a moment, and then went on.
+
+The second one was a dwarf.
+
+Arya had heard about him too, but she had not believed the half of it. He came riding in on a pony, behind the others, so small he looked like a child on it except for his face, which was not a child's face at all. His head was too big for the rest of him, and his legs were short and twisted, and his hair was so pale it was nearly white. One of his eyes was green and the other one was black. He was looking up, as he rode in, at the walls and the towers and the steam going up from the springs, and he was the only one of all of them, Arya noticed, who looked as though he actually wanted to see Winterfell.
+
+He saw her, up on the wall-walk. He looked straight at her, for a moment, in her muddy breeches with the leaves in her hair. Then he grinned, crookedly, and touched two fingers to his brow, like a knight saluting a lady.
+
+Arya stared after him.
+
+And then there was the other one, behind him. The one in the dog's head helm.
+
+He was huge. Bigger than anyone, bigger even than Hodor almost, in plain grey steel, and his helm was shaped like a snarling hound with its teeth bared. When he pulled it off, in the yard, Arya saw his face and felt her stomach turn over. One side of it was all right, just an ugly man's face, hard and scowling. The other side was burned. Not a little. All of it, from the scalp to the jaw, a great raw ruin of shiny pink and black scar where there should have been a cheek, and the ear half gone, and the eye on that side staring out of the middle of it like an egg in a pan. Sandor Clegane, the guardsmen said. The Hound. Prince Joffrey's sworn shield. They said his brother had done it, when they were boys, by holding his face in a brazier.
+
+She looked away. When she looked back, the king had let go of Father, and was saying something to him, low, and Father was nodding. And then the two of them went together across the yard, through the crowd, which parted for them, and toward the arched door that led down to the crypts.
+
+Arya knew why. Everybody did, though nobody said it. The king had loved Father's sister, Arya's aunt Lyanna, who had died before Arya was born. They would have been married. And now she was down there in the dark under the castle, in stone, with a crown of winter roses carved on her brow, and the king had come a thousand miles and the first thing he wanted to see was her.
+
+Arya leaned on the cold wall and watched the door close behind them, and thought about that for a long time.
+
+---
+
+**JON**
+
+They put him below the salt.
+
+He had known they would. Lady Stark had said nothing to him, not directly; she never did. But there was a king in the hall tonight, and a queen, and three royal children, and the queen's brothers and the king's knights and half the lords of the North come in to see it, and there was no room at the high table for Ned Stark's bastard. Jon understood it. He understood it the way he understood the cold in winter. He sat at the end of a long bench among the squires of the king's household, in his good black doublet, with Ghost under the table at his feet, and told himself he did not mind.
+
+He minded. He would have minded less if he could not see the high table so clearly from where he sat.
+
+The Great Hall was lit by a hundred torches and roaring with noise, and it stank of smoke and wine and roasted meat and the wet-dog smell of a great many men's cloaks drying by the fires. Above it all, on the dais, the high table ran from wall to wall. The king sat in the middle with Father on his right hand and Lady Stark on his left, and the king was already very drunk, and very loud; Jon could hear his laugh over everything, booming. The queen sat beside Father, cool and golden and still, and did not laugh. Robb had the princess beside him. Sansa had the prince. Jon watched Sansa look up at Joffrey Baratheon through her lashes, and saw the prince say something, and Sansa blush and laugh, and Jon thought she looked very happy and very young.
+
+He looked for the door to the kitchens. He did not mean to. He found he did it every time it opened.
+
+She was not going to come through it. He knew that too. Father had told her so, and Lady Stark had told her so, and Gage, who had suddenly become very protective of his cook and been heard to threaten a royal steward with a meat-cleaver over the matter of the ovens, had told her so most of all. She was in the kitchens with her hair under a kerchief, and she would stay there. Jon had seen her that afternoon in the kitchen yard, for a moment only, with flour to her elbows and a face like a soldier's before a battle, and she had looked up and seen him and given him a short, quick, absent smile, and gone back to her ovens, and that was all.
+
+But the food came through the door. All of it. And Jon, who had never in his life paid much mind to what he ate, found himself looking at every dish that went up to the high table and wondering which ones were hers.
+
+The honey cakes were. He knew that as soon as he saw them: small and golden and shaped like suns, with their rays crimped out round the edge, on a silver platter, carried in by one of the kitchen girls at the end of the second course. They went up to the high table. Jon watched the king pick one off the platter as it went by, and eat it in one bite, and stop chewing.
+
+And then take another. And another. And then the whole platter, out of the serving girl's hands, while she stood there with her mouth open.
+
+"Ned," the king roared, through a mouthful of cake. "Ned, by the gods. Who made these?" He held one up to the light, golden in his great fist. "I've had cakes in the Reach. I've had cakes in Dorne. I've had cakes made by the queen's own cooks in the Red Keep that cost more than a knight's horse. I've never tasted the like. *Who made them?*"
+
+The hall had gone quieter round the dais. Jon saw Father's face. It did not change. Father's face never changed. But something in the line of his shoulders did, and something in the set of his jaw, and Jon, who had spent twenty years watching his father's face for the smallest sign of anything, knew what it was.
+
+"One of Gage's cooks, Your Grace," said Father. "In the kitchens. I'll see she has your thanks."
+
+"*She.*" The king grinned through his beard. "Is she pretty, Ned? Fetch her up. I'll thank her myself."
+
+Lady Stark had gone white.
+
+"Your Grace," said Father evenly, "she's a kitchen girl, with flour to her elbows and three hundred more mouths to feed before midnight. If you call her away from her ovens, you'll have no more cakes."
+
+There was a pause. Then the king threw back his head and laughed, a great booming bellow of a laugh that set the torches shivering. "Ha! You always did know how to talk me out of a thing, Ned. Let her be, then. Let her be. But send up more of these." He waved the last cake at the queen. "Cersei. Try one. *Try* one."
+
+The queen did not try one. She looked at the cake in her husband's hand, and then down the length of the hall at the kitchen door, for a long moment; and then she looked away, and said something to the Kingslayer behind her chair, too low for Jon to hear.
+
+Jon let out his breath. He had not known he was holding it.
+
+"You've not touched your wine."
+
+He turned. His uncle Benjen had come down from the high table, where he had been sitting at the far end, and was standing behind him in his blacks with a cup in his hand. He had arrived that morning, before the king, alone but for two rangers, lean and windburned and smelling of horse and woodsmoke; he looked like Father, everyone said, and he did, the same long face and grey eyes, but Benjen's face moved more. It was moving now, a little, at the corners of his mouth.
+
+"Uncle." Jon started to rise.
+
+"Sit, sit." Benjen swung a leg over the bench and sat beside him, and looked down at the white wolf under the table, which looked back up at him with its red eyes. "That's a direwolf. Ned told me. Gods. And white." He shook his head. "I've seen a lot of things beyond the Wall, Jon. I've never seen one of those south of it."
+
+"There were six," said Jon. "One for each of us."
+
+"So Ned said. And that you found the white one. And that someone else found the rest." Benjen took a pull of his wine and looked at Jon sidelong, the way Father never did. "A girl. From the woods."
+
+Jon said nothing.
+
+"Ned told me about her," said Benjen. "This morning. Before the king came. Took me into the solar and shut the door and told me the whole of it, start to end, the tree and the deserter and the rest." He was not smiling now. "He wanted to know if I'd seen anything. Beyond the Wall. Anything like what old Gared said."
+
+"Have you?"
+
+Benjen looked into his cup for a long moment.
+
+"I've seen the wildlings moving," he said finally. "All of them. More than I've ever seen. Whole villages emptying out and going west, toward the mountains, and none of them will say why. I've seen Waymar Royce ride out from Castle Black with two men, on Mormont's orders, to see what Gared said they saw, and not come back. And I've seen a ranger's horse come back to the Wall without its rider, and its eyes white with fear." He drank. "That's all I've seen, Jon. But I'll tell you this. I came south to meet the king because Ned asked me. And when I go back north, I'll not be going slow."
+
+Jon looked at him. Then he said it. He had been carrying it for twelve years, and it came out easily, the way something does that has been worn smooth with carrying.
+
+"Take me with you."
+
+Benjen did not answer at once. He looked at Jon, and Jon saw something go across his face, and saw him put it away.
+
+"You don't know what you'd be giving up," Benjen said quietly. "You've never had a woman. You've never had lands. You'd be swearing away every hope of either, for the rest of your life, and the rest of your life might be a long time." A pause. "Or it might not."
+
+"I don't care."
+
+"You would, if you knew." Benjen looked at him a moment longer, and then, deliberately, past him, at the door to the kitchens. "Ned says you sit with her every evening. On the step."
+
+Jon felt the heat go up into his face, all the way to the scar over his ear.
+
+"Ned says," said Benjen, "that when he told you he'd speak to me about the Wall, you said *thank you, Father,* and went out, and stood in the yard for an hour in the cold. He watched you from the solar window." He set down his cup. "I'm not saying no, Jon. I'm saying think. When you're sure, come and ask me again. And if you're still sure then, I'll take you. Not before."
+
+He clapped Jon on the shoulder and rose and went back up to the high table, and Jon sat alone at the end of the bench among the squires with the white wolf at his feet and the noise of the hall all around him, and found that he could not see straight.
+
+When he could again, he was looking at Theon.
+
+Theon had a place at the high table, at the far end, among the lesser guests; he was Father's ward, and a lord's son, and he had a better claim to the dais than Jon had. But he was not at the high table now. He had come down off it, cup in hand, and was standing at the end of one of the side benches, half in the shadow of a pillar, and talking. Leaning down, low, with his mouth close to someone's ear, the way he leaned down to talk to a girl in the Winter Town.
+
+The someone was the dwarf.
+
+Tyrion Lannister sat on the end of the bench with his short legs dangling and a flagon of wine at his elbow, listening. His big head was cocked to one side. His face, in the torchlight, was very still and very attentive, and his mismatched eyes were not on Theon at all. They were on the kitchen door.
+
+As Jon watched, the dwarf smiled.
+
+---
+
+**TYRION**
+
+It was long past midnight when he went down to the kitchens, and he told himself it was for the cheese.
+
+He had eaten well at the feast. He had drunk better; the Starks kept a surprisingly good cellar for a people who seemed to prefer ale. But the high table had been all venison and goose and great slabs of beef, man's food, soldier's food, the sort of thing his brother tore into with relish and his sister picked at with a fork, and somewhere toward the end of it Tyrion had found himself wanting, with the fierce, small, unreasoning want of the very drunk, a piece of good hard cheese and a heel of bread, alone, without anyone watching him eat it. So he had slipped away from the high table when the dancing began and gone to look.
+
+That was what he told himself. He had been telling himself things for twenty-four years. He was very good at it, and he had stopped believing most of them some time ago.
+
+The truth was the Greyjoy boy.
+
+He had come down from the dais in the second hour of the feast with his wine in his hand and his smile on his face, a handsome sullen thing with too much swagger and too little behind it, and he had leaned over Tyrion's shoulder as though they were old friends, and said, *My lord, you're a man of learning, they say. Would you like to hear something strange?*
+
+Tyrion had said that he would, because there was nothing on earth Tyrion would rather hear than something strange, and the Greyjoy boy had known it. That was interesting in itself. Somebody had told him, or he had guessed it, and either way, he had come to the right dwarf.
+
+And he had told it. All of it. A girl found asleep in mail under a heart tree in the wolfswood, in a grove no one at Winterfell knew of, a fortnight before the king's raven; a girl with hair like the dawn and eyes like gold that shone in the dark, and a bag at her hip that held more than any bag could, and coin from no city in the world. A girl who said, plainly, to Lord Eddard's own face, that she had died, and come back. Who had sung a deserter to his death under Ice, and found the direwolves' litter under their dead mother in the snow. Who was even now, the Greyjoy boy had said, with a thin unpleasant twist to his smile, in Lord Eddard's kitchens, with her hair under a kerchief, and had made the cakes the king had praised.
+
+Tyrion had listened to all of it without interrupting, and at the end of it had asked one question. *Why are you telling me this?*
+
+*Because you'll want to know,* the Greyjoy boy had said. *And because you're a Lannister. And Lannisters pay their debts.*
+
+So. That was what the boy wanted: to have a Lannister in his debt. It was not a foolish thing to want. Tyrion had thanked him gravely and told him he would think on it, and watched him go away with a spring in his step, and then sat a long while with his wine thinking about what sort of man went about selling a kitchen girl's secrets to strangers at a feast, and why, and what she must have done to him. He had a fair idea. He had seen that particular sullen sort of hurt on the faces of a great many young men, and most of all in his own glass.
+
+And then he had drunk another cup. And then another. And here he was.
+
+The kitchens of Winterfell were vast and low and vaulted, and at this hour of the night they were nearly empty, and still very warm. The great hearths had been banked to a red glow. Somewhere a spit-boy was snoring. A few kitchen girls were scrubbing at a long trough of pots at the far end of the room, by the light of one lamp, and talking in low tired voices, and they did not see him at first; people seldom did, when he did not want them to. It was the one advantage of being three feet high.
+
+Then one of them looked round, and saw him, and screamed.
+
+Not much of a scream. A small one, quickly smothered, the sort a girl gives when she sees a rat. Tyrion had heard it before. He had heard it, he thought, from girls in every castle in the Seven Kingdoms, and a great many inns. He made her a little bow, ironic, from the doorway, and said, "Forgive me, sweetling. I'm told I'm more frightening by lamplight. Is there any cheese?"
+
+The girl who had screamed stared at him. So did two of the others. But the fourth one had turned round from the trough, slowly, wiping her hands on her apron, and was looking at him with an expression he could not read at all.
+
+She was very small. That was the first thing; small as a child, smaller than his sister had been at ten, though she was no child. She had a kitchen apron over a grey skirt, and soapsuds to her elbows, and a faded blue kerchief tied tight over her hair. She did not look like anything much. She looked like a scullion who had been on her feet for twenty hours. And then she came forward into the lamplight, and he saw her eyes.
+
+*Oh,* Tyrion thought. *Oh, the Greyjoy boy didn't lie.*
+
+They were gold. Not hazel, not amber, not that pale yellowish brown the songs call gold when they are being generous. They were gold the way the inlay on his father's armour is gold, the way the lions on the gates of Casterly Rock are gold, the way the light comes through the stained glass in the Great Sept of Baelor at sunset; and there was light in them, faintly, like the last of an ember. Paler rays went out from the black of the pupils, fine as wire. Tyrion had seen a great many beautiful things in his life, most of them bought, and he knew craftsmanship when he saw it. Nobody had made these eyes. They had been *made*, all the same.
+
+"There's cheese," she said. "And bread. And some of the honey cakes, if the king didn't eat them all. He ate a lot of them." She considered him. "Are you hungry, my lord? You can sit down, if you like. There's a stool."
+
+There was. She brought it. She set it at the end of the long scarred table, by the warmth of the banked hearth, and went to the larder and came back with a wedge of hard white cheese and half a loaf of brown bread and a pot of butter and, on a cracked plate, two sun-shaped honey cakes, a little crushed at the rays. She put them all down in front of him. Then she went and got a cup and filled it from a jug and put that down too. It was milk.
+
+Tyrion looked at the milk.
+
+"I'd rather wine," he said.
+
+"You've had a lot of wine," said the girl. "Gage says the high table had nine casks. That's a lot of wine, for a feast. You should have milk now, or you'll be sick in the morning." She said it quite simply, with no reproach in it at all, as though she were telling him the weather. "The cheese is good. It's from Wintertown."
+
+He looked at her. He looked at the stool, which was the right height. Not a child's stool, not a mounting block, not one of those padded footstools that well-meaning servants in great houses brought him with downcast eyes, which made him want to set fire to things. Just a stool, the kind the kitchen girls sat on to pluck geese. She had not looked at his legs when she brought it. She had not looked at his face, either, not in the way people looked at his face: the slide of the eyes, the swift sideways flinch, the careful kind politeness that was worse than any flinch. She had looked at him as she would have looked at any man who came into her kitchen at midnight wanting cheese.
+
+Tyrion Lannister sat down on the stool, and drank the milk.
+
+"You're the cook," he said, when he had eaten half the bread. "The one who made the cakes."
+
+"One of them. Gage made most of the rest." She had gone back to the trough, and was scrubbing at a great black roasting pan with a handful of sand, but she had turned a little so she could see him while she worked. The other kitchen girls had drawn off to the far end, whispering. "Did you like them?"
+
+"His Grace liked them. My lord father would have you hanged for the sin of making the king happy." He took a bite of honey cake. It was very good; it tasted of honey and something warm and foreign, and the crust shattered sweetly against his teeth. "I'm told you were found under a tree."
+
+She stopped scrubbing for a moment. Then went on.
+
+"Yes," she said.
+
+"And that you'd died."
+
+"Yes."
+
+"And come back."
+
+"I don't know if I came back," she said, frowning at the pan. "I'm here. But I don't know if it's *back.* I'd never been here before."
+
+That was a better answer than he had expected. He took another bite of cake and turned it over.
+
+The Greyjoy boy had said Lyseni, at first; then *no woman born of man.* Tyrion did not think much of the second. He thought a good deal of the first. He had spent a great many nights in Lys, in his younger and stupider days, and in the pillow houses of a dozen Free Cities, and he had seen the old blood of Valyria come out in the most unexpected places: in a Lyseni courtesan's lilac eyes, in a Tyroshi sellsword's silver hair, in a Pentoshi magister's bastard grandchild with a face off a Targaryen coin. Golden eyes he had never seen. But rose-gold hair under that kerchief, if the Greyjoy boy was to be believed, and that fine-boned face, and that strangeness, like a thing out of the old songs—
+
+He set down the cake. He wiped his fingers. And then, in his best High Valyrian, the tongue of the Freehold, which he had learned from his maesters at Casterly Rock and polished in Lys and spoke, he flattered himself, better than any man in the Westerlands but the maester, he said:
+
+"*Tell me, sweetling. Is it the blood of the dragon in you? Is that what they found under the tree?*"
+
+The kitchen girls at the far end stopped whispering. They had heard the strange sounds and looked round.
+
+The small cook did not look round. She went on scrubbing at her pan. And she answered him, without looking up, without pausing, without the faintest flicker of surprise, in the same tongue, the old high tongue of the dragonlords, so pure and so clear and so perfect that every hair on the back of Tyrion Lannister's neck stood up.
+
+"*I don't know what a dragon's blood is, my lord. I'm from Baldur's Gate. I'm a cook.*"
+
+Then she set the pan down on the board, and turned round, and looked at him with her gold eyes, frowning a little, in honest puzzlement; for he had gone, he realised, quite white, and was staring at her with his mouth open, and a piece of honey cake halfway to it.
+
+"What is it?" she said, in the Common Tongue now, as plain as any kitchen girl in Winterfell. "My lord? Are you going to be sick? I told you about the wine."
+
+<!-- /exchange 0021 -->
+
+<!-- session resumed at 2026-11-30T18:05:31Z | marker-id: resume:ec42d23f-7fef-4794-827d-890ebe4ab64a | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

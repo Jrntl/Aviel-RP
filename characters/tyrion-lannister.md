@@ -1,0 +1,46 @@
+# Tyrion Lannister
+
+- **Full name / titles:** Tyrion Lannister
+- **Canon or original:** Canon
+- **Age:** about 24–25 (book canon)
+- **Status:** Alive
+- **Current location:** Winterfell
+- **First appeared:** Chapter 002
+
+## Appearance
+
+Dwarf; large head; mismatched green and black eyes; pale blond hair; stunted legs (book canon).
+
+## Personality
+
+Book Tyrion: clever, curious, bitter, drinker, fond of 'cripples, bastards and broken things'; capable of cruelty.
+
+## Voice and Mannerisms
+
+Wry, self-mocking, quick.
+
+## Motivations
+
+- **Current agenda:** Visit the Wall; and now: the girl.
+- **Agenda last updated:** Ch 002, day 31
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | From Theon at the feast: the grove, heart tree, eyes that shine, the bag, foreign coin, 'she died and came back', the deserter and the pups, she made the cakes; Theon wants a Lannister in his debt | Ch. 002, exch. 0021, day 31 | 1 |
+| Knows | In the kitchens past midnight: her gold eyes; she gave him a stool, cheese, bread, honey cakes and milk ('You've had a lot of wine'); said she died, 'I don't know if it's back'; when addressed in High Valyrian she answered in flawless High Valyrian ('I don't know what a dragon's blood is… I'm from Baldur's Gate. I'm a cook') and then in Common, unaware | Ch. 002, exch. 0021 | 1 |
+
+## Relationship to the PC
+
+- **Attitude:** Fascinated, unsettled
+
+## Secrets (GM-only)
+
+Per book canon.
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 002 | Arrived at Winterfell with the court, day 31 | Canon clock |

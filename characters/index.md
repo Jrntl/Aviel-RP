@@ -31,3 +31,10 @@
 | Rickon Stark | rickon-stark.md | House Stark | Alive | 002 | 002 | Canon |
 | Old Nan | old-nan.md | Winterfell | Alive | 002 | 002 | Canon |
 | Sara | sara.md | Winterfell kitchens | Alive | 002 | 002 | Original |
+| Robert Baratheon | robert-baratheon.md | King | Alive | 002 | 002 | Canon |
+| Cersei Lannister | cersei-lannister.md | Queen | Alive | 002 | 002 | Canon |
+| Jaime Lannister | jaime-lannister.md | Kingsguard | Alive | 002 | 002 | Canon |
+| Tyrion Lannister | tyrion-lannister.md | Lannister | Alive | 002 | 002 | Canon |
+| Joffrey Baratheon | joffrey-baratheon.md | Crown prince | Alive | 002 | 002 | Canon |
+| Sandor Clegane | sandor-clegane.md | Joffrey's shield | Alive | 002 | 002 | Canon |
+| Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 002 | Canon |

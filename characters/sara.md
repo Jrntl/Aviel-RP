@@ -10,6 +10,7 @@
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |---|---|---|---|
 | Knows | The king's coming; claims her da fought on the Trident in Lord Stark's host; plucked geese beside Aviel and saw Jon with her | Ch. 002, exch. 0015 | 1 |
+| Knows | Saw the dwarf come to the kitchens past midnight; heard him and the cook speak in strange sounds | Ch. 002, exch. 0021 | 1 |
 
 ## Relationship to the PC
 

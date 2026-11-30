@@ -52,6 +52,7 @@ Himself; the Drowned God; an uneasy belonging at Winterfell.
 | Knows | Made the 'a stag killed a wolf… an omen' speech and offered to kill the pups | Ch. 001, exch. 0011 | 1 |
 | Knows | Offered to take her as his salt wife for 'protection' in the bakehouse, night of day 13; she refused: 'I don't want to be anybody's… I'm just mine… I think you mean it because you want to'; 'Then I'll say no myself… I've said it before. To worse than a king'; her eyes blazed | Ch. 002, exch. 0016 | 1 |
 | Knows | Beat Jon in the yard (day 15); taunted him; banned three days; Robb spoke to him that he must not frighten Father's guests | Ch. 002, exch. 0017 | 1 |
+| Knows | Told Tyrion all he knows of her at the feast; asked for a Lannister's debt | Ch. 002, exch. 0021 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
