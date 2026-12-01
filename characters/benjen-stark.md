@@ -45,6 +45,7 @@ Wry, direct.
 | Knows | Yoren's oath on Dunne (day 44); 'Just Benjen. We've no lords on the Wall' (day 47); saw Jon's look at her; arrival at Castle Black; his case to Mormont; Mormont's supper (day 54); refused Jon (day 54); her oath to Mormont | Ch. 003, exch. 0055–0067 | 1 |
 | Knows | In the tunnel (dawn day 55) she stopped her garron, shaking, white, hands to her side, and began 'Benjen, I—' and stopped, staring | Ch. 004, exch. 0081 | 2 |
 | Knows | Days 55–58 (loop 2): she is quiet, watches the men 'counting'; knew Othor's bear before seeing it; stopped Lark's whistling before he could; second night she said 'I think we should go back. I think there's something bad ahead'; he: 'as far as the clearing, and see' | Ch. 004, exch. 0082 | 2 |
+| Knows | Day 58 clearing: she was not surprised; asked (not told) to look by day from high ground and burn them before they rise ('never go down… they want you in the middle'). Day 59 noon: Hake scouted the hollow (she knew the cleft and the goat pen); twenty dead sitting round the fire pit, Royce among them; afternoon: oil and torches from the ridge, upwind; all twenty burned on the slope, none reached the lip; she stood at the lip with her wings out, shining | Ch. 004, exch. 0083–0084 | 2 |
 
 ## Relationship to the PC
 

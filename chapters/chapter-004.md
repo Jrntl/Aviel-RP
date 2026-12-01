@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0082, 2026-12-01T20:19:25Z
+- **Last checkpoint:** Exchange 0083, 2026-12-01T20:34:14Z
 - **Gaps:** none
 
 ---
@@ -1311,6 +1311,139 @@ She could not see it. The branches were too thick. But she knew where it was.
 <!-- /exchange 0082 -->
 
 <!-- session resumed at 2026-12-01T20:19:01Z | marker-id: resume:791ec796-f372-492a-ad2f-394654a0dd87 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0083
+<!-- exchange: 83 | id: bdacab25-35ee-4fc5-b7fa-d0fc32b15e12 | kind: transcribed | label: captured | sha256: 68ce9c0ec7bfb07569a157b48bef69c55f48ec194ee2005f4f10811a8386139b | time: 2026-12-01T20:20:17Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**BENJEN**
+
+They found the clearing on the fourth morning, as Benjen had known they would, and the shards of Waymar Royce's sword lying in the snow under the soldier pine like a broken mirror. And the girl stood in the middle of it with her eyes shut and her face lit and turned her head, slowly, north, and east, and north again, and stopped facing north-east, up the long slope beyond, into the deeper trees.
+
+Benjen watched her do it. He had been watching her for four days. He watched her open her eyes, and saw that they were not surprised.
+
+That was the thing that stayed with him, afterward. She was not surprised. She stood in the clearing with Royce's shattered steel round her feet and her eyes burning in the grey morning and looked north-east into the trees with a face like a woman looking at a house where someone has died. Not a woman who has just learned of it. A woman who has known, a long time, and come back to look.
+
+"There," she said. "North-east. A lot of them. More than ten." She swallowed. "A day."
+
+"You said that before we came," said Benjen quietly. "In the tunnel. Not in words. But you knew."
+
+She did not answer. She looked at him. He saw her mouth open, and close again, and her hand go to her chest, flat, over her heart, as though something there had hurt her; and she shook her head, very slightly, and said nothing at all.
+
+He looked at her a long time. Then he said, because he was First Ranger of the Night's Watch and it was his duty to say it: "We'll go and look."
+
+"Yes," she said. Not arguing. As though she had expected it. "Yes. But Benjen." She came across the clearing to him, through the old snow, past the shards, and stood in front of him, small and grave in Lady Catelyn's grey cloak with her strange shield on her arm and its painted eye looking up at him. "Can I ask you something? Not tell. Ask."
+
+"Ask."
+
+"When we find them," she said. "If they're dead. If they're sitting still, or lying, or anything, and not moving. Can we not go down to them? Can we look from far away, first, in the day, when it's light? And then not go down? And burn them instead, from above, before they get up?" She looked at him. Her eyes were very bright. "The sergeant always said, never go down among them if you can burn them from the top of the stair. Never let them get round you. They want you round you. They want you in the middle."
+
+Benjen looked at her.
+
+He had been ranging fourteen years. He had never in his life been told how to range by a cook. He found he did not mind. He thought of the shard of Royce's sword in his hand, so cold it burned through his glove. He thought of Gared in the mud, weeping. *I thought I saw him get up.*
+
+"Aye," he said slowly. "Aye. That's good counsel. We'll look first. In the light. From high ground." He paused. "And if they're there, and still, we'll burn them where they sit, and not go down."
+
+She let out a breath. A long one. He saw her shoulders come down, a little, for the first time in four days.
+
+"Thank you," she said. And then, very low, so low he almost did not hear it, looking past him into the trees: "Thank you, Benjen. Thank you."
+
+---
+
+**HAKE**
+
+He went up the ridge alone at noon, on his belly, through the snow.
+
+Ben had chosen him. *You've the best eye in the company, even if it is only the one.* The others waited below in a stand of sentinels a half mile back with the garrons, and the girl, who had told Ben in a voice like a frightened child's that she would go and look herself, and been told no; and who had then said, quite suddenly, in a different voice, *the hollow's on the far side of the ridge. There's a stream comes down through a cleft in the rocks. And a goat pen. Go to the left of the cleft, Hake, where the rocks are, you'll see down without being seen,* and then put her hand over her mouth as though she had said something she should not have. And nobody had asked her how she knew. Nobody had wanted to.
+
+He went to the left of the cleft, where the rocks were. And there was the hollow, below him, exactly as she had said.
+
+A wildling village. A dozen huts of turf and timber, low and round, half dug into the hillside. A fire pit in the middle, ringed with stones. A pen of woven branches for goats, empty. A stream coming down through the cleft in the rocks at the head of it, half frozen. A good place. He would have chosen it himself.
+
+And round the fire pit, in the grey noon light, in a ring, sitting, quite still, with their heads bowed and snow on their shoulders, the dead.
+
+Hake lay in the snow on the ridge and looked at them for a long time.
+
+He had seen dead men before. A great many. He had found them beyond the Wall, frozen in the snow, wildlings and brothers both; he had dug graves for them and burned them and left them for the crows. He had never seen dead men sit. They sat round the cold fire pit in a ring as men sit at the end of a long day, waiting for the meat, with their hands in their laps, and the snow had fallen on them and settled on their hair and their shoulders and their knees, and none of them had brushed it off. Not one. Eighteen. Twenty. Men and women, and some smaller ones. He counted them twice. And one of them, on the far side of the ring, was in black. Good black. A lord's son's black, sable-trimmed, gone grey with frost.
+
+He did not see their eyes. Their heads were bowed. He did not want to see their eyes.
+
+He went back down the ridge very slowly, on his belly, as he had come up; and when he came into the stand of sentinels where the others waited, he did not say anything for a long time. He only stood there, in the cold, with his one eye on the girl.
+
+She was standing a little way off from the others, with her shield on her arm and her face white, looking at him. Waiting.
+
+"Twenty," said Hake at last. His voice was not his own. "Sitting. Round the fire pit. In the snow. Like she said." He looked at Ben. "Royce is with them."
+
+Nobody said anything.
+
+Then the girl turned away, and went to her garron, and opened her bag, and began to take out torches.
+
+---
+
+**AVIEL**
+
+They did it the way she asked.
+
+She could not believe it, quite, even as it happened. She kept waiting for the grey, and the stillness, and the white roots coming up out of the ground; she had *asked,* she had not *told,* she had been so careful. But nothing came. Benjen had listened. He had listened to all of it, at the foot of the ridge in the stand of sentinels, while she knelt in the snow and drew it for him with her finger: the hollow, the cleft, the huts, the fire pit, the ring. She had not said how she knew. He had not asked. He had only looked at her drawing in the snow, and then at Hake, and Hake had nodded, slowly, and said *aye, that's it, that's the way of it, to the stone,* and gone a strange grey colour.
+
+And then Benjen had made the plan. Not her. She could not have; she was not clever enough. But she had told him the things the sergeant had told her, over and over, until she was sure he had them: *never go down. Never let them get round you. Fire from the top of the stair. Stay together. Back to back.* And he had listened, and nodded, and made it into a plan.
+
+The hollow was below a ridge. The ridge ran round the north side of it and down the east side to the cleft where the stream came through. The wind, all day, had been from the north-west. The huts were turf and timber, old and dry, half buried in the hillside. And the dead sat round the fire pit in the middle of the village in a ring, close together, still.
+
+So: they would come along the top of the ridge, all of them, together, from the north-west, upwind. They would not go down. They would stop at the edge, above the huts nearest the ring, where the slope was steepest, and the dead would have to climb to reach them. And they would throw down fire. The two skins of lamp oil first, as close to the ring as Othor's great arm could throw them, split open with a knife; and then torches, all of them, every torch from her bag, burning, one after another, as fast as they could light them, onto the oil and the huts and the ring. The wind would do the rest. And then they would stand on the ridge, back to back, with swords and the last of the torches, and whatever came up the slope out of the fire, they would put down.
+
+And she would be at the front. In the middle. With the light.
+
+She said the last part herself. Benjen looked at her when she said it, a long time, with his long Stark face gone very still. But he did not say no.
+
+---
+
+They went up the ridge in the middle of the afternoon, with the sun a pale disc behind thin cloud in the south-west and the wind cold at their backs. They went quietly, in a line, on foot, leaving Lark and Garth with the garrons below and a lit torch, with orders. She heard Benjen give the orders. *If anything comes up this slope that isn't one of our own, you ride for the Wall and you don't look back.* The same words. Exactly the same. She had to stop, for a moment, in the snow, with her eyes shut, until it passed.
+
+Then they were at the top. On their bellies, in the snow, the six of them in a row along the lip of the ridge where the rocks were; and below them, a long steep slope of snow and scree and stunted pine, and at the bottom of it the hollow.
+
+She looked down.
+
+They were there. Round the fire pit. Sitting. With snow on their shoulders and their heads bowed and their hands in their laps, in the grey afternoon light, exactly, exactly as they had been. The big bearded one in rotted bearskin, who had broken her ribs. The woman with the long grey braids and the child's mitten round her neck. The thin man with no nose. The boy. The small one, in rags, who could not have been older than Rickon, with his bare black feet in the snow. And on the far side of the ring, in black gone grey with frost, with his head bowed and a darkness on one side of his face where an eye should be, Waymar Royce.
+
+She had put them down, before. Some of them. She remembered each one. The grey-braided woman, with the mitten; she had wept, doing it. And they had got up again, all of them, when she woke in the tunnel. Because they had never gone down. Because none of it had happened. Because it was all still to come.
+
+The boy. The small one. With the bare black feet.
+
+She lay in the snow on the ridge and looked down at him, sitting in the ring with his head bowed and snow in his hair, and something in her chest twisted, hard, like a cloth being wrung.
+
+Then she felt it.
+
+Not the dead. She could feel the dead; she had felt them since the clearing, all of them, the cold pressing on her like a hand. This was something else. Behind her. To the left. In the trees on the far side of the ridge, a long way off, at the very edge of where she could feel anything. Cold. Not dead-cold. Older. Deeper. Like a lake under ice, very still, very deep, watching.
+
+*It's here. It came early. It's watching.*
+
+She turned her head, slowly, toward the trees. She could see nothing. Only grey trunks, and white snow, and the silence.
+
+"Aviel," said Benjen, very low, beside her. "Now?"
+
+She looked at him. At his grave Stark face, so like Jon's, a hand's breadth from hers in the snow. At Hake beyond him, with his one eye fixed on the hollow and his jaw set. At Othor, on her other side, with the first skin of lamp oil in his great scarred hands and his beard frosted white. At Jafer, at Mallador. All of them. Alive. Waiting for her.
+
+She looked back down into the hollow. At the ring. At the boy.
+
+She reached down, under her breastbone, into the warm place. She felt it there, full, gold, waiting. And under it, deeper, the other thing, the thing with the wings, coiled, like a breath held.
+
+"Now," said Aviel.
+
+Othor stood up on the lip of the ridge in the grey afternoon with the first skin of oil in his hands, and drew back his great arm, and threw.
+
+It turned over and over in the air, black against the snow, spilling a long dark rope of oil behind it, and came down in the middle of the ring with a soft wet sound, splitting open on the stones of the cold fire pit.
+
+And round the ring, all at once, in the grey light of the afternoon, twenty heads lifted.
+
+<!-- /exchange 0083 -->
+
+<!-- session resumed at 2026-12-01T20:31:42Z | marker-id: resume:2ab06093-66ff-4dcc-8c38-8cf6daf3c28e | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
