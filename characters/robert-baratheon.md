@@ -33,6 +33,8 @@ Booming, coarse, laughing.
 | Knows | The whole castle's tale of the healing (hall, night of day 33) | Ch. 002, exch. 0036 | 1 |
 | Knows | She refused the king 'not now': wants to try to wake Bran every day; promised someone to stay 'until he goes'. Ned stood between ('For my sake'); Robert: 'I'll ask again… before we ride south… I'm not used to asking twice.' She told Robert to bind his left knee before the hunt | Ch. 002, exch. 0037 | 1 |
 | Knows | Dawn day 36: Ned at his door with a bound prisoner, asking for the queen's grey maid; then screams: the queen's woman hanged herself | Ch. 002, exch. 0041 | 1 |
+| Knows | Sarro named the hanged Senelle as the woman; Cersei's story (jealous maid acting alone); he took her hand off his arm. Ruled: 'the maid did it, on her own' in public; Sarro to die by Ned's hand; the healer to go south in his household under Baratheon guard if she will; 'It's your bastard, isn't it?' | Ch. 002, exch. 0042 | 1 |
+| Knows | Day 36 afternoon: she refused, going to the Wall (the dead; the queen's maid paid a man to kill her). Told her to send a raven to him, not the queen, if she changes her mind; she asked about his knee | Ch. 002, exch. 0043 | 1 |
 
 ## Relationship to the PC
 

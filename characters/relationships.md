@@ -6,7 +6,7 @@
 
 | Character | Relationship | Attitude toward the PC | Trust | Last changed | Notes |
 |-----------|--------------|-------------------------|-------|--------------|-------|
-| Jon Snow | Found her; 'For Snow' | Drawn to her, protective | Growing | Ch 001 | Ned and Catelyn have both seen his look |
+| Jon Snow | First kiss (day 36); she goes north with him | In love, torn by the vows | High | Ch 002 | |
 | Robb Stark | Found her | Dutiful concern, uneasy | — | Ch 001 | Takes her to Winterfell |
 | Theon Greyjoy | Rejected suitor | Humiliated, vengeful | None | Ch 002 | Salt-wife offer refused |
 | Jory Cassel | Found her; her keeper at the holdfast | Wary, grudging respect | — | Ch 001 | |
@@ -32,6 +32,8 @@
 
 | Chapter | Characters | Change | Cause |
 |---------|------------|--------|-------|
+| 002 | Jon ↔ Aviel | Drawn to love; first kiss | She chose to go north with him (day 36) |
+| 002 | Robert → Aviel | Hunger to rueful respect | Her refusal and pity; Lyanna |
 | 001 | Jon → Aviel | Stranger to drawn | The night by the fire; 'For Snow' |
 | 001 | Ned → Aviel | Unknown to guarded goodwill | She bore his questions honestly; kept her word |
 | 001 | Catelyn → Aviel | Unknown to distrust | Her impossible return; Jon's look |

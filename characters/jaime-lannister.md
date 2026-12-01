@@ -37,6 +37,7 @@ Mocking, lazy grace.
 | Knows | Cersei means to have a camp-follower sellsword kill the girl; 'You'll not even need to know' | Ch. 002, exch. 0037 | 1 |
 | Knows | Sarro taken alive; Wyl and Stark spears barred him from the cells; Cersei will say Senelle acted alone and sent for Ser Meryn | Ch. 002, exch. 0041 | 1 |
 | Suspects | Ser Meryn killed Senelle on Cersei's order | Ch. 002, exch. 0041 | 1 |
+| Knows | At the door when she told Robert she goes to the Wall | Ch. 002, exch. 0043 | 1 |
 
 ## Relationship to the PC
 

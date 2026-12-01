@@ -64,6 +64,7 @@ House Stark (and per book canon).
 | Knows | Knelt and held her hands: 'You saved my son's life. Twice… I'll not forget it… Neither will my house' | Ch. 002, exch. 0040 | 1 |
 | Knows | Sarro's confession (cells, night of day 35): a thin woman in grey silk, hair in a tight net, crimson lion stitched on her breast, gave him 50 gold dragons (new-minted) at his camp fire three nights since, 50 more and a horse promised, to kill 'the healer… and the boy too… make it look the witch's work'; he would know her again | Ch. 002, exch. 0041 | 1 |
 | Knows | Decided with Catelyn to go to Robert privately at first light with Sarro, knife and gold; at dawn day 36 the queen's maid was found hanged as he stood in Robert's door | Ch. 002, exch. 0041 | 1 |
+| Knows | Robert's ruling (maid acted alone; healer south under his guard); Ned beheaded Sarro by the godswood gate, day 36; she sat with Sarro and sang. She told Robert she goes to the Wall; Ned knew it was for Jon | Ch. 002, exch. 0042–0043 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

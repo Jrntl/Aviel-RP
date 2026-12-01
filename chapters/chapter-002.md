@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0041, 2026-12-01T00:11:25Z
+- **Last checkpoint:** Exchange 0043, 2026-12-01T00:40:58Z
 - **Gaps:** none
 
 ---
@@ -3094,6 +3094,318 @@ He did not move. He found that he could not.
 <!-- /exchange 0041 -->
 
 <!-- session resumed at 2026-12-01T00:06:57Z | marker-id: resume:05d84a03-4d9b-49ab-832e-e3d4e42705e7 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0042
+<!-- exchange: 42 | id: 9fc44770-1a15-44ad-9243-721d74acd4cd | kind: transcribed | label: unverified | sha256: e5ac0ac756afd737e41daf4ce7ed8a5ca07bae074a08f6656dee787ae542bb61 | time: 2026-12-01T00:12:27Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**NED**
+
+They cut her down while the king watched.
+
+Robert would not be kept from it. He came down the stair in his bedrobe, barefoot, with his belly swinging and his face like thunder, and Ned came after him, and Jory after Ned with the Myrman stumbling between two guardsmen; and they found a crowd at the turn of the passage outside the queen's rooms, servants and squires and two Kingsguard, and in the middle of them an open door, and a little room no bigger than a privy, with a straw pallet and a chest and a single high window. And from the beam across the ceiling, on a twisted length of something grey that had been a girdle once, the woman in grey silk.
+
+Her feet were bare. Her face was a terrible colour. Her hair had come out of its tight net, at last, and hung down lank and brown over her shoulders. A stool lay on its side on the floor beneath her.
+
+Ser Meryn Trant was there already, in his white cloak, with his hand on his sword. He looked at Robert, and at Ned, and said, "We found her so, Your Grace. The girl who brings her water found her. She'd kicked the stool away herself, by the look of it."
+
+Robert did not answer him. He stood in the doorway and looked up at the dead woman for a long time. Then he said, without turning his head, "Ned. Your man. The one you brought me. Bring him here."
+
+Jory brought Sarro forward. The Myrman looked up at the hanging woman, at her purple face and her bare dangling feet, and something went across his own crooked face, very quickly; and then he laughed. Short and hoarse, a bark of a laugh, through the rope at his throat.
+
+"That's her," he said. "That's the one. Grey silk. Lion on her tit. Gave me fifty dragons three nights since at my fire." He looked round, at the white cloaks and the frightened servants and the king in his bedrobe. "Hanged herself, did she? In the night? Just when you'd be wanting to ask her who gave *her* the gold?" He laughed again. "Well. That's very convenient, my lords."
+
+"Get him out of here," said Robert. His voice was very low. "Ned. Get him out of my sight."
+
+Jory took him away. Ned stayed. He stood at Robert's shoulder and looked up at the dead woman, and did not say anything, because there was nothing he could say that Robert did not already know.
+
+Then the queen came.
+
+She came along the passage from her rooms in a bedgown of white silk with a robe of green velvet over it, and her golden hair loose, and her face white as the silk; and she stopped in the doorway beside her husband and looked up at the beam, and put both her hands over her mouth, and made a sound like a wounded bird. Her knees went. Ser Meryn caught her by the arm. She hung on him a moment, shuddering, with her face turned away from the little room, and when she lifted it again there were tears on her cheeks. Real ones. Ned saw them shine.
+
+"Senelle," she whispered. "Oh, gods. Senelle. What have you done?" She looked at Robert. "Robert, what's happened? What is this? Who is that man they took away? I heard him, he said—"
+
+"He said your maid paid him fifty dragons to cut the throat of Ned's boy," said Robert, "and the healer's. Last night. While they slept."
+
+The queen stared at him.
+
+"No," she said. "No. Robert, no. Senelle? She's been with me since I was a girl. She was—she was devoted to me, Robert, she'd have done anything—" She stopped. Ned watched her stop. He watched her face change, as though a thought had come to her, a dreadful thought; he watched her eyes widen, and her hand go to her throat. "Oh, gods," she said, very low. "Oh, gods. The healer. Robert, at the feast, when you held up the cake, she was standing behind me, she heard you ask if the girl was pretty. And yesterday, when you sent for her, and came back to our chambers talking of her hair, and her eyes, and a tower in the Red Keep. Senelle heard all of it. She was always so—so jealous, for me. She used to say I was too forgiving of you. That I let you shame me." The queen's voice cracked. "She must have thought—oh, gods, Robert, she must have thought she was *protecting* me."
+
+It was very well done. Ned had seen mummers in the Riverlands who could not have done it better. The tears, the trembling, the slow dawning horror; the hand at the throat, and then the other hand reaching out, blindly, for her husband's arm. And it might even have been true. That was the worst of it. Ned looked at the queen's white face and the dead woman's purple one and could not, with all the will in the world, have sworn on the heart tree that it was not.
+
+Robert looked at his wife's hand on his arm.
+
+Then he took it off, very slowly, one finger at a time, and dropped it, and turned and walked away down the passage in his bare feet without a word.
+
+---
+
+He came to Ned's solar an hour later, dressed, with his face set like stone, and sat in Ned's chair, and did not call for wine.
+
+"The maid did it," he said. "On her own. A jealous servant, out of her wits for her mistress's sake. That's what will be said. In the hall, in the yard, in King's Landing. That's what I'll say, if anyone asks me, and they won't, because they'll see my face." He looked at Ned. "You'll say it too."
+
+"Robert—"
+
+"You'll say it too, Ned." The king's voice did not rise. That was what frightened Ned; Robert's voice always rose. "I know what you think. I know what you're going to say. I can see it on your long Stark face. And I'm telling you, I don't want to hear it. Not today. Not from you." He put his great hands flat on the table. "I've a wife who hates me, and three children who are the only things in this world I ever did right, and a realm full of men who'd give their left arms to see the Lannisters and the Baratheons at each other's throats. And I've got a dead maid hanging from a beam, and a Myrish knife who'll say whatever keeps his head on his shoulders an hour longer. That's not enough, Ned. Not to do what you want me to do. Not to the mother of my children. It's not enough."
+
+Ned said nothing for a long while.
+
+"Then what will you do?" he said at last.
+
+"Hang the Myrman. No. You'll want to do it yourself. You always do." Robert rubbed his face. "Do it, then. Today. And then I'll do the one thing I can do." He looked up, and his eyes were red and bloodshot and very clear. "The healer comes south. In my household. Not the queen's. *Mine.* With my own men round her, my own Baratheon guards, day and night, and none of the queen's people within a hundred yards of her, ever. Not her maids, not her cooks, not her brothers. No one with a lion on them. I'll see to it myself."
+
+"She told you no."
+
+"She told me *not now.* She told me she'd stay till the boy woke, or till her someone went." Robert's mouth twisted. "Well. The boy's mended and the boy sleeps and no one knows when he'll wake, and we ride in four days whether he does or not. And her someone." He looked at Ned. "It's your bastard, isn't it, Ned? Your Jon. Everyone in this castle knows it but you."
+
+Ned did not answer.
+
+"And your Jon's going to the Wall with Benjen," Robert said, "the same morning I ride south. So." He spread his hands. "Her someone goes. Her promise is kept. And then she has a choice. She can stay here, in the North, with her boy who sleeps and her bastard on the Wall and a dead maid's friends who'll know her face from now till the end of her days, with no one to keep her but you, and you a thousand leagues away in King's Landing. Or she can come south with me, where I can keep her." He leaned forward. "I'll not force her, Ned. I said I'd not, and I won't. But you tell her what I've told you. All of it. And you tell her I'll want her answer before we ride."
+
+---
+
+**AVIEL**
+
+She asked Lord Eddard if she could sit with the man before he died.
+
+She asked him in the yard, in the grey middle of the morning, with the black wreck of the library tower still smoking behind them and the whole castle gathering round the block they had set up by the godswood gate. Lord Eddard looked at her for a long time. Then he said, *If he'll have you*, and sent Jory to ask the man; and Jory came back and said, with a face Aviel could not read, *He says yes. He says he'd like to see the witch again, close, before he goes.*
+
+So she sat with him.
+
+They had untied him from her rope and put irons on his wrists instead, and sat him on a bench in the shadow of the godswood wall with two guardsmen standing over him. He looked smaller in the daylight. Thinner. Older than he had seemed in the candlelight in Bran's room, with grey in his stubble and lines round his eyes. He watched her come across the yard and sit down on the end of the bench beside him, not too close; and when she was sitting, he laughed, very softly.
+
+"I'd have killed you," he said. "You know that. I'd have opened your throat and then the boy's, and then likely the lady's too, when she started screaming. And you sat on the floor last night and put me to sleep, and tied me up like a goose for market, and now you come and sit by me in the sun like my sister." He shook his head. "What are you?"
+
+"I'm Aviel," she said. "I'm a cook." She thought about it. "And I don't like people dying alone. Even if they'd have killed me. It's still a bad way to go."
+
+He looked at her a long time. His eyes were dark brown, she saw, and tired.
+
+"The grey woman," he said, low, so the guardsmen would not hear. "They're saying she hanged herself. From shame. For what she did."
+
+"Yes."
+
+"She didn't," said Sarro of Myr. "Women like that don't. Not ever. I've known a hundred of them, in a hundred great houses. They'll do anything for their mistress, and they'll hang a hundred men for her, but they don't hang themselves." He looked at her sidelong. "Someone hanged her, girl. Last night. Because she could have said whose gold it was. And there's only one woman in this castle she'd have died for, or been killed for." He leaned a little closer. "Lion's gold. You understand me? Watch the lion. The tall one, with the golden hair. She wants you dead, and she wants that boy dead, and she'll not stop because I failed. She never stops. Her kind never do."
+
+Aviel sat very still.
+
+She thought of the queen in the window seat, with the grey light behind her and her green eyes watching. *Take off your kerchief.* She thought of the queen's face, close, smiling, and of the thing in it that Aviel had not been able to name. *I think she meant it the same as Theon did,* she had told Jon. *Only she's better at saying it.*
+
+"Why are you telling me?" she said.
+
+Sarro of Myr shrugged, as well as the irons let him.
+
+"Because you sat by me," he said. "Nobody's sat by me since my mother. And because I don't like being cheated. She'd have hung me too, after, if I'd come for my other fifty dragons. I see that now." He smiled, crookedly. "And because you'll be dead soon anyway, little witch, I expect. So it doesn't much matter what you know."
+
+Then Lord Eddard came across the yard with Ice drawn, and the guardsmen took Sarro by the arms, and he got up and went with them to the block without another word. He did not fight. He knelt, and put his head down, and turned it a little to one side on the wood so that he could see her where she sat on the bench.
+
+She did not look away. She sang. *Little Lantern,* low and plain and slow, as she had sung it to Bran, as she had sung the other song to the old man in the mud. Sarro of Myr's tired brown eyes stayed on her face the whole time, and at the end, just before the dark steel came down, she thought she saw his crooked mouth move. Not words. Only a shape. Something like a smile.
+
+---
+
+Jon found her afterward, as she had known he would, on the kitchen step.
+
+He sat down beside her, not too near, and Ghost lay down across her feet; and for a long while neither of them said anything. The yard was quieter now. They had taken the body away and sanded the stones. The smell of smoke from the library tower hung over everything, sour and black.
+
+"Father told me," Jon said at last. "What the king said. About you going south. With his own guard." He did not look at her. "Before they ride. Four days."
+
+"Yes."
+
+"And I've asked Uncle Benjen." His voice was very level. "This morning. Before the hanging. He said yes. We ride north the same morning the king rides south. Four days." He was silent a moment. "So your promise is kept, then. I go. And then you can go where you like."
+
+Aviel looked at the black tower against the grey sky. She thought about Bran, asleep in his bed, far away and falling. She thought about the king's great scarred hand held out across the table, and his eyes, and a tower in the Red Keep, and Baratheon guards day and night. She thought about the queen, smiling. *Watch the lion.* She thought about the Wall, seven hundred feet of ice, and a thousand men for three hundred miles, and the old deserter in the mud saying *I thought I saw him get up.* She thought about Hesperiel, every night, in the light: *Don't give it to anyone who's going away.*
+
+She put her hand in her apron pocket, and closed it round the little wooden wolf.
+
+"Jon," she said.
+
+He turned his head, and looked at her.
+
+<!-- /exchange 0042 -->
+
+<!-- session resumed at 2026-12-01T00:27:26Z | marker-id: resume:2c70239a-06bf-4b4f-879e-3cd07e8e4aa0 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0043
+<!-- exchange: 43 | id: 2c3162fb-5b3f-467a-bdfd-8b1166192328 | kind: transcribed | label: jsonl-match | sha256: ae6ed459ad9911fd38783a9c1436bfb4e985ce34c4a5a32f81d6b34cb8413478 | time: 2026-12-01T00:28:43Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+"I'm coming with you," she said.
+
+Jon did not move. He sat on the kitchen step beside her with his elbows on his knees and his head turned toward her, and she watched the words go into him, and watched him not understand them, and then understand them, the way she had watched him on the step a fortnight ago when she asked if she made it harder.
+
+"What?" he said.
+
+"North. To the Wall. With you and your uncle." She took her hand out of her apron pocket, with the little wooden wolf in it, and turned it over in her fingers so she would have something to look at that was not his face. "I'm coming with you."
+
+"Aviel." His voice had gone strange. "You can't."
+
+"Why not?"
+
+"Because—" He stopped. He seemed to be looking for the reason, and not finding the one he wanted. "Because it's the Wall. It's the end of the world. It's cold, colder than anything you've ever felt, and there's nothing there, nothing, just ice and stone and men in black who've sworn never to take a wife, and the wildlings beyond, and—" He stopped again. "There are no women on the Wall. None. They don't allow it."
+
+"There's a kitchen, though," said Aviel. "Isn't there? At the castle where you'll be. The men have to eat."
+
+He stared at her.
+
+"Every place has a kitchen," she said. "Every castle, and every inn, and every barracks. And every kitchen needs a cook. They always do. I've never once walked into a kitchen anywhere and had them turn me away when I asked to work." She looked at the little wolf. "I'll ask your uncle. And if he says no, I'll ask whoever cooks at the Wall. And if they say no, there's a town, you said. Below it. Where the men go." She paused. "I can cook there."
+
+"Mole's Town." Jon's voice was barely a voice. "That's—Aviel, that's a brothel and a tavern and twenty hovels in the snow. That's not—you can't—"
+
+"I've cooked in worse," said Aviel.
+
+He did not say anything for a long time. The steam went up from the springs into the grey sky. Somewhere across the yard, the smith was hammering, slow and steady. Ghost, across her feet, lifted his white head and looked from one of them to the other.
+
+"Why?" Jon said at last. Very low.
+
+She thought about it. She thought about it properly, the way she had to think about anything that mattered, turning it over and over in her mind like the wolf in her fingers. She wanted to give him a true answer. He had always given her true ones.
+
+"Because of the old man," she said. "In the mud. He said he saw the boy lord get up. I believed him. I still believe him. And I know what to do when the dead get up. Nobody here does. Your father doesn't, or your uncle, or the maester, or anybody. They think it's tales for children. And there's a thousand men on that Wall, for three hundred miles, and you're going to be one of them." She swallowed. "And I'm good at putting them back down. It's the thing I'm best at, after cooking. So I should go where they are. That's one reason."
+
+Jon did not answer.
+
+"And because of the queen," she said. "The man this morning, before he died. He told me to watch her. He said she wants me dead, and Bran, and she'll not stop. And the king wants me to go south, into her house, where she lives. With guards round me. But you can't watch somebody every hour of every day. Not even a king can." She looked at him. "The Wall's very far from the queen. That's another reason."
+
+"And Bran?"
+
+That one was harder. She was quiet a long while.
+
+"I can't wake Bran," she said finally. "I tried. Twice. There's nothing left in him for me to mend. He's dreaming. He's somewhere far away and he has to get there on his own. I can't follow him." Her eyes stung. "Lady Catelyn's with him. And Robb, and Rickon, and the maester. He'll not be alone. And when he wakes, he'll not need me. He'll need them."
+
+Jon was still looking at her. His face in the grey light was very white and very still, the long solemn face with the dark eyes that she had decided, a fortnight ago, were grey; and there was something in it she had never seen before. She did not know what it was.
+
+"Those are three reasons," he said. "You said that was one reason. Then another. Then Bran." His voice cracked, very slightly, at the edges. "Is there another?"
+
+Aviel looked down at the little wooden wolf in her hand.
+
+Hesperiel, in the light, every night: *Don't give it to him. Don't give it to anyone who's going away.*
+
+Lady Catelyn, in the bakehouse, with her hand on the door: *There's no road at the end of it. None.*
+
+She had promised Lady Catelyn she would not make it harder for him. She had promised Hesperiel she would be careful. She had promised Jon she would sit on the step until he went. And now he was going, and she was not going to sit on the step any longer, because the step was here, and he would not be.
+
+"Yes," she said.
+
+She did not say what it was. She did not need to. She looked up from the wolf and into his face, and let him see it, all of it, the way she let people see everything, because she had never in her life learned how to hide a thing she felt and was not going to start now.
+
+Jon made a sound. Very small. Like a man who has been hit and has not yet felt where.
+
+Then he leaned across the space between them on the step, the space he had always kept, every evening, *not too near,* for a month; and he put his hand on the side of her face, his sword-calloused palm against her cheek, very gently, as though she might break, or he might; and he kissed her.
+
+It was not like anything. She had been kissed before, in the Gate, once or twice; a carter's boy behind the stables, a sellsword in the common room who had tasted of ale and gone away after. It was not like that. His mouth was cold from the morning air and then not cold, warm, and very careful, and his hand was shaking against her cheek. She heard him breathe in, sharply, through his nose, and felt it go all through him, the length of him, like a shiver. She put her hand up, without thinking, and closed it in the front of his doublet, the way she had at the foot of Bran's stair, and held on. His thumb moved along her cheekbone, once. She made a sound she had not known she could make, soft, at the back of her throat, and felt him hear it, and felt his other hand come up into her hair and close there, in the curls at the nape of her neck, and hold her.
+
+Somewhere far off, the smith's hammer stopped.
+
+When he drew back, he did not go far. He rested his forehead against hers, and his breath was ragged on her face, and his eyes were closed.
+
+"I'm going to take the black," he said, against her skin. Hoarse. "Do you understand? I'm going to say the words. *I shall take no wife, hold no lands, father no children.* In a month. In two. I've meant to my whole life. Do you understand what that means?"
+
+"Yes," said Aviel. "You told me."
+
+"Then why—"
+
+"Because you haven't said them yet," she said. "And because I'm not asking you to be anything. I'm just coming." She let go of his doublet, and put her hand flat on his chest instead, over his heart, which was going very fast. "You don't have to want me to. But I'm coming anyway. I'm very stubborn, Jon. Everyone says so."
+
+He laughed. It came out of him cracked and wet and astonished, and he opened his eyes and looked at her from a finger's breadth away, and his eyes were grey, dark grey, like the sea under clouds, and full.
+
+"Gods help me," said Jon Snow. "I know you are."
+
+---
+
+**NED**
+
+She came to the king herself, that afternoon, in Ned's solar, and told him.
+
+Ned had offered to tell Robert for her. She had looked at him with those strange gold eyes, gravely, and said, *No, my lord. Thank you. He asked me. I should be the one to answer.* And so she stood before Robert at Ned's table, in her plain rose gown, with her hands folded and her hair loose down her back, as she had stood two days before; and told the king of the Seven Kingdoms that she was very grateful, and that it was a kind offer, and that she was going to the Wall instead.
+
+Robert did not roar. Ned had braced himself for it. He had his hand on the arm of his chair, ready to rise, and Ser Jaime Lannister at the door had straightened, as he had two days ago. But Robert only sat in Ned's chair and looked at her, a long time, with his red face gone slowly redder and then, strangely, paler; and when he spoke at last his voice was quiet.
+
+"The Wall."
+
+"Yes, Your Grace."
+
+"You'd go to the Wall. A thousand leagues from anywhere. To cook for rapers and thieves and old men in black. In the snow." He shook his head slowly. "Instead of a tower in the Red Keep and a hundred dragons a year and the king's own protection."
+
+"Yes, Your Grace."
+
+"Why?"
+
+She told him. Not all of it; Ned saw her choose. She told him about the old deserter in the mud of the holdfast yard, and the boy lord getting up, and what was done in her own country when the dead walked. She told him she knew how to put them down, and the men on the Wall did not. She told him, very simply, that the queen's maid had paid a man to kill her, and that the Wall was a long way from the queen. She did not say anything about Jon. She did not need to. Ned saw Robert look at her face when she did not say it, and understand.
+
+When she had finished, Robert was silent for a long while.
+
+"Ned's bastard," he said at last. Not unkindly. Almost wondering. "Gods be good. Ned's bastard, who's going to take the black." He looked at Ned. "Did you know?"
+
+"I knew," said Ned.
+
+Robert looked back at the girl. He looked at her a long time, at her hair and her eyes and her small soft face, and Ned saw something go out of his own face, slowly, like the tide going out over a sand flat: the hunger, and the anger, and the thing underneath that Ned had seen at Harrenhal, when a girl in grey rode past the stands with her hair flying. He saw it go, and he saw what was left behind. Tired. Old. A fat man of six-and-thirty who had won a crown and lost everything he wanted.
+
+"She'd have done it too," said Robert softly. "Lyanna. Gone to the Wall for a man, if she'd wanted him. Ridden there alone, in the snow, and told me to my face I could keep my crown." He laughed, very low, without any laughter in it. "She told me once I'd never be faithful. That love meant nothing to me but my cock. I told her she was wrong. I'd have proved it to her, if they'd let me." He shook his head. "I never got the chance."
+
+The girl did not say anything. She only looked at him, gravely, with her gold eyes; and Ned saw her look at him the way she had looked at the old deserter on his knees in the mud, and at the Myrman on the bench by the godswood wall. As though he were someone who was frightened, and alone, and dying, and she was sorry for it.
+
+Robert saw it too. Ned watched him see it. Watched him look at the kitchen girl from the wolfswood looking at the king of the Seven Kingdoms with pity, and not know what to do with it.
+
+"Go to your Wall, then, little healer," said Robert Baratheon at last, roughly. "Go and cook for the crows, and put the dead down, if there are any dead, which there aren't. I said I'd not force you, and I'll not. Ned would never let me hear the end of it." He rubbed his face. "And if you ever change your mind, if the Wall's too cold or Ned's bastard breaks your heart, you send a raven to King's Landing. To me. Not the queen. *Me.* You hear? And I'll send a hundred men to fetch you, and the gods help anyone who stands in their way."
+
+"Yes, Your Grace," she said. "Thank you." And then, after a moment: "Your knee. Did you bind it?"
+
+Robert stared at her. Then, slowly, he began to laugh. Really laugh, this time, great and booming, until he was red and wheezing and slapping Ned's table.
+
+"Seven hells," he said, wiping his eyes. "Seven bloody hells. Yes, girl. I bound my bloody knee."
+
+---
+
+**AVIEL**
+
+The light did not come that night.
+
+She lay in the guest house under the white fur, with Porther and Harwin at her door, and waited for it. She closed her eyes, and waited, and it did not come. She lay there for a long time in the dark. The fire burned down. She could hear the wind over the roofs and, very faintly, the leaves of the heart tree in the godswood, rustling, though there was no wind down there, there never was.
+
+When it came at last, very late, it was thin and pale, like winter sunlight through ice, and he was standing a long way off in it, with his back to her and his wings folded close.
+
+"Hesperiel?"
+
+He did not turn round.
+
+"The north," he said. His voice was very quiet. "You're going north."
+
+"Yes."
+
+"With him."
+
+"Yes. To the Wall. And because of the dead. And because of the queen." She came toward him, through the thin light, and it was like walking through snow. "You told me to be careful. I am being careful. The queen can't reach me there. Sarro said she'll never stop, and she won't, but she can't reach me there, it's too far. And the dead are there, and I know how to put them down. And Jon's there. That's three good reasons. You'd want me to go where it's safe."
+
+"Safe." He laughed, a strange, cracked sound. "Safe. In the north."
+
+"Why not?"
+
+He turned round, then. His face in the pale light was white and still and very beautiful, and his gold eyes were looking at her as though he were trying to remember her, every line of her, the way you look at someone you are about to lose.
+
+"Because the north is theirs," he said. "The ones in the trees. The white trees, with the faces. You've seen them. You thanked one. The further north you go, the more of them there are, and the older they are, and the stronger." He came to her and took her face in his hands, both of them, very gently. "I can reach you here, Aviel. Barely. Through the cracks. In the north, beyond that Wall, in their forest, in the cold, I don't know if I can. I don't know if they'll let me."
+
+She looked up at him. "Who are they? Hesperiel? Who are they, in the trees?"
+
+He did not answer. He looked down at her for a long, long moment, with his hands on her face; and she saw something go across his own face, too fast to read, as it had so many times before. And then he bent his head and kissed her forehead, the way he always did, light and warm as a sunbeam.
+
+"Go north, my heart," he said, against her skin. "If you must. I'll follow you as far as they let me." His voice broke. "And if they don't—"
+
+The light went out.
+
+She woke in the dark, with her face wet, and the fire dead, and the leaves of the heart tree whispering somewhere far off in the godswood, on and on, like a great many voices talking very softly, all at once, in a tongue that was almost, almost, a tongue she knew.
+
+<!-- /exchange 0043 -->
+
+<!-- session resumed at 2026-12-01T00:40:29Z | marker-id: resume:b09dc2a0-e8be-47bf-a4f1-864eb4306a46 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

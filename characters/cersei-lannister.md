@@ -36,6 +36,7 @@ Cool, cutting.
 | Knows | Visited Bran's room at night (day 33): Luwin says he's mended but won't wake; the girl asleep in his chair, hair uncovered. Told Catelyn of her lost son | Ch. 002, exch. 0035 | 1 |
 | Knows | From Jaime: Robert's offer and her 'not now… until he goes' | Ch. 002, exch. 0037 | 1 |
 | Believes | The 'he' is Jon Snow (saw them at dawn); Tyrion lied about Greyjoy; she means to come south once Jon goes and Bran wakes, and Robert means to have her | Ch. 002, exch. 0037 | 1 |
+| Knows | Robert took her hand off his arm at Senelle's door; her story stands publicly | Ch. 002, exch. 0042 | 1 |
 
 ## Relationship to the PC
 

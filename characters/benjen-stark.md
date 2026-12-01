@@ -31,6 +31,7 @@ Wry, direct.
 | Knows | From Ned in the solar, morning of day 31: the whole of her story — tree, deserter, pups | Ch. 002, exch. 0021 | 1 |
 | Knows | Beyond the Wall: wildlings emptying west; Waymar Royce's ranging did not return; a ranger's horse came back riderless | Before the campaign | 1 |
 | Knows | Jon sits with her every evening (from Ned); Jon asked to go to the Wall; he said 'think… ask me again' | Ch. 002, exch. 0021 | 1 |
+| Knows | Jon asked again (day 36 morning); he agreed: they ride north the morning the court rides south | Ch. 002, exch. 0043 | 1 |
 
 ## Relationship to the PC
 
