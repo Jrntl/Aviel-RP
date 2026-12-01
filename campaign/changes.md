@@ -36,3 +36,4 @@
 | 2026-11-30T19:17:19Z | `player/character.md` | bca3adb39f10 |
 | 2026-11-30T20:01:42Z | `world/rules.md` | 8e70869461f0 |
 | 2026-12-01T03:42:03Z | `chapters/chapter-002.md` | 8c9aad149733 |
+| 2026-12-01T03:42:05Z | `world/canon.md` | 7ac65ba31221 |
