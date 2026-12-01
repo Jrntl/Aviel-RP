@@ -87,6 +87,11 @@
 - **What could change:** a living person who speaks their tongue, does not burn, and comes in peace is something they have not met in eight thousand years. They may parley; they may not. An oath-bound bargain is possible in principle and would cost something terrible. They will still kill: Waymar's party died because it drew steel in their wood.
 - **With Aviel:** she understands their speech (gift of tongues) and is warm like fire but does not burn — they will not know what she is. The old gods made her a weapon against them; whether she will be one is her choice.
 
+## Beyond the Wall: the ranging (GM-only)
+
+- **The wights ahead (day 59–60):** the wildling band Waymar's party found dead (Will's 'raiders', about a dozen) and others taken since, risen: about fifteen wights gathered at a deserted wildling village in a hollow a day north-east of the clearing, sitting by cold fire pits as the Others left them. Waymar Royce's wight walks among them (his face ruined, one eye pierced by the shard Will saw). Stats (GM): zombie-like — AC 8, 22 hp, slam +3 (1d6+1), Undead Fortitude, relentless, see in the dark; vulnerable to fire and (campaign ruling: radiant 'especially effective, more than fire') to radiant; immune to sleep and charm; cut hands and heads keep moving.
+- **The Others:** one or two watch from the trees at dusk; they do not fight first. They have never met a living person who speaks their tongue.
+
 ## Milestone triggers (GM-only)
 
 > Checked at each chapter end (`world/rules.md` → Level advancement: slow, mainly the GM's judgment). Level 4 granted at the arrival at the Wall (ch. 003). Candidate triggers for level 5 (any one major arc, not one fight): her first death and waking (Return by Death), surviving the first rising of the dead at the Wall, a great deed that changes a canon event at real cost, or a hard-won change in who she is.

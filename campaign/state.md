@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 004 (in progress); Chapter 003 *The Ice Dragon* closed
-**Last checkpoint:** Exchange 0073, 2026-12-01T17:48:43Z
-**Last saved exchange:** 73
+**Last checkpoint:** Exchange 0074, 2026-12-01T18:10:28Z
+**Last saved exchange:** 74
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 9th moon, 28th day (campaign convention: 30-day moons)
+- **Moon / day:** 9th moon, 29th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 58
+- **Campaign day:** 59
 - **Time of day:** dawn
 
 ## Current Location

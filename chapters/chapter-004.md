@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0073, 2026-12-01T17:48:43Z
+- **Last checkpoint:** Exchange 0074, 2026-12-01T18:10:28Z
 - **Gaps:** none
 
 ---
@@ -194,6 +194,147 @@ For your usage test: this is a light OOC turn, so it may be fairer to leave it o
 Once you rule, I'll write Lark's and the others' POVs of the first night and the clearing to match.))
 
 <!-- /exchange 0073 -->
+
+#### Exchange 0074
+<!-- exchange: 74 | id: 61d7bc51-9362-4ed4-bb2a-251d20f4bf88 | kind: transcribed | label: jsonl-match | sha256: 8771b1e229329c9bd59edcdfa415c6c055c74fa0a6ecdd1d4400a09610f5402e | time: 2026-12-01T17:49:51Z -->
+
+**Player:**
+
+> (b)
+
+**GM:**
+
+**LARK**
+
+His mother had called him Lark because he sang before he could talk, and he had whistled ever since, because singing got you hit in Old Town and whistling, mostly, did not. He was seventeen. He had been on the Wall a year and a half, for stealing a goose from a septon's yard to feed his sisters; which was a stupid reason to be on the Wall, everyone said, and Lark agreed. But he had liked the black, as it turned out. He had liked the rangers. He had liked the forest, even, the great grey silent haunted forest that the older men hated; he had liked whistling in it, and hearing the whistle come back off the trees, as though the trees were whistling back.
+
+He did not whistle in it any more, after the first day beyond the Wall. Ser Benjen had looked round at him and said *Lark*, quietly, and that was all, and Lark had stopped. He knew why. He had felt it too, by then, all up the long rise in the afternoon. The quiet. As if the forest were listening.
+
+So he rode the rest of that day without a sound, and by nightfall he was so cold he could not feel his feet.
+
+He had been cold before. He had been cold every day of the year and a half he had been on the Wall; you got used to it, the old rangers said, and you did, after a fashion. But this was a different cold. It came up out of the ground and down out of the sky and in through every seam of his blacks, and it did not stop, and by the time they made camp in the hollow by the stream he could not hold his bowl properly for shaking. The girl's food was good. It was the best food he had eaten in a year and a half. He could barely taste it. His teeth were knocking together so hard he was afraid he would bite his tongue off.
+
+And then she was there. Beside him. On the log.
+
+He had not seen her get up. He had seen her across the fire, in the long grey cloak with the hood up, the one who'd come through Castle Black and stopped every man in the yard dead, the one everyone was talking about; and the next thing he knew she was sitting next to him, close, the way his sisters used to sit by him in the winter in Old Town when the fire went out. Not touching. Just close.
+
+And it was like sitting beside an oven.
+
+He did not understand it. He could feel it on his left side, the side nearest her: warmth, coming off her, real warmth, the way it comes off a hearth, or a horse's flank, or a loaf just out of the oven. Through his cloak. Through hers. He felt his shoulder unclench, and his arm, and he leaned toward it without meaning to, the way you lean toward a fire.
+
+"Gods," he heard himself say. "Gods, you're— it's like sitting by an oven. How are you so warm?"
+
+She told him she didn't know. She said a cook had told her she was born with a coal in her belly. And Lark thought that was the strangest thing anyone had ever said to him, and also, somehow, the most likely; and then she took his hand.
+
+Just like that. Without asking. His bare hand, which was white and stiff and dead with cold, he could not feel his fingers; she took it in both of hers, the way his mother used to take it when he came in from the snow, and held it.
+
+And the warmth went into him.
+
+He would never be able to say properly, afterward, what it was like. He tried, once or twice, years later, to men round other fires; and could not, and gave up. It was not like holding hands with a girl; he had done that, in Old Town, behind the Starry Sept, and it had been nothing like this. It was like being a cup with cold water in it, and someone pouring in hot. He felt it go into his fingers, first, so that they burned and ached and then did not ache any more; and then up his wrist, and his arm, and into his chest, slow and steady and gold, like honey poured from a jar; until all of him was warm. All of him. For the first time since the Wall. His teeth stopped knocking. His shoulders came down from round his ears. He breathed out, and his breath did not shake.
+
+He looked at her. She was looking at his hand, between hers, very seriously, as though it were a pot she was minding; her face in the firelight was round and soft and sweet, and there was a faint gold glow at her eyelids, and her hair had come a little out of her hood at one temple, and was the colour of the sky in the morning over the Honeywine. She did not look up. She did not seem to think she was doing anything strange at all.
+
+Garth said *that's not natural.* Lark heard him. He heard Ser Benjen agree, quietly. He did not care. He sat on the log with his hand between the girl's two hands and the warmth in him like summer, and he thought, very clearly and very simply, that he would follow her into the Lands of Always Winter if she asked him to, and keep her stew pot warm on the way.
+
+He slept beside her that night, at Ser Benjen's order. He lay on his side with his back to her back, not touching, a hand's breadth between them, and the warmth came off her through the hand's breadth and into his spine like the sun on a stone wall in Old Town in high summer; and he slept as he had not slept in a year and a half. He dreamed of the Honeywine. Of his sisters. Of whistling on the bridges.
+
+In the morning, when he woke, he lay there a long moment with his eyes shut, warm, and did not want to move.
+
+Then he remembered whose back it was, and went red to his ears, and got up so fast he fell over Garth.
+
+---
+
+**GARTH**
+
+Garth did not hold with witches.
+
+He had made that very plain, at Castle Black, to anyone who would listen, in the two days since the Stark lordling and his fancy First Ranger had brought her in. He had said it in the barracks and he had said it on the Wall and he had said it, once, in the hall, with his mouth full of the best stew he had ever eaten in his life, which had somewhat spoiled the effect. Hair like that, he'd said. Eyes like that. Walks into a castle full of sworn men and has every one of them mooning like calves inside a morning. And now the Old Bear's gone and hung a law round her neck like a lord's chain. Something wrong there. Mark me.
+
+And then Ser Benjen had picked him for this ranging, him and five others; and the girl as well. Garth had not been pleased. He had ridden all the first day with a face like curdled milk and said nothing to her at all.
+
+And then she had warmed Lark.
+
+He had watched her do it, across the fire. He had seen the boy shaking, blue at the lips, so cold Garth had been afraid for him; you lost men to cold like that, beyond the Wall, young ones especially, they'd lie down to sleep and not get up. He had seen her get up, and go round, and sit down beside the boy. And take his hand. And he had seen the boy stop shaking. Not slowly. All at once. As though someone had thrown a blanket over him that had been lying by a fire all day.
+
+*That's not natural,* Garth had said. Because it wasn't. He knew it wasn't. He had been cold his whole life, on the Wall, and before the Wall in the hills above the Bite where his father kept goats, and he knew what warm was and what it wasn't, and that was not.
+
+And then Ser Benjen had said *Garth on her other side.*
+
+He had lain there in the dark beside her all that night with his face to her face, a hand's breadth between, and his eyes shut tight, rigid as a board, not daring to move, not daring to breathe too loud, with every word Ser Benjen had said ringing in his ears, *mind your hands, mind your tongue, I'll hang you from the first tree*; and the warmth coming off her through the hand's breadth onto his face and his chest like the warmth off a banked hearth. He had not wanted to feel it. He had felt it anyway. It had gone into him slowly, all through the long freezing night, while the stream froze solid in the dark below and the frost grew on the edges of every other man's cloak; until somewhere in the small hours, without meaning to, he had stopped being rigid, and stopped being cold, and slept.
+
+He had woken with the grey light in his eyes and found her face a hand's breadth from his, asleep, with her lashes on her cheeks, and her mouth a little open, and her breath on his face, sweet and warm as new milk. She looked about twelve, asleep. She looked like his youngest sister, who had died of the bloody flux the winter he was nine.
+
+Garth lay there a long moment, looking at her.
+
+Then he got up, very carefully, so as not to wake her, and went to the fire, and heated a cup of water, and brought it back and set it down beside her head, where she would find it when she woke; and went away and saw to the horses, very busily, for a long time, with his face burning, and did not let anyone see it.
+
+He did not say *witch* again. Not on that ranging. Not ever.
+
+---
+
+**OTHOR**
+
+Othor did not talk much. He never had. In the Riverlands, at his father's forge, you did not talk; you worked, and the hammer did your talking for you, and when you were done you sat down with your ale and your carving and let the others do it. He had brought the carving with him to the Wall. He had brought it beyond the Wall, too, this time; a little block of soft pine, and his knife, and he was making a bear. For no reason. He liked bears.
+
+He had shown it to the girl at the noon halt on the first day. He did not know why. He had sat down beside her on a log, and taken it out, and held it out to her on his big scarred palm, without a word.
+
+She had looked at it a long time. Not the way people usually looked at his carvings, which was quickly, with a nod, the way you look at a thing a man's showing you to be polite. She had looked at it properly, all the way round, with her head on one side and a little frown between her brows, as though it were a puzzle; and then she had looked up at him and said, very seriously:
+
+"He's asleep. Isn't he? He's curled up. Like he's sleeping through the winter."
+
+That was right. That was exactly right. Othor had not told anyone what the bear was doing. He had barely known himself.
+
+He had put the carving away, and nodded, once, and gone back to his horse. But he had thought about it all the way up the long rise that afternoon. *Like he's sleeping through the winter.* And he had thought, at the clearing on the fourth day, kneeling in the old grey snow at the foot of the soldier pine with Waymar Royce's shattered sword lying all round him in a hundred glittering pieces, that he would have liked very much to be a bear just then. Asleep, curled up, under the snow, somewhere deep and dark and warm, until the winter was over and whatever had done this to good castle steel had gone back wherever it came from.
+
+He had looked up from the shards. He had looked for the girl, the way you look for the forge-fire when the iron's gone cold in your hand.
+
+She was in the middle of the clearing with her eyes shut and her face lit. He saw it plainly: a glow, gold, at her eyelids and her temples, as though there were a candle in her. He had seen her do the warm thing with Lark. He had not seen this. He knelt there in the snow with the cold shard in his fingers and watched her stand very still, and turn her head, slowly, north, and east, and north again, like a hound casting; and stop.
+
+And then she had opened her eyes, and they were burning, and she had said what she said. *There. Far. A day, more. A lot of something. Cold like inside a grave.*
+
+Othor had been afraid of very few things in his life. A bad horse. His father's temper. Fire in the forge when the bellows caught. He had not been afraid of wildlings, or the dark, or the haunted forest; he had ranged it nine years and come home every time. He looked at the girl's face, then, at her burning eyes gone wide in the grey morning; and he heard her say, small, *more than ten;* and something went down his back, cold, slow, all the way from his neck to his heels, like water dripping down the inside of a well.
+
+He put the shard of Royce's sword down in the snow, very gently, as though it might wake.
+
+Then he got up and went and stood beside her. He did not say anything. He did not know what to say. He only stood there, big and slow and quiet, at her left shoulder, with his sword drawn, facing north-east into the trees, the way he would have stood beside his father at the forge when the iron went wrong.
+
+After a moment, she looked up at him. And then, very slightly, she leaned against his arm.
+
+She was warm as a forge-fire. He had known she would be.
+
+---
+
+**JAFER**
+
+"Well," said Jafer Flowers, that night, round the fire, in the dark, to no one in particular. "That's that, then."
+
+Nobody answered him. Nobody had said much since the clearing. They had come down off the ridge with the shards of Royce's sword wrapped in a cloak and tied behind Benjen's saddle, and ridden on, north-east, the way she'd pointed, because Benjen had looked at the trees for a long time and then said *north-east* and turned his garron that way without another word. They had ridden till dark. Now they sat round the fire in a ring, all eight of them, close, closer than men sat, with their swords across their knees, and the girl in the middle of them with her pot, stirring, and none of them were eating much.
+
+Jafer looked across the fire at her. He had been looking at her for four days. He had made his little jests, his clever ones, the way he always did; it was what Jafer did. A bastard from the Reach with nothing but a sharp tongue and a quick sword, he had learned early that a man who made people laugh was a man people did not look at too closely. *We should've brought her years ago, Ben.* They had laughed at that. He had meant it to be funny.
+
+He had not meant it to be true. And now it was.
+
+He had seen Royce's sword. He had held a piece of it in his hand, and it had burned his palm through his glove with cold, cold like nothing he had ever felt, and he had thought, very clearly, the way you think the plain hard things that come to you sometimes in the dark: *whatever did this, a sword will not stop it.* Not his. Not Ben's. Not Othor's, or any of them.
+
+And then she had stood in that clearing with her eyes shut and her face lit like a lantern and pointed into the trees and said *there. A lot of something. More than ten.*
+
+She knew. That was the thing. Jafer had spent his whole life watching people who thought they knew things and didn't, and a few who knew things and pretended not to. She was neither. She stood there in the old snow with her sword and her strange painted shield and her eyes on fire, and she *knew,* the way Othor knew iron and Hake knew trails and Jafer knew a lie. She did not know how she knew. He could see that too. But she knew.
+
+"We'll find them tomorrow," said Benjen Stark, at last, quietly. He was sitting with his back to a tree, looking into the fire. "Or the day after. Whatever they are." He looked up, and across, at the girl. "And when we do. You'll tell us what to do."
+
+She looked back at him over her pot. Her face was very solemn. Her eyes, in the firelight, were gold.
+
+"Yes," she said. "I will. I promise." And then, after a moment, as though it were the most natural thing in the world, as though they were all sitting round a kitchen fire in some tavern a thousand leagues south and nothing in the world was waiting for them in the dark trees: "Would anybody like more? There's plenty. You should eat. You'll need it."
+
+Nobody moved. Then Lark held out his bowl. Then Garth. Then Othor. And then, slowly, one by one, all of them, round the fire, even Benjen; and she filled every bowl, carefully, to the brim, and smiled at every man as she did it, the way she had smiled at every man in the hall at Castle Black.
+
+Jafer held out his last. She filled it. She smiled at him.
+
+"Thank you, m'lady," said Jafer Flowers, and did not make a jest at all.
+
+<!-- /exchange 0074 -->
+
+<!-- session resumed at 2026-12-01T18:09:59Z | marker-id: resume:c45ae662-9866-4d71-9607-b6a14327bd23 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

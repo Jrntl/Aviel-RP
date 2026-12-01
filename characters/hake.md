@@ -20,3 +20,4 @@ One-eyed, grey-bearded ranger of Benjen's escort; first to hand her his knife an
 | Knows | She rides with them beyond the Wall (day 55); Jon kissed her at the gate | Ch. 003, exch. 0067 | 1 |
 | Knows | The company's laugh at her first sight of the Wall ('It must have taken him a very long time'); arrival at Castle Black | Ch. 003, exch. 0058 | 1 |
 | Knows | Brought her a hot cup the night of the stream | Ch. 003, exch. 0055 | 1 |
+| Knows | Day 58: the clearing on the ridge — shards of Waymar Royce's sword, frozen and shattered; no bodies; her face lit, she sensed 'a lot of something… cold like inside a grave… more than ten' far to the north-east; Benjen turned north-east; that night: 'You'll tell us what to do' — 'I will. I promise' | Ch. 004, exch. 0072–0074 | 1 |
