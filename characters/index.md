@@ -67,3 +67,6 @@
 | Chett | chett.md | Night's Watch | Alive (struck, C2) | — | — | Canon |
 | Othor | othor.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Jafer Flowers | jafer-flowers.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Mallador | mallador.md | Night's Watch | Alive | 004 | 004 | Original |
+| Garth | garth.md | Night's Watch | Alive | 004 | 004 | Original |
+| Lark | lark.md | Night's Watch | Alive | 004 | 004 | Original |
