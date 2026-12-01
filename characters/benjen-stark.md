@@ -21,7 +21,7 @@ Wry, direct.
 
 ## Motivations
 
-- **Current agenda:** Came south ahead of the king; will ride north fast; told Jon to be sure before he asks again.
+- **Current agenda:** Bring the ranging home (about day 63); report to Mormont the dead, the Other, and her; what an Other means to the Watch.
 - **Agenda last updated:** Ch 002, day 31
 
 ## Knowledge
@@ -47,6 +47,12 @@ Wry, direct.
 | Knows | Days 55–58 (loop 2): she is quiet, watches the men 'counting'; knew Othor's bear before seeing it; stopped Lark's whistling before he could; second night she said 'I think we should go back. I think there's something bad ahead'; he: 'as far as the clearing, and see' | Ch. 004, exch. 0082 | 2 |
 | Knows | Day 58 clearing: she was not surprised; asked (not told) to look by day from high ground and burn them before they rise ('never go down… they want you in the middle'). Day 59 noon: Hake scouted the hollow (she knew the cleft and the goat pen); twenty dead sitting round the fire pit, Royce among them; afternoon: oil and torches from the ridge, upwind; all twenty burned on the slope, none reached the lip; she stood at the lip with her wings out, shining | Ch. 004, exch. 0083–0084 | 2 |
 | Knows | Day 59 after the burning: an Other stepped out of the trees and spoke in a voice like cracking ice; she answered in the same sound ('I'm Aviel. I'm a cook'); her account after: the dead 'are the land's'; the warm come north every summer and built a wall and forgot why, 'we did not forget'; no warm thing has spoken their voice 'since the singers in the trees'; 'Go back… the cold will come… it will not stop at your wall'; 'I will remember that you spoke with our voice, and that you were sorry for the boy.' She said 'The little lord said I wasn't to'. 'Nobody went this time.' Benjen: ride for the Wall tonight | Ch. 004, exch. 0085 | 2 |
+| Knows | Tunnel: 'I can't say. I'm sorry. I want to. I can't'; refused to turn back: 'I'm coming' | Ch. 004, exch. 0082, day 55 | 2 |
+| Suspects | She knew the dead were there before the clearing ('you knew') | Ch. 004, exch. 0083, day 58 | 2 |
+| Knows | She would not let them go down; the dead burn 'like kindling'; she brought torches and two oil skins from her bag | Ch. 004, exch. 0083–0084 | 2 |
+| Suspects | She has some foreknowledge ('this time'); he does not think she can tell him | Ch. 004, exch. 0085 | 2 |
+| Knows | (adopted) Her letter's 'three for every mile… I counted', from Mormont's supper (day 54) | Ch. 003, exch. 0064 | 1 |
+| Knows | The dwarf knew of her tongues ('The little lord said I wasn't to') | Ch. 004, exch. 0085 | 2 |
 
 ## Relationship to the PC
 

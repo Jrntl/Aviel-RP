@@ -10,3 +10,4 @@
 | Mole's Town | mole-town.md | the Gift | Night's Watch | No | 002 |
 | The Mollens' holdfast | mollen-holdfast.md | the North | Mollen | No | 002 |
 | Castle Black | castle-black.md | the Wall | Night's Watch | Yes | 003 |
+| The hollow | the-hollow.md | beyond the Wall | — | Yes | 004 |

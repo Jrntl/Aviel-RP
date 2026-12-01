@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
-**Last chapter played:** Chapter 004 (in progress, loop 2); Chapter 003 *The Ice Dragon* closed
+**Last chapter played:** Chapter 004 *This Time* (closed)
 **Last checkpoint:** Exchange 0087, 2026-12-01T21:31:27Z
 **Last saved exchange:** 87
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -27,22 +27,21 @@
 - **Moon / day:** 9th moon, 29th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
 - **Campaign day:** 59
-- **Time of day:** dawn
+- **Time of day:** late afternoon
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** the tunnel under the Wall, riding north with Benjen's ranging
-- **Immediate surroundings:** returning at dusk with the pups
+- **Place:** beyond the Wall, the ridge above the hollow
+- **Immediate surroundings:** smoke from the burned hollow; the ranging about to ride for the Wall
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Just woken by the fire | in mail, under Robb's cloak; sword, shield, bag beside the litter |
-| Jon Snow | Awake, on second watch, kneeling by her | |
-| Robb, Theon, Jory, Cayn, Harwin, Alyn | Asleep | |
-| Desmond | Second watch at the horse picket | |
+| Aviel | Collapsed on the ridge, unhurt; exhaustion 3 (four sleepless nights) | wings gone; gear whole |
+| Benjen, Hake, Othor, Jafer, Mallador | On the ridge above the burned hollow | |
+| Lark, Garth | Below with the garrons | |
 
 ## Current Situation
 
@@ -50,7 +49,7 @@
 
 ## Pending Player Decision
 
-Loop 2 opens with her waking in the tunnel (day 55, dawn).
+Chapter 004 closed on the ridge (loop 2, day 59). Chapter 005 opens on the ride back to the Wall.
 
 
 Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). 
