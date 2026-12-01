@@ -101,7 +101,7 @@
 | **Spell save DC / spell attack** | 15 / +7 |
 | **Proficiencies** | all armour, shields, simple and martial weapons; cook's utensils, harp |
 | **Senses** | darkvision 60 ft |
-| **Resistances** | necrotic and radiant damage; **immune to cold** (see Celestial warmth) |
+| **Resistances** | necrotic and radiant damage; **immune to cold and to fire** (see Proof against ice and fire) |
 
 ### Documented Abilities
 
@@ -122,7 +122,7 @@
 | **Channel Divinity: Emissary of Peace** | Once per short rest (shared), as a bonus action: +5 to Persuasion for 10 minutes. | Redemption 3 |
 | **Channel Divinity: Rebuke the Violent** | Once per short rest (shared), as a reaction when an attacker within 30 ft damages someone other than her: the attacker makes a Wisdom save or takes radiant damage equal to the damage it dealt (half on a success). | Redemption 3 |
 | **Sentinel Shield** (magic item) | While she holds it: advantage on initiative rolls and on Wisdom (Perception) checks. No attunement. | DMG; player, Session Zero |
-| **Celestial warmth** (player, 2026-12-01) | **Full cold immunity:** cold weather, exposure, icy water and cold damage of any kind (including magical or supernatural cold) cannot harm her. Her whole body runs very warm, and by physical contact (an embrace, lying close, a hand) she can warm others, keeping off the cold's harm while the contact lasts. It is not healing. A blade still cuts: only the cold in a blow is nothing to her. | Player; ch. 003 |
+| **Proof against ice and fire** (player, 2026-12-01; extends Celestial warmth) | **Full cold immunity and full heat and fire immunity**, given her when she was brought into this world (not before: hence the old stockpot burn on her wrist from Baldur's Gate). Cold weather, exposure, icy water and cold damage of any kind (including magical or supernatural cold) cannot harm her; heat, flame and fire damage of any kind (ordinary fire, wildfire, dragonfire, magical flame) cannot burn her skin or hair. Her whole body runs very warm, and by physical contact (an embrace, lying close, a hand) she can warm others, keeping off the cold's harm while the contact lasts; it is not healing. **Limits:** blades, blows, falls, drowning, smoke in the lungs and poison still harm her, and her clothes and gear can still burn or freeze. She knows only that she does not feel the cold; she has not yet learned that fire cannot burn her. | Player; ch. 003, 005 |
 | **Hearth and Song** (background feature) | Any kitchen or common room will take her in for work, and people tend to talk to her while she cooks or sings. | Custom background; Session Zero |
 
 ### The gift of tongues (player addition, 2026-11-30)
