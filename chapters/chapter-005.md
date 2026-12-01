@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0089, 2026-12-01T23:19:45Z
+- **Last checkpoint:** Exchange 0090, 2026-12-01T23:43:23Z
 - **Gaps:** none
 
 ---
@@ -238,6 +238,35 @@ And then he heard her answer.
 Tell me (a), (b) or (c), and then "Continue" for her answer to the old woman.))
 
 <!-- /exchange 0089 -->
+
+#### Exchange 0090
+<!-- exchange: 90 | id: 1450ccc1-11b6-42db-a23b-3abee7d0c27b | kind: ooc | label: captured | sha256: dfbbe0bada20a1008ece819a116e20724ea9260f5922d402b0473efd69fb348e | time: 2026-12-01T23:19:56Z -->
+
+**Player:**
+
+> ((If it doesn't go against what tou have set for the explanation why she is here, we can (c) and say that whoever sent her here made her immune to the two big magics here. Ice (the others) and fire (dragons) which would also:
+>
+> 1. Fit very well with the universe she is in "ASOIAF"
+> 2. Explain her scar, she didn't get immunity UNTIL she was moved to this world))
+
+**GM:**
+
+((OOC: It fits, and I like it: proof against both ice and fire, in a world literally called *A Song of Ice and Fire*. It doesn't conflict with anything behind the screen. If anything, it slots neatly into what I've already settled about why she's here. I've recorded the reason privately. Your explanation of the scar works exactly: the gift came when she was brought into this world, and her restored body kept the old burn from Baldur's Gate.
+
+**The dossier change for your approval.** It replaces her "Celestial warmth" entry:
+
+> **Proof against ice and fire.** Full cold immunity and full heat and fire immunity, given her when she was brought into this world (not before: hence the old stockpot burn on her wrist from Baldur's Gate). Cold weather, exposure, icy water and cold damage of any kind (including magical or supernatural cold) cannot harm her. Heat, flame and fire damage of any kind (ordinary fire, wildfire, dragonfire, magical flame) cannot burn her skin or hair. Her whole body runs very warm, and by physical contact (an embrace, lying close, a hand) she can warm others, keeping off the cold's harm while the contact lasts; it is not healing.
+> **Limits:** blades, blows, falls, drowning, smoke in the lungs and poison still harm her, and her clothes and gear can still burn or freeze. **She knows only that she doesn't feel the cold; she hasn't yet learned that fire can't burn her.**
+
+The build table changes to match: "immune to cold and to fire".
+
+The limits are my suggestion. Smoke still chokes her, and her gear can burn, so fire stays dangerous to her in practical ways. And she doesn't know about her fire immunity yet; she'll find out in play. Adjust either if you like.
+
+The line from the last turn ("it was hot, and it did not hurt, nothing hot or cold ever did") now stands as true in Westeros.
+
+Reply "approve" (or adjust the wording). Then "Continue" for her answer to the old woman.))
+
+<!-- /exchange 0090 -->
 
 ---
 

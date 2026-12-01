@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 (in progress); Chapter 004 *This Time* closed
-**Last checkpoint:** Exchange 0089, 2026-12-01T23:19:45Z
-**Last saved exchange:** 89
+**Last checkpoint:** Exchange 0090, 2026-12-01T23:43:23Z
+**Last saved exchange:** 90
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,16 +24,16 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 9th moon, 29th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 1st day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 59
-- **Time of day:** late afternoon
+- **Campaign day:** 61
+- **Time of day:** midday
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** beyond the Wall, the ridge above the hollow
-- **Immediate surroundings:** smoke from the burned hollow; the ranging about to ride for the Wall
+- **Place:** beyond the Wall, a narrow valley along a frozen stream, about two days north-west of the Wall
+- **Immediate surroundings:** a bend in the stream, frozen alders; a starving wildling band faces the rangers
 
 ## Present in Scene
 
