@@ -1967,11 +1967,42 @@ Reply with rulings 1–5 plus "rest as suggested".))
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Chapter title:** *This Time* (agreed by the player 2026-12-01).
+- **Where play stopped:** loop 2, day 59 late afternoon, the ridge above the burned hollow; the ranging about to ride for the Wall.
+- **Return by Death:** loop 1 ended in her death (day 59) after exch. 0076; aftermath played in 0077–0079 (see `loops/aftermaths.md`); `loop` run at 0080; loop 2 from 0081.
+- **Rolls:** loop 1 battle (0076 header): initiative 7 vs 10, her death in round 7. Loop 2 (0084 header): oil skin 1+4 short; initiative 1 vs −1; all twenty burned, no losses. Sleeplessness saves (chapter end): 15, 7, 8, 10 vs DC 10/15/20/25.
+- **Engine fix during the chapter:** `loops/aftermaths.md` added to the GM's in-play records; `scene` commits its heading (player-approved grant).
+
 
 ### Corrections and Retcons
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+- **C1** (exch. 0076, agreed 2026-12-01): The roll header's "Othor falls the same round" (round 7) is wrong: she poured her Lay on Hands into him in round 7, so he survived until after her death (the Other killed him).
+- **C2** (exch. 0072–0085, agreed 2026-12-01): The dead in the hollow number **twenty** in every record (not fifteen or eighteen).
+- **C3** (exch. 0085 and loops/log.md, agreed 2026-12-01): Rangers on the ridge: **five** (Benjen, Hake, Othor, Jafer, Mallador), not six.
+- **C4** (exch. 0076, 0081, agreed 2026-12-01): Hake's knife was given **the morning after the stream (day 45)**, not "on the second morning".
+- **C5** (exch. 0072, agreed 2026-12-01): Lark is **seventeen**, not "not much older than Jon" (Jon is 21).
+- **C6** (exch. 0085, agreed 2026-12-01): Benjen's thought of "the Old Bear… with his dreams he told no one" reads **the Old Bear, and his worries over the riderless horses**.
+- **C7** (exch. 0085, agreed 2026-12-01): Strike her sensing the Other's loneliness under its anger (voice note: she cannot read faces); she hears only how its voice sounds.
+- **C8** (exch. 0083, agreed 2026-12-01): Typo: "They want you round you" reads **"They want to get round you."**
+- **C9** (exch. 0076 OOC, agreed 2026-12-01): "The full roll log is saved in the campaign state" — the log is kept in the GM's scratch scripts, summarised in the header; the campaign state holds the summary.
+
+**Adopted:**
+
+- A1 (0085): Benjen knew of her letter's 'three for every mile' from Mormont's supper (day 54).
+- A2 (0082): her memory of the pale one 'in the trees, watching' in loop 1 is her own inference.
+- A3 (0079, aftermath): Jon knew her lore on fire through Lark and Garth, who were at that breakfast.
+- A4 (0076): she killed **four** of the dead in loop 1; her memory of 'six or seven' is wrong.
+- A5 (0076/0079): the wooden wolf fell from her pouch on the ridge unnoticed (loop 1).
+- A6 (0081): the roots unmake the telling words; the listener heard only 'Benjen, I—'.
+- A7 (0084): Benjen's sighting last year was too unclear to count as seeing an Other.
+- A8 (0077): the Other watched the ranging 'since the first night'.
+
+**Rulings:**
+
+- R1: Sensing an Other — adopted (b): a faint cold presence nearby, no range or detail.
+- R2: The wings pass through her gear like light; strike the 'torn' cloak (a).
+- R3: Far-sense of the dead (looser wording): rough direction, a rough sense of many and of nearer or further; no number, no distance; only for a great mass.
+- R4: Four sleepless nights (Xanathar's, rolled openly): pass, fail, fail, fail — exhaustion 3 at the end of day 59.
+- R5: Milestone: level 5 (first death and return; a canon event changed). Prepared spells: six by the rule (Cha 4 + half level 2), not seven as the GM misstated: *bless*, *cure wounds*, *shield of faith*, *divine favor*, *protection from evil and good*, *lesser restoration*; *detect magic* set aside (swappable after any long rest).
