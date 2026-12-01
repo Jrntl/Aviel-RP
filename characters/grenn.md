@@ -22,3 +22,4 @@ Big, slow, loyal (canon)
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
 | Knows | She said 'You're Grenn, aren't you? You walked into the door' | Ch. 003, exch. 0062 | 1 |
+| Knows | Beaten black to the elbows by Jon in practice (day 54 morning); saw Jon's face looking at her in the hall; heard the barracks talk; thinks he may have been wrong about Jon | Ch. 003, exch. 0063 | 1 |

@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0062, 2026-12-01T15:15:46Z
+- **Last checkpoint:** Exchange 0063, 2026-12-01T15:36:17Z
 - **Gaps:** none
 
 ---
@@ -1268,6 +1268,145 @@ He felt very, very sorry for someone.
 <!-- /exchange 0062 -->
 
 <!-- session resumed at 2026-12-01T15:15:15Z | marker-id: resume:b82bffd3-4ccd-4133-b249-6bfae42fa515 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0063
+<!-- exchange: 63 | id: 03c042c4-664b-45ab-940f-35e6f746afa8 | kind: ooc | label: captured | sha256: d6637d4a85cabc0462c35c6260d716bc2260809414a1f21cc9f8cd7ad0151473 | time: 2026-12-01T15:16:53Z -->
+
+**Player:**
+
+> ((I want Jon's and Grenn's pov to this exchange))
+
+**GM:**
+
+**JON**
+
+He had not meant to go.
+
+He had lain in the recruits' barracks for two hours in the dark, on a straw pallet that smelled of the last man who had slept on it, with Ghost a warm weight across his feet and the snores and mutters of twenty strangers all round him, and told himself he was not going to go. He had his orders. *Recruits sleep in the barracks.* Thorne had said it in the yard, after the flogging, looking straight at him, with that thin smile. *All of them. No exceptions. If I find any recruit abroad after the bell without leave, I'll have him on the Wall for a fortnight chipping ice off the stair.* And then he had leaned in close, as the men filed past into the hall, and said the other thing. Low. So only Jon heard.
+
+Jon lay in the dark and heard it again. And again. Every time he closed his eyes.
+
+*Well, Lord Snow. The Old Bear's given the bastard his own whore to keep him warm o' nights. How very generous. Don't fret; I'll see you earn her.* And then the rest of it. The things Thorne thought he might do with her, if he were Jon. The things the brothers in the barracks would be thinking of doing, tonight, every one of them, lying in their pallets in the dark with the smell of her bread still in their noses. The things that happened to women at the Wall, Thorne said, smiling, when the Old Bear's back was turned, and it was always turned, sooner or later.
+
+He had not drawn. He had stood there in the yard with his hand on his sword hilt and his whole body shaking and not drawn. He did not know how. He had thought of Father, perhaps. *A man who can't master his anger can't master anything.* He had thought of her, in the old maester's tower, with her hands over her ears, humming. He had thought, very clearly: *if I draw, he wins. If I draw, they send me back to Winterfell, or to Eastwatch with Dunne, and she's here alone.*
+
+So he had not drawn. And now he lay in the dark and could not stop shaking.
+
+The barracks were full of talk. Low, under the snores; men muttering to each other across the pallets in the dark. He heard it. He did not want to hear it and he heard it anyway. *Did you see her—* *Gods, that hair—* *Like the Maiden on a sept window—* *I'd give a year's ale to—* *Shut your mouth, you heard the Old Bear—* *I only said I'd give a year's ale—* *Aye, and he'll give you a rope—* And laughter, low and ugly. And then a voice he did not know, one of Thorne's lot, saying something about the bastard and the maester's tower and how a man might get up the stair if the old blind fool was asleep, and how the bastard couldn't be there every hour of every night; and more laughter; and somebody else telling him to shut it, and a scuffle, and silence.
+
+Jon lay very still in the dark with his fists clenched under the blanket.
+
+And then Ghost got up.
+
+The wolf rose off his feet without a sound, and stood a moment in the dark, with his head up, as though he were listening to something very far off. Then he went to the door of the barracks, which was not latched, only pulled to, and nosed it open, and went out into the night.
+
+Jon lay there a moment longer. Then he got up, and pulled on his boots, and his cloak, and went after him.
+
+He found the wolf at the foot of the maester's tower. Not at the bottom. On it. Ghost had found some way up the stones Jon could not see, a broken buttress, a jutting sill, and was sitting on the ledge outside a window three floors up, very still, white against the grey stone and the blue glow of the Wall, scratching very gently at the shutter with one paw.
+
+The shutter opened. A crack.
+
+Jon saw her face.
+
+Just a sliver of it. Pale in the dark, and her hair round it, unbound. He saw her see Ghost. He saw her face change, all at once, the way it did, open up like a window thrown wide; he heard, faint and far above him, her laugh, quiet and astonished and delighted. He saw her hands come out and go into the wolf's fur. He saw her press her face against Ghost's head.
+
+And then she looked down, and saw him.
+
+He did not know what he had expected. That she would wave, perhaps. That she would close the shutter. He did not expect that she would vanish from the window so fast the shutter banged, and that a moment later he would hear, from inside the tower, very faint, a thump and a muffled cry as of someone falling down the last of a stair, and then nothing; and then the tower door opening, and Hake's voice and Bedwyck's, low; and then silence; and then, round the curve of the tower, in the dark, in Lady Catelyn's grey cloak with the hood half fallen and her bare feet in unlaced boots and her shift showing white at the hem, her.
+
+She stopped three paces off. She stood there in the starlight with the Wall behind her, small and pale and out of breath, with her hair all down round her and her face, even in the dark, so red he could almost see it, and looked at him as if he were something she had been waiting for all her life.
+
+"Hello," she said. It came out a squeak.
+
+He had been shaking for two hours. He stopped.
+
+He could not have said, afterward, what they talked about. Not all of it. He remembered her taking his hands, because they were cold; and the shock of it, her small warm palms round his frozen fingers, rubbing them briskly as though he were a child come in from the snow, and her face bent over them, very serious, so that he could not see her eyes, only the top of her head and the faint gold glow of her lashes. He remembered that his hands stopped being cold almost at once, and that he did not tell her so, so that she would go on holding them. He remembered her asking what Thorne had said, and that he had not wanted to tell her, and that she had waited, the way she did, so patiently, until he did. He remembered her face when he told her. Not shocked. Not frightened. Puzzled; and then something else, slowly, as she worked it out, a small fierce frown, as though somebody had told her a lie about the weather.
+
+*That's a horrible thing to say. And it's not true.*
+
+He remembered her asking why it made him so angry. And that he had put his hand on her face and told her, because it was true, and because he could not think of anything else to say that was. *Because he said it about you.*
+
+He remembered her eyes, when he said it. Lit, gold, so bright he could see the glow of them on his own fingers against her cheek.
+
+And he remembered asking if he could come. Every night. Like the step. And her nodding, so hard her hood fell back and her hair came out all round her like a cloud of fire, and the laugh that came up out of him, helpless; and then bending his head and kissing her forehead, because if he had kissed her anywhere else he did not think he could have stopped, and if he did not kiss her at all he thought he might die.
+
+He went back to the barracks after. He went back past Hake and Bedwyck snoring very theatrically on their bench at the tower door, and across the dark yard, with Ghost at his heels, and in at the barracks door, and lay down on his pallet; and the talk had stopped. The men were asleep. All of them, or pretending.
+
+He lay on his back in the dark with his hands, which still felt warm, folded on his chest, and looked up at the black beams, and thought about Thorne. About the voice in the dark saying *the bastard can't be there every hour of every night.* About the Old Bear's back, and how it was always turned, sooner or later.
+
+*Then I'll be there,* he thought. *Every hour I can. And Ghost every hour I can't.*
+
+At the foot of his pallet, the white wolf lifted his head and looked at him with red eyes in the dark, as though he had heard.
+
+---
+
+In the common hall at noon he did not look at her. He told himself he would not. He took his bowl and stood in the line with the others and kept his eyes on the back of the man in front of him, which was Grenn's, and very broad, and smelled of the practice yard; and when he got to the pot he held out his bowl to Hobb and looked at the stew and not at her.
+
+She put the loaf on his bowl. Her fingers did not touch his. He felt her not touch them.
+
+"Hello, Jon," she said. Very quietly, under the noise of the hall.
+
+"Hello," said Jon, to the loaf.
+
+He took his bowl and went and sat with the recruits, at the end of a bench, and did not look up for a long time. The stew was very good. He did not taste it. He was thinking about the barracks last night, and the voice in the dark, and the hundred men round him on the benches, every one of them eating her stew and thinking about her; and how, if he looked at her, every one of them would see him look.
+
+He looked anyway. He could not help it.
+
+She was behind the pot, between one loaf and the next, with her basket on her hip and her kerchief slipping and one bright curl escaped against her flushed cheek. And at the very moment he looked up, she looked up too. Down the length of the hall, between two hundred men, straight at him; as though she had felt him look.
+
+He watched her go red. All at once, like a candle catching, from her collar to her kerchief. He watched her drop the loaf she was holding, and stoop for it, and come up with it, and drop it again; and Hobb beside her rolled his eyes up to the smoke-black ceiling, and somebody down the hall laughed, not unkindly.
+
+Jon put his head down over his bowl. His face was burning. He did not know how to stop it.
+
+He did not see the four recruits at the other end of his bench all turn, at once, and look at him. But he felt it.
+
+---
+
+**GRENN**
+
+Grenn did not like the bastard.
+
+He had decided that that morning, in the practice yard, and it had taken him no time at all, because the bastard had nearly killed him. Ser Alliser had paired them, first thing, with a nasty little smile: *Let's see what the Lord of Winterfell's son can do, eh? Grenn, show Lord Snow how we fight on the Wall.* And Grenn, who was the biggest of the recruits and the strongest and the slowest, and who had never once beaten anyone in the practice yard but had never been beaten very badly either, because he was too big to knock down, had gone at the bastard with his blunted sword the way he went at everyone, straight in, hard.
+
+He had been on his back in the frozen mud before he knew what had happened. Then on his knees. Then on his back again. The bastard had not said a word the whole time. He had come at Grenn with his face white and set and his eyes like flint, fast, faster than anyone Grenn had ever seen, and hit him and hit him and hit him, on the arms, the ribs, the helm, until Grenn's sword went flying and his ears were ringing and Ser Alliser was laughing; and he would have gone on hitting him, Grenn thought, if Halder and Pyp had not pulled him off.
+
+So Grenn did not like him. A lordling, Ser Alliser said; a castle-raised bastard with a castle-trained sword who thought he was better than the rest of them. Grenn's arms were black with bruises to the elbow. Grenn did not like him at all.
+
+And then there was the girl.
+
+He had walked into the door. Eleven times he had gone past the kitchen that morning, to look, and the eleventh time he had walked into the door frame and had to sit down; and he had thought, sitting there with his head ringing for the second time that day, that it had been worth it, because he had seen her. Through the door. At the long table, with her sleeves up, kneading bread, with her kerchief slipping and her face pink from the oven and her lips moving, singing something to herself that he could not hear. He had sat in the cold outside the kitchen with his head ringing and watched her through the door, and thought that he had never seen anything so nice in his whole life.
+
+Grenn was not clever. Everyone said so; Ser Alliser said so every day, and Pyp said so, kindly, and Grenn's own father had said so before he sent him to the Wall for being too slow to be any use on the farm. Grenn knew he was not clever. But he knew nice when he saw it. And she was nice. She was the nicest thing he had ever seen.
+
+So when she put the loaf on his bowl in the hall, and looked up at him with her gold eyes, and smiled, and said *Hello. You're Grenn, aren't you? You walked into the door,* Grenn had felt his face go hot as a forge and his tongue turn to wood, and he had not been able to say anything at all. He had made a noise. He did not know what noise. Pyp told him afterward it sounded like an ox with a bad belly.
+
+She had not laughed at him. That was the thing. Everybody laughed at Grenn. She had not. She had only smiled again, as though she were pleased he had come, and said: *I hope you like it. There's more, if you're hungry. You look like you get hungry.* As though that were a nice thing to be.
+
+Grenn sat on his bench with his stew and his loaf and ate very slowly, so that it would last, and thought about that.
+
+And then Pyp nudged him.
+
+Pyp nudged him and jerked his big ears down the bench, and Grenn looked. And it was the bastard. Sitting at the end of the recruits' bench with his bowl, not eating; looking up the hall. And Grenn, who was not clever, followed where the bastard was looking, up to the pot, to her; and saw her look back. Saw her go red, all at once, redder than Grenn had gone, redder than anyone Grenn had ever seen, so red even her ears were glowing under the kerchief; and saw her drop her loaf, and pick it up, and drop it again.
+
+And saw the bastard's face.
+
+Grenn looked at it for a long time. It was the same face, the long one, the grim one, the one that had come at him in the practice yard like a storm. But it was not grim now. It was something else. Grenn did not have a word for it. He had seen it once before, a long time ago, on his brother's face, the summer his brother walked out with the miller's girl, before the fever took her. He had been very small. He had not understood it then.
+
+He thought he understood it now, a little.
+
+He looked down at his arms, black with bruises to the elbow. He thought about the bastard coming at him in the yard that morning, white-faced and silent, hitting and hitting as if there were something else he wanted to hit and could not reach. He thought about Ser Alliser, last night, in the yard, after the flogging, leaning in close to the bastard and saying something nobody else heard, and the bastard's hand on his sword, shaking. He thought about the voice in the barracks after, in the dark, one of Rast's lot, saying the bastard couldn't be there every hour of every night.
+
+Grenn was not clever. But he was not stupid either, whatever Ser Alliser said. And he thought, slowly, the way he thought everything, that he might have been wrong about the bastard. Maybe.
+
+He thought he might go and say so. Later. After the stew.
+
+He ate his loaf very slowly, so that it would last; and every so often, between bites, he looked up the hall at the girl behind the pot, handing out bread to the next man and the next with her face still glowing pink; and then down the bench, at the bastard, eating his stew without tasting it, with his head bent and his ears red.
+
+And Grenn, who did not know a single song all the way through, found that he was humming.
+
+<!-- /exchange 0063 -->
+
+<!-- session resumed at 2026-12-01T15:31:00Z | marker-id: resume:c6783aae-be09-43b8-9436-625a99653271 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

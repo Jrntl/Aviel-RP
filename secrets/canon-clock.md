@@ -31,6 +31,9 @@
 | Catelyn seizes Tyrion at the Crossroads Inn | Ch. ~20 days after | The dagger lie (Littlefinger: Tyrion's dagger) | Catelyn, Tyrion, Littlefinger | At risk: no dagger in this timeline; Tyrion protected Aviel | Ch 002 end | Likely altered or prevented |
 | Jon at Castle Black; trains under Thorne; Mormont | AGOT Jon III | Jon takes the black journey | Jon, Mormont, Thorne, Hobb | Shifted: Aviel with him; Mormont must rule on her | Ch 002 end | |
 
+| Benjen rides beyond the Wall to search for Waymar Royce and vanishes (AGOT Jon III) | Days after Jon arrives | Waymar's ranging lost; Mormont's order | Benjen, Mormont | On track; his escort rangers (Hake, Bedwyck…) may go with him, leaving her door | Ch 003, day 54 | |
+| Tyrion leaves Castle Black for the south, carrying Mormont's plea for men (AGOT Tyrion III) | Some days after arrival | Tyrion's whim satisfied | Tyrion, Mormont, Aemon | On track; may carry her letter to the king | Ch 003, day 54 | |
+
 ## Emergent Events
 
 > New events arising from changed conditions that have no canon counterpart.

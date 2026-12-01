@@ -85,6 +85,7 @@ House Stark; Robb above all.
 | Knows | Thorne said something in his ear after the flogging; he gripped his sword and did not draw | Ch. 003, exch. 0059 | 1 |
 | Knows | Night of day 53 at the foot of Aemon's tower (Ghost on her ledge): she warmed his bare hands; he told her Thorne said 'the Lord Commander had given the bastard his own whore… he'd see to it I earned her'; 'Because he said it about you'; asked to come every night 'like the step' — she nodded; he kissed her forehead | Ch. 003, exch. 0062 | 1 |
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
+| Knows | Barracks talk night of day 53: men lusting; one of Thorne's lot said a man might get up the maester's stair when the blind fool sleeps, 'the bastard couldn't be there every hour'; he followed Ghost to her tower. Day 54 morning: Thorne paired him with Grenn; he beat Grenn badly | Ch. 003, exch. 0063 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
