@@ -1,0 +1,57 @@
+# Cersei Lannister
+
+- **Full name / titles:** Queen Cersei Lannister
+- **Canon or original:** Canon
+- **Age:** about 32 (book canon)
+- **Status:** Alive
+- **Current location:** Winterfell
+- **First appeared:** Chapter 002
+
+## Appearance
+
+Golden, green eyes, beautiful (book canon).
+
+## Personality
+
+Book Cersei.
+
+## Voice and Mannerisms
+
+Cool, cutting.
+
+## Motivations
+
+- **Current agenda:** Sent Senelle to hire a nameless camp-follower sellsword to kill the girl (and, if he can, see the Stark boy never wakes) before the court rides; Jaime is not to know the details.
+- **Agenda last updated:** Ch 002, day 31
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | At the feast, day 31: the sun-shaped honey cakes were made by 'one of Gage's cooks… she'; Ned kept her from being fetched | Ch. 002, exch. 0021 | 1 |
+| Knows | Robert wanted the cook fetched; looked at the kitchen door | Ch. 002, exch. 0021 | 1 |
+| Knows | Day 32, her solar: saw the girl unkerchiefed (hair, eyes); 22; Ned's guest because 'he's kind… just'; refused a place as queen's cook in the Red Keep (100 dragons a year) because 'I promised someone I'd stay here. Until he goes'; 'A friend' | Ch. 002, exch. 0023 | 1 |
+| Believes | She may be the 'younger and more beautiful' queen of Maggy's prophecy | Ch. 002, exch. 0023 | 1 |
+| Believes (false) | From Tyrion: the girl's 'he' is probably Theon Greyjoy (he asked her to be his salt wife); she is a cook off a ship from the east | Ch. 002, exch. 0026, day 32 | 1 |
+| Knows | Visited Bran's room at night (day 33): Luwin says he's mended but won't wake; the girl asleep in his chair, hair uncovered. Told Catelyn of her lost son | Ch. 002, exch. 0035 | 1 |
+| Knows | From Jaime: Robert's offer and her 'not now… until he goes' | Ch. 002, exch. 0037 | 1 |
+| Believes | The 'he' is Jon Snow (saw them at dawn); Tyrion lied about Greyjoy; she means to come south once Jon goes and Bran wakes, and Robert means to have her | Ch. 002, exch. 0037 | 1 |
+| Knows | Robert took her hand off his arm at Senelle's door; her story stands publicly | Ch. 002, exch. 0042 | 1 |
+| Knows | Ordered Senelle to hire a camp follower; told Jaime 'You'll not even need to know' (day 34) | Ch. 002, exch. 0037 | 1 |
+| Knows | The attempt failed; Sarro alive and could name Senelle; sent for Ser Meryn; her cover story (night 35) | Ch. 002, exch. 0041 | 1 |
+| Knows | Watched Jon hold the girl at dawn day 34 | Ch. 002, exch. 0035/0037 | 1 |
+| Knows | (Jaime, court talk) the girl refused Robert and goes north with Benjen | Ch. 002, exch. 0043, day 36 | 1 |
+
+## Relationship to the PC
+
+- **Attitude:** Contempt, wariness (unmet)
+
+## Secrets (GM-only)
+
+Per book canon.
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 002 | Arrived at Winterfell with the court, day 31 | Canon clock |

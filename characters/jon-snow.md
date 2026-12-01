@@ -5,9 +5,9 @@
 - **Canon or original:** Canon
 - **Age:** 21 (campaign age, `world/canon.md`)
 - **Status:** Alive
-- **Current location:** the kingsroad north
+- **Current location:** Castle Black (recruit)
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 002
+- **Last appeared:** Chapter 003
 
 ## Appearance
 
@@ -26,7 +26,7 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** Raising the white pup; thinking on the Watch, his uncle Benjen's coming with the court, and on her.
+- **Current agenda:** Training under Thorne; friends with Grenn and the recruits; waiting for her to come back from beyond the Wall; the vows in a year.
 - **Agenda last updated:** Ch 001 end, day 4
 
 ## Loyalties and Allegiances
@@ -77,6 +77,20 @@ House Stark; Robb above all.
 | Knows | Ned told him the king's terms for her (day 36) | Ch. 002, exch. 0042 | 1 |
 | Believes | Senelle did not hang herself | Ch. 002, exch. 0044 | 1 |
 | Knows | Gave Arya Needle (made by Mikken in secret): 'Stick them with the pointy end'; told Aviel of it beforehand; steadied Aviel's stirrup; Tyrion and a dozen rangers ride with them | Ch. 002, exch. 0046 | 1 |
+| Knows | Day 44 dusk: Cutjack Dunne dragged her by the hair at the stream; she threw him in; Ghost pinned him; Jon nearly killed him; she said 'I think he only wanted my bag… I'm sorry I threw him in'; Yoren knocked out Dunne's teeth, chains him at night, will give him to the Old Bear | Ch. 003, exch. 0055 | 1 |
+| Believes | She doesn't know what Dunne wanted; she has seen a face like his before, the last thing she saw when she died | Ch. 003, exch. 0055 | 1 |
+| Knows | Rode at her side, guarded her after the stream; she told him 'I'll keep Hake's knife… I won't go to the stream alone'; Benjen's question about the words | Ch. 003, exch. 0057 | 1 |
+| Knows | Night of day 50, middle watch: showed her the Ice Dragon ('That one's mine, now… It's the first one I know'); she leaned back against him; 'I can't think of anything to say to you either' | Ch. 003, exch. 0057 | 1 |
+| Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
+| Knows | Thorne said something in his ear after the flogging; he gripped his sword and did not draw | Ch. 003, exch. 0059 | 1 |
+| Knows | Night of day 53 at the foot of Aemon's tower (Ghost on her ledge): she warmed his bare hands; he told her Thorne said 'the Lord Commander had given the bastard his own whore… he'd see to it I earned her'; 'Because he said it about you'; asked to come every night 'like the step' — she nodded; he kissed her forehead | Ch. 003, exch. 0062 | 1 |
+| Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
+| Knows | Barracks talk night of day 53: men lusting; one of Thorne's lot said a man might get up the maester's stair when the blind fool sleeps, 'the bastard couldn't be there every hour'; he followed Ghost to her tower. Day 54 morning: Thorne paired him with Grenn; he beat Grenn badly | Ch. 003, exch. 0063 | 1 |
+| Knows | Benjen refused to take him (day 54); dawn day 55 at the tunnel gate she was going: 'I can't look after you from a kitchen… only by finding them first'; she swore 'I'll come back… On my oath… Until you go'; he kissed her; 'Come back. You swore.' Grenn: 'I don't reckon she's ever broke a promise'; they shook hands | Ch. 003, exch. 0067 | 1 |
+| Knows | Told Tyrion she says she died in a cellar; Tyrion: 'nine hundred and ninety-nine more of Cutjack Dunne up there' (day 44); told her the rangers are careful 'because they're ashamed' (day 45) | Ch. 003, exch. 0055, 0057 | 1 |
+| Knows | Arrival day 53: the castle froze at her; Thorne: 'Benjen Stark brings us a whore'; he and Ghost stared Thorne down | Ch. 003, exch. 0058 | 1 |
+| Knows | Thorne's barracks rule ('a fortnight chipping ice'); Thorne's threat in full: 'The Old Bear's given the bastard his own whore… Don't fret; I'll see you earn her' | Ch. 003, exch. 0063 | 1 |
+| Knows | She swore to Mormont to obey Benjen | Ch. 003, exch. 0067 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

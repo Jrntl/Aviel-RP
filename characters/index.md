@@ -5,7 +5,7 @@
 | Name | File | Affiliation | Status | First appeared | Last appeared | Canon / Original |
 |------|------|-------------|--------|----------------|---------------|------------------|
 |      |      |             |        |                |               |                  |
-| Jon Snow | jon-snow.md | House Stark | Alive | 001 | 002 | Canon |
+| Jon Snow | jon-snow.md | House Stark | Alive | 001 | 003 | Canon |
 | Robb Stark | robb-stark.md | House Stark | Alive | 001 | 002 | Canon |
 | Theon Greyjoy | theon-greyjoy.md | Greyjoy / ward | Alive | 001 | 002 | Canon |
 | Jory Cassel | jory-cassel.md | Stark guard | Alive | 001 | 002 | Canon |
@@ -34,10 +34,10 @@
 | Robert Baratheon | robert-baratheon.md | King | Alive | 002 | 002 | Canon |
 | Cersei Lannister | cersei-lannister.md | Queen | Alive | 002 | 002 | Canon |
 | Jaime Lannister | jaime-lannister.md | Kingsguard | Alive | 002 | 002 | Canon |
-| Tyrion Lannister | tyrion-lannister.md | Lannister | Alive | 002 | 002 | Canon |
+| Tyrion Lannister | tyrion-lannister.md | Lannister | Alive | 002 | 003 | Canon |
 | Joffrey Baratheon | joffrey-baratheon.md | Crown prince | Alive | 002 | 002 | Canon |
 | Sandor Clegane | sandor-clegane.md | Joffrey's shield | Alive | 002 | 002 | Canon |
-| Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 002 | Canon |
+| Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 003 | Canon |
 | Senelle | senelle.md | Queen's maid | Dead | 002 | 002 | Canon (minor) |
 | Ryman | ryman.md | Lannister | Alive | 002 | 002 | Original |
 | Wyl | wyl.md | Stark guard | Alive | 002 | 002 | Canon (minor) |
@@ -46,3 +46,24 @@
 | Sarro of Myr | sarro.md | Sellsword | Dead | 002 | 002 | Original |
 | Mikken | mikken.md | Winterfell | Alive | 002 | 002 | Canon |
 | Farlen | farlen.md | Winterfell | Alive | 001 | 002 | Canon |
+| Yoren | yoren.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Cutjack Dunne | cutjack-dunne.md | Recruit | Alive | 003 | 003 | Original |
+| Ulmer | ulmer.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Dywen | dywen.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Bedwyck | bedwyck.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Black Jack Bulwer | black-jack-bulwer.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Hake | hake.md | Night's Watch | Alive | 003 | 003 | Original |
+| Pypar (Pyp) | pyp.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Grenn | grenn.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Alliser Thorne | alliser-thorne.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Three-Finger Hobb | three-finger-hobb.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Donal Noye | donal-noye.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Jeor Mormont | jeor-mormont.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Toad | toad.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Halder | halder.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Maester Aemon | maester-aemon.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Clydas | clydas.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Rast | rast.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Chett | chett.md | Night's Watch | Alive (struck, C2) | — | — | Canon |
+| Othor | othor.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Jafer Flowers | jafer-flowers.md | Night's Watch | Alive | 003 | 003 | Canon |

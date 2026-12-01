@@ -86,6 +86,9 @@
 | Winterfell: the library tower burned (day 35); Bran's chamber above the bridge; the broken tower's locked bridge; cells under the First Keep | Ch. 002 | `locations/winterfell.md` |
 | King Robert has a bad left knee | Ch. 002 | |
 | Mole's Town as the rangers tell it; the Mollens' holdfast at the wolfswood's edge | Ch. 002 | locations/ |
+| Castle Black: Mormont's law that any man who touches her hangs (day 53); her room below Aemon's in the maester's tower | Ch. 003 | `locations/castle-black.md` |
+| The Ice Dragon's eye points north (Old Nan's telling) | Ch. 003 | A1 |
+| Her letter to the King asking for men, carried by Tyrion | Ch. 003 | |
 | Faerûn details from her life: Sergeant Brask of the Flaming Fist; Cook; old Garret; the songs "Wait for Me at the Gate" and "Little Lantern"; the Outer City crypts | Ch. 001 | `player/character.md` |
 
 ## Divergences from Book Canon
@@ -97,6 +100,8 @@
 | Bran's fall | Bran crippled and in a long coma; catspaw later | Aviel's healing mended his skull and bones (not his spine); he sleeps on in the crow's dream | Earned in play | 002 |
 | The catspaw | Joffrey's hireling with a Valyrian dagger, after the court leaves | Cersei's hireling Sarro of Myr, via her maid Senelle, while the court is at Winterfell; taken alive; Senelle killed and hanged; Robert rules the maid acted alone | Earned in play | 002 |
 | The journey north | Benjen, Jon, Tyrion | Aviel rides north with them | Earned in play | 002 |
+| Benjen's ranging | Benjen rides out with his rangers and vanishes | Aviel rides with him (Hake, Othor, Jafer Flowers and three rangers) | Earned in play | 003 |
+| Catelyn's ride south and Tyrion's arrest | Catelyn rides to King's Landing with the dagger and seizes Tyrion at the Crossroads Inn | Prevented: no dagger, no new attempt on Bran; she stays at Winterfell | Earned in play | 003 |
 | Radiant energy and wights | Fire (and dragonglass, Valyrian steel) are the known ways to destroy wights; there is no radiant power in Westeros | Radiant energy, which comes only from outside Westeros (the PC), is especially effective against wights, which count as undead; the Others are not undead and take radiant damage only as ordinary damage. Westerosi lore is unchanged: nobody in Westeros knows this | Player decision (OOC), 2026-11-30 | 001 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
@@ -157,6 +162,14 @@
 | 2026-12-01 | 002 | C18: Catelyn's memories: "Jon at fifteen… below the salt among the squires" reads **Jon at fifteen, at the end of the high table, not looking at her**; Brandon "of eighteen" to her "twelve" reads **a wild young lord** (no ages; he was about two years older); the cloak "made three winters ago" reads **made for the last winter, years ago**. | Chapter-end check; player ruled correct |
 | 2026-12-01 | 002 | C19: Tyrion's "Qyburn-like men" reads **hedge-wizards and bloodmages**; "the twenty-three surviving fragments of the *Lamentations of Galazza Galare*" reads **the surviving fragments of the Freehold's dragonlord songs**. | Chapter-end check; player ruled correct |
 | 2026-12-01 | 002 | C20: Benjen: Waymar rode out **with** Gared and Will on the Old Bear's orders (not "to see what Gared said they saw"); "three moons since" reads **a moon and more**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 003 | C1: Player-requested rewrite: exchange 0056 (the skip to the Wall, the arrival, Maester Aemon's scene) is **struck in full**, and its time-skip roll (d100 93) voided. The road is told day by day from 0057; the arrival is 0058, Aemon's meeting 0059. | Player ruling |
+| 2026-12-01 | 003 | C2: Player-requested change: in 0064, everything from "Lord Benjen rode out in the morning" to the end (her watching at the tunnel mouth; Chett and another on her door; the man watching from the hall door) is **struck** and replaced by 0067: she rides beyond the Wall with Benjen. Party: Benjen, Hake, Othor, Jafer Flowers, three unnamed rangers, and Aviel. Bedwyck and Black Jack Bulwer stay at Castle Black. | Player ruling |
+| 2026-12-01 | 003 | C3: Dates: Tyrion's "two days since" reads **yesterday**; her "two days ago she had kissed him on a kitchen step" reads **at Winterfell**. | Player ruling |
+| 2026-12-01 | 003 | C4: Maester Aemon is **about a hundred**, not a hundred and two. "Egg at nine… sitting on Aemon's knee" reads **Egg as a small boy, being told a story in the tongue of their house** (no knee). | Player ruling |
+| 2026-12-01 | 003 | C5: Mormont's tower is the **Lord Commander's Tower**, not the King's Tower. | Player ruling |
+| 2026-12-01 | 003 | C6: Dunne goes to Eastwatch **with the next party riding east**, not "on the first boat". | Player ruling |
+| 2026-12-01 | 003 | C7: Benjen's memory: **Lyanna, who wore a crown of winter roses a prince had given her** (not "Lyanna at a man in a crown"). | Player ruling |
+| 2026-12-01 | 003 | C8: Benjen's sighting was **last year, in the snows beyond the Wall**, not "last winter" (the summer has lasted about nine years). | Player ruling |
 
 ## Unresolved Canon Questions
 

@@ -79,3 +79,19 @@
 
 **Consequences pending:** the queen's grudge; the king's interest; Theon's humiliation; the castle's tales of the healer.
 
+## Chapter 003 — The Ice Dragon
+
+- **In-world date / campaign days:** 298 AC, 9th moon 10th–25th days (days 40–55)
+- **Locations:** the kingsroad north; Castle Black (the yard, the King's Tower, Maester Aemon's tower, the common hall, the kitchens); the tunnel under the Wall
+- **Characters:** Aviel; Jon Snow, Ghost; Benjen Stark and his rangers (Hake, Dywen, Bedwyck, Black Jack Bulwer, Ulmer, Othor, Jafer Flowers); Tyrion Lannister; Yoren and Cutjack Dunne; Lord Commander Mormont; Maester Aemon, Clydas; Ser Alliser Thorne; Three-Finger Hobb, Donal Noye; recruits Pyp, Grenn, Halder, Toad, Rast
+- **Transcript:** [chapter-003.md](../chapters/chapter-003.md)
+- **Transcript status:** complete (exchanges 0055–0068; exch. 0056 struck by retcon; corrections logged)
+
+**Summary:** On the road north a recruit, Cutjack Dunne, dragged her by the hair at a stream; she threw him in and Ghost pinned him, and she thought he wanted her bag. The rangers grew protective; Hake gave her his knife; Tyrion taught her the Westerosi letters on his slate; Benjen learned her craft against the dead; Jon showed her the Ice Dragon and held her on the middle watch. At Castle Black she pushed back her hood under the Wall and stopped the whole castle; Thorne called her a whore. Maester Aemon spoke to her in High Valyrian and she answered in purer Valyrian than his; he took her into his tower. Mormont decreed that any man who touched her would hang, and had Dunne flogged and sent to Eastwatch. She tried and failed to mend Aemon's tired eyes. Jon came to the foot of her tower each night. Her first meal silenced the common hall. With Tyrion's help she wrote the King, asking for men for the Wall. Then, with Mormont's leave and on her oath to obey Benjen, she rode beyond the Wall with Benjen's ranging to look for Waymar Royce, because she knows what to do if the dead get up; Jon kissed her at the tunnel gate and made her swear to come back.
+
+**Key decisions by the PC:** went to the Wall's kitchens; tried to heal Aemon; wrote the King for men; chose to ride beyond the Wall; swore to obey Benjen and to come back to Jon.
+
+**Threads opened:** the ranging for Waymar Royce; Hesperiel silent at the Wall; Thorne's enmity and the maester's stair; her letter to the King (with Tyrion, south); the recruits' friendship; Healer lessons with Aemon.
+
+**Threads advanced or closed:** Cutjack Dunne (flogged, to Eastwatch); the journey north (closed).
+

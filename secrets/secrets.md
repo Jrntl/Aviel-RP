@@ -24,7 +24,7 @@
 
 - **Truth:** when the old gods gave her a body again, they gave her every **spoken** tongue of this world, not only the Common Tongue: High and bastard Valyrian, Dothraki, the Old Tongue of the First Men and the giants, the tongues of the Free Cities, Ghiscari, the Summer Tongue, Asshai'i, and the oldest: the True Tongue of the children of the forest, and the speech of the Others (cracking ice). The river of the weirwoods remembers every word ever spoken under a heart tree, and the greenseers poured all of it into her as they bound her. Why: a weapon against the Long Night must understand its enemy, and those who might stand with her. It was not chosen with care; it was all of it, as the river holds it.
 - **What it is not:** she does not read this world's scripts (ch. 002, exch. 0018); the gift is of speech and hearing. Exact rulings in `player/character.md` once approved.
-- **Who knows:** the old gods. Not Hesperiel: he does not know its source, and on the night of day 31 he told her he gave it to her (a lie, to keep her trust; he whispered 'Forgive me'). Aviel now believes it was Hesperiel's gift. Tyrion Lannister has witnessed it (High Valyrian, Lyseni).
+- **Who knows:** the old gods. Not Hesperiel: he does not know its source, and on the night of day 31 he told her he gave it to her (a lie, to keep her trust; he whispered 'Forgive me'). Aviel now believes it was Hesperiel's gift. Tyrion Lannister has witnessed it (High Valyrian, Lyseni). Maester Aemon has witnessed it (High Valyrian, purer than his own), as have Mormont and Benjen (an unknown tongue).
 - **Clues:** she answers a Dothrak, a Valyrian, a wildling in their tongue without noticing; the leaves of a heart tree may, one day, almost make words; the Others' voices are words to her.
 
 ### Her name, and her parentage (provisional, may be shaped by play)
@@ -39,6 +39,7 @@
 - **Truth:** in Baldur's Gate, at 22, she died in a Lower City cellar. **Bram Hollis**, a dockhand she had fed in the tavern kitchen for two winters, fell to the murder-worship of Bhaal and took **Pip**, a little girl from her old orphanage, into the cellar. Aviel went down after them alone, her sword sheathed, to talk him out of it (the tenet of Peace). She kept talking while he cut her. Pip ran out and lived. Aviel's last thought was that she was not finished yet.
 - **Why it matters:** that stubbornness is what held her soul at the edge, and what made Hesperiel love her. Her body was left in the cellar; in Faerûn she is dead.
 - **Who knows:** Hesperiel. (Bram Hollis and Pip, in Faerûn.)
+- **Surfaced so far:** the cellar smell and the child's voice (ch. 001); a man's face she knew, seen again in Cutjack Dunne's at the stream (ch. 003, day 44) — not yet his name.
 - **Fragments, in order of surfacing:** the smell of a wet cellar; a child's voice; a man she knew by name; a knife she did not draw against; Pip running up the stairs; the light that came for her and did not take her where it should have.
 
 ### The secrecy (Return by Death cannot be told)
@@ -60,8 +61,9 @@
 | # | Anchor | Status |
 |---|--------|--------|
 | 1 | The first moment she wakes after being found by the hunting party in the wolfswood (exact place and hour fixed by play; the snapshot is taken then) | **Current** from that moment |
-| 2 | Provisional: the morning after the royal court's arrival at Winterfell (the day after the welcome feast) | Planned; moves only if play makes another turning point fit better |
-| 3 | Provisional: the morning after Bran's fall, or after whatever event takes its place | Planned |
+| 2 | The morning after the welcome feast (day 32) | Set (anchor-02) |
+| 3 | The morning after Bran's fall (day 34) | Set (anchor-03) |
+| 4 | The ranging party passes through the Wall at dawn, day 55 (after Jon's kiss at the tunnel gate) | Set at the turning point (anchor-04) |
 
 - An anchor moves only forward, and only at turning points the GM sets here before they are reached.
 
@@ -75,6 +77,20 @@
 | A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
 | The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival; heard her thank the grove's heart tree (the tree answered with its leaves); watched through a raven in its branches as she left (ch. 001, exch. 0003) Winterfell's godswood tree stirred (no wind) on nights 2 and 4 while Ned sat beneath it | Watches Winterfell closely; after her first loops, begins to see echoes | Ch 001, day 4 |
 
+## The Others (GM-only answer; player asked they be grey, exch. 0066)
+
+> Settled privately under the canon-mysteries policy (strongest book evidence and sound theory), shaped by the player's wish that they not be purely evil.
+
+- **What they are:** not demons. An old people of the cold, born of the same deep magic as the children of the forest and the weirwoods — in the oldest tellings, made or awakened by the children in their war against the First Men, as the First Men's bronze and fire burned the weirwoods. They were a weapon that outlived the war and became a people.
+- **Their grievance:** the Pact was made without them. The Wall was raised against them alone; the children who called them forgot them. Every summer the warmth and the men creep north and burn, and every winter they take back what was theirs. They do not hate the living as such; they regard the living as heat, rot and fire — a sickness on the land that must be stilled for the land to sleep. The wights are not their soldiers out of malice; the dead are, to them, the land's own, returned to it.
+- **Their law:** they keep bargains (Craster's sons are a bargain). They honour courage in the cold. They speak; they have a tongue (Skroth, cracking ice), names, songs. They remember the children's betrayal and the long wrong of the Wall.
+- **What could change:** a living person who speaks their tongue, does not burn, and comes in peace is something they have not met in eight thousand years. They may parley; they may not. An oath-bound bargain is possible in principle and would cost something terrible. They will still kill: Waymar's party died because it drew steel in their wood.
+- **With Aviel:** she understands their speech (gift of tongues) and is warm like fire but does not burn — they will not know what she is. The old gods made her a weapon against them; whether she will be one is her choice.
+
+## Milestone triggers (GM-only)
+
+> Checked at each chapter end (`world/rules.md` → Level advancement: slow, mainly the GM's judgment). Level 4 granted at the arrival at the Wall (ch. 003). Candidate triggers for level 5 (any one major arc, not one fight): her first death and waking (Return by Death), surviving the first rising of the dead at the Wall, a great deed that changes a canon event at real cost, or a hard-won change in who she is.
+
 ## Plots in Motion
 
 > Schemes NPCs and factions are advancing off-screen, threads the PC does not know about, and pending delayed consequences of the PC's actions. Advanced at each chapter end and time skip (`CLAUDE.md` §4).
@@ -86,6 +102,8 @@
 | The cook who pleased the king | Cersei Lannister | Be rid of her (Maggy's prophecy) | Day 32: interviewed her; offer refused ('until he goes'); ground a cake underfoot; sent for Tyrion | Tyrion pointed her at Theon Greyjoy (a lie); she half believes it | Watch Theon; arrange an 'accident' outside Ned's walls when she can | Ch 002, day 32 |
 | The boy who saw | Jaime and Cersei | Bran must not tell what he saw | Jaime pushed him (day 33); the girl's light mended him and he may wake soon | Cersei visited Bran's room; Jaime silenced Ryman. Cersei watched Jon hold the girl at dawn from the Great Keep (she now sees Jon, not Theon, may be 'he') | Robert offered her the King's healer post; she said 'not now'. Cersei (now sure 'he' is Jon) set Senelle to hire a camp-follower sellsword | The hireling: Sarro, a Myrish sellsword of the progress's camp; plan to fire the library tower at night to draw the guards, then kill the girl and the boy in Bran's room (where she now keeps vigil). **Failed** night of day 35: she put him to sleep; taken alive to the cells under the First Keep; Ned and Catelyn question him | Ch 002, day 35 |
 | Theon's debt | Theon / Tyrion | Theon: a Lannister owes him | Told Tyrion all at the feast | Tyrion decides what to do with it | Ch 002, day 31 |
+| The maester's stair | Thorne's men (a crony of Rast) | Get to her at night when Aemon sleeps and Jon isn't there | Barracks talk night 53; Jon and Ghost now watch nightly; Hake and Bedwyck on the door for now | Rangers gone with Benjen (day 55; Bedwyck and Black Jack stayed); she is beyond the Wall, so the threat waits for her return | Ch 003, day 55 |
+| Men for the Watch | Jeor Mormont (and Tyrion) | More men from the king | Mormont writes the king for men every year; Robert's standing offer to her ('send a raven to me') is known to Benjen/Tyrion | May come up: Mormont might want her to go south with Tyrion to plead; Tyrion, knowing Cersei, would rather she write a letter (he is teaching her letters). Arises only naturally (player, exch. 0060) | Ch 003, day 53 |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | Raven arrived day 4; the court is on the kingsroad, under a month away | Arrives about day 30 | Ch 001, day 4 |
 
 ## Off-Screen Developments
@@ -106,6 +124,7 @@
 | Night of day 35 – dawn 36 | Sarro confesses to Ned and Catelyn (grey-silk lion maid, 50 dragons). Cersei, warned by Jaime, has Ser Meryn Trant strangle Senelle and hang her to look like self-murder; Cersei's story: a jealous maid acting alone | Cersei, Jaime (suspects), Meryn | Cersei's hireling |
 | Day 36 | Robert rules publicly the maid acted alone; privately cold to Cersei. Ned beheads Sarro. Aviel refuses the King's healer post and will go north with Benjen and Jon (Robert consents, 'send a raven to me, not the queen') | Court | |
 | Day 40 | The court rides south (Ned Hand, Sansa, Arya); Benjen's company rides north with Jon, Tyrion, Aviel. Cersei, with the girl gone north and of no use to Robert, turns her fear to Bran waking; she means to send word from King's Landing to have the girl watched or worse at the Wall when she can. Theon stays at Winterfell, sour | | Plots |
+| Day 55 | Off-screen: the court is on the kingsroad south, past the Neck; Tyrion leaves Castle Black for the south in a few days with Mormont's plea and her letter. At Winterfell Bran still sleeps; Catelyn, with no new attempt on Bran and Ned already knowing of Sarro, stays at Winterfell (no ride south; the Crossroads arrest of Tyrion will not happen as in canon). Bran will wake in his own time (the crow) | | Canon clock |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
@@ -120,6 +139,9 @@
 | A deserter's tale: white walkers beyond the Wall; the dead lord 'got up' | Gared, Stony Way, day 4 | Ned's party; Glover's men; gossip | Winterfell, a Glover holdfast | Mad talk to most; Aviel believes it | Wintertown and Deepwood within days; Benjen when he comes south |
 | Luwin's letter: a girl from no known land, eyes that burn, a map of no known coast | Winterfell, day 24 | Raven to Oldtown | In flight | Plain account to Marwyn | Oldtown in about two weeks; Marwyn's interest, and possibly Citadel gossip, after |
 | The cook healed the fallen boy with light from her hands | Broken tower, day 33 afternoon | Grooms, guardsmen, kitchen girls, Hodor, a Lannister guardsman; then everyone | The whole castle by nightfall; the court (Cersei, Jaime, Robert, Tyrion) by evening | 'Witch', 'saint', 'the Seven's hand'; the Lannister telling: 'she put him back together' | Wintertown next day; south with the court |
+| A woman at Castle Black: a beauty with hair like dawn and gold eyes, brought by Benjen Stark | Castle Black, day 53 | Brothers, ravens, Mole's Town | Castle Black and Mole's Town by nightfall | 'The Maiden come down out of the glass'; Thorne: 'a whore' | Shadow Tower and Eastwatch within days by rangers and ravens |
+| Her letter to the King asking for men ('A thousand if you can') | Castle Black, day 54 | Tyrion, by hand | Castle Black | Her own words | King's Landing in about a moon and a half by road |
+| The girl at Castle Black (Dunne's version) | Day 55 | Dunne, riding east | Castle Black | Bitter | Eastwatch within a week |
 
 ## Revealed Secrets [persists]
 
@@ -143,4 +165,6 @@
 | Sarro | Myrish sellsword among the royal progress's camp followers, crooked nose; Cersei's hireling via Senelle. Stats (GM): AC 13 (leather), 27 hp, Dex +3, Wis save +1, two knife attacks +5 (1d4+3), sneak attack 2d6 with advantage, init +3 | ch. 002 |
 | The Crossroads Inn joining | Sarro joined the progress there | ch. 002 |
 | Faerûn (ch. 002) | She climbed the Basilisk Gate tower at 15 (ran the wall circuit thirty times for it); saw a mason fall from the Upper City temple scaffold at 17, healed by Lathander's priests; the Duke's Midsummer feast at 19 (200 sweets); Cook taught her letters for receipts; earlier kisses (a carter's boy, a sellsword); the chandler on the Wide (rope); 'the sergeant's priest' | ch. 002 |
+| Cutjack Dunne | Yoren's recruit, Riverlands rapist | ch. 003 |
+| Tam and Berric | Flaming Fist men lost in her second descent into the Outer City crypts; Berric had a little boy she gave honey cakes | ch. 003 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |
