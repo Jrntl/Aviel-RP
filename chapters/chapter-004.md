@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0079, 2026-12-01T19:27:26Z
+- **Last checkpoint:** Exchange 0080, 2026-12-01T19:29:33Z
 - **Gaps:** none
 
 ---
@@ -1004,6 +1004,32 @@ I can go further (Ned's fate, Robb's war, the realm without her) or into other e
 <!-- /exchange 0079 -->
 
 <!-- session resumed at 2026-12-01T19:27:10Z | marker-id: resume:f59476ae-504b-4bf8-ac35-40cb7ad83260 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0080
+<!-- exchange: 80 | id: 82f3c376-0a71-4d03-ae86-ed5d2c299b18 | kind: ooc | label: captured | sha256: 29f03ae7fc3c498e16d2a8860b23a0f4a4a5647a3e7b06782ccd0d354ab1ee24 | time: 2026-12-01T19:27:39Z -->
+
+**Player:**
+
+> ((What will the other do with her corpse? A corpse bride???))
+
+**GM:**
+
+((OOC: Ha. It's a fair guess with the books' own legend hanging over it: the Night's King of the old tales, who loved a woman of the Others "with skin as white as the moon and eyes like blue stars", and made her his queen. Here the roles would be reversed.
+
+But I won't answer it as a fact from behind the screen. What the Others want with her is GM-only, and the honest truth is that even the Other in that hollow doesn't know yet. It carried her north out of something like wonder: she was warm and didn't burn, and it hadn't met anything like her in eight thousand years. What it does with her next would be its own choice, shaped by what its kind are and want. Your guess isn't out of bounds.
+
+If you want to find out, the aftermath is the place. I can write a section from the north, through the Other's eyes or its kind's:
+- where it took her;
+- what its kind make of a warm thing that doesn't burn;
+- what, if anything, they try to do with her.
+
+It would be your knowledge only, like everything in an aftermath.
+
+One thing worth keeping in mind: this whole timeline is erased when she wakes. Whatever they do with her here, the Others of the next loop won't remember it. What they *are* doesn't change between loops, though, so what you learn about them here stays true for the next one.
+
+So: shall I write that northern section, or **wake her**?))
+
+<!-- /exchange 0080 -->
 
 ---
 
