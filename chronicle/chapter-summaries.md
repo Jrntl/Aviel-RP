@@ -57,3 +57,25 @@
 - Talk of the strange woman spreads beyond Winterfell (Glover men saw her).
 - Lady Catelyn's distrust; what she saw in Jon's face.
 
+## Chapter 002 — Until He Goes
+
+- **In-world date / campaign days:** 298 AC, 8th moon 4th day to 9th moon 10th day (days 4–40; 30-day moons by campaign convention)
+- **Locations:** Winterfell (kitchens, kitchen step, Bran's tower, Ned's solar, the queen's chambers, the cells under the First Keep, the godswood); the kingsroad north
+- **Characters:** Aviel; Jon Snow, Robb, Bran, Rickon, Arya, Sansa, Lord Eddard, Lady Catelyn; Old Nan, Gage, Sara, Maester Luwin, Ser Rodrik, Jory, Porther, Harwin, Wyl; Theon Greyjoy; Benjen Stark; King Robert, Queen Cersei, Ser Jaime, Tyrion Lannister, Prince Joffrey, Sandor Clegane, Ser Meryn Trant, Ser Boros Blount, Senelle; Sarro of Myr; Hesperiel (dreams)
+- **Transcript:** [chapter-002.md](../chapters/chapter-002.md)
+- **Transcript status:** complete (exchanges 0015–0051; several OOC rulings; corrections C1–C9 logged)
+
+**Summary:** A raven brought word of Jon Arryn's death and the king's coming. Aviel worked in Gage's kitchens through a month of preparation, befriended Arya and Sansa, and sat with Jon every evening on the kitchen step; Jon carved her a little wooden wolf. Theon offered to make her his salt wife and she refused; Jon lost a practice bout to Theon over it; Lady Catelyn told her to keep to the kitchens with her hair covered, and that Jon would take the black. Maester Luwin copied her map and wrote to Oldtown. The court arrived; the king praised her honey cakes; Tyrion came to the kitchens and heard her answer him in High Valyrian without knowing it, and told her to hide it. The queen summoned her, made her unveil, and offered her a place in the Red Keep; she refused. Bran climbed the broken tower, saw the queen with Ser Jaime, and was pushed; Aviel healed him with everything she had, mending his skull and bones, but not his back, and he sleeps on, dreaming. The king offered to make her his healer; she said not now. A Myrish sellsword set the library tower afire and came for her and Bran; she put him to sleep with a word and bound him. He confessed that the queen's grey-silk maid paid him; at dawn the maid was found hanged. The king ruled she acted alone; Lord Eddard beheaded the sellsword while Aviel sat with him and sang. Aviel decided to go north with Jon to the Wall; he kissed her on the kitchen step. Benjen refused, then agreed at Ned's urging; Catelyn gave her a fur-lined cloak and asked her to look after Jon. On the fortieth day the court rode south with Ned, Sansa and Arya, and Benjen's company rode north with Jon, Ghost, Tyrion and Aviel.
+
+**Key decisions by the PC:**
+- Refused Theon, the queen, and (for now) the king.
+- Healed Bran with all her power in front of witnesses.
+- Spared the assassin and sat with him at his death.
+- Chose to go north with Jon.
+
+**Threads opened:** Bran's sleep; the queen's enmity (Aviel trusts her); Luwin's letter to Oldtown; the king's standing offer ('send a raven to me'); Jon and the vows; Tyrion's knowledge of her tongues; Hesperiel's fear of 'the ones in the trees'.
+
+**Threads advanced or closed:** the king's coming (closed: the court has gone); the assassin (closed); Arya's lessons (Jon gave her Needle).
+
+**Consequences pending:** the queen's grudge; the king's interest; Theon's humiliation; the castle's tales of the healer.
+

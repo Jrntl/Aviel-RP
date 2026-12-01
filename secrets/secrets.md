@@ -105,6 +105,7 @@
 | Night of day 35 | Sarro fires the library tower and enters Bran's room; Aviel's *sleep* drops him; taken alive | Ned, Catelyn, Jory, guards; the castle by morning | Cersei's hireling |
 | Night of day 35 – dawn 36 | Sarro confesses to Ned and Catelyn (grey-silk lion maid, 50 dragons). Cersei, warned by Jaime, has Ser Meryn Trant strangle Senelle and hang her to look like self-murder; Cersei's story: a jealous maid acting alone | Cersei, Jaime (suspects), Meryn | Cersei's hireling |
 | Day 36 | Robert rules publicly the maid acted alone; privately cold to Cersei. Ned beheads Sarro. Aviel refuses the King's healer post and will go north with Benjen and Jon (Robert consents, 'send a raven to me, not the queen') | Court | |
+| Day 40 | The court rides south (Ned Hand, Sansa, Arya); Benjen's company rides north with Jon, Tyrion, Aviel. Cersei, with the girl gone north and of no use to Robert, turns her fear to Bran waking; she means to send word from King's Landing to have the girl watched or worse at the Wall when she can. Theon stays at Winterfell, sour | | Plots |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit

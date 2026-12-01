@@ -8,3 +8,12 @@
 | 298 AC, 8th moon, 2nd day | 2 | Rode to Winterfell; received by Lord Eddard; given the guest house | Winterfell | 001 | Present |
 | 298 AC, 8th moon, 3rd day | 3 | Began work in Gage's kitchens; sang in the Great Hall; word came of a Night's Watch deserter held on the Stony Way | Winterfell | 001 | Present |
 | 298 AC, 8th moon, 4th day | 4 | The deserter beheaded by Lord Eddard at a Glover holdfast; a dead direwolf and six pups found on the way home | Stony Way; the road home | 001 | Present |
+| 298 AC, 8th moon, 5th day | 5 | Word in Winterfell: the Hand is dead; the king comes within the month | Winterfell | 002 | Kitchen talk |
+| 298 AC, 8th moon, 13th–15th days | 13–15 | Theon's salt-wife offer refused; Jon and Theon fight in the yard | Winterfell | 002 | Present; Jon |
+| 298 AC, 8th moon, 20th day | 20 | Maester Luwin copies her map to send to Oldtown | Winterfell | 002 | Present |
+| 298 AC, 9th moon, 1st day | 31 | King Robert's court arrives; the welcome feast | Winterfell | 002 | Present (kitchens) |
+| 298 AC, 9th moon, 3rd day | 33 | Bran falls from the broken tower; she heals his body; he does not wake | Winterfell | 002 | Present |
+| 298 AC, 9th moon, 5th day | 35 | A sellsword fires the library tower and comes for her and Bran; she puts him to sleep | Winterfell | 002 | Present |
+| 298 AC, 9th moon, 6th day | 36 | The queen's maid found hanged; the sellsword beheaded by Lord Eddard | Winterfell | 002 | Present |
+| 298 AC, 9th moon, 10th day | 40 | The court rides south; she rides north with Benjen Stark's company | Winterfell | 002 | Present |
+

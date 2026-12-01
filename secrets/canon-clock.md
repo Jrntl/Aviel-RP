@@ -26,6 +26,11 @@
 | The king's party leaves; Ned, Sansa and Arya south; Jon north with Benjen and Tyrion (AGOT Eddard III, Jon II, Tyrion II) | About day 36–40 | Ned's acceptance; Jon's choice of the Watch | Ned, Jon, Benjen, Tyrion, Robert | **Shifted**: departure set for day 40; Aviel rides north with Benjen, Jon (and Tyrion, as canon) | Ch 002, day 36 | |
 | The catspaw tries to kill the comatose Bran; Catelyn saved by Summer (AGOT Catelyn III) | About a week after the party leaves | Bran unwaking; a Valyrian steel dagger and a paid killer | Catelyn, Bran, Summer | **Altered**: Robert's 'mercy' remark less likely (Bran is mended, only sleeping); instead Cersei's hireling Sarro comes, sooner, while the court is still here, for the girl and the boy | Ch 002, day 34 | Emergent |
 
+| Bran wakes, crippled (AGOT Bran III) | Some weeks after the fall | The crow's dream ends when he 'flies' | Bran, Bloodraven | On track (body mended; may wake sooner) | Ch 002 end | His dream showed a rose-gold light under him; Bloodraven noticed her |
+| Catelyn rides secretly to King's Landing (AGOT Catelyn III–IV) | After the catspaw | Lysa's letter; a murder attempt on Bran; the dagger as evidence | Catelyn, Rodrik | At risk: an attempt happened (Sarro), with Lannister gold and the queen's maid as evidence; no Valyrian dagger; Ned already knows. She may still go, or write instead | Ch 002 end | Re-evaluate when Bran wakes |
+| Catelyn seizes Tyrion at the Crossroads Inn | Ch. ~20 days after | The dagger lie (Littlefinger: Tyrion's dagger) | Catelyn, Tyrion, Littlefinger | At risk: no dagger in this timeline; Tyrion protected Aviel | Ch 002 end | Likely altered or prevented |
+| Jon at Castle Black; trains under Thorne; Mormont | AGOT Jon III | Jon takes the black journey | Jon, Mormont, Thorne, Hobb | Shifted: Aviel with him; Mormont must rule on her | Ch 002 end | |
+
 ## Emergent Events
 
 > New events arising from changed conditions that have no canon counterpart.
@@ -39,3 +44,4 @@
 | Chapter / campaign day | Trigger (divergence or chapter end) | Entries affected | Change |
 |------------------------|-------------------------------------|------------------|--------|
 | Ch 001 end / day 4 | Chapter end | All | Deserter and raven occurred on schedule. Direwolves found as in canon (six; Ghost to Jon). Aviel present at both; no precondition broken. Court arrival, Lysa's letter, Bran's fall: on track |
+| Ch 002 end / day 40 | Chapter end | Court, Bran, catspaw, departure | Bran's fall occurred; his body mended by Aviel; he sleeps (crow's dream). Catspaw replaced by Cersei's hireling Sarro (failed, day 35); Senelle killed. Robert's public ruling: maid acted alone. Departure day 40 as canon, with Aviel north. Next: Bran wakes in his own time; Catelyn may still ride south (Lysa's letter + an attempt on Bran) — re-evaluate; Jon at Castle Black; Tyrion at the Wall then south (Catelyn's arrest of Tyrion now lacks the dagger — re-evaluate) |
