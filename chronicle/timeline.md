@@ -20,4 +20,8 @@
 | 298 AC, 9th moon, 23rd day | 53 | Arrival at Castle Black; Mormont's decree that any man who touches her hangs | Castle Black | 003 | Present |
 | 298 AC, 9th moon, 24th day | 54 | She writes the King asking for men; Tyrion to carry it south | Castle Black | 003 | Present |
 | 298 AC, 9th moon, 25th day | 55 | She rides beyond the Wall with Benjen Stark's ranging to seek Waymar Royce | The Wall | 003 | Present |
+| 298 AC, 9th moon, 28th day | 58 | Waymar Royce's sword found shattered by cold in a ridge clearing beyond the Wall | Haunted forest | 004 | Present |
+| 298 AC, 9th moon, 29th day | 59 | **Loop 1 (erased):** killed by the dead in a wildling village a day north-east; an Other spoke over her | The hollow | 004 | Her death |
+| 298 AC, 9th moon, 25th day (again) | 55 | **Loop 2:** woke in the tunnel under the Wall at dawn | The Wall | 004 | Return by Death |
+| 298 AC, 9th moon, 29th day | 59 | **Loop 2:** twenty dead burned from the ridge; an Other spoke with her; the ranging turned for the Wall | The hollow | 004 | Present |
 
