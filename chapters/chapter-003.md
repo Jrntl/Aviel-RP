@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0070, 2026-12-01T17:02:28Z
+- **Last checkpoint:** Exchange 0071, 2026-12-01T17:13:20Z
 - **Gaps:** none
 
 ---
@@ -2031,6 +2031,71 @@ Reply with your rulings on 1–4 and the two spells, plus "rest as suggested", o
 <!-- /exchange 0070 -->
 
 <!-- session resumed at 2026-12-01T17:01:23Z | marker-id: resume:e519307a-103d-4d77-b0fc-398418ffb31b | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0071
+<!-- exchange: 71 | id: 8f9eaf63-1fdd-4a5a-9fdb-866aaffd3815 | kind: transcribed | label: jsonl-match | sha256: c14f74077917ccd66e3504ba3e614bfe61dee4b851e88408aa594932512f10f2 | time: 2026-12-01T17:03:21Z -->
+
+**Player:**
+
+> 1. (b)
+> 2. What spells does she have. Everything, prepared and always prepared 
+> 3. Agreed
+> 3. Agreed
+>
+> Slips: correct all and adopt all as suggested 
+>
+> Proposals for approval: approved all
+
+**GM:**
+
+((OOC: Everything else is applied: the End-of-Chapter Notes (retcons C1–C8, adopted slips A1–A8, rulings R1–R5), the new `world/canon.md` entries, the "feats by training" house rule in `world/rules.md`, the knowledge records, `locations/castle-black.md`, the relationships and the travelling news.
+
+Two things remain before the dossier and the close.
+
+**2. Her spells at level 4**
+
+| | |
+|---|---|
+| Spell slots | **3** first-level slots per long rest (second-level slots come at level 5) |
+| Spell save DC / attack | **14 / +6** |
+| Cantrip (aasimar) | *light* |
+| Oath spells, always prepared and not counted | ***sanctuary***, ***sleep*** |
+| Prepared now (4 of 6) | ***bless***, ***cure wounds***, ***shield of faith***, ***detect magic*** |
+| **Two more to choose** | from the paladin 1st-level list below |
+
+The rest of the paladin 1st-level list:
+- *protection from evil and good*: undead, fey and elementals have disadvantage to hit the warded creature, and it can't be charmed, frightened or possessed by them. *My first pick for beyond the Wall.*
+- *heroism*: immune to fear, and temporary hit points each round.
+- *divine favor*: +1d4 radiant on each weapon hit.
+- *command*: a one-word order.
+- *detect evil and good*: senses undead, fiends, celestials and the like.
+- *detect poison and disease*.
+- *purify food and drink*.
+- *compelled duel*.
+- *searing smite*, *thunderous smite*, *wrathful smite*.
+
+Since paladins re-prepare after every long rest, you could also swap any of the four current ones; *detect magic* is the least useful against the dead.
+
+Other powers at level 4, for reference:
+- Lay on Hands 20.
+- Healing Hands 4 (once a day).
+- Radiant Soul: wings, +4 radiant, once a day.
+- Divine Sense 5 a day.
+- Channel Divinity (Emissary of Peace or Rebuke the Violent), once per short rest.
+- Divine Smite.
+- Divine Health.
+- Protection fighting style.
+- Darkvision.
+- Resistance to necrotic and radiant damage.
+
+**1. Cold resistance (b): the limits I'd propose**
+- **Weather and exposure can't hurt her.** No exhaustion, frostbite or death from cold weather, wind, snow or icy water, however long. She feels it only faintly, as she felt the stream ache in her hands.
+- **Cold as an attack hurts her normally.** The Others' blades, magical ice and anything that deals cold damage. That isn't resistance to cold damage.
+- **No grant beyond that.** She doesn't keep others warm by magic, though her hands are warm to hold.
+
+Confirm or change those limits, and pick your two spells. Then I'll apply the dossier update and close the chapter.))
+
+<!-- /exchange 0071 -->
 
 ---
 
