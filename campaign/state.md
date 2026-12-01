@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
-**Last chapter played:** Chapter 003 (in progress); Chapter 002 *Until He Goes* closed
+**Last chapter played:** Chapter 003 *The Ice Dragon* (closed)
 **Last checkpoint:** Exchange 0070, 2026-12-01T17:02:28Z
 **Last saved exchange:** 70
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -33,16 +33,15 @@
 
 - **Region:** the North
 - **Place:** the tunnel under the Wall, riding north with Benjen's ranging
-- **Immediate surroundings:** returning at dusk with the pups
+- **Immediate surroundings:** the tunnel through the Wall, then the haunted forest
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Just woken by the fire | in mail, under Robb's cloak; sword, shield, bag beside the litter |
-| Jon Snow | Awake, on second watch, kneeling by her | |
-| Robb, Theon, Jory, Cayn, Harwin, Alyn | Asleep | |
-| Desmond | Second watch at the horse picket | |
+| Aviel | Riding north under the Wall | mail, sword, Sentinel Shield, Hake's knife, bag; a Watch garron |
+| Benjen Stark | Leading the ranging | |
+| Hake, Othor, Jafer Flowers, three rangers | Riding | |
 
 ## Current Situation
 
@@ -50,12 +49,10 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Chapter 003 opens on the kingsroad north with Benjen's company (day 40). Skip of the first days: wilderness, a week, 90%, d100 81: event — day 44 at dusk a recruit of Yoren's, Cutjack Dunne, grabbed her at a stream; grapple contest Dunne 10 vs her 18: she broke free, threw him in the stream; Ghost pinned him; Jon nearly killed him; Yoren chains him for Mormont's judgment. She believes he wanted her bag.
+Chapter 003 closed as the ranging rides through the Wall (dawn, day 55). Chapter 004 opens beyond the Wall.
 
-**Retcon pending (player, exch. 0057):** exch. 0056 (the skip to the Wall, the arrival, and Maester Aemon's scene) is struck in full and its roll (d100 93) voided; the road north is played day by day instead, building Tyrion, Benjen, the rangers and above all Jon; the arrival at Castle Black must cause a great commotion. Log as C1 in chapter 003's End-of-Chapter Notes and in world/canon.md at chapter end.
 
-Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). **Retcon pending (player, exch. 0066–0067):** the dawn departure of day 55 (exch. 0064, from 'Lord Benjen rode out in the morning' to the end) is replaced: she rides beyond the Wall WITH Benjen (Mormont consents); his party is Benjen, Hake, Othor, Jafer Flowers and three unnamed rangers (Bedwyck and Black Jack stay at Castle Black); the night scene with Chett and the watching man is struck. Log as C2 in ch. 003 notes and world/canon.md at chapter end.
-
+Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). 
 **Pending for chapter end (player agreed, exch. 0061):** precedent — Lay on Hands, cure wounds and Healing Hands cannot cure Aemon's age-failed eyes (worn out, not sick or wounded); whether lesser restoration (paladin 5) can end such blindness is an open question, ruled when she has it; Aemon's own wish matters. Milestone: level 4 at the arrival at the Wall — player chose +2 Charisma (16→18): spell save DC 14, spell attack +6, Charisma save +6, Persuasion +6, Performance +6; HP 32. Proposed house rule (player asked): she may earn the Healer feat by sustained training with Maester Aemon (Xanathar's training: 10 workweeks of lessons, her Int penalty does not lengthen it), tracked from day 54; needs a healer's kit (Aemon's).
 
 The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran. The sellsword (Sarro of Myr) confessed that a grey-silk maid with a crimson lion paid him. At dawn of day 36, as Ned brought him to Robert, the queen's maid Senelle was found hanged. Robert ruled publicly that the maid acted alone; Ned beheaded Sarro by the godswood gate while Aviel sat with him and sang (Sarro warned her: 'Watch the lion'). On the kitchen step she told Jon she is coming north with him to the Wall; they kissed. That afternoon she told the king; he let her go. That night Hesperiel came late and thin, afraid the north is 'theirs, the ones in the trees'. Departure: day 40, the court south, Benjen, Jon and she north. Days 37–40 skip: event roll 70% (busy, several days, +10 active plans), d100 19 — Benjen refused (day 37); Ned persuaded him (she rides under his orders, hair covered, Mormont decides). Day 39: Catelyn gave her a fur-lined grey hooded cloak: 'Look after him.' Day 40: Jon gave Arya Needle; Aviel told Arya to practise 'wrong, every morning'; the court rode south, Benjen's company (rangers, Tyrion, Jon, Ghost, Aviel on a grey mare) north. Her sword and shield were returned to her from the armoury at departure (player, OOC exch. 0047); she rides with her mail.

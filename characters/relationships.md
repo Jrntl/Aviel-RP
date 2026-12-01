@@ -6,7 +6,7 @@
 
 | Character | Relationship | Attitude toward the PC | Trust | Last changed | Notes |
 |-----------|--------------|-------------------------|-------|--------------|-------|
-| Jon Snow | First kiss (day 36); she goes north with him | In love, torn by the vows | High | Ch 002 | |
+| Jon Snow | In love; the kiss at the tunnel gate; she swore to come back | In love, afraid for her | High | Ch 003 | He comes each night to her tower |
 | Robb Stark | Found her | Dutiful concern, uneasy | — | Ch 001 | Takes her to Winterfell |
 | Theon Greyjoy | Rejected suitor | Humiliated, vengeful | None | Ch 002 | Salt-wife offer refused |
 | Jory Cassel | Found her; her keeper at the holdfast | Wary, grudging respect | — | Ch 001 | |
@@ -16,7 +16,12 @@
 | Sansa Stark | Saw her sing | Envious fascination | — | Ch 001 | |
 | Bran Stark | Healed by her (asleep) | Trusting (told her his secret) | High | Ch 002 | Asleep |
 | Gage | Her kitchen master | Protective | High | Ch 002 | Cleaver for a royal steward |
-| Benjen Stark | Escort north | Reluctant, curious | Some | Ch 002 | Her knowledge of the dead |
+| Benjen Stark | Ranging together | Trusts her lore | Growing | Ch 003 | |
+| Maester Aemon | Her host and teacher | Protective, moved | High | Ch 003 | Old tongue; her warmth |
+| Jeor Mormont | Lord Commander | Gruff protector | Some | Ch 003 | The hanging law |
+| Alliser Thorne | Master-at-arms | Contempt | None | Ch 003 | 'a whore' |
+| Grenn, Pyp and the recruits | Friends | Warm, protective | Some | Ch 003 | |
+| Cutjack Dunne | Assailant | Grudge | — | Ch 003 | Sent to Eastwatch |
 | Cersei Lannister | Enemy (unknown to her) | Wants her dead | — | Ch 002 | She thinks the queen kind |
 | Tyrion Lannister | Keeps her secret | Protective, fascinated | Some | Ch 002 | Rides north with her |
 | Robert Baratheon | The king | Fond, rueful | — | Ch 002 | 'Send a raven to me' |
@@ -31,6 +36,8 @@
 | Catelyn | Jon | Cold; now fearful of his feeling for the girl | Ch 001 |
 | Robb | Jon | Brothers; Robb troubled that Jon kept her waking to himself | Ch 001 |
 | Theon | Jon | Mockery; open enmity since the yard bout over her (day 15) | Ch 002 |
+| Thorne | Jon | Enmity; Thorne's threat | Ch 003 |
+| Grenn | Jon | Reconciled; handshake at the gate | Ch 003 |
 
 ## Relationship Change Log
 

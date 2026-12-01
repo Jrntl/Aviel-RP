@@ -18,3 +18,5 @@ One-eyed, grey-bearded ranger of Benjen's escort; first to hand her his knife an
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Night of day 53 on watch at the tower door: let her go down to Jon at the tower's foot and pretended to sleep | Ch. 003, exch. 0062 | 1 |
 | Knows | She rides with them beyond the Wall (day 55); Jon kissed her at the gate | Ch. 003, exch. 0067 | 1 |
+| Knows | The company's laugh at her first sight of the Wall ('It must have taken him a very long time'); arrival at Castle Black | Ch. 003, exch. 0058 | 1 |
+| Knows | Brought her a hot cup the night of the stream | Ch. 003, exch. 0055 | 1 |
