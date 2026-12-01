@@ -46,3 +46,5 @@
 | Sarro of Myr | sarro.md | Sellsword | Dead | 002 | 002 | Original |
 | Mikken | mikken.md | Winterfell | Alive | 002 | 002 | Canon |
 | Farlen | farlen.md | Winterfell | Alive | 001 | 002 | Canon |
+| Yoren | yoren.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Cutjack Dunne | cutjack-dunne.md | Recruit | Alive | 003 | 003 | Original |
