@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0067, 2026-12-01T16:36:03Z
+- **Last checkpoint:** Exchange 0068, 2026-12-01T16:37:02Z
 - **Gaps:** none
 
 ---
@@ -1780,6 +1780,27 @@ Up on the top of the Wall, seven hundred feet above them, a horn blew, one long 
 <!-- /exchange 0067 -->
 
 <!-- session resumed at 2026-12-01T16:35:31Z | marker-id: resume:f724418f-c073-4fa6-a538-9fdc1d2b13a9 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0068
+<!-- exchange: 68 | id: 64ff2b6f-5c6f-479b-86ec-3df5cac37e3f | kind: ooc | label: captured | sha256: a134864e1d668a1bc4a5c43206180b3a7fda6a1edfae8b78bc7dd97de12cb0ac | time: 2026-12-01T16:36:14Z -->
+
+**Player:**
+
+> ((Would she come back to this moment if she dies? It is an option))
+
+**GM:**
+
+((OOC: I can't answer that one directly. Where she wakes after a death is behind the screen by our rules: she, and you with her, learn it only by dying. So I won't confirm or deny any particular moment, this one included.
+
+What I can say:
+
+- Your suggestion is heard. You may have seen a command go by just now. Read into it what you like; I won't confirm it.
+- Return points move only forward, at turning points in the story. They never move back, and I never place them to soften a death.
+- Whatever her return point is, her mind keeps everything: what she learns beyond the Wall, what she sees, how she dies. Everyone else forgets. That includes Jon, and the kiss at the gate.
+
+The story is at the tunnel under the Wall at dawn on day 55, with her riding north into the haunted forest beside Benjen. Say "Continue" when you're ready.))
+
+<!-- /exchange 0068 -->
 
 ---
 
