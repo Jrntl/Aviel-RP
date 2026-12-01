@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0072, 2026-12-01T17:47:23Z
+- **Last checkpoint:** Exchange 0073, 2026-12-01T17:48:43Z
 - **Gaps:** none
 
 ---
@@ -170,6 +170,30 @@ She shook her head slowly.
 <!-- /exchange 0072 -->
 
 <!-- session resumed at 2026-12-01T17:47:05Z | marker-id: resume:36b09cba-3983-438d-be06-c964a89a0c1f | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0073
+<!-- exchange: 73 | id: 04012b12-48ca-4dce-a29b-d1335096e755 | kind: transcribed | label: jsonl-match | sha256: cdd5345ff59bec1365ef16813848ed2c3f772003ffc99bb71dc9982be16e532b | time: 2026-12-01T17:47:34Z -->
+
+**Player:**
+
+> Lark and the others POVs on the previous exchange 
+
+**GM:**
+
+((OOC: Before I write those POVs, I need to flag a slip of mine, because the POVs would repeat it.
+
+In the clearing I had her sense the dead **"a day, more" away, to the north-east**. Her **Divine Sense** reaches only **60 feet**. Sensing anything at that distance isn't in her records, so I granted her a power she doesn't have (§3). Options:
+
+- **(a) Correct it.** Divine Sense finds nothing within 60 feet. The "something far off, cold like inside a grave" becomes only what she *feels* standing in that empty clearing: dread, and the cold of the place. It has no direction and no count. The rangers still have the shattered sword and no bodies, and the trail to follow is a ranger's job.
+- **(b) Adopt it as a narrow precedent.** Beyond the Wall, where the dead gather in great numbers, their presence presses on her faintly at a distance, like a voice through a wall. She can tell the rough direction, but nothing more: no count, no range. It only works for a great mass, not for one or two. That's a real new capability, so it's yours to grant.
+
+I'd suggest **(a)**: it keeps her abilities as written, and the dread works just as well. But (b) is a fine story hook if you want it.
+
+For your usage test: this is a light OOC turn, so it may be fairer to leave it out of the block count.
+
+Once you rule, I'll write Lark's and the others' POVs of the first night and the clearing to match.))
+
+<!-- /exchange 0073 -->
 
 ---
 

@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 004 (in progress); Chapter 003 *The Ice Dragon* closed
-**Last checkpoint:** Exchange 0072, 2026-12-01T17:47:23Z
-**Last saved exchange:** 72
+**Last checkpoint:** Exchange 0073, 2026-12-01T17:48:43Z
+**Last saved exchange:** 73
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -51,7 +51,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 Chapter 004 opens beyond the Wall (day 55). Day 55: the haunted forest (no birds); she warmed Lark by the fire. Day 58: the clearing on the ridge — shards of Waymar Royce's shattered sword, no bodies; she sensed something 'far… a day, more… a lot of something… cold like inside a grave' to the north-east.
 
-**Raised OOC (exch. 0073):** that far sensing exceeds Divine Sense (60 ft); ruling pending.
+**Precedent (player, exch. 0074, option b; record in dossier at chapter end):** beyond the Wall, where the dead gather in great numbers, their presence presses on her faintly at a distance, like a voice through a wall: rough direction only — no count, no range; only for a great mass, not one or two.
 
 
 Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). 
