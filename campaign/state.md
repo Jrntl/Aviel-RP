@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 004 (in progress); Chapter 003 *The Ice Dragon* closed
-**Last checkpoint:** Exchange 0074, 2026-12-01T18:10:28Z
-**Last saved exchange:** 74
+**Last checkpoint:** Exchange 0075, 2026-12-01T18:35:29Z
+**Last saved exchange:** 75
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -49,7 +49,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Chapter 004 opens beyond the Wall (day 55). Day 55: the haunted forest (no birds); she warmed Lark by the fire. Day 58: the clearing on the ridge — shards of Waymar Royce's shattered sword, no bodies; she sensed something 'far… a day, more… a lot of something… cold like inside a grave' to the north-east.
+Chapter 004 opens beyond the Wall (day 55). Day 59 dusk: the wildling village in the hollow — eighteen wights including Waymar Royce rose. Battle resolved by open rolls (exch. 0075): initiative party 7 vs wights 10; Hake fell R3, Mallador R4, Aviel R7 (Radiant Soul and divine favor R1; kills R2–R5; Rebuke the Violent R1), Othor R7, Benjen R9, Jafer R10; three wights left; Lark and Garth on the ridge with the garrons under orders to ride for the Wall. Aviel dies in the hollow (first death). Day 55: the haunted forest (no birds); she warmed Lark by the fire. Day 58: the clearing on the ridge — shards of Waymar Royce's shattered sword, no bodies; she sensed something 'far… a day, more… a lot of something… cold like inside a grave' to the north-east.
 
 **Precedent (player, exch. 0074, option b; record in dossier at chapter end):** beyond the Wall, where the dead gather in great numbers, their presence presses on her faintly at a distance, like a voice through a wall: rough direction only — no count, no range; only for a great mass, not one or two.
 

@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0074, 2026-12-01T18:10:28Z
+- **Last checkpoint:** Exchange 0075, 2026-12-01T18:35:29Z
 - **Gaps:** none
 
 ---
@@ -335,6 +335,141 @@ Jafer held out his last. She filled it. She smiled at him.
 <!-- /exchange 0074 -->
 
 <!-- session resumed at 2026-12-01T18:09:59Z | marker-id: resume:c45ae662-9866-4d71-9607-b6a14327bd23 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0075
+<!-- exchange: 75 | id: 597c80cf-e9fa-460c-9ba9-39199285a6da | kind: transcribed | label: jsonl-match | sha256: c0a646781205ce0847dfc1cd5175bf8d541f8302dd2f88c68386dedaef85d59a | time: 2026-12-01T18:11:26Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+**AVIEL**
+
+The next morning she woke before anyone, and lay a long while under Lady Catelyn's cloak between Lark and Garth with her eyes open, looking up through the black branches at the grey sky, feeling for it.
+
+It was still there. She did not have to try now. She had had to try, in the clearing, the way she always had to try with that thing, the feeling-for: close her eyes, and reach down into the warm place under her breastbone, and then reach *out* from it, like spreading her fingers in dark water. And then, usually, there was nothing; or, very close, the cold prickle of something dead that should not be moving, the way there had been in the crypts. But this was not like that. This was there when she woke, without reaching. Far off. North and east. Like the sound of the sea from a long way inland, so faint you might be imagining it, until you held your breath and it was still there.
+
+Cold. Very cold. Colder than the stream, colder than the tunnel under the Wall. Not on her skin. Inside. The way the crypts under the Outer City had been cold, the second time, the bad time, before Tam and Berric.
+
+She lay there and listened to it. It was nearer than yesterday.
+
+She thought about Jon. She thought about him on the kitchen step, and at the foot of the maester's tower with his cold hands in hers, and at the tunnel gate with his hand in her hair and his mouth on hers, saying *come back. You swore.* She put her hand on her belt, where the little wooden wolf was, in the pouch beside Hake's knife, and held it.
+
+Then she got up, very quietly, so as not to wake Lark or Garth, and went to make breakfast.
+
+---
+
+She told them at breakfast. All of it. Not because Benjen asked, though he did; because she had promised, at the fire last night, and a promise was a promise.
+
+She told them what the dead were like. Not the tales; the truth, the way the sergeant had told it to her before the first time, in the yard of the Fist, with his one ear and his rough voice and the morning sun on the wall behind him. That they would not look dead, at first, not always. That they would look like people, sleeping, or sitting, or standing very still. That you would know them by their eyes, if you could see their eyes; and by the cold, if you could feel it, which most people could not. That they did not feel pain. That they did not tire. That they did not stop for a cut, or two cuts, or ten; a man with his arm off would keep coming at you with the other, and a man with his head off would keep coming at you without it, a little while, until he fell over something. That they were strong, stronger than they had been living, and fast when they wanted to be, very fast, and then slow again, so you could not tell. That they did not care if they died, because they were already dead.
+
+"So how do you kill them?" said Jafer Flowers. He had stopped eating. They all had.
+
+"You don't," said Aviel. "You can't kill them. They're dead. You put them down." She held up her fingers and counted, the way the sergeant had, one at a time. "Fire is best. If you can set them alight, they burn, very fast, faster than people, like dry kindling. But you have to be close, with the torch, and that's the hardest part, because they're quick when you're close. So two men with each torch. One to hold it, one to keep them off him." Second finger. "If you can't burn them, you take them apart. Heads first. Then hands. The hands are the worst, the sergeant said; you think you're done and you're not, and they come crawling. So you stamp on them, or cut them small, or throw them in the fire after." Third finger. "And you stay together. Always. Back to back. They want you alone. They're good at getting you alone." She swallowed. "That's how Tam went. He got separated. Just for a moment. Round a corner. That was all it took."
+
+Nobody said anything for a long time.
+
+"And you," said Benjen, at last. "What do you do?"
+
+Aviel looked at him across the fire. She thought about the light. About the warm place under her breastbone, and what came out of it, rose and gold, that the dead in the crypts had hated, had flinched from like a hand from a hot stove. She thought about Hesperiel. *Don't tell them what you are.* She had not seen him since the Wall. She did not know if he could hear her any more.
+
+But Lark had stopped shaking when she held his hand. And Garth had brought her water. And Othor had stood at her shoulder in the clearing with his sword out and let her lean on him. And if she did not tell them, and the dead came, they would not know to stay near her, or why; and that was how you lost people.
+
+"I have a light," she said. Very quietly. "In me. It's the same light that mended Bran's bones, at Winterfell. You might have heard. It does other things too. The dead don't like it. It hurts them, the way fire does, but more." She looked down at her hands. "When I hit them with my sword, I can put the light into it. And they go down. And they don't get up again." She looked up. "So when they come, stay near me. All of you. As near as you can. And I'll do the rest."
+
+Benjen Stark looked at her for a very long time across the fire, with his long Stark face gone still.
+
+"Aye," he said finally. "Aye. We'll stay near."
+
+Then she opened her bag, and began to take out torches.
+
+She had a great many of them. More than she remembered; she always had more in her bag than she remembered, it was a very good bag. She had a whole bundle, wrapped in oilcloth, from the chandler on the Wide, that she had never used, and another from Winterfell's stores that Gage had pressed on her at the last moment, *you'll want light, at the Wall, girl, it's dark half the year;* and her tinderbox, and two skins of lamp oil she had forgotten she had. She took them all out and laid them on the frozen ground by the fire, one after another, while the rangers watched with their mouths open, until Jafer Flowers said faintly, "Seven hells. How much is *in* that thing?"
+
+"I don't really know," said Aviel apologetically. "It's quite deep."
+
+---
+
+**HAKE**
+
+He found the tracks at noon.
+
+He had been reading the ground since the clearing; he was the best tracker in Benjen's company, and everyone knew it, and he was proud of it in the way of a man who has not much else to be proud of. He had found nothing since the clearing. Old snow, crusted hard, and the forest quiet, and the girl riding behind Benjen with her head up, turning it now and then a little to the left, a little to the right, like a hound, and saying *there,* and pointing, and Benjen turning his garron the way she pointed without a word. Hake did not like it. He did not dislike it, either. He did not know what to make of it. He had been a ranger twenty-two years and never once followed anything but tracks.
+
+And then there were tracks.
+
+In a long open glade between the sentinels, where the old snow lay smooth and unbroken, there were footprints. A great many of them. Going north-east, all of them, in a long straggling line, the way she was pointing. Hake got down off his garron and went and crouched by them, and looked, for a long time.
+
+Then he looked back at Benjen.
+
+"Wildlings," he said. "Fifteen. Twenty. Old tracks. A fortnight, maybe. More." He pointed. "Walking north-east. In a line. Not in a hurry."
+
+"Wildlings walk," said Mallador. "That's all wildlings do."
+
+"Not like this," said Hake.
+
+He knew wildling tracks. He had followed them for twenty-two years, through snow and mud and pine needles and frozen rivers. He knew how wildlings walked: in bunches, families, the old ones at the back and the children running ahead and doubling back, the men ranging off to the sides to hunt; tracks that wandered, and stopped, and bunched up where someone had rested or quarrelled or turned back for a dropped mitten. These did not wander. They went in a line, straight, one behind another, each foot set down exactly where the one before it had been, like beads on a string. They did not stop. Not once, all the length of the glade. They did not bunch up, or spread out, or double back.
+
+And some of them were barefoot.
+
+Hake looked at the barefoot tracks for a long time. He looked at the shape of them, pressed into the old snow, perfectly clear: the heel, the ball, the five toes. In this cold. In this snow. A fortnight ago, when it had been colder still.
+
+He thought about what the girl had said at breakfast. *They won't look dead. Not always. They'll look like people. Walking.*
+
+He got up and went back to his garron and did not say anything else. He did not need to. He saw Benjen look at the tracks, and at his face, and understand.
+
+He saw the girl look at them, too, from her saddle. He saw her face go very white under the hood, and her hand go to her belt, to the little pouch she kept there, the one she was always touching, and close round it.
+
+Then she lifted her head, and looked north-east, up the glade, the way the tracks went.
+
+"Near now," she said. Very quietly. "Very near. Tonight." She swallowed. "Or before."
+
+---
+
+**BENJEN**
+
+They came to the village at dusk.
+
+It was in a hollow below a long ridge, where a stream came down through a cleft in the rocks; a good place, Benjen thought, the kind of place he would have chosen himself, sheltered from the wind, with water and wood close by and the ridge at its back. Wildlings had chosen it before him. A dozen huts of turf and timber, low and round, half dug into the hillside; a fire pit in the middle, ringed with stones; a pen of woven branches for goats. The tracks went down into it, the long straight line of them, and did not come out.
+
+There was no smoke. No sound. No goats in the pen.
+
+They left the garrons with Lark and Garth on the ridge above, with torches lit and orders to ride for the Wall without looking back if anything came up the slope that was not one of their own. Then Benjen went down into the hollow with the rest: Hake and Othor and Jafer and Mallador, with drawn swords and unlit torches in their off hands and the girl's lamp oil soaked into the rags at the heads of them, and the girl herself, in the middle of them, where he had put her, with her strange painted shield on her arm and her sword in her hand and her face lit, faintly, gold at the eyelids and the temples, in the falling dark.
+
+They went down slowly. Back to back, as she had said. Nobody spoke.
+
+The hollow was very cold. Colder than the ridge. Colder than anywhere Benjen had ever been, even beyond the Fist of the First Men in the dead of the last real winter, when he was a green boy and the Wall had been white as bone. The cold came up off the ground like breath, and lay in the bottom of the hollow like water in a bowl, and he felt it go into his boots and his knees and his chest, slow and heavy, until his heart seemed to beat slower to match it.
+
+The girl stopped.
+
+They all stopped. She was standing very still in the middle of them at the edge of the village, by the goat pen, with her eyes closed and her face lit, and her lips moving. Benjen could not hear what she was saying. Something low, in a tongue he did not know.
+
+Then she opened her eyes. They were burning. Brighter than he had ever seen them. So bright they threw light, a faint gold glow, onto the snow in front of her and onto the rings of her mail and onto the painted eye on her shield, which seemed, in that light, to be looking back at him.
+
+"They're here," she whispered. "Benjen. They're all here."
+
+He looked round. He saw nothing. The huts, dark and silent. The fire pit, cold. The goat pen, empty.
+
+And then he saw them.
+
+They were sitting round the fire pit. He had not seen them because he had not expected to; because they were so still; because they were sitting as people sit at the end of a long day, round a fire, waiting for the meat to cook. Fifteen of them. Twenty. Men and women, and some smaller shapes that might have been children, in skins and furs and rags, sitting in a ring round the cold black stones of the fire pit in the dusk, quite still, with their heads bowed and their hands in their laps. Snow lay on their shoulders. Snow lay on their hair. It had been snowing, then, since they sat down, and none of them had brushed it off.
+
+One of them was not in skins. One of them was in black. Good black, a lord's son's black, sable-trimmed, gone grey with frost; and a good black cloak, frozen stiff; and his head was bowed like the others; and there was something wrong with his face, Benjen could see it even from here, even in the dusk, something wrong with one side of it, a darkness where an eye should be.
+
+"Royce," said Othor, very low. "Gods. It's Royce."
+
+The girl's hand found Benjen's arm. He felt it through his sleeve, small, and burning warm, and shaking.
+
+And round the fire pit, in the falling dark, all at once, as though someone had spoken a word that only they could hear, twenty heads lifted.
+
+Their eyes were open.
+
+Their eyes were blue.
+
+<!-- /exchange 0075 -->
+
+<!-- session resumed at 2026-12-01T18:34:22Z | marker-id: resume:85863db5-522a-4a4e-b7a8-e6903fcf0383 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
