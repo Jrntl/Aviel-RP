@@ -41,3 +41,4 @@
 | 2026-12-01T11:15:42Z | `chapters/chapter-002.md` | 6f45e8c4a6d9 |
 | 2026-12-01T11:15:44Z | `world/canon.md` | d8d49cc46573 |
 | 2026-12-01T11:18:01Z | `player/character.md` | 0bb8b7bdc5f8 |
+| 2026-12-01T17:03:03Z | `chapters/chapter-003.md` | 309cb29f38e0 |

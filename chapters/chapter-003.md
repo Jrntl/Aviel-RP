@@ -2036,11 +2036,41 @@ Reply with your rulings on 1–4 and the two spells, plus "rest as suggested", o
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Chapter title:** *The Ice Dragon* (GM, agreed by the player 2026-12-01).
+- **Where play stopped:** dawn, day 55 (298 AC, 9th moon, 25th day): Benjen's ranging passes through the Wall with her.
+- **Files updated:** chronicle, secrets, canon clock, campaign/state.md, characters/ (backfill; new: Yoren, Dunne, the escort rangers, Castle Black's people, Aemon, Clydas, Othor, Jafer Flowers, Rast, Chett [struck]), relationships, locations (Castle Black), world/rules.md, world/canon.md, player/character.md (by proposal).
+- **Rolls:** 0055 first week on the road, 90%, d100 81 (event: Dunne); contest Dunne 10 vs her 18. 0056 roll (d100 93) voided by C1.
+- **Anchors set this chapter:** one (GM-only).
+
 
 ### Corrections and Retcons
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+- **C1** (exch. 0056, agreed 2026-12-01): Player-requested rewrite: exchange 0056 (the skip to the Wall, the arrival, Maester Aemon's scene) is **struck in full**, and its time-skip roll (d100 93) voided. The road is told day by day from 0057; the arrival is 0058, Aemon's meeting 0059.
+- **C2** (exch. 0064 / 0067, agreed 2026-12-01): Player-requested change: in 0064, everything from "Lord Benjen rode out in the morning" to the end (her watching at the tunnel mouth; Chett and another on her door; the man watching from the hall door) is **struck** and replaced by 0067: she rides beyond the Wall with Benjen. Party: Benjen, Hake, Othor, Jafer Flowers, three unnamed rangers, and Aviel. Bedwyck and Black Jack Bulwer stay at Castle Black.
+- **C3** (exch. 0055, 0057, agreed 2026-12-01): Dates: Tyrion's "two days since" reads **yesterday**; her "two days ago she had kissed him on a kitchen step" reads **at Winterfell**.
+- **C4** (exch. 0059, agreed 2026-12-01): Maester Aemon is **about a hundred**, not a hundred and two. "Egg at nine… sitting on Aemon's knee" reads **Egg as a small boy, being told a story in the tongue of their house** (no knee).
+- **C5** (exch. 0058, 0059, 0067, agreed 2026-12-01): Mormont's tower is the **Lord Commander's Tower**, not the King's Tower.
+- **C6** (exch. 0059, agreed 2026-12-01): Dunne goes to Eastwatch **with the next party riding east**, not "on the first boat".
+- **C7** (exch. 0057, agreed 2026-12-01): Benjen's memory: **Lyanna, who wore a crown of winter roses a prince had given her** (not "Lyanna at a man in a crown").
+- **C8** (exch. 0057, 0067, agreed 2026-12-01): Benjen's sighting was **last year, in the snows beyond the Wall**, not "last winter" (the summer has lasted about nine years).
+
+**Adopted:**
+
+- A1 (0057): the Ice Dragon's blue eye pointing north is **Old Nan's version** (in canon the rider's eye).
+- A2 (0059): Aemon has been blind since he was thirty-five.
+- A3 (0055): she told Tyrion her age on the road, off-page.
+- A4 (0067): a horn note signals rangers going out.
+- A5 (0062): she learned Ser Alliser's name from Aemon or Clydas.
+- A6 (0062/0055): she knows what a brothel is but never connects that world to herself; hence Dunne baffled her.
+- A7 (0067): her steadier moment with Benjen in the armoury stands as stubbornness, not insight.
+- A8: Ulmer is an unnamed ranger at Castle Black (not yet named on-page). Chett does not appear (struck by C2).
+
+**Rulings and precedents:**
+
+- R1 (0061): **Aemon's eyes:** Lay on Hands, *cure wounds* and Healing Hands cannot cure age-failed eyes (worn out, not sick or wounded). Whether *lesser restoration* (paladin 5) can is an open question, ruled when she has it; Aemon's own wish matters.
+- R2 (0061–0062): **Milestone:** level 4 at the arrival at the Wall; +2 Charisma (18). Two more prepared spells to be chosen by the player.
+- R3 (0062): **Healer feat by training** with Aemon (house rule, `world/rules.md`): ten workweeks from day 54; paused while she is beyond the Wall.
+- R4 (0067): she rides a Watch garron; the grey mare stays at Castle Black.
+- R5 (0061, 0067): **Cold:** player chose a real resistance (option b); limits recorded in her dossier.
