@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0075, 2026-12-01T18:35:29Z
+- **Last checkpoint:** Exchange 0076, 2026-12-01T18:52:05Z
 - **Gaps:** none
 
 ---
@@ -470,6 +470,155 @@ Their eyes were blue.
 <!-- /exchange 0075 -->
 
 <!-- session resumed at 2026-12-01T18:34:22Z | marker-id: resume:85863db5-522a-4a4e-b7a8-e6903fcf0383 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0076
+<!-- exchange: 76 | id: c9e04d63-5603-430f-80a1-d437bae7ae82 | kind: transcribed | label: jsonl-match | sha256: e4b28e3bfeb301300acf76dc60824e3cf40a55840e3d02953d239039f71f00c0 | time: 2026-12-01T18:36:37Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Battle, all rolls open. **Initiative:** party 7, the dead 10; the dead act first.
+
+**Round 1.** A wight crits her (natural 20, 11 damage) and another hits her for 7. Rebuke the Violent: the wight that hit Benjen takes 6 radiant. Aviel: Radiant Soul and *divine favor*. The rangers burn one wight and cut down another.
+
+**Rounds 2–5.** She kills a wight each round:
+- 37 with a smite;
+- 22;
+- 33 with a smite;
+- 17.
+
+The rangers set six more ablaze. Hake falls in round 3, Mallador in round 4. She takes hits of 7 and 6 and is down to **1** hit point by round 4.
+
+**Round 6.** She misses (a natural 3).
+
+**Round 7.** A wight hits her: 2 damage. **She falls.** Othor falls the same round. Benjen falls in round 9, Jafer in round 10. Three of the dead remain.
+
+Her choices were set before the rolls: she fights to protect the others and never stops to heal herself. The dice did the rest. **She dies.** The full roll log is saved in the campaign state.))
+
+---
+
+**AVIEL**
+
+They came all at once.
+
+She had told the rangers they would. *Fast, when they want to be.* She had told them at breakfast with her fingers held up, one, two, three, and they had listened, and nodded, and believed her. But you could tell a thing and know it and still not be ready, when it came; the sergeant had said that too. *You'll never be ready, girl. Nobody is. You just go.* And the dead round the cold fire pit lifted their blue eyes, all twenty of them at once in the falling dark, and stood up, all at once, without a sound, not the way living people stand, with a push and a grunt and a hand on a knee, but straight up out of sitting like puppets lifted on strings; and then they were coming, across the snow, faster than anything dead had a right to move, and there was no time for anything at all.
+
+The first one hit her before she had her shield up.
+
+She did not see it. It was a big man in rotted bearskin, with a frozen black beard and a face gone the colour of old tallow, and one moment he was three strides off and the next his fist was in her side, under the arm, where the shield did not reach, and something in her ribs went *crack* like a branch, and the breath went out of her in a great white gasp and she was down on one knee in the snow without knowing how she had got there. The pain came after. Enormous. Bright. She heard someone scream and thought it was her and it was not, it was Jafer, somewhere behind her, and then another one was on her, a woman, small, with long grey braids gone stiff with frost and a child's mitten still tied on a string round her neck, and the woman's hands were on her mail, clawing, and the woman's blue eyes were a hand's breadth from her own, and there was nothing in them. Nothing at all. Like looking into ice on a pond and seeing the dark water underneath.
+
+She got her shield up. She got her shield up and shoved, the way Sergeant Brask had taught her, *go in, girl, go in,* and the woman went back, and Aviel came up off her knee with her side screaming and her breath like knives and stood.
+
+And reached down, under her breastbone, into the warm place, and pulled.
+
+The wings came.
+
+She had done it four times in her life. Once, by accident, at fourteen, in the orphanage yard, when a cart horse bolted and she had thrown herself in front of Pip; and they had come out of her back like a sneeze, all at once, enormous, and frightened the horse and the sisters and Pip and herself, and she had cried for a day afterward. Three times since, in the crypts, on purpose. Never like this. Never in front of anyone who did not already know.
+
+They tore out of her back through Lady Catelyn's cloak and the mail beneath it as though the mail were wool and the cloak were paper. She felt them go: a great hot rushing ache between her shoulder blades, like stretching after a long sleep, but bigger, so much bigger; and then they were open, behind her, on either side, wider than she was tall, wider than two men with their arms out, white shading to rose shading to gold at the tips, every feather edged with light. The light came off them in the falling dark like dawn coming off the edge of the world. It lit the snow. It lit the hollow. It lit the dead, all twenty of them, frozen in mid-stride with their blue eyes turned toward her; and she saw them flinch. All of them, at once, the way the dead in the crypts had flinched, the way a hand flinches from a stove.
+
+Behind her, somebody said *Seven save us* in a voice she did not know. It was Benjen.
+
+She reached down again, deeper, and said the other word, the old one, the one for *favour*, and felt the warmth go down her arm into the sword. The blade lit. Faint, pale gold, along the edge, like the last of the sun on a river.
+
+Then she went for them.
+
+---
+
+She did not remember all of it, afterward. There was no afterward; but if there had been, she would not have remembered all of it. Only pieces, the way you remember pieces of a fever. The big bearded one, the one that had broken her rib, coming at Benjen; and Hake putting his torch into its furs, and it going up like a pile of dry leaves, a great roaring orange bloom of fire in the blue dusk, and still coming, burning, with its arms out, until it fell. Another, a thin man with no nose, the cold had taken his nose, swinging at her with an arm that ended in a stump; and her sword coming round, and the light in it, and the word, *smite*, the sergeant's priest's word, rising up out of her chest and down her arm into the blade like a hammer coming down; and the thin man coming apart. Not falling. Coming apart, in light, the way a log comes apart in a fire when you poke it, all at once, into embers and ash and nothing. And not getting up.
+
+That was the thing she would have remembered most. That they did not get up. That the light put them down, and they stayed down. The sergeant had told her it was so. She had seen it, in the crypts. But she had not known, until then, how much she had been afraid that here, in this cold strange world under the white trees, it might not be.
+
+It was. They stayed down. She put down another. Another. The grey-braided woman with the child's mitten round her neck; Aviel did not want to, she did not want to, the woman had been a mother once, the mitten was so small; and she did it anyway, because the woman's blue eyes were empty, and because Othor was behind her with his back to hers, breathing hard, bleeding from the scalp, and the woman was reaching for him.
+
+*Wisdom. Some must be ended. Weigh it, then carry it through.*
+
+She carried it through. She was crying while she did it. She did not know it.
+
+---
+
+Hake fell.
+
+She saw it from the corner of her eye. The one-eyed ranger, who had given her his knife on the second morning, who had pulled his hood down over his face on the bench at the maester's door and snored so that she could go down to Jon; going down in the snow under three of them, his torch rolling away across the ground still burning, and the three of them on him, and his voice, once, short and hoarse, *Ben*, and then nothing. She turned. She tried to go to him. Something hit her in the back, between the wings, hard enough to drive her forward onto her knees again, and her side screamed, and the world went white and then grey.
+
+When it came back she was up again. She did not know how. She was standing over Othor, who was down on one knee with blood all over his face; and she was swinging, and swinging, and the light in her sword was going out, she could feel it going, the warm place under her breastbone was almost empty, she had used the last word, she had nothing more to put into it but her own arms and the sergeant's drills and the cold air sawing in and out of her broken side like a blade.
+
+She heard Mallador scream, behind her. Then not.
+
+She was hurt. Very hurt. She knew it, distantly, the way you know it is raining in another town. Her side was wet under the mail. She could taste blood. Something was wrong with her left arm, the shield arm; the shield was very heavy, heavier than it had ever been. Her wings were still out, still shining, but dimmer now, the light going out of them too, like the sky going out at dusk. She could feel the bottom of herself. Under the warm place. A floor. Cold.
+
+*The pool. The deep one. Lay on Hands.* She thought it very clearly, between one blow and the next. She had it, still; all of it, twenty, untouched. She could put her hand on her own side and pour it in and close the bleeding and get up and keep going. She knew how.
+
+And Othor was down on one knee in front of her with blood in his eyes and a dead man's hands round his throat.
+
+She did not even decide. She dropped her sword, and put both her hands on Othor's back, and poured it all into him. All of it. The whole warm golden weight of it, out of her palms into his broad bent back, *mend, mend, mend, live*; and felt him take it, felt his breath come back with a great ragged whoop, felt him come up off his knee with a roar like a bull and tear the dead man's hands off his throat and throw it bodily into the burning fire pit.
+
+Then something hit her from the side.
+
+Not hard. That was the strange thing, afterward, if there had been an afterward. It was not hard. It was only a dead man's fist, a small one, a boy's, a boy in rags who could not have been older than Rickon when he died; it came out of the dark at her left side, the shield side, where her arm had gone wrong and the shield was hanging; and it struck her in the ribs, the broken ones, not very hard at all.
+
+And something inside her gave way.
+
+She felt it go. Like a rope cut through. She felt her legs go out from under her and the snow come up very slowly and very softly and take her, cold on her cheek, cold and wet and white; and she lay on her side in it with her wings spread out round her on the snow, dimming, and could not get up.
+
+---
+
+It did not hurt very much, after that. That surprised her.
+
+She could hear things. Far off. Othor roaring. Benjen shouting something, a name, hers. Jafer. The crackle of fire. Somewhere a long way off, up on the ridge, horses screaming, and a young voice shouting *go, go, go*, which was Lark, she thought, doing as he was told. Good. Good, Lark. Go.
+
+She could see things. Snow, close, very white, with her own blood in it, very red; she had not known there was so much. A dead foot, bare, black at the toes, standing in the snow in front of her face. The boy's foot, the one who had hit her. It did not move. It only stood there.
+
+Her wings were going out. She could feel them going, the way you feel your fingers go numb in the cold; the warmth going out of them, feather by feather, from the tips inward, until they were not light any more but only white, only feathers, lying on the snow round her like a fallen tent. The light in her eyes was going too. She could feel that. The world getting dimmer, and greyer, and further away, as though she were sinking down through dark water and the surface was going away above her, smaller and smaller.
+
+She thought about Jon.
+
+She thought about him at the tunnel gate with his hand in her hair. *Come back. You swore.* She had sworn. On her oath. She had never broken a promise in her life, Grenn had said so, and it was true, she never had. She tried to get up. She tried very hard. Her hand moved in the snow, a little, her fingers, toward the pouch at her belt where the little wooden wolf was. They did not reach it.
+
+*I'm sorry,* she thought. *I'm sorry, Jon. I'm sorry. I tried.*
+
+She thought about the cellar. She did not mean to. It was just there, all at once, at the bottom of everything, the way it had been at the bottom of everything since the wolfswood: the smell of wet stone and rot. And she understood, distantly, lying in the snow, that this was the same. That this was the second time. That she had lain on a floor like this before, in the cold, with her blood going out of her, and thought *not yet, I'm not finished,* and held on.
+
+She was not finished. She held on.
+
+And then there were footsteps in the snow.
+
+Not the dead. The dead walked heavily, stiffly, like men in a dream. These were light. So light. Like snow falling on snow. She heard them come across the hollow from the trees, from the dark beyond the burning fire pit, slow and unhurried; and she heard the dead stop moving, all of them, all at once, the way the hollow had gone still at dusk; and the fire, somehow, seemed to burn lower.
+
+Someone knelt beside her in the snow.
+
+She could not turn her head. She could see, from the corner of her eye, only a shape. Tall. Taller than any man. Pale, the way the moon is pale, the way ice on a deep lake is pale, so pale it seemed to shine faintly in the dark with a light of its own, blue-white. Armour that moved like water, that changed colour as it moved, grey and white and silver like the light on snow. And a face. She could not see the face properly. Only the eyes. Blue. Not like the dead men's. Deeper. Bluer than anything. Blue like stars. Burning cold.
+
+It looked at her. At her wings, spread on the snow round her, gone dull now, only feathers. At her face. At her hand, reaching for her belt. It leaned down, close, so close she felt the cold come off it onto her cheek, the way the warmth came off her onto other people; and she was not cold, she was never cold, but she felt it.
+
+And it spoke.
+
+Its voice was like ice cracking on a lake in the spring. Like the sound the stream had made last night, freezing solid in the dark. She had never heard anything like it. It was not a voice at all. It was only cold, given shape, splintering.
+
+And she understood it.
+
+She understood it the way she had understood Jon by the fire in the wolfswood, the first night, without wondering why; the way she had understood the little lord in the kitchens, and the old maester by his fire. It was only talking. It was only words.
+
+"*Warm,*" it said. Wondering. Very soft. "*She is warm. And she does not burn.*"
+
+It put out one long pale hand, and touched her cheek. Very lightly. It should have frozen her. She had felt the shard of Waymar Royce's sword through Benjen's glove, a frozen thing that had burned. This should have burned worse. It did not. She was not cold. She was never cold. It was only a touch, cool and strange and smooth as the inside of a shell.
+
+The blue eyes looked into hers. She saw them widen.
+
+"*What are you?*" it said.
+
+She wanted to answer. She did not know the answer. She opened her mouth to say *I'm Aviel, I'm a cook,* the way she always did; and nothing came out of it but breath, a little white cloud of it, warm, rising up into the cold blue light between their two faces.
+
+The cloud rose. She watched it go. Up, past the pale face and the blue eyes, past the black branches, into the dark.
+
+She did not see it come down.
+
+<!-- /exchange 0076 -->
+
+<!-- session resumed at 2026-12-01T18:51:41Z | marker-id: resume:d1216193-4c9e-4a5a-a313-0a737267213d | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
