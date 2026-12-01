@@ -1034,7 +1034,7 @@ So: shall I write that northern section, or **wake her**?))
 ### Loop 2 — waking again: through-the-wall
 
 #### Exchange 0081
-<!-- exchange: 81 | id: 7cd1d671-973e-4a9f-959d-c26d60e71d8e | kind: transcribed | label: needs-review | sha256: cc5d2b942e2b00dc02ee3b8cbf503275aaa1d99c0185797ca863f0eaa0315153 | time: 2026-12-01T19:31:14Z -->
+<!-- exchange: 81 | id: 7cd1d671-973e-4a9f-959d-c26d60e71d8e | kind: transcribed | label: player-reviewed | sha256: cc5d2b942e2b00dc02ee3b8cbf503275aaa1d99c0185797ca863f0eaa0315153 | time: 2026-12-01T19:31:14Z -->
 
 > **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
 > - The app showed 1 more text block(s) in this turn (142 characters), written before a tool call or between parts. They are not in this transcript and have not been copied or reconstructed. Only the text below matched the session transcript.
@@ -2012,3 +2012,4 @@ Reply with rulings 1–5 plus "rest as suggested".))
 > Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
 - Exchange 0077 (2026-12-01T21:43:11Z): Narration captured in full; the uncaptured text was the OOC report of the engine stop, not narration (player, 2026-12-01)
 - Exchange 0078 (2026-12-01T21:43:13Z): Uncaptured text was a one-line progress note before the tool calls, not narration (player, 2026-12-01)
+- Exchange 0081 (2026-12-01T21:43:15Z): Uncaptured text was a one-line progress note before the tool calls, not narration (player, 2026-12-01)
