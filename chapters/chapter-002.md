@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0045, 2026-12-01T02:59:41Z
+- **Last checkpoint:** Exchange 0046, 2026-12-01T03:30:44Z
 - **Gaps:** none
 
 ---
@@ -3608,6 +3608,223 @@ The OOC rulings (radiant against wights, the gift of tongues, the beauty correct
 If you'd like to close it, there's a strong beat coming up: the departure on day 40, with the court riding south and her riding north with Jon and Benjen. Or Jon alone under the moving leaves would also make a good last image. Type **END CHAPTER** whenever you want; until then I'll carry on.))
 
 <!-- /exchange 0045 -->
+
+#### Exchange 0046
+<!-- exchange: 46 | id: 3dcbd81d-de5d-42dc-bdaa-99bb9a810599 | kind: transcribed | label: jsonl-match | sha256: 8841fcf0c06d2cb6384850a4ea635ec426531b4636d1d32d4eecadfd67a6c53e | time: 2026-12-01T03:01:05Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Time-skip roll for the four days before the court rides: Winterfell is busy, several days, 60%, plus 10% for active plans: 70%. d100 = **19**. Something happens: the skip is interrupted.))
+
+---
+
+**BENJEN**
+
+She came to him on the morning after the hanging, alone but for the two Stark guardsmen who never left her now, and stood in the doorway of his chamber in the guest house with her hands folded in front of her and her hair tied up under a faded blue kerchief, and asked him to take her to the Wall.
+
+Benjen Stark had been a sworn brother of the Night's Watch for fourteen years, and First Ranger for six. He had been asked a great many strange things in that time. He had been asked by a wildling woman beyond the Fist of the First Men to take her son to Castle Black and make a crow of him, because the boy would starve otherwise. He had been asked by a dying ranger, with his guts in his hands, to tell his mother in Oldtown that he had died a knight. He had been asked by his own brother, last night, in Ned's solar, with the fire burned low and Ned's long face grey and grave in the dark, to take Ned's bastard son north and see that he lived.
+
+He had never been asked by a kitchen girl with gold eyes to take her to the end of the world so that she could cook for it.
+
+"No," he said.
+
+She did not flinch. She did not argue, either, not at once. She stood in his doorway and looked at him, gravely, with her head a little on one side, the way Ned had told him she did; as though she were taking his *no* and turning it over to see what was underneath.
+
+"Why not, my lord?"
+
+"I'm not a lord. I'm a ranger." He sat back on his bed, where he had been mending a strap on his saddle. "And because the Wall's no place for a woman. Any woman. There's a thousand men on it, give or take, and most of them are there because a lord or a magistrate gave them a choice between the black and the noose or the gelding knife. Thieves. Poachers. Rapers. Murderers. Boys from the gutters of Flea Bottom who've never been near a woman in their lives except to cut her purse. They've sworn vows, aye. But vows are words, and the Wall's cold, and long, and dark, and a long way from anywhere." He looked at her. "You'd be the only woman for fifty leagues, but for the whores in Mole's Town. And you'd not be a whore. And they'd know it. And some of them would hate you for it, and some of them would want you for it, and some would want to hurt you for both." He shook his head. "I've seen what men do on the Wall when there's something they want and can't have. I'd not take my own niece there. I'll not take you."
+
+She was quiet a while.
+
+"Jon told me some of that," she said at last. "Not all."
+
+"Jon's never been to the Wall."
+
+"No." She looked at him. "Have you seen the dead get up? Beyond it?"
+
+Benjen went still.
+
+"Ned told you about the old man," she said. "Gared. And about me. He said he did. He said he asked you if you'd seen anything." She took a step into the room. "Have you?"
+
+He did not answer. He looked at the strap in his hands. He thought about Waymar Royce, riding out from Castle Black three moons since, with Gared and Will, on the Old Bear's orders; and not coming back. He thought about the ranger's horse that had come back, alone, with its eyes white all round. He thought about the wildling villages, empty, the cookfires cold, the doors left open on the snow.
+
+He thought about the thing he had seen, last winter, at the edge of the Haunted Forest at dusk, a long way off, among the trees, that had moved like a man and was not one, and that had turned its head toward him across the snow; and that he had told no one about, not the Old Bear, not Ned, not anyone, because there was no one to tell who would not think him mad.
+
+"I've seen things I can't explain," he said finally. "Every ranger has. The haunted forest's well named." He looked up at her. "That's not the same as the dead walking."
+
+"No," she agreed. "But it might be."
+
+"And if it is? What could you do? A cook?"
+
+She told him.
+
+She told him plainly, as Ned said she told everything, standing in the middle of his chamber with her hands folded. How the dead moved, in the crypts under her city. How they did not tire, or feel pain, or stop for a wound that would have dropped a living man; how you had to take them apart, or burn them, or both. How they hated light. Not torchlight, she said; another kind. She did not say what kind. He saw her stop at the edge of it, and put it away. And then she told him how you held a corridor against them, three abreast, with oil and fire behind and a man with a long axe at the front, and how you knew when one had got behind you, by the cold; and Benjen sat on his bed with the strap forgotten in his hands and listened to a kitchen girl from nowhere tell him, in a husky little voice like a child's, things that he had only ever heard from the oldest rangers on the Wall, the ones who had been beyond it fifty years, after a great deal of drink, late at night, when they thought the younger men were asleep.
+
+When she had finished, he was silent a long time.
+
+"No," he said again. But it was a different no. Quieter. "I'm sorry, girl. I'll not take you. I'll not have your blood on my hands, or your shame on my conscience. Find another way north, if you must go. But not with me."
+
+She looked at him for a long moment. Then she nodded, as though that were fair, and dropped her little bob of a curtsey, and went out.
+
+He thought that was the end of it.
+
+It was not. That evening Ned came to him again, in the solar, with the door shut and the fire built up and a jug of wine on the table that neither of them touched; and Ned talked to him for an hour, low and grave, about a dead maid hanging from a beam, and a Myrish knife, and a purse of fifty golden dragons with the king's head on them, and what the girl's life would be worth in Winterfell after the court rode south, with a queen who never stopped and Ned himself a thousand leagues away. And then, at the end, when Benjen had said nothing for a long time, Ned said:
+
+"And there's the other thing, Ben. You know it, or you'd not have listened to her for as long as you did."
+
+"What other thing?"
+
+"That you're afraid," said Ned quietly. "Of what's beyond the Wall. I saw it in your face at the feast, when I told you about Gared. I've never seen you afraid of anything in your life, not since you were a boy. And she's not afraid of it. She knows it. Whatever it is. She's seen it before." He leaned forward. "If the dead are walking, Ben. If they are. Wouldn't you want someone at Castle Black who knows how to put them down?"
+
+Benjen looked at his brother across the table for a long time.
+
+"If anything happens to her," he said at last, "on the road, or on the Wall, or in Mole's Town, or anywhere between, it's on you, Ned. Not me. You."
+
+"It's on me," Ned agreed.
+
+"She rides with my men. Under my orders. She does what I say when I say it. And when we come to Castle Black, it's for the Old Bear to say whether she stays, not me. He may send her back down the kingsroad the next morning." Benjen rubbed his face. "And she keeps that hair covered, gods help us all. The whole way."
+
+"I'll tell her," said Ned.
+
+He did. And the next morning, when Benjen came out into the yard at dawn to see to the horses, she was standing by the stable door in a plain brown cloak with the hood up and her kerchief on underneath it, waiting for him, with a covered dish in her hands.
+
+"Lord Eddard said yes," she told him. "I mean, you said yes. Thank you. I made you breakfast." She held out the dish. "It's a pasty. Mutton and onion. You don't eat enough, Jon says."
+
+Benjen Stark looked at the pasty, and then at the small serious face in the brown hood, and then, despite himself, despite everything, he laughed.
+
+---
+
+**CATELYN**
+
+She came to Bran's chamber on the last evening, as she had come every day since the fall: at sunset, with her two guardsmen at the door and a bowl of broth in her hands that Bran would not drink and that Catelyn would spoon into him, a little at a time, as Luwin had shown her, until it was gone. She set the bowl on the table by the bed. Then she knelt on the rushes at the other side, as she always did, and put her hands on him.
+
+Catelyn watched her do it. She had watched her do it every day. She had seen the faint rose-gold light come up under the girl's palms and go into Bran, slow, steady, like warm water poured into a cold cup; and she had seen it find nothing, every day, nothing at all to mend, and seen the girl's face go quiet and sad when it did. Today was the same. The light came and went. Bran slept on. His cheeks had colour in them, and his breath was slow and deep, and his hair lay soft on the pillow, and he did not wake.
+
+The girl took her hands away, and sat back on her heels, and looked at him.
+
+"He's still very far away," she said softly. "But not as far. I think. I think he's nearer. Maybe." She did not look up. "I'm sorry, my lady. I wanted to wake him before I went."
+
+Catelyn did not answer at once. She looked at the girl across her son's bed, in the red light from the window: small and grave in her grey skirt and her kerchief, with her gold eyes fixed on Bran's face.
+
+"I heard," Catelyn said, "what happened on the kitchen step. Three days ago."
+
+The girl went very still.
+
+"The whole castle heard," said Catelyn. "By supper. You'll have known they would."
+
+"Yes, my lady."
+
+"You made me a promise. In the bakehouse." Catelyn kept her voice level. She had rehearsed this, as she had rehearsed many things since the court came: lying awake in the dark beside Ned, with the words going round and round. "You promised you'd not make it harder for him. You looked me in the face and said it."
+
+The girl looked up. Her eyes were lit, faintly, in the red light; not frightened bright. Steady.
+
+"I know, my lady," she said. "I asked him. After. If I made it harder." She paused. "He said yes. Everything about me makes it harder, he said. He said he'd sat on the step every evening and not thought about the Wall at all." She swallowed. "And then he said *don't stop.* He said he'd rather it was hard." She looked down at her hands. "So I didn't stop. I'm sorry. I don't know if that's breaking my promise. I've been thinking about it for three days and I still don't know. I don't think I'm clever enough to know."
+
+Catelyn stared at her.
+
+*He said he'd rather it was hard.*
+
+She thought of Jon. Of Jon at nine, in the yard, standing at the edge of things while Robb and Theon fought with wooden swords, watching. Of Jon at fifteen, in the hall, at the end of the bench below the salt among the squires, with his long face very still, not looking at her. Of Jon at one-and-twenty, three days ago, on a kitchen step in the grey light with smoke in the air and the girl's face between his hands, and half the castle watching from the windows, and not caring. Not caring. She had never once in twenty years seen Jon Snow not care who was watching him.
+
+*He'd rather it was hard.*
+
+Catelyn had loved Brandon Stark, once. At Riverrun, when she was a girl of twelve and he was a wild young lord of eighteen come down from the North to be her husband; she had loved him the way girls love in songs, all at once and with her whole heart, and he had ridden away to King's Landing and died there, strangled, in front of his father, before ever he came back to marry her. And she had married his brother instead, a quiet grave stranger with sad eyes, because her father told her to; and she had learned to love him, slowly, year on year, until she could not remember a time she had not. She knew what it was to love a man who was going away. She knew what it was to be made to stop.
+
+She found she did not know what to say to the girl. She found she had been wrong about a great many things.
+
+"You'll need a cloak," she said at last. Abruptly. "For the Wall. A proper one. That brown thing of yours will be no use at all once you're past the Last Hearth."
+
+The girl blinked at her. "I'm never cold, my lady."
+
+"You'll be cold on the Wall," said Catelyn. "Everyone is." She rose from her stool, and went to the chest at the foot of Bran's bed, and opened it, and took out what she had put there that morning, folded, and brought it round the bed and held it out.
+
+It was a cloak. Grey wool, thick and close-woven, the good Northern weave, lined with grey squirrel fur, with a deep hood. Catelyn had had it made for herself, three winters ago, and never worn it; it had been too long for her. It would be much too long for the girl. She could turn up the hem.
+
+The girl looked at it. Then up at Catelyn. Her eyes had filled.
+
+"My lady," she said. "I can't—"
+
+"The hood is deep," said Catelyn. "It will cover your hair. All of it. You'll keep it up, on the road. And on the Wall." She held it out further. "Take it, child. Please."
+
+The girl took it. She held it against her chest, in both arms, the way she had held the grey pup at the stream; and she did not say anything. She only looked at Catelyn over the top of it, with her wet gold eyes. And then she did something Catelyn had not expected and did not know how to answer: she put the cloak down, carefully, on the end of Bran's bed, and came round, and put her arms round Catelyn's waist, and held her.
+
+She was so small. Her head came to Catelyn's breast. She was warm, much warmer than any person had a right to be, warm as a child just woken, and she smelled of bread and honey and woodsmoke.
+
+Catelyn stood with her arms at her sides for a long moment. Then, slowly, she lifted one hand and put it on the girl's back, between the shoulder blades, and left it there.
+
+"Look after him," she said. Very low. She did not know, until she said it, which *him* she meant. "On the Wall. Look after him. He's—" She stopped. "He's never had anyone. Not really. Not of his own."
+
+"I will, my lady," said the girl, into her gown. "I promise."
+
+And Catelyn found, standing in her son's sickroom in the last red light with a kitchen girl from nowhere weeping against her breast, that she believed her.
+
+---
+
+**ARYA**
+
+Jon gave her a sword.
+
+Not a real one. Well, a real one, but not a longsword like Robb's. A little one, thin and light and sharp, just the right length for her, with a plain grip and a tiny round pommel; Mikken had made it, Jon said, in secret, at night, and it was a castle-forged blade, proper steel, and she was to hide it at the bottom of her chest and not tell Septa Mordane, not ever, on pain of death. She held it in both hands in the dim of her bedchamber on the last morning, with the whole castle shouting outside in the yard, and could not speak.
+
+"Stick them with the pointy end," said Jon.
+
+She threw her arms round his neck. She did not cry. She was not going to cry.
+
+"It needs a name," she said into his shoulder. "All the best swords have names."
+
+"Then give it one."
+
+She knew at once. She drew back, and looked at it, at the long thin wicked shine of it in the grey light, and grinned so hard her face hurt.
+
+"Needle," she said.
+
+Jon laughed. He ruffled her hair, the way he did, the way nobody else did. And then his face went quiet.
+
+"She's in the yard," he said. "Aviel. By the horses. She wanted to see you before we go."
+
+Arya went down at a run, with Needle hidden under her cloak against her ribs.
+
+The yard was madness. The king's whole column was mustering in it, horses and wagons and banners and knights in shining armour and the queen's great ridiculous wheelhouse with its forty horses, and Father's household in the middle of it, Father on his grey and Sansa in her best gown on her mare, glowing, because Prince Joffrey was looking at her. And over by the stables, a little apart, Uncle Benjen's men: a dozen rangers in black, and the dwarf on his pony, and Jon's horse, and a small grey mare from the Winterfell stables with a small figure standing at her head, in a long grey cloak with the hood up, the hem turned up and pinned and still trailing on the cobbles.
+
+Arya ran to her. Aviel turned, and pushed the hood back a little, just enough that Arya could see her face, and her eyes, and one escaping pink-gold curl; and smiled.
+
+"Arya," she said. "I was afraid I'd miss you."
+
+"Father said no," said Arya. "About the sword. He said ask him when the court's gone." She scowled. "Now we're going south with the court, and you're going north. So you'll never be able to ask him. It's not fair."
+
+"No," Aviel agreed. "It isn't." She looked at Arya for a long moment, seriously, the way she always did, as though Arya were a grown person. "But I'll tell you what Sergeant Brask told me. When he finally gave in." She crouched down a little, so their faces were level. "He said: *you'll never learn by asking. You learn by doing it wrong, every morning, where everyone can see, until somebody can't stand it any longer and shows you how to do it right.*" Her gold eyes were very bright. "So find somewhere. In the king's city. A yard, or a courtyard, or a stable. And go every morning, before anyone's awake, and do it wrong. And keep doing it wrong. And sooner or later someone will come and show you. They always do." She paused. "And if they don't, write to me. I'll write back and tell you what you're doing wrong."
+
+"You can barely read," said Arya. "You said."
+
+"Then I'll get Jon to write it," said Aviel, "and I'll tell him what to say."
+
+Arya laughed. She did not mean to; it came out of her all at once. And then, because there was nothing else to do, and because she was not going to cry, not in front of everyone, she put her arms round Aviel's neck and hugged her, hard, so hard the hood came off altogether and all that hair came tumbling out over both of them, gold and pink and warm as fire, in front of the whole court.
+
+Somebody whistled. Somebody laughed. Arya did not care. She held on.
+
+"Needle," she whispered, into Aviel's ear. "Jon gave me a sword. It's called Needle. Don't tell."
+
+"I won't," whispered Aviel. "I promise." And then, softer still: "Stick them with the pointy end."
+
+Arya let go. She stepped back. Aviel put her hood back up, carefully, tucking in every curl, and swung herself up onto the little grey mare, not very well; Jon was there, all of a sudden, to steady her stirrup, and she looked down at him and smiled, and he looked up at her, and Arya saw his face and thought, *oh*, the way you do when you finally understand a thing everyone else has known for ages.
+
+Then the horns blew.
+
+Father's column went out through the south gate, and the king's, a long glittering river of horses and banners and wagons going away down the kingsroad toward the far-off south; and Arya went with it, on her own horse, beside Sansa, with Needle hidden under her cloak against her ribs. And at the same moment, through the north gate, Uncle Benjen's little company went out the other way: a dozen men in black, and a dwarf on a pony, and Jon on his horse with Ghost at its heels, white as snow, and beside Jon a small figure on a grey mare in a long grey cloak, with the hood up.
+
+Arya twisted round in her saddle to watch them go. Septa Mordane said something sharp. Arya did not hear her.
+
+At the very last moment, as the north gate began to close behind them, the small figure in the grey cloak turned round on her mare, and looked back. Not at the castle. Not at the yard. Up. At a high window in the tower above the bridge, where a boy was sleeping and would not wake.
+
+Then the gate closed, and she was gone.
+
+<!-- /exchange 0046 -->
+
+<!-- session resumed at 2026-12-01T03:30:24Z | marker-id: resume:8398a549-a14a-455c-926d-5fc5ef0a3b69 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
