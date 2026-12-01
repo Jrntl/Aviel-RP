@@ -10,8 +10,8 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** <!-- scene, exchange count, real-world date -->
-- **Gaps:** <!-- none / list each gap note below by scene -->
+- **Last checkpoint:** Exchange 0055, 2026-12-01T12:05:02Z
+- **Gaps:** none
 
 ---
 
@@ -51,6 +51,207 @@ If exchanges were not preserved, the entry carries a gap note — never a recons
 If local capture state was lost (CLAUDE.md §8, Recovery), `campaign.py recover` adds a
 [POSSIBLE GAP — NOT VERBATIM] note after the last saved exchange instead.
 -->
+
+#### Exchange 0055
+<!-- exchange: 55 | id: 1a0a4095-8fb6-41aa-ba48-e8f77ab0abcf | kind: transcribed | label: captured | sha256: 8fad504075920ff4ba8f1add33b547b66b5793701be678704943478a5dfd8f8c | time: 2026-12-01T11:22:34Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Time-skip roll for the first week on the kingsroad: wilderness, a week, 90%. d100 = **81**. Something happens on the fourth evening. **Contest**, when a man grabs her: his Athletics 7 + 3 = **10** against hers, 14 + 4 = **18**. She breaks free.))
+
+---
+
+**AVIEL**
+
+The kingsroad north of Winterfell was the best road she had ever been on, because nobody on it was trying to make her be careful.
+
+Well. Lord Benjen was. He had made her put her hood up before they were out of sight of the walls, and he checked it every morning, riding back along the line with his long Stark face and his black cloak blowing, and said "Hood," and she put it up. But that was all he said. He did not tell her to keep to the kitchens, because there were no kitchens. He did not tell her not to sing, so on the second day she sang, quietly at first and then not quietly, *Wait for Me at the Gate* and the one about the Chionthar and the silly one about the three fishwives and the eel, and the rangers at the back of the column started joining in on the eel song by the third verse, though they had never heard it before and got all the words wrong. And on the first night, when they made camp in a stand of pines off the road and the rangers started hacking at a haunch of salt pork with their swords and arguing about who had to cook it, she got down off her mare and went over and took the pork away from them.
+
+They let her. That was the wonderful thing. Nobody said *my lady,* or *you mustn't,* or *the cook will see to it.* A big ranger with a grey beard and one eye, called Grenn's-uncle or something like it, she never quite got it, stared at her for a moment and then laughed and handed her his knife as well. So she cooked. There was salt pork and hard bread and onions and a sack of turnips and not much else, but she had her pot and her spices and her honey in the bag, and she made a stew, a big one, with the turnips and the onions and the pork cut small, and dumplings, because you could always make dumplings out of anything if you had flour and fat; and when it was done the rangers came and stood round the fire with their bowls held out and their faces in the steam, and nobody said anything at all for a long time except to ask for more.
+
+Afterward the one-eyed ranger said, wiping his beard, "Seven bloody hells, girl. Where've you *been* all my life?"
+
+"Baldur's Gate," said Aviel, and was very pleased when they all laughed, though she was not sure why.
+
+That was the first night. The days went on like that, mostly. Riding, which she was getting better at; the grey mare was patient and did not mind that she sat badly. Cooking, at night, which she was already good at. Singing. The country was flat and wide here, wider than anything round the Gate, with low hills going away grey-green on either side and the sky enormous over them, and long grass bending in the wind, and every so often a holdfast or a village of stone huts with turf on the roofs, and children running out to stare at the black cloaks going by. Twice they passed lakes, long and grey and still, with reeds. Once they saw a great flight of geese go over, thousands of them, in long wavering lines, honking, so many that the sky was full of them, going south. She stood up in her stirrups to watch, and nearly fell off, and Jon caught her arm.
+
+Jon rode beside her. Most of the time.
+
+She did not know what to say to him. That was the trouble. Before, on the kitchen step, she had always known what to say to him, or she had not needed to say anything, and that had been all right. Now, every time she looked at him, she remembered the step and the kiss and his hand in her hair, and the sound she had made, and burying her face in his doublet; and then her face went hot, and she looked at the mare's ears instead. And when he said something to her, something perfectly ordinary, like *that's the Long Lake* or *there'll be rain by nightfall*, she said "Oh!" or "Yes," much too loudly, and went red, and could not think of a single other word. It was very silly. She knew it was silly. She could not seem to stop it.
+
+He did not seem to mind. Sometimes, when she said "Oh!" too loudly, he looked at her sideways and the corner of his mouth went up, and she had to look at the mare's ears very hard indeed.
+
+The little lord rode with them too.
+
+He rode at the back mostly, on his pony, with a wineskin and a book; he read while he rode, which she had never seen anyone do, and she thought it was very clever. On the second day he rode up beside her and said, without any good morning or how are you, "Tell me about Baldur's Gate," and so she did. She told him about the Lower City and the Upper City and the Outer City, and the Fist, and the harbour, and the Duke's Midsummer feast, and the tavern kitchen, and Cook. He asked a great many questions. Some of them she did not understand, about who paid taxes to whom and what the Duke's council did and whether there was a guild for the cartwrights, and she said "I don't know," and he did not seem to mind that either. He only nodded, and wrote something in his book.
+
+"You don't mind?" she asked him, on the third day. "That I don't know things?"
+
+"Sweetling," said the little lord, "I've spent my whole life among people who know everything and understand nothing. You're a refreshing change." He took a pull from his wineskin. "And you make a better stew than any cook my father ever hired, which is saying something, because my father only hires the best and then hangs them."
+
+"Does he really?"
+
+He looked at her for a long moment. "No," he said at last. "Not usually. It was a jest."
+
+"Oh." She thought about it. "That's a good one. I didn't get it."
+
+He laughed so hard he had to stop his pony.
+
+---
+
+The light came every night still. But it came thinner.
+
+She noticed it on the second night, and on the third she was sure. Hesperiel was there, as always, as soon as she closed her eyes; but he was paler, the gold in him gone a little silver, like sunlight through thin cloud, and his voice came from further off, as though he were speaking to her across a room instead of holding her. He did not say anything about it. He held her and asked about the day, and she told him about the geese and the stew and the little lord's jest, and he laughed; but the laugh was thinner too.
+
+"Are you all right?" she asked him, on the third night.
+
+"I'm here," he said. "I'm always here." And then, after a moment, softly: "It's the cold, I think. The further north you go."
+
+She did not understand. She was never cold. But she held him tighter, to make him warmer, and he let her.
+
+---
+
+On the fourth evening she went down to the stream alone.
+
+She was not supposed to. She knew she was not supposed to, Lord Benjen had said *you go nowhere alone*, the first day, very sternly. But the stream was only a little way below the camp, through some birches, and she could see the firelight through the trees, and she had the big black pot from supper to scour, and the rangers were all busy with the horses and Jon was with his uncle, and it was such a little way. She took her pot and a handful of sand from the bank and knelt down at the edge of the water with her sleeves pushed up and began to scrub.
+
+The water was so cold it made her hands ache, even hers. It was lovely. The birches were white in the dusk and their leaves were turning yellow already, and the stream went chattering over the stones, and somewhere upstream a bird was singing a long, liquid song she did not know. She hummed along with it. She was thinking about tomorrow's supper, and whether there might be fish in this stream, and whether she could catch one with her hands as the boys did in the Chionthar shallows, when she heard someone come down through the birches behind her.
+
+She looked round. It was one of the men from the back of the column. Not a ranger; one of the others, the ones who rode with the stooped old man called Yoren, who did not wear proper blacks yet, only a mix of whatever they had, and who Lord Benjen had told her not to talk to. This one was big, with a red beard and a gap in his front teeth. She thought his name was Dunne. The others called him Cutjack.
+
+He was smiling at her.
+
+"Hello," said Aviel. She smiled back. "Did you want to wash? The water's very cold. But it's nice."
+
+"Didn't come to wash," said Cutjack Dunne. He came down the bank. He was still smiling. "Came to see you. Pretty thing like you, all alone down here. Thought you might want some company."
+
+"Oh," said Aviel. She was pleased. It was kind of him. Most of Yoren's men did not talk to her at all; they looked at her from the edge of the firelight and said things to each other and laughed, and she did not know what. "That's kind. I'm only doing the pot. You can sit, if you like. Do you know if there's fish in this stream?"
+
+He did not sit. He came right down to the water's edge, and stood over her, close, much closer than people usually stood; she had to tip her head back to see his face. He smelled of horse and sweat and something sour. He was still smiling, but his eyes were not, quite, and she did not understand why.
+
+"Fish," he said. "Aye. Lots of fish." He crouched down beside her. "Let's have a look at you. Under that hood. They say you've hair like fire. That true?"
+
+"Lord Benjen says I have to keep it up," said Aviel apologetically.
+
+"Lord Benjen's up at the camp," said Dunne, and he reached out, and pulled her hood back.
+
+She did not stop him. She did not think to. It came down, and her kerchief with it, catching on his fingers, and her hair came tumbling out all down her back and over her shoulders in the dusk, and he made a sound, low, in his throat, not like any sound she had heard a person make before; and then his hand was in it, in her hair, close to the scalp, and closed.
+
+It hurt. She said "Ow," surprised, more surprised than anything, and tried to turn her head, and could not; he had her by the hair, hard, and his other arm was coming round her, round her waist, heavy, and he was pulling her back against him, off her knees, away from the water, toward the birches, and his breath was hot and sour on her neck and he was saying things in her ear, low and fast, and she did not understand any of them, except that they were not kind.
+
+She dropped the pot.
+
+She did not know what he wanted. She truly did not; there was no time to know. She only knew that he was hurting her, and that she did not want to go into the birches with him, and that his arm was round her middle like an iron bar and her feet were coming off the ground. And then her body did what the sergeant had taught it to do, every morning for five years against the wall of the Fist's yard, *when they grab you, girl, don't pull away, they're bigger than you, go in*, before she had even finished being surprised.
+
+She went in. She drove her elbow back into his belly, hard, as hard as she could, and felt the air go out of him in a great sour whoosh against her ear; and his arm loosened, only for a heartbeat, and she dropped her whole weight straight down out of it like a sack of meal, so that his hand tore free of her hair, and came up again under his chin with her shoulder, and *shoved.*
+
+He went backwards off the bank into the stream.
+
+It was not deep. Only to his knees. But it was very cold, and he went down full length in it, all of him, on his back, with a great splash that sent water up into the birches, and came up roaring and choking and spitting, with his red beard plastered to his face and his eyes wild.
+
+Aviel stood on the bank, panting, with her hair all down round her and her scalp stinging. She did not know what to do. She had not meant to throw him in the stream. She looked at him, struggling up in the water, and she was sorry, she was very sorry, he would be so cold now, and he would have to sit by the fire all night to dry; and she opened her mouth to say so.
+
+Then she saw his face, and stopped.
+
+He was looking at her. Up from the water, with it streaming off him. And his face was not smiling any more, at all. It was something she had seen only once before, in a cellar in the Lower City, a long time ago, on the face of a man she knew by name, a man she had fed every winter for two years; she could not remember the rest. Only the face. Only that.
+
+"You little bitch," said Cutjack Dunne, very softly. He came up out of the stream. "You little witch bitch. I'll—"
+
+Something white went past her. Very fast. Without a sound.
+
+Ghost hit him in the chest and knocked him flat on his back in the shallows again, and stood on him, all four paws, with his red eyes a hand's breadth from Dunne's face and his lips drawn back from his teeth. He did not growl. Ghost never made a sound. He only stood there, on the man's chest, in the cold water, with his teeth bared, white and very long; and Dunne lay under him, absolutely still, with his mouth open.
+
+And then Jon came down through the birches with his sword drawn, and behind him Lord Benjen, and behind them half the camp.
+
+---
+
+**TYRION**
+
+The bastard very nearly killed him.
+
+Tyrion saw it from the edge of the birches, where he had come down with the rest, more slowly, because his legs did not care for slopes. He saw Snow come out of the trees at a dead run with his sword in his hand and his face gone white as his wolf's fur; saw him take in the girl on the bank with her hair all down and her hood torn off, and the man in the stream under the wolf; saw him understand, all at once, the way a man understands a blow. And then Snow was in the water, up to his knees, standing over Cutjack Dunne with his longsword drawn back for the stroke, and his face—
+
+Tyrion had seen that face before. He had seen it on his brother at seventeen, in the throne room at King's Landing, with the Mad King's blood running down his golden sword. He had not expected to see it on a sullen bastard boy from the North.
+
+"*Jon.*"
+
+It was Benjen Stark. He did not shout. He said it the way a man says a hound's name when the hound has its teeth in a deer, and he wants the deer whole. Snow's sword stopped. It did not come down. It did not go back, either. It hung there, in the dusk, over the red-bearded man's upturned face, quivering very slightly.
+
+"He's a brother of the Night's Watch, Jon," said Benjen Stark, very quietly. "Or he will be. And he's Yoren's to judge, not yours. Put it up."
+
+Snow did not move.
+
+And then the girl said, from the bank, in her small husky voice, quite bewildered:
+
+"Jon? Jon, it's all right. I'm all right. I think he only wanted my bag."
+
+Everyone looked at her.
+
+She was standing where she had been, on the bank by the water, with her hair down round her to her hips like a cloak of fire in the dusk and her kerchief in the mud at her feet and the big black pot from supper lying on its side in the shallows. She had her hand pressed to the side of her head, where Dunne had pulled her hair, and her eyes were very bright, burning gold in the half-dark, and very puzzled. She was looking at Snow, and at the sword, and at the man in the water, as though she could not understand why everyone was so upset.
+
+"He kept saying things," she said. "In my ear. I didn't understand them. And then he pulled me." She frowned. "I've got a lot of things in my bag. People always want it. A man in the Gate tried to steal it once. The sergeant said that's why you go in when they grab you." She looked at Snow. "I'm sorry I threw him in. He'll be very cold now."
+
+There was a silence on the bank of that stream such as Tyrion Lannister had seldom heard in all his years among the great and the cruel. He looked at the rangers. Every one of them, grey-bearded and one-eyed and scarred and hard as old leather, was looking at the girl. And not one of them was laughing.
+
+Snow lowered his sword.
+
+He did it very slowly. He looked at her, standing on the bank with her hand to her head and her face full of honest puzzlement and her eyes like candles; and Tyrion watched him understand that she meant every word. That she did not know. That she had been dragged by the hair toward a stand of birches in the dark by a man who had been sent to the Wall instead of the gelding knife, and had fought him off with a soldier's trick and thrown him in a stream, and still, standing there after, did not know what for.
+
+Something went across Snow's face then that Tyrion would not have wished to see across any face he cared for.
+
+"Aye," Snow said. His voice was very rough. "Aye. He wanted your bag."
+
+He sheathed his sword. He came up out of the water, past Ghost, past the man under Ghost, and went to her, and bent down, and picked up her kerchief out of the mud, and stood there holding it, as though he did not know what to do with it.
+
+Yoren came then. Tyrion had not liked Yoren on sight: a stooped, sour, black-bearded old crow who stank of horse and spat whenever he finished a sentence. He liked him a little better in the next quarter hour. Yoren went down into the water and called Ghost off the man, which Ghost allowed only after a long look at Snow, and hauled Cutjack Dunne up out of the stream by his collar, and looked at him for a long time. Then he hit him, once, very hard, in the mouth, so that what teeth Dunne had left went flying into the shallows.
+
+"I told you," said Yoren, quite conversationally, and spat. "Back at Winterfell. I said, any of you so much as looks at that girl, I'll give you to the Old Bear in pieces. Did I say it or didn't I?" He shook him, like a dog with a rat. "On the Wall, boy, you'd hang for this. Lucky for you we ain't there yet." He looked at Benjen Stark. "I'll keep him chained at night from here on. On foot, by day. And when we come to Castle Black, he goes to the Lord Commander with my word on him. You've my oath on it, ser."
+
+"I'm not a ser," said Benjen. "But I'll take it." He looked at the girl on the bank. Then at his nephew, standing beside her with her muddy kerchief in his hand. "Jon. Take her back to the fire."
+
+---
+
+Tyrion sat up late that night. He had a great deal of wine to finish and nothing better to do with his evening than watch.
+
+He watched Snow bring her back to the fire, with his cloak round her, though she had her own. He watched the rangers make room for them without being asked. He watched the one-eyed ranger, whose name was Hal or Hake or some such, bring her a cup of something hot without saying a word and put it in her hands and go away again. He watched her drink it, and look round at all of them, at their grim faces in the firelight, still puzzled; and he watched her begin, after a while, very quietly, to hum.
+
+He watched Snow, sitting beside her, not touching her, with his elbows on his knees and his face turned to the fire, and his jaw clenched so hard Tyrion could see the muscle jumping.
+
+When she had gone to her bedroll at last, wrapped in Lady Stark's grey cloak beside the fire with Ghost stretched out at her back like a white wall, Tyrion got up and took his wineskin and went and sat down beside the bastard.
+
+"She doesn't know," he said, low.
+
+Snow did not look at him. "No."
+
+"She truly doesn't. I thought, at first, it was a mummer's trick, the innocent maid. A clever one. It isn't." Tyrion drank. "Gods. A girl who looks like that, who's lived in a city by the sound of it, who works in tavern kitchens, and she doesn't know what a man like Dunne wants when he gets her alone in the dark. How is that possible?"
+
+"I don't know." Snow's voice was very low. "I don't know, and I'll not be the one to tell her."
+
+Tyrion looked at him sidelong. "You may have to be. Someone will. On the Wall, if not before. There are nine hundred and ninety-nine more of Cutjack Dunne up there, Snow, give or take a few honest men, and every one of them has been a long time without a woman." He paused. "And when she does learn, she'll not learn it gently. Men like that don't teach gently."
+
+Snow said nothing.
+
+"You know what she said to me, two days since?" said Tyrion. "I told her a jest. A poor one, about my father hanging his cooks. And she said: *Does he really?* And when I said no, she said, *That's a good one. I didn't get it.*" He laughed, softly, without much humour. "She doesn't get jests. She doesn't get lies. She doesn't get any of it. She takes everything just as it's said and believes it, and when it turns out to be otherwise she's surprised, every time. I've never met anyone like her. I didn't think it was possible to live two-and-twenty years in this world and stay like that."
+
+"Maybe," said Jon Snow, "it isn't possible in this world."
+
+Tyrion looked at him.
+
+The bastard was looking across the fire, at the small shape asleep in the grey cloak beside his wolf. In the firelight his long face was very still, and very tired, and older than one-and-twenty.
+
+"She says she died," he said. "Before she came here. In a cellar, in her city. She doesn't remember much. Only a smell, and a child's voice going up the stairs." He was silent a moment. "She looked at Dunne tonight, when he came up out of the water. I saw her face. Just for a moment. It wasn't puzzled then." He swallowed. "I think she's seen a face like his before. Once. And I think it's the last thing she saw."
+
+Tyrion did not say anything for a long while. Then he held out the wineskin.
+
+After a moment, Jon Snow took it, and drank.
+
+<!-- /exchange 0055 -->
+
+<!-- session resumed at 2026-12-01T12:01:28Z | marker-id: resume:18aa774e-d2cc-4650-9f7a-c5db19e2c12e | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

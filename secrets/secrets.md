@@ -39,6 +39,7 @@
 - **Truth:** in Baldur's Gate, at 22, she died in a Lower City cellar. **Bram Hollis**, a dockhand she had fed in the tavern kitchen for two winters, fell to the murder-worship of Bhaal and took **Pip**, a little girl from her old orphanage, into the cellar. Aviel went down after them alone, her sword sheathed, to talk him out of it (the tenet of Peace). She kept talking while he cut her. Pip ran out and lived. Aviel's last thought was that she was not finished yet.
 - **Why it matters:** that stubbornness is what held her soul at the edge, and what made Hesperiel love her. Her body was left in the cellar; in Faerûn she is dead.
 - **Who knows:** Hesperiel. (Bram Hollis and Pip, in Faerûn.)
+- **Surfaced so far:** the cellar smell and the child's voice (ch. 001); a man's face she knew, seen again in Cutjack Dunne's at the stream (ch. 003, day 44) — not yet his name.
 - **Fragments, in order of surfacing:** the smell of a wet cellar; a child's voice; a man she knew by name; a knife she did not draw against; Pip running up the stairs; the light that came for her and did not take her where it should have.
 
 ### The secrecy (Return by Death cannot be told)

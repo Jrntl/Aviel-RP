@@ -77,6 +77,8 @@ House Stark; Robb above all.
 | Knows | Ned told him the king's terms for her (day 36) | Ch. 002, exch. 0042 | 1 |
 | Believes | Senelle did not hang herself | Ch. 002, exch. 0044 | 1 |
 | Knows | Gave Arya Needle (made by Mikken in secret): 'Stick them with the pointy end'; told Aviel of it beforehand; steadied Aviel's stirrup; Tyrion and a dozen rangers ride with them | Ch. 002, exch. 0046 | 1 |
+| Knows | Day 44 dusk: Cutjack Dunne dragged her by the hair at the stream; she threw him in; Ghost pinned him; Jon nearly killed him; she said 'I think he only wanted my bag… I'm sorry I threw him in'; Yoren knocked out Dunne's teeth, chains him at night, will give him to the Old Bear | Ch. 003, exch. 0055 | 1 |
+| Believes | She doesn't know what Dunne wanted; she has seen a face like his before, the last thing she saw when she died | Ch. 003, exch. 0055 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

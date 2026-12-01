@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 003 (in progress); Chapter 002 *Until He Goes* closed
-**Last checkpoint:** Exchange 0054, 2026-12-01T11:18:03Z
-**Last saved exchange:** 54
+**Last checkpoint:** Exchange 0055, 2026-12-01T12:05:02Z
+**Last saved exchange:** 55
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -50,7 +50,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Chapter 003 opens on the kingsroad north with Benjen's company (day 40). Skip of the first days: wilderness, a week, 90%, d100 81: event — day 44 at dusk a recruit of Yoren's, Cutjack Dunne, grabbed her at a stream; grapple contest Dunne 10 vs her 18: she broke free.
+Chapter 003 opens on the kingsroad north with Benjen's company (day 40). Skip of the first days: wilderness, a week, 90%, d100 81: event — day 44 at dusk a recruit of Yoren's, Cutjack Dunne, grabbed her at a stream; grapple contest Dunne 10 vs her 18: she broke free, threw him in the stream; Ghost pinned him; Jon nearly killed him; Yoren chains him for Mormont's judgment. She believes he wanted her bag.
 
 The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran. The sellsword (Sarro of Myr) confessed that a grey-silk maid with a crimson lion paid him. At dawn of day 36, as Ned brought him to Robert, the queen's maid Senelle was found hanged. Robert ruled publicly that the maid acted alone; Ned beheaded Sarro by the godswood gate while Aviel sat with him and sang (Sarro warned her: 'Watch the lion'). On the kitchen step she told Jon she is coming north with him to the Wall; they kissed. That afternoon she told the king; he let her go. That night Hesperiel came late and thin, afraid the north is 'theirs, the ones in the trees'. Departure: day 40, the court south, Benjen, Jon and she north. Days 37–40 skip: event roll 70% (busy, several days, +10 active plans), d100 19 — Benjen refused (day 37); Ned persuaded him (she rides under his orders, hair covered, Mormont decides). Day 39: Catelyn gave her a fur-lined grey hooded cloak: 'Look after him.' Day 40: Jon gave Arya Needle; Aviel told Arya to practise 'wrong, every morning'; the court rode south, Benjen's company (rangers, Tyrion, Jon, Ghost, Aviel on a grey mare) north. Her sword and shield were returned to her from the armoury at departure (player, OOC exch. 0047); she rides with her mail.
 

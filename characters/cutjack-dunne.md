@@ -15,3 +15,4 @@ Big, red-bearded, missing front teeth.
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |---|---|---|---|
 | Knows | Day 44, dusk: followed her to a stream, grabbed her; she broke free (Athletics 18 vs his 10) and threw him in the water | Ch. 003, exch. 0055 | 1 |
+| Knows | Yoren knocked out his teeth; chained at night, on foot by day; to be judged by Mormont | Ch. 003, exch. 0055 | 1 |
