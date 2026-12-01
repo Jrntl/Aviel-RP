@@ -82,6 +82,10 @@
 | The Stony Way: a minor road with a Glover vassal's holdfast (round tower, ditch, palisade) half a day north-east of Winterfell | Ch. 001 (adopted) | |
 | Gared lost both ears and two fingers of his left hand; his account (saw the white walkers; Ser Waymar got up) is his own telling | Ch. 001 (adopted) | Canon: Will saw it |
 | The raven of Jon Arryn's death came from King's Landing under the king's seal, addressed to Ned | Ch. 001 (C9) | |
+| Campaign moons are 30 days (day 31 = 9th moon, 1st day) | Ch. 002 | Convention |
+| Winterfell: the library tower burned (day 35); Bran's chamber above the bridge; the broken tower's locked bridge; cells under the First Keep | Ch. 002 | `locations/winterfell.md` |
+| King Robert has a bad left knee | Ch. 002 | |
+| Mole's Town as the rangers tell it; the Mollens' holdfast at the wolfswood's edge | Ch. 002 | locations/ |
 | Faerûn details from her life: Sergeant Brask of the Flaming Fist; Cook; old Garret; the songs "Wait for Me at the Gate" and "Little Lantern"; the Outer City crypts | Ch. 001 | `player/character.md` |
 
 ## Divergences from Book Canon
@@ -90,6 +94,9 @@
 
 | Divergence | Canon version | Campaign version | Cause | Chapter |
 |------------|---------------|------------------|-------|---------|
+| Bran's fall | Bran crippled and in a long coma; catspaw later | Aviel's healing mended his skull and bones (not his spine); he sleeps on in the crow's dream | Earned in play | 002 |
+| The catspaw | Joffrey's hireling with a Valyrian dagger, after the court leaves | Cersei's hireling Sarro of Myr, via her maid Senelle, while the court is at Winterfell; taken alive; Senelle killed and hanged; Robert rules the maid acted alone | Earned in play | 002 |
+| The journey north | Benjen, Jon, Tyrion | Aviel rides north with them | Earned in play | 002 |
 | Radiant energy and wights | Fire (and dragonglass, Valyrian steel) are the known ways to destroy wights; there is no radiant power in Westeros | Radiant energy, which comes only from outside Westeros (the PC), is especially effective against wights, which count as undead; the Others are not undead and take radiant damage only as ordinary damage. Westerosi lore is unchanged: nobody in Westeros knows this | Player decision (OOC), 2026-11-30 | 001 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
@@ -104,6 +111,14 @@
 | Gared saw the Others and Waymar rise; two fingers | 0009 | Canon: Will saw it; one finger | 2026-11-30 | Adopted | His own telling; two fingers |
 | Harwin knew of her glowing eyes | 0004 | Jon told no one | 2026-11-30 | Adopted | Via Desmond |
 | She sang at the execution though promising not to speak | 0009 | Her promise | 2026-11-30 | Adopted | Ned counts it kept |
+| "the king's maester" on the progress is an unnamed travelling maester, not Pycelle. | ch. 002 | — | 2026-12-01 | Adopted | A6 |
+| Senelle — the canon name is reused for an older maid of Cersei's who dies here (divergence; the canon serving girl's fate is moot). | ch. 002 | — | 2026-12-01 | Adopted | A7 |
+| Benjen came south with two rangers; ten more joined from the Wall to escort him north (a dozen ride out). | ch. 002 | — | 2026-12-01 | Adopted | A8 |
+| Aviel thought the scream came from the Great Keep; it was Catelyn at the sept window. | ch. 002 | — | 2026-12-01 | Adopted | A9 |
+| she owns a grey dress as well as the grey skirt. | ch. 002 | — | 2026-12-01 | Adopted | A10 |
+| she knew "stick them with the pointy end" because Jon told her about Needle beforehand. | ch. 002 | — | 2026-12-01 | Adopted | A11 |
+| "Somebody set the fire… to make the guards go" stands as Flaming Fist sense (diversions in the crypts). | ch. 002 | — | 2026-12-01 | Adopted | A12 |
+| earlier poise (holding the queen's and the king's eyes; "I should be the one to answer") stands; the voice note governs from here. | ch. 002 | — | 2026-12-01 | Adopted | A13: |
 | Grey wool skirt | 0005 | Spare clothes 'in her pink and gold' | 2026-11-30 | Adopted | She also owns a grey skirt |
 
 ## Retcons
@@ -130,6 +145,18 @@
 | 2026-12-01 | 002 | C6: The bench by the godswood wall. In her thoughts, strike "*I think she meant it the same as Theon did,* she had told Jon. *Only she's better at saying it.*" Read instead: **"She had been kind. She had offered silk, and a hundred dragons. Aviel did not understand it at all."** | Player correction (her naivety and shyness) |
 | 2026-12-01 | 002 | C7: Her reasons for going north (both tellings). The second reason reads instead: **"And because of the queen. The man this morning, before he died, he said she wants me dead. I don't understand why. She was kind to me. But he said it, and Cook always said people don't lie when they're about to die. And the Wall's very far away."** In the king's audience (0043), strike "that the queen's maid had paid a man to kill her, and that the Wall was a long way from the queen"; read: **"that a man had come in the night with a knife, and she would feel safer a long way off."** She did not mention the queen. | Player correction (her naivety and shyness) |
 | 2026-12-01 | 002 | C8: The kiss (both tellings). She is shy, not poised. When Jon asks if there is another reason, she goes scarlet and stammers "yes" to the wooden wolf without looking up; her eyes blaze and give her away, not a decision to show him. At the kiss she freezes, startled, then melts into it; after, flustered and breathless, she hides her face against his chest. "Because you haven't said them yet… I'm just coming… I'm very stubborn, Jon. Everyone says so" stands, but mumbled into his doublet, mortified, before she loses her nerve; her hand on his heart is clumsy, not knowing. Jon's reply and laugh stand. | Player correction (her naivety and shyness) |
+| 2026-12-01 | 002 | C9: Player-requested rewrite of the kitchen-step scene from Jon's POV (her blurting, scarlet shyness, melting kiss). It supersedes Jon's section of exch. **0044** from "I'm coming with you" through the kiss, and the matching passage of 0043. The godswood part of 0044 stands. (Citations "0043 / 0045" in C7 and C8 should read **0043 / 0044**.) | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C10: Day counts: Ned's "as she had stood two nights before" reads **three nights**; Catelyn's "two nights ago" (the godswood talk) reads **last night**; "in Winterfell three days" (day 4) reads **two days**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C11: "Jaime had told her" about the girl's eyes reads **"Senelle had told her, and the steward"** (Jaime had not yet seen her). | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C12: Jaime's glimpse of her "this morning" reads **yesterday**; "practising for seventeen years" reads **fifteen years**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C13: Tyrion: "holding her… this morning" reads **yesterday morning**; "I lied to her… yesterday" reads **three days ago**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C14: Sarro: the grey woman came to his fire **last night** (day 34), not "three nights since, after the feast". | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C15: "A fortnight ago" (the day-27 step talk) reads **nine days ago**; Jon's "a fortnight ago… That's not enough" (day 5) reads **a month ago**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C16: Ned to Benjen: "I saw it in your face at the feast, when I told you about Gared" reads **in the solar, that morning, when I told you about Gared**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C17: Spans per the canon-spans rule: Jon's "twenty years watching his father's face" and Catelyn's "never once in twenty years" read **fourteen years**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C18: Catelyn's memories: "Jon at fifteen… below the salt among the squires" reads **Jon at fifteen, at the end of the high table, not looking at her**; Brandon "of eighteen" to her "twelve" reads **a wild young lord** (no ages; he was about two years older); the cloak "made three winters ago" reads **made for the last winter, years ago**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C19: Tyrion's "Qyburn-like men" reads **hedge-wizards and bloodmages**; "the twenty-three surviving fragments of the *Lamentations of Galazza Galare*" reads **the surviving fragments of the Freehold's dragonlord songs**. | Chapter-end check; player ruled correct |
+| 2026-12-01 | 002 | C20: Benjen: Waymar rode out **with** Gared and Will on the Old Bear's orders (not "to see what Gared said they saw"); "three moons since" reads **a moon and more**. | Chapter-end check; player ruled correct |
 
 ## Unresolved Canon Questions
 
