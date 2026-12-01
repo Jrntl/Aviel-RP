@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 003 (in progress); Chapter 002 *Until He Goes* closed
-**Last checkpoint:** Exchange 0059, 2026-12-01T14:34:36Z
-**Last saved exchange:** 59
+**Last checkpoint:** Exchange 0060, 2026-12-01T14:39:24Z
+**Last saved exchange:** 60
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -55,6 +55,8 @@ Chapter 003 opens on the kingsroad north with Benjen's company (day 40). Skip of
 **Retcon pending (player, exch. 0057):** exch. 0056 (the skip to the Wall, the arrival, and Maester Aemon's scene) is struck in full and its roll (d100 93) voided; the road north is played day by day instead, building Tyrion, Benjen, the rangers and above all Jon; the arrival at Castle Black must cause a great commotion. Log as C1 in chapter 003's End-of-Chapter Notes and in world/canon.md at chapter end.
 
 Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon.
+
+**Pending for chapter end (player agreed, exch. 0061):** precedent — Lay on Hands, cure wounds and Healing Hands cannot cure Aemon's age-failed eyes (worn out, not sick or wounded); whether lesser restoration (paladin 5) can end such blindness is an open question, ruled when she has it; Aemon's own wish matters. Milestone: level 4 proposed at the arrival at the Wall (player to choose ASI or feat).
 
 The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran. The sellsword (Sarro of Myr) confessed that a grey-silk maid with a crimson lion paid him. At dawn of day 36, as Ned brought him to Robert, the queen's maid Senelle was found hanged. Robert ruled publicly that the maid acted alone; Ned beheaded Sarro by the godswood gate while Aviel sat with him and sang (Sarro warned her: 'Watch the lion'). On the kitchen step she told Jon she is coming north with him to the Wall; they kissed. That afternoon she told the king; he let her go. That night Hesperiel came late and thin, afraid the north is 'theirs, the ones in the trees'. Departure: day 40, the court south, Benjen, Jon and she north. Days 37–40 skip: event roll 70% (busy, several days, +10 active plans), d100 19 — Benjen refused (day 37); Ned persuaded him (she rides under his orders, hair covered, Mormont decides). Day 39: Catelyn gave her a fur-lined grey hooded cloak: 'Look after him.' Day 40: Jon gave Arya Needle; Aviel told Arya to practise 'wrong, every morning'; the court rode south, Benjen's company (rangers, Tyrion, Jon, Ghost, Aviel on a grey mare) north. Her sword and shield were returned to her from the armoury at departure (player, OOC exch. 0047); she rides with her mail.
 

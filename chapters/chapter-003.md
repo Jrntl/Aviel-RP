@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0059, 2026-12-01T14:34:36Z
+- **Last checkpoint:** Exchange 0060, 2026-12-01T14:39:24Z
 - **Gaps:** none
 
 ---
@@ -916,6 +916,42 @@ On Jeor's shoulder, the raven made a low, rusty sound, like a laugh.
 <!-- /exchange 0059 -->
 
 <!-- session resumed at 2026-12-01T14:32:11Z | marker-id: resume:1ccd72b0-d888-40cc-bd1e-ace64542cb93 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0060
+<!-- exchange: 60 | id: 340d7bcd-f3a8-462a-9861-8244c29c8d51 | kind: ooc | label: captured | sha256: 8e74f1fda84612aa59ce04c8bd3bdf7965e290f6a9b5f446d7df756c1f0568fb | time: 2026-12-01T14:34:51Z -->
+
+**Player:**
+
+> ((Few things that I thought of:
+>
+> 1. She has the kings invitation, they might want her to go back with tyrion to speak with the king and get more people for the watch. That is an option, and she wouldn't think of it, but someone else might. If you decide it is acceptable as the GM, it has to come up naturally 
+> 2. Cure wounds wouldn't heal blindness, but lay hands cures diseases and gives health. Would it heal Aemon's blindness?))
+
+**GM:**
+
+((OOC: Two good thoughts.
+
+**1. Going south with Tyrion to the king.** Yes, I'll allow it as something that can arise. I've recorded it as a pressure in motion, not a planned event. Several people have reasons to think of it:
+
+- **Mormont** writes to King's Landing for men every year and gets nothing. He knows the king offered her a tower and told her to "send a raven to me, not the queen". To him she might look like the best chance the Watch has had in a decade, and also a way to get her out of his castle.
+- **Tyrion** is riding south again soon, as in the books, and he knows about the king's offer. But he also knows his sister. He'd be against her going in person, and more likely to suggest a letter instead, which is one reason he's teaching her to write.
+- **Benjen** knows what the queen's maid did.
+- **Jon** would hate the idea.
+- **She** wouldn't think of it at all, as you say.
+
+So if it comes up, it'll come from one of them, for their own reasons, and they'll disagree.
+
+**2. Aemon's blindness.** My ruling, following the healing precedent we set with Bran:
+
+- **Lay on Hands won't do it.** Its disease-curing works on sickness, and in the books Aemon's eyes have simply failed with great age. That isn't a disease and it isn't damage, so it falls on the "destroyed" side of our line, like Bran's spine. If she tries, and she would, her light goes in, finds nothing sick and nothing wounded, and comes back with only the sense that something there is worn out, not broken. (That's the probe precedent at work.)
+- ***Cure wounds* and Healing Hands** won't do it either, for the same reason.
+- ***Lesser restoration*,** at paladin level 5, is different. In 5e that spell specifically ends blindness. So when she gains it by milestone, curing Aemon's eyes could become possible. I'd record that as an open question, ruled when she has the spell, alongside the one about Bran's spine.
+
+One wrinkle worth keeping: whether Aemon would *want* to see again, at a hundred and two, is his choice, not hers.
+
+If you agree with (2), I'll add it to her precedents and open questions at the chapter's end. Then "Continue", for her first night at Castle Black.))
+
+<!-- /exchange 0060 -->
 
 ---
 
