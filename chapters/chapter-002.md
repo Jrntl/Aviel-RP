@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0046, 2026-12-01T03:30:44Z
+- **Last checkpoint:** Exchange 0047, 2026-12-01T03:34:12Z
 - **Gaps:** none
 
 ---
@@ -3825,6 +3825,48 @@ Then the gate closed, and she was gone.
 <!-- /exchange 0046 -->
 
 <!-- session resumed at 2026-12-01T03:30:24Z | marker-id: resume:8398a549-a14a-455c-926d-5fc5ef0a3b69 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0047
+<!-- exchange: 47 | id: 7697c2b9-8aa0-4b69-a378-5d9b6dc36ea1 | kind: ooc | label: captured | sha256: 6ba4526787c0376a4af920e6470e18d8a0206346e593907bd95166668b879b25 | time: 2026-12-01T03:31:02Z -->
+
+**Player:**
+
+> ((I have been wondering if Aviel has been written naively and innocent enough. It doesn't feel like it. Also, I will assume she took her sword and shield with her))
+
+**GM:**
+
+((OOC: You're right, and I'm glad you said it. Having gone back over chapter 002, I think she has drifted. She's become a quiet sage: grave, perceptive and always right about people. Her dossier says shy, literal-minded, cheerful, stubborn, naive, simple and slow (Int 8). The stubbornness and literalness are there. The rest has slipped:
+
+**Where she's too knowing:**
+- **The queen:** "I don't think she meant it to keep me safe. I think she meant it the same as Theon did. Only she's better at saying it." That's a shrewd reading of court motives she shouldn't be able to make. The naive Aviel would have been flattered and confused, refused only because of her promise to Jon, and come away thinking the queen was kind.
+- **Theon:** "I think you mean it because you want to… you shouldn't say it is." Too clear-eyed. She'd more likely have been bewildered by "salt wife", asked what it meant, and said no simply because she didn't want to be anyone's wife.
+- **Robert:** reading his drinking at a glance and saying "nobody can" heal drink. The knee could stay, because that's a cook's and healer's practical eye. Diagnosing his soul shouldn't be her line.
+- **Her reasons for going north:** neatly argued, strategic ("the Wall's very far from the queen"). She'd have one reason she felt strongly, which is Jon, plus the dead because she believed the old man, and she'd be muddled about the rest.
+- **Arya and Catelyn:** she keeps handing out tidy wisdom. She should say simple, sometimes wrong, sometimes comic things.
+
+**Where she's too grave:**
+- She's been solemn and tearful almost throughout. She should be cheerful by default: chatty about food, delighted by hot water and glass gardens and dogs, laughing easily, humming. The darkness should hit her harder precisely because she doesn't see it coming.
+- **Shyness has almost vanished.** She looks kings in the eye and answers composedly. She should blush, stammer, lose her words in front of highborn people, and get "Your Grace" and "my lord" wrong.
+
+**Fixing it going forward (my recommendation):**
+- Her dialogue should be simpler and more literal. She takes idioms at face value, misreads subtext, and trusts people she shouldn't, including the queen.
+- Others see the dangers; she mostly doesn't. Readers learn them from the POV sections, not from her.
+- She's cheerful and easily delighted, shy and flustered with the highborn, stubborn when she has decided something.
+- She learns that people hurt her through what happens to her, above all through her deaths, not through intuition.
+
+I'd record that as a short **voice note** in her dossier (by proposal), so it's binding and doesn't drift again.
+
+**On the past text,** you choose:
+- **(a) Leave it** and recalibrate from here. The drift stands as written.
+- **(b) Retcon the worst lines:** the queen and Theon readings, her "strategic" reasons, the drink line. I'd log corrected readings like we did for her beauty.
+
+I lean (b) for the queen and Theon lines at least, since they shape what she "knows" about those two going forward.
+
+**Sword and shield:** agreed. Lord Eddard had them returned to her from the armoury at the departure, and her chain mail too. I'll note it in her possessions at the chapter's end.
+
+Which do you want, (a) or (b), and shall I draft the voice note?))
+
+<!-- /exchange 0047 -->
 
 ---
 
