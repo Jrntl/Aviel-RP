@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0044, 2026-12-01T02:55:33Z
+- **Last checkpoint:** Exchange 0045, 2026-12-01T02:59:41Z
 - **Gaps:** none
 
 ---
@@ -3583,6 +3583,31 @@ Jon sat on his father's root and looked up too, and listened, and did not move u
 <!-- /exchange 0044 -->
 
 <!-- session resumed at 2026-12-01T02:55:24Z | marker-id: resume:502d6a19-d184-4bc3-8b9f-0320fed9031e | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0045
+<!-- exchange: 45 | id: 2db6b09a-2a62-4d23-81ec-d58cf52b0a15 | kind: ooc | label: captured | sha256: c2ab22b82001c840e3838da95b684420889551669a734e7bd175ad8b3e8a62ca | time: 2026-12-01T02:55:41Z -->
+
+**Player:**
+
+> ((How long has this chaoter gone for compared to the last?))
+
+**GM:**
+
+((OOC: Chapter 002 is already about half as long again as chapter 001:
+
+| | Chapter 001 *For Snow* | Chapter 002 (so far) |
+|---|---|---|
+| Story time | Days 1–4 (4 days) | Day 4 evening to day 36 (about a month) |
+| Story sections | 9 | 14 |
+| Story prose | about 30,000 words | about 43,500 words |
+| All exchanges, OOC included | 14 | 30 |
+| Whole file | about 40,000 words | about 63,000 words |
+
+The OOC rulings (radiant against wights, the gift of tongues, the beauty correction, the healing precedent, the aftermath rule) account for much of the extra file length. Even on prose alone, chapter 002 is about 45% longer.
+
+If you'd like to close it, there's a strong beat coming up: the departure on day 40, with the court riding south and her riding north with Jon and Benjen. Or Jon alone under the moving leaves would also make a good last image. Type **END CHAPTER** whenever you want; until then I'll carry on.))
+
+<!-- /exchange 0045 -->
 
 ---
 
