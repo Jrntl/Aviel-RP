@@ -28,3 +28,16 @@
 | 2026-11-30T16:03:35Z | `chapters/chapter-001.md` | 08fff915689d |
 | 2026-11-30T16:05:57Z | `chronicle/chapter-summaries.md` | 0605ed605940 |
 | 2026-11-30T16:05:59Z | `chapters/chapter-001.md` | efc8df0563be |
+| 2026-11-30T17:39:48Z | `player/character.md` | f4e28d852e5f |
+| 2026-11-30T18:37:30Z | `chapters/chapter-001.md` | 8493228eba12 |
+| 2026-11-30T18:37:32Z | `chapters/chapter-002.md` | 1461a61c3b3b |
+| 2026-11-30T18:37:34Z | `world/canon.md` | 07952654832a |
+| 2026-11-30T18:37:35Z | `player/character.md` | 32a20c249ad3 |
+| 2026-11-30T19:17:19Z | `player/character.md` | bca3adb39f10 |
+| 2026-11-30T20:01:42Z | `world/rules.md` | 8e70869461f0 |
+| 2026-12-01T03:42:03Z | `chapters/chapter-002.md` | 8c9aad149733 |
+| 2026-12-01T03:42:05Z | `world/canon.md` | 7ac65ba31221 |
+| 2026-12-01T03:42:07Z | `player/character.md` | 78173c4eaab5 |
+| 2026-12-01T11:15:42Z | `chapters/chapter-002.md` | 6f45e8c4a6d9 |
+| 2026-12-01T11:15:44Z | `world/canon.md` | d8d49cc46573 |
+| 2026-12-01T11:18:01Z | `player/character.md` | 0bb8b7bdc5f8 |

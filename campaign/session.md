@@ -5,7 +5,7 @@
 **Status:** paused
 **Branch:** —
 **Current chapter:** none
-**Since:** 2026-11-30T16:06:17Z
+**Since:** 2026-12-01T11:18:22Z
 
 ## History
 
@@ -14,3 +14,6 @@
 | 2026-11-30T11:10:15Z | active | ccr-8ba9ba22-5d4d9a | play started |
 | 2026-11-30T16:03:16Z | paused | ccr-8ba9ba22-5d4d9a | paused at end of chapter |
 | 2026-11-30T16:06:17Z | paused | ccr-8ba9ba22-5d4d9a | paused |
+| 2026-11-30T16:08:08Z | active | ccr-8ba9ba22-5d4d9a | play started |
+| 2026-12-01T11:18:06Z | paused | ccr-8ba9ba22-5d4d9a | paused at end of chapter |
+| 2026-12-01T11:18:22Z | paused | ccr-8ba9ba22-5d4d9a | paused |

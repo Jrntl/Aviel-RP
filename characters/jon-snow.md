@@ -5,9 +5,9 @@
 - **Canon or original:** Canon
 - **Age:** 21 (campaign age, `world/canon.md`)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** the kingsroad north
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 002
 
 ## Appearance
 
@@ -58,6 +58,25 @@ House Stark; Robb above all.
 | Knows | 'White like snow… For Snow' | Ch. 001, exch. 0011 | 1 |
 | Knows | He told her Lady Catelyn is a Tully of Riverrun | Ch. 001, exch. 0004 | 1 |
 | Knows | (off-page) He told her of Arya: would rather a sword than a needle, looks like Father | before exch. 0005 | 1 |
+| Knows | He told her he means to ask Benjen to take him to the Watch; she: 'That's not enough… Not if they're getting up' (a thousand men for three hundred miles) | Ch. 002, exch. 0015, day 5, kitchen yard | 1 |
+| Knows | She gave Rickon his pup; she laughed aloud | Ch. 002, exch. 0015 | 1 |
+| Knows | Evenings on the kitchen step, days 6–13: he told her of Winterfell, the crypts, the Wall (700 ft of ice) and the Watch's vows; she told him of Pip, the little girl whose voice she heard going up the cellar stairs ('I think so… It's what I would do') | Ch. 002, exch. 0016 | 1 |
+| Knows | He carved and gave her a small wooden direwolf sitting with its tail round its feet (day 12) | Ch. 002, exch. 0016 | 1 |
+| Knows | She told him (day 14 evening) of Theon's salt-wife offer; asked 'Please don't'; he said 'All right' | Ch. 002, exch. 0017 | 1 |
+| Knows | Lost a practice bout to Theon (day 15), cut above the ear; Theon: 'Is that what she's paying you with?… she said no to me'; banned from the yard three days; Robb: 'Not yours, Jon' | Ch. 002, exch. 0017 | 1 |
+| Knows | Day 27, kitchen step: she asked 'Do I make it harder for you?'; told him Catelyn said so; he said yes, 'Everything about you makes it harder… I sit on this step every evening, and I don't think about the Wall at all… I'd rather it was hard'; she: 'Then I'll keep sitting here. Until you go.' Ghost rumbled for the first time | Ch. 002, exch. 0018 | 1 |
+| Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
+| Knows | Benjen: wildlings moving west; Waymar's ranging lost; a riderless horse; 'think… ask me again'; Benjen knows of the step from Ned | Ch. 002, exch. 0021 | 1 |
+| Knows | Saw Theon whisper to Tyrion Lannister at the feast, and Tyrion smile toward the kitchen door | Ch. 002, exch. 0021 | 1 |
+| Knows | Day 32 dusk: she told him the queen made her unveil and offered her a Red Keep place, refused 'Because I promised you… And because the queen was a little frightening. She was kind, I think… I didn't want to live in her house' (C3); she: 'You don't have to go… Nobody's making you' | Ch. 002, exch. 0026 | 1 |
+| Knows | Ned will be Hand and go south with Sansa and Arya; he has not yet asked Benjen (stood at his door and went away) | Ch. 002, exch. 0026 | 1 |
+| Knows | Waited all night at the foot of Bran's stair (Jory: 'She did it. He only sleeps'); at dawn she came down: 'Not his back. I didn't have enough'; he held her; 'You saved his life'. A fair-haired woman watched from a Great Keep window | Ch. 002, exch. 0035 | 1 |
+| Knows | Tyrion on the wall-walk (sunset day 35): he lied to Cersei that Theon was her sweetheart; Cersei watched Jon hold her; 'I've never in my life seen anyone so valuable as that girl, or anyone who knew it less'; 'keep that girl close… And I'd not go to the Wall a day before [the court's gone]' | Ch. 002, exch. 0038 | 1 |
+| Knows | Asked Benjen (morning day 36): yes, they ride north the morning the king rides south (4 days). Kitchen step (per C7–C9, exch. 0051): she blurted 'I'm coming with you', scarlet; asked if the Wall's kitchen is made of ice; reasons: the old man and the dead ('three for each mile. I counted'), the queen ('She was kind to me… I don't understand why… people don't lie when they're about to die'), Bran; could not say the fourth ('I didn't say it… I couldn't'); he kissed her; she froze then melted, hid her face in his chest, 'Was I doing it wrong?'; 'Because you haven't said them yet… I'm very stubborn, Jon. Everyone says so'. Ghost brought back the wooden wolf | Ch. 002, exch. 0051 (supersedes 0043/0044) | 1 |
+| Knows | Night of day 36: sat on Ned's root at the godswood heart tree; its leaves moved with no wind while Ghost watched | Ch. 002, exch. 0044 | 1 |
+| Knows | Ned told him the king's terms for her (day 36) | Ch. 002, exch. 0042 | 1 |
+| Believes | Senelle did not hang herself | Ch. 002, exch. 0044 | 1 |
+| Knows | Gave Arya Needle (made by Mikken in secret): 'Stick them with the pointy end'; told Aviel of it beforehand; steadied Aviel's stirrup; Tyrion and a dozen rangers ride with them | Ch. 002, exch. 0046 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

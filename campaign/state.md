@@ -4,9 +4,9 @@
 
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
-**Last chapter played:** Chapter 001 (closed)
-**Last checkpoint:** Exchange 0014, 2026-11-30T16:03:14Z
-**Last saved exchange:** 14
+**Last chapter played:** Chapter 002 *Until He Goes* (closed)
+**Last checkpoint:** Exchange 0054, 2026-12-01T11:18:03Z
+**Last saved exchange:** 54
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,15 +24,15 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 8th moon, 4th day
+- **Moon / day:** 9th moon, 10th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 4
+- **Campaign day:** 40
 - **Time of day:** evening
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** Winterfell
+- **Place:** the kingsroad north of Winterfell
 - **Immediate surroundings:** returning at dusk with the pups
 
 ## Present in Scene
@@ -50,7 +50,15 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Chapter 001 closed. Chapter 002 opens on the evening of day 4 or after, at Winterfell.
+Chapter 002 closed at the departure (day 40). Chapter 003 opens on the kingsroad north with Benjen's company.
+
+The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran. The sellsword (Sarro of Myr) confessed that a grey-silk maid with a crimson lion paid him. At dawn of day 36, as Ned brought him to Robert, the queen's maid Senelle was found hanged. Robert ruled publicly that the maid acted alone; Ned beheaded Sarro by the godswood gate while Aviel sat with him and sang (Sarro warned her: 'Watch the lion'). On the kitchen step she told Jon she is coming north with him to the Wall; they kissed. That afternoon she told the king; he let her go. That night Hesperiel came late and thin, afraid the north is 'theirs, the ones in the trees'. Departure: day 40, the court south, Benjen, Jon and she north. Days 37–40 skip: event roll 70% (busy, several days, +10 active plans), d100 19 — Benjen refused (day 37); Ned persuaded him (she rides under his orders, hair covered, Mormont decides). Day 39: Catelyn gave her a fur-lined grey hooded cloak: 'Look after him.' Day 40: Jon gave Arya Needle; Aviel told Arya to practise 'wrong, every morning'; the court rode south, Benjen's company (rangers, Tyrion, Jon, Ghost, Aviel on a grey mare) north. Her sword and shield were returned to her from the armoury at departure (player, OOC exch. 0047); she rides with her mail.
+
+**Voice recalibrated (exch. 0047–0050):** retcons C2–C8 in chapter 002 and a binding voice note in her dossier: naive, literal, cheerful, shy (shyest with Jon). She now trusts the queen and half-believes Sarro's warning.
+
+**Fight rolls (exch. 0040):** initiative Aviel 19, Sarro 14+3=17, Catelyn 2. Aviel cast *sleep* (1st slot; pinch of scouring sand from her apron pocket as the component): 5d8 = 29 vs his 27 hp — he fell asleep.
+
+**Her resources before the fight (ch. 002, exch. 0039 ruling):** long rest the night of day 34; Lay on Hands 10 of 15 left (5 spent on Bran, day 35); 3 spell slots; Healing Hands, Radiant Soul, Divine Sense 4, Channel Divinity all unused. No armour (AC 10), no sword, no shield (all in the armoury); a small eating knife possible in her apron. Prepared: bless, cure wounds, shield of faith, detect magic; oath: sanctuary, sleep.
 
 ## Thread Register
 
@@ -62,9 +70,15 @@ Chapter 001 closed. Chapter 002 opens on the evening of day 4 or after, at Winte
 | Hesperiel's warnings | 001 | active | Hesperiel | 001 | Be careful with kindness; don't tell what she is or of him |
 | The deserter's tale: white walkers; the boy lord got up | 001 | active | Jon, Ned | 001 | She believes it; told Jon of fire and light |
 | Her sword in the armoury | 001 | active | Ned, Ser Rodrik | 001 | Returned when Ned is satisfied |
-| Arya's sword lessons | 001 | active | Arya, Ned | 001 | She promised to ask Lord Eddard |
-| The direwolf pups | 001 | active | Stark children, Jon | 001 | She carried Bran's pup home |
+| Arya's sword lessons | 001 | active | Arya, Ned | 002 | Ned: 'Not now… ask me again when they've gone' |
+| The direwolf pups | 001 | active | Stark children, Jon | 002 | She carried Rickon's pup home |
+| The king's coming (she knows: the Hand is dead, the king arrives within the month) | 002 | active | Ned, Gage | 002 | Kitchens preparing the feast |
 | Lady Catelyn's wariness | 001 | active | Catelyn | 001 | |
+| Theon's offer refused | 002 | active | Theon | 002 | He left angry |
+| Jon's carving; Hesperiel's jealousy | 002 | active | Jon, Hesperiel | 002 | |
+| The queen's offer refused | 002 | active | Cersei | 002 | |
+| Ned south as Hand; Jon to the Wall? | 002 | active | Ned, Jon, Benjen | 002 | 'You don't have to go' |
+| Bran's climb (her promised secret) | 002 | active | Bran | 002 | |
 
 ## Resolved Threads
 

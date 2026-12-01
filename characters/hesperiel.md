@@ -29,7 +29,14 @@ Low, clear, "like a struck bell under water"; tender, possessive; calls her "my 
 | The girl she saved lived | 0002 | 1 |
 | This world is beyond any Sword Coast god's reach; only he can reach her; she probably can't go home | 0002 | 1 |
 | The world is cruel; be careful with kindness; don't tell them what she is or about him. She promised only 'to be careful' | 0002 | 1 |
+| Third dream (night of day 4): held her while she wept for the deserter: 'You did well. You did what you could.' | 0015 | 1 |
+| Nightly dreams days 6–13: stories of Lathander's temples and the City of Brass. Night of day 12, on Jon's carving: 'Don't give it to him. Don't give it to anyone who's going away.' (Knows the Watch's vows because Jon told her) | 0016 | 1 |
+| Night of day 31: claimed he gave her every tongue so she'd never be alone (a lie: the old gods did); 'Listen to the little lord… They'd take you apart'; whispered 'Forgive me' | 0022 | 1 |
+| Day 34 dream: frightened — 'You showed them… I'd have had to watch'; she: 'I'd do it again'; he: 'That's what frightens me'; jealous of Jon holding her | 0036 | 1 |
+| Day 36 night: came late, thin; 'the north is theirs. The ones in the trees… I can reach you here… barely. In the north… I don't know if they'll let me'; would not say who they are; 'Go north, my heart, if you must' | 0043 | 1 |
+| Night of day 32: she told him of the queen, the hundred dragons and Jon, but kept Bran's climbing secret | 0027 | 1 |
 | Ned is just: be grateful and careful; 'the lady will not' be fair; jealous aside about Jon | 0005 | 1 |
+
 
 ## History in Campaign
 

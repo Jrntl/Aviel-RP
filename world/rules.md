@@ -76,6 +76,9 @@
 - **Body:** injuries that do not kill her stay until she dies; her body resets on death. Only her mind keeps everything.
 - **World reset:** the world returns to the anchor exactly. Every NPC forgets, lovers included. Only she remembers; relationships are rebuilt each loop.
 - **The source** of the power, and a **late-game power** unlocked only when enough truths about the loop have been uncovered, are GM-only and revealed only through play.
+- **Aftermath of a death (decided by the player, 2026-11-30, chapter 002):** after each death, and before her new cycle begins, the erased timeline is explored. The GM writes one or more **aftermath** turns: non-playable segments in true omniscient, with NPC points of view and thoughts (Narrative Preferences → Omniscient non-playable segments, depth option a), showing how people react to her death and what happens afterward in that timeline. The GM proposes how far the aftermath runs (hours, days, moons, or longer) and whose eyes it follows; the player may extend it, shorten it or steer it. Dice still decide uncertain outcomes in it. The aftermath ends when the player says so (for example "wake her"); her new cycle then begins with `campaign.py loop`.
+  - **Player knowledge only.** Nothing in an aftermath enters her Knowledge; she never sees it. Secrets shown in it are logged in `secrets/secrets.md` → Revealed Secrets as revealed to the player, not the PC.
+  - **Records.** Aftermath turns are saved with `save`, under a transcript scene heading. `campaign/state.md` keeps the date and place of her death until `loop` runs (the loop log takes the death's date from it). What happens in the erased timeline after her death is recorded in `loops/aftermaths.md` (player-visible), not in the world records, which `loop` restores to the anchor.
 - **Records:** transcripts stay append-only; each loop gets a heading in the chapter ("Loop 3 — waking on day 1 again"). Anchor snapshots, the loop log and per-loop divergence lists live in `loops/` (brief §4, Records). NPC Knowledge rows carry the loop they belong to.
 
 ## Magic and the Supernatural
@@ -225,3 +228,4 @@
 | 2026-11-30 | Session Zero: campaign infrastructure deployed set to Yes by the player. Session Zero complete. | Player |
 | 2026-11-30 | Return by Death engine built (`campaign.py anchor` and `loop`, `loops/` records, tests) under a maintenance grant the player approved. | Player |
 | 2026-11-30 | Magic: radiant energy is especially effective against the undead (wights), not against the Others; wights count as undead for her Divine Smite and Divine Sense (Magic and the Supernatural → Notes). | Player (OOC, chapter 001, exchanges 0006–0007) |
+| 2026-11-30 | Return by Death: aftermath turns after each death, exploring the erased timeline before her new cycle (Return by Death → Aftermath of a death). | Player (OOC, chapter 002, exchange 0031) |

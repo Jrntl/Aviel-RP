@@ -20,6 +20,13 @@
 - **Clues available:** her wings' feathers match the light in her dreams; the heart tree she wakes under; déjà vu in greenseers (Bran later, if he becomes one); dreams of falling through a river of white branches; Hesperiel's evasions about how she died and what came after; the cold roots when she tries to tell (below).
 - **Consequences if revealed:** to her: her trust in Hesperiel breaks or deepens, her choice; the road to the late-game power opens (below).
 
+### The gift of tongues (player addition, 2026-11-30, ch. 002)
+
+- **Truth:** when the old gods gave her a body again, they gave her every **spoken** tongue of this world, not only the Common Tongue: High and bastard Valyrian, Dothraki, the Old Tongue of the First Men and the giants, the tongues of the Free Cities, Ghiscari, the Summer Tongue, Asshai'i, and the oldest: the True Tongue of the children of the forest, and the speech of the Others (cracking ice). The river of the weirwoods remembers every word ever spoken under a heart tree, and the greenseers poured all of it into her as they bound her. Why: a weapon against the Long Night must understand its enemy, and those who might stand with her. It was not chosen with care; it was all of it, as the river holds it.
+- **What it is not:** she does not read this world's scripts (ch. 002, exch. 0018); the gift is of speech and hearing. Exact rulings in `player/character.md` once approved.
+- **Who knows:** the old gods. Not Hesperiel: he does not know its source, and on the night of day 31 he told her he gave it to her (a lie, to keep her trust; he whispered 'Forgive me'). Aviel now believes it was Hesperiel's gift. Tyrion Lannister has witnessed it (High Valyrian, Lyseni).
+- **Clues:** she answers a Dothrak, a Valyrian, a wildling in their tongue without noticing; the leaves of a heart tree may, one day, almost make words; the Others' voices are words to her.
+
 ### Her name, and her parentage (provisional, may be shaped by play)
 
 - **Truth:** her father was **Ormael**, a deva of Lathander who loved a mortal: **Wenna**, a Lower City singer, who died bearing her. Before she was born, Ormael named her soul **Aviel**; the name was spoken over her and she remembered it before she could remember anything. Ormael could not stay in the mortal world; he asked his companion Hesperiel to watch over her. The orphanage named her Nell. Ormael does not know what Hesperiel did at her death.
@@ -75,7 +82,10 @@
 | Plot / consequence | Instigator | Goal | Progress | Next step | Last advanced |
 |--------------------|------------|------|----------|-----------|---------------|
 | The dawn in the flames | Melisandre (Dragonstone) | Read R'hllor's signs | (advanced to day 4: unchanged) In her flames: a girl of pink and gold, a dawn in the north, shadowed by a white tree; she reads it as a sign of the Lord of Light's champion, or of an enemy | Speaks of it to Stannis when the time suits; may send word or seek her later | Session Zero |
-| Her worth | Theon Greyjoy | Undecided: he sees her as priceless to a great lord, and thinks of his father, who sends no letters | A thought only (ch. 001, exch. 0003) | Watches; may speak of her in letters or to anyone who would pay; nothing yet | Ch 001, day 2 |
+| Her worth | Theon Greyjoy | Revenge and profit | She refused his salt-wife offer (night of day 13, ch. 002, exch. 0016) | When the court arrives, sell what he knows of her (the tree, the bag, the eyes, 'back from the dead') to Jaime or Tyrion Lannister | Ch 002, day 13 |
+| The cook who pleased the king | Cersei Lannister | Be rid of her (Maggy's prophecy) | Day 32: interviewed her; offer refused ('until he goes'); ground a cake underfoot; sent for Tyrion | Tyrion pointed her at Theon Greyjoy (a lie); she half believes it | Watch Theon; arrange an 'accident' outside Ned's walls when she can | Ch 002, day 32 |
+| The boy who saw | Jaime and Cersei | Bran must not tell what he saw | Jaime pushed him (day 33); the girl's light mended him and he may wake soon | Cersei visited Bran's room; Jaime silenced Ryman. Cersei watched Jon hold the girl at dawn from the Great Keep (she now sees Jon, not Theon, may be 'he') | Robert offered her the King's healer post; she said 'not now'. Cersei (now sure 'he' is Jon) set Senelle to hire a camp-follower sellsword | The hireling: Sarro, a Myrish sellsword of the progress's camp; plan to fire the library tower at night to draw the guards, then kill the girl and the boy in Bran's room (where she now keeps vigil). **Failed** night of day 35: she put him to sleep; taken alive to the cells under the First Keep; Ned and Catelyn question him | Ch 002, day 35 |
+| Theon's debt | Theon / Tyrion | Theon: a Lannister owes him | Told Tyrion all at the feast | Tyrion decides what to do with it | Ch 002, day 31 |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | Raven arrived day 4; the court is on the kingsroad, under a month away | Arrives about day 30 | Ch 001, day 4 |
 
 ## Off-Screen Developments
@@ -89,6 +99,13 @@
 | Day 3, evening | A Glover rider reaches Winterfell: a Night's Watch deserter (Gared) taken on the Stony Way, held at a holdfast half a day north-east | Winterfell's hall | Canon clock |
 | Day 4, morning | Gared, deserter of the Night's Watch, beheaded by Lord Eddard at a Glover holdfast on the Stony Way; told Aviel he saw the white walkers and thought he saw Ser Waymar get up. On the way home the party finds a dead direwolf and her pups | Ned's party | Canon clock |
 | Day 4, evening | A raven reaches Winterfell: Jon Arryn is dead; King Robert rides north with his court and will arrive within the month. Ned and Catelyn read it in the godswood | Ned, Catelyn, Luwin | The royal progress north |
+| Day 24, dawn | Maester Luwin sends a raven to Archmaester Marwyn at the Citadel: a copy of her map, her written name, and a letter on the grove, tree, eyes, warmth and her claim to have died | Luwin | Luwin's letter |
+| Night of day 31 | Lysa's hidden letter reaches Catelyn via Luwin: the Lannisters murdered Jon Arryn (canon) | Catelyn, Ned, Luwin | Canon clock |
+| Day 32 | Ned accepts the Handship; Sansa to be betrothed to Joffrey; Ned to go south with Sansa and Arya | Court; castle by evening | Canon clock |
+| Night of day 35 | Sarro fires the library tower and enters Bran's room; Aviel's *sleep* drops him; taken alive | Ned, Catelyn, Jory, guards; the castle by morning | Cersei's hireling |
+| Night of day 35 – dawn 36 | Sarro confesses to Ned and Catelyn (grey-silk lion maid, 50 dragons). Cersei, warned by Jaime, has Ser Meryn Trant strangle Senelle and hang her to look like self-murder; Cersei's story: a jealous maid acting alone | Cersei, Jaime (suspects), Meryn | Cersei's hireling |
+| Day 36 | Robert rules publicly the maid acted alone; privately cold to Cersei. Ned beheads Sarro. Aviel refuses the King's healer post and will go north with Benjen and Jon (Robert consents, 'send a raven to me, not the queen') | Court | |
+| Day 40 | The court rides south (Ned Hand, Sansa, Arya); Benjen's company rides north with Jon, Tyrion, Aviel. Cersei, with the girl gone north and of no use to Robert, turns her fear to Bran waking; she means to send word from King's Landing to have the girl watched or worse at the Wall when she can. Theon stays at Winterfell, sour | | Plots |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
@@ -101,6 +118,8 @@
 | The king rides north | King's Landing, before day 1 | Raven to Winterfell; the progress itself; heralds | Lands along the kingsroad | That Robert comes to visit his old friend; that he means to name Ned Hand (rumour at court) | **Reached Winterfell day 4 evening**; the household and Wintertown within days |
 | A strange girl found in the wolfswood | Wolfswood, day 1 | The hunting party; then servants' gossip | Winterfell, day 2: the whole castle (Harwin's tale, then gossip of her arrival); Wintertown next | Grove, bleeding tree, hounds, eyes that shine, porridge | Wintertown and nearby holdfasts within days; Glover's men saw her on day 4, so Deepwood Motte within a week or two |
 | A deserter's tale: white walkers beyond the Wall; the dead lord 'got up' | Gared, Stony Way, day 4 | Ned's party; Glover's men; gossip | Winterfell, a Glover holdfast | Mad talk to most; Aviel believes it | Wintertown and Deepwood within days; Benjen when he comes south |
+| Luwin's letter: a girl from no known land, eyes that burn, a map of no known coast | Winterfell, day 24 | Raven to Oldtown | In flight | Plain account to Marwyn | Oldtown in about two weeks; Marwyn's interest, and possibly Citadel gossip, after |
+| The cook healed the fallen boy with light from her hands | Broken tower, day 33 afternoon | Grooms, guardsmen, kitchen girls, Hodor, a Lannister guardsman; then everyone | The whole castle by nightfall; the court (Cersei, Jaime, Robert, Tyrion) by evening | 'Witch', 'saint', 'the Seven's hand'; the Lannister telling: 'she put him back together' | Wintertown next day; south with the court |
 
 ## Revealed Secrets [persists]
 
@@ -120,4 +139,8 @@
 | Bram Hollis | Dockhand of Baldur's Gate, Bhaal worshipper, her killer | Active Secrets |
 | Wait for Me at the Gate | A Baldur's Gate dockside song: a sailor's wife watches every evening for ships, none his | ch. 001 |
 | Sergeant Brask | Flaming Fist sergeant with one ear who taught her the sword after nearly two years of her watching | ch. 001 |
+| The Mollens' holdfast | A Mollen holdfast at the edge of the wolfswood (named by Catelyn) | ch. 002 |
+| Sarro | Myrish sellsword among the royal progress's camp followers, crooked nose; Cersei's hireling via Senelle. Stats (GM): AC 13 (leather), 27 hp, Dex +3, Wis save +1, two knife attacks +5 (1d4+3), sneak attack 2d6 with advantage, init +3 | ch. 002 |
+| The Crossroads Inn joining | Sarro joined the progress there | ch. 002 |
+| Faerûn (ch. 002) | She climbed the Basilisk Gate tower at 15 (ran the wall circuit thirty times for it); saw a mason fall from the Upper City temple scaffold at 17, healed by Lathander's priests; the Duke's Midsummer feast at 19 (200 sweets); Cook taught her letters for receipts; earlier kisses (a carter's boy, a sellsword); the chandler on the Wide (rope); 'the sergeant's priest' | ch. 002 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

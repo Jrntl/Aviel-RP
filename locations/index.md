@@ -7,3 +7,5 @@
 |          |      |        |               |          |                |
 | Heart-tree grove (wolfswood) | weeping-grove.md | the North | — | Yes | 001 |
 | Winterfell | winterfell.md | the North | House Stark | Yes | 001 |
+| Mole's Town | mole-town.md | the Gift | Night's Watch | No | 002 |
+| The Mollens' holdfast | mollen-holdfast.md | the North | Mollen | No | 002 |
