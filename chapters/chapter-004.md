@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0076, 2026-12-01T18:52:05Z
+- **Last checkpoint:** Exchange 0077, 2026-12-01T19:09:47Z
 - **Gaps:** none
 
 ---
@@ -621,6 +621,174 @@ She did not see it come down.
 <!-- session resumed at 2026-12-01T18:51:41Z | marker-id: resume:d1216193-4c9e-4a5a-a313-0a737267213d | machine restarted (boot id changed); the capture hook kept recording -->
 
 ### Scene 1 — Aftermath of loop 1
+
+#### Exchange 0077
+<!-- exchange: 77 | id: 2d0d0e57-4d68-468e-9102-fa41c28c604d | kind: transcribed | label: needs-review | sha256: f1284ca09fb76319402bfc2092f9e210f5353da36c31e7bd1eea962f7ebfbc68 | time: 2026-12-01T18:53:11Z -->
+
+> **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
+> - Part 2 below was written after a Stop hook blocked the end of the turn. It is recorded exactly, but may be technical text rather than narration; the player decides.
+
+**Player:**
+
+> Continue with the aftermath 
+
+**GM:**
+
+**THE OTHER**
+
+It had watched them come up the valley for a day and a night.
+
+Not with eyes. It had eyes; it used them seldom. It watched the way the cold watches: from everywhere at once, from the frost on every needle and the ice in every stream and the breath going out of every living thing into the air, where the cold took it. Eight of them. Warm things, blood things, men of the wall, with their small hot fires and their small hot hearts going like birds in a cage, coming up the valley as the warm things always came, in the summers, a little further every summer, with their steel and their torches and their stink of smoke. It had watched them a long time. It had watched them for eight thousand years.
+
+And one of them was wrong.
+
+It had known at once. On the first night, in the hollow by the stream, when the warm things huddled round their fire and the cold came down to them as it came to everything; and one of them did not shiver. One of them sat in the cold as a stone sits in water, untouched, and the cold went round her and did not go in. And then she had reached out and taken one of the shivering ones by the hand, and the cold had gone out of him. Not driven out. Not burned out, the way fire drove it, crackling and stinking, leaving ash. Simply gone, the way snow goes from a south-facing slope in spring, quietly, as though it had never been.
+
+It had not seen that before. Not in eight thousand years.
+
+So it had watched. And it had let them come. It had let them find the boy-lord's broken steel in the clearing, and follow the dead to the hollow, because it wished to see what she would do. And she had done the thing that no warm thing had done since the children of the forest still sang in the hills, since before the wall, since before the long wrong: she had made a light.
+
+Not fire. It knew fire; it hated fire, as it hated summer and smoke and the slow creeping warmth that ate the north year by year. This was not fire. Fire burned. This had come out of her back in two great sheets, white and rose and gold, like the sky in the moment before the sun, and had lit the hollow, and had not burned anything at all; and the dead had flinched from it. The dead, which feared nothing, which had no fear left in them to have. They had flinched from it as the living flinch from a blade.
+
+And when she struck them, with it in her steel, they went down. And they did not get up.
+
+It had stood among the trees on the ridge above the hollow and watched her put its dead down, one, two, five, six, with her small face wet and her small hands steady; and it had felt something that it did not have a word for in its own tongue, which had a great many words for cold and dark and stillness and very few for anything else. Something that moved, inside it, the way ice moves on a lake when the first warm wind comes over it in the spring.
+
+Now it knelt beside her in the snow.
+
+She was dying. It knew dying; it was the oldest thing it knew. The warm blood was going out of her into the snow, red, so red, the only colour in the hollow; and the light was going out of her wings, feather by feather, from the tips inward, until they were only white; and the small hot bird-heart in her chest was slowing, slowing, and would soon be still. It had watched ten thousand warm things die. It had made most of them.
+
+It looked into her face. Into her eyes, which were not like the eyes of the warm things. Gold, burning, going dim.
+
+"*Warm,*" it said. It had not meant to speak. It had not spoken to a living thing since the Pact was made, since the children broke faith and the First Men built their wall and the long night ended and the long wrong began. "*She is warm. And she does not burn.*"
+
+It touched her face. Gently. It did not know why. Its touch should have frozen her; its touch froze everything, flesh and steel and stone, the boy-lord's sword had flown apart at a stroke of its blade. Her cheek did not freeze. Her cheek was warm under its fingers, warm as the inside of the earth, warm as the first day of spring, and the warmth did not burn it, and did not drive it back. It only was.
+
+"*What are you?*" it asked her.
+
+And she looked up at it with her dimming gold eyes, and opened her mouth, as though to answer. As though she had *understood.*
+
+Then the breath went out of her, warm, a little white cloud, rising up between them into the cold. And did not come again.
+
+The Other knelt in the snow beside her for a long time.
+
+Round the hollow, the dead stood still, waiting. The fire in the pit burned down. On the far side of it, the last of the warm men, the big slow bearded one who had been her shield, came at it with a roar and a sword and a torch, and it rose, and turned, and put him down with a single stroke of its pale blade, almost without looking; and the big man fell in the snow, and lay still, and his small hot heart stopped.
+
+The Other looked down at him. Then at the girl.
+
+It could raise them. All of them. It could raise the big bearded man, and the clever thin one with the sharp tongue lying across the fire pit, and the one-eyed tracker, and the lord's brother, the Stark, lying face down by the goat pen with his sword still in his hand; it could raise them and send them walking south to the wall, as it had sent others, to stand in the dark below the ice and wait, as the dead waited, as the cold waited, for the summer to end.
+
+It raised the bearded one, and the clever thin one. They got up out of the snow with their blue eyes open and stood waiting, and it sent them south, toward the wall, and they went.
+
+The Stark, it did not raise. When it turned to look for him, by the goat pen, he was not there. There was only a long smear in the snow where something had dragged him into the trees, and a single black feather, lying on the white, that had not been there before.
+
+The Other looked at the feather for a long time. Then it looked away.
+
+And the girl it did not raise either.
+
+It did not know why. It knelt beside her in the snow with her warm blood all round it and looked at her face, and at the white wings spread on the snow, dull now, only feathers; and it thought of what it would be to raise her, and send her walking with blue eyes and a cold empty face and a light that would never come out of her again; and the thing inside it that had moved like ice in the spring moved again, and it did not.
+
+Instead it gathered her up out of the snow, wings and all, as a man gathers up a child that has fallen asleep by the fire. She weighed nothing. Her body was still warm. It did not burn.
+
+And it carried her away north, into the trees, into the dark, toward the places where the warm things had never been and the ice went down and down into the heart of the world; and the dead stood in the hollow where it had left them, round the dying fire, and watched it go.
+
+---
+
+**LARK**
+
+He did as he was told.
+
+That was the thing he would remember, afterward, every night, for the rest of his life. That he did as he was told. Ser Benjen had said *if anything comes up the slope that isn't one of our own, you ride for the Wall and you don't look back,* and Lark had sat on the ridge in the dusk with Garth and the garrons and a lit torch in his hand, and watched the hollow below go up in light, a great impossible rose-gold light, like dawn come down out of the sky into the dark, with wings in it; and heard the screaming; and seen the fires go up, one after another; and watched, with his heart in his throat and his torch shaking in his hand, as the light went out.
+
+And then something came up the slope.
+
+He did not see what. A shape. Two shapes. Moving through the trees below the ridge toward them, stiffly, quickly, the way no living man moves, with two points of blue light where their faces should be. And Garth had said, in a voice like a stranger's, *Lark,* and then, *go,* and then they were on the garrons and riding, the two of them, south, through the dark, through the trees, with the spare horses running loose behind them and the blue lights coming after, and Lark had not looked back. He had not looked back once. He had been told not to.
+
+They rode three days. They did not sleep. They did not stop except to change horses, and the third time they stopped, Garth's garron went down under him with its heart burst, and they rode on double. On the third night they came to the Wall, and Lark beat on the gate of the tunnel with his fists until his hands bled and the brother with the lantern came; and he stood in the light of the lantern, shaking, with Garth half-dead across the saddle behind him, and could not say anything at all.
+
+Then he said: "They're dead. All of them. Ser Benjen. Hake. Othor. All of them." He swallowed. "And her."
+
+---
+
+**JON**
+
+He was on the Wall when the horn blew.
+
+He had been on the Wall every night since she rode out. Not on watch; he was not sworn, he had no watch. He went up anyway, every night, after the bell, up the long switchback stair in the dark with Ghost at his heels, and stood at the top in the wind with his hands in his armpits and looked north. He did not know what he was looking for. A fire, perhaps, a long way off. A light. Ser Alliser had caught him there on the second night and set him to chipping ice off the stair for a fortnight for it. He did not care. He chipped ice off the stair all day and went up it all night.
+
+So he was on the Wall when the horn blew, one long note, out of the dark below the tunnel gate: *rangers returning.* And his heart turned over in his chest. And he was down the stair before the note had died, all of it, seven hundred feet, in the dark, with Ghost running ahead of him, taking the turns so fast he slipped twice and caught himself on the rail and did not even feel it.
+
+There were two garrons in the yard by the tunnel mouth. One was down on its knees in the frozen mud with its sides heaving. The other stood with its head hanging and its legs shaking, and on its back was Garth, slumped, grey-faced, unconscious; and beside it, holding the bridle, white as milk in the torchlight with his hands bloody to the wrist, was Lark.
+
+Only Lark.
+
+Jon stopped running.
+
+Men were coming out of the buildings, from the hall and the barracks and the Lord Commander's Tower, with torches, half dressed, shouting. Somebody had Lark by the shoulders. Somebody was pulling Garth down off the horse. The Old Bear was coming down the steps of his tower in his bedrobe with his raven on his shoulder, shouting *where are the others, where's Benjen,* and Lark was shaking his head, and shaking his head, and could not seem to stop.
+
+Jon did not hear what Lark said. He saw his lips move. He saw the Old Bear's face change. He saw Pyp, at the edge of the torchlight, put both his hands over his mouth. He saw Grenn, behind Pyp, turn and look at him, at Jon, across the yard; and saw Grenn's big slow kind face crumple, all at once, like a child's.
+
+He did not need to hear.
+
+He stood very still in the frozen yard under the Wall with the torches going round him and the shouting going round him and Ghost pressed hard against his legs, and did not move, and did not speak, and did not feel anything at all. Nothing. As though the cold had got in, at last, after all these years, all the way to the middle of him, and frozen everything there solid.
+
+*Come back. You swore.*
+
+Somebody was standing beside him. He did not look. It was Lark. Lark had come across the yard, somehow, out of the crowd, and was standing in front of him with his bloody hands hanging at his sides and his face wet and white; and he was holding something out. Something small. In his palm.
+
+"She dropped this," Lark said. His voice was nothing. "On the ridge. Before. When she got down off her horse. It fell out of her belt. I picked it up. I meant to give it back." He swallowed. "I didn't get to."
+
+Jon looked down.
+
+It was a little wooden wolf. Sitting up, with its tail curled round its feet. Rough work, a boy's work, done with a belt knife over three evenings in the kennels at Winterfell by a bastard who did not know any other way to say a thing he was not allowed to say.
+
+He took it. He held it in his hand. It was cold.
+
+He had never once felt it cold before. Not in her hand. Not in her apron pocket, when she took it out on the kitchen step to turn it over and over while she thought. It had always been warm, warm as she was, warm as bread from the oven. He held it in his palm in the freezing dark under the Wall and it was cold as the ice, as cold as everything else in the world.
+
+He closed his hand round it.
+
+And then, at last, at the very bottom of the cold, something cracked.
+
+---
+
+((OOC: That's the first stretch of the aftermath: the hollow and the night, then three days later at Castle Black. Here's how far I'd propose to take it from here; you steer:
+
+- **The next few days at Castle Black:** Mormont, Aemon, Jon in the days after; Thorne; the recruits.
+- **The news going south:** a raven to Winterfell and to Ned in King's Landing. And her letter, still with Tyrion on the road, reaching the King after she's dead.
+- **The dead coming home:** in the books, two of Benjen's men come back to Castle Black as the dead, some time later. In this timeline that's Othor and Jafer.
+- **Further, if you want it:** moons ahead, how the North and the realm go on without her.
+
+Tell me how far, and whose eyes, or say **wake her** when you've seen enough.))
+
+**GM — part 2, continuation after a Stop hook (player review required; may be technical text, not narration):**
+
+((OOC: The engine has stopped me from saving, so I need you for a moment. This is two gaps in the tooling, not a story problem, and I'm partly to blame for one of them.
+
+**What happened** (`git diff`, uncommitted):
+1. **`chapters/chapter-004.md`:** +2 lines. Just the heading `### Scene 1 — Aftermath of loop 1`, added by the engine's own `scene` command, as the new aftermath rule says to do. But `scene` writes the heading without committing it, and the integrity check then treats it as an unauthorized change to a transcript. That's a bug in the engine.
+2. **`loops/aftermaths.md`:** +11 lines. My log of this aftermath:
+   - what happened in the hollow after her death;
+   - Lark and Garth's flight;
+   - Jon and the wooden wolf;
+   - the secrets shown, logged as player knowledge only.
+
+   When we added the aftermath rule, I updated `CLAUDE.md` and the play skill but forgot to add this file to the engine's list of records the GM may edit during play. My oversight.
+3. `secrets/secrets.md` (+1/−1) is fine; that one is allowed.
+
+None of this touches the story text. Exchange 0077 (the aftermath you just read) is still safe in the capture buffer and will be saved once this is fixed.
+
+**The fix I propose** needs a short maintenance grant: 30 minutes, three named files, with your approval at the permission prompt:
+- `scripts/campaign.py`:
+  - add `loops/aftermaths.md` to the records the GM may edit during play;
+  - make `scene` commit its heading the way `save` does.
+- `chapters/chapter-004.md` and `loops/aftermaths.md`: to keep the two changes above. The scene heading is engine-written; the log is the record the rule requires.
+
+Then I commit, revoke the grant, re-run the integrity check, and save. Reply **"approve the fix"**, or tell me to undo the two changes instead. If I undo them, the aftermath log would be redone later by proposal, and the scene heading would be dropped.))
+
+<!-- /exchange 0077 -->
+
+<!-- session resumed at 2026-12-01T19:07:43Z | marker-id: resume:8de9c309-da52-4b16-b97d-428aed0649cd | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
