@@ -1,0 +1,33 @@
+# Maester Aemon
+
+- **Full name / titles:** Maester Aemon (Targaryen), maester of Castle Black
+- **Canon or original:** Canon
+- **Age:** 102
+- **Status:** Alive
+- **Current location:** Castle Black, the maester's tower below the rookery
+- **First appeared:** Chapter 003
+
+## Appearance
+
+Blind, ancient, frail; chain of many metals (book canon).
+
+## Motivations
+
+- **Current agenda:** shelter the girl in his tower; learn what she is; keep her tongues secret.
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|---|---|---|---|
+| Knows | Benjen's account of her (grove, Gared, Bran, the knife, the hanged maid, the King's refused offer) | Ch. 003, exch. 0059, day 53 | 1 |
+| Knows | She is warm as spring sun to his blind senses; warmed his cold hands in hers; answered his High Valyrian in a purer High Valyrian than his own ('Cook said I was born with a coal in my belly') and did not know she did it ('The little lord said I wasn't to') | Ch. 003, exch. 0059 | 1 |
+
+## Relationship to the PC
+
+- **Attitude:** Protective, moved (thought of Egg)
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---|---|---|
+| 003 | Ruled she stays, in his tower; Clydas to the rookery | Her warmth; the old tongue |

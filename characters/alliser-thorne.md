@@ -19,3 +19,5 @@ Lean, hard, sour (canon)
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |---|---|---|---|
 | Knows | Day 53, midmorning: the girl rode into Castle Black with Benjen's rangers, Jon Snow, a white wolf and Tyrion Lannister; pushed back her hood to look at the Wall; hair, gold eyes, beauty; blushed scarlet and said 'Hello. I'm sorry. I'm the new cook.' Thorne called her a whore; Jon and Ghost stared him down; Mormont: 'Benjen. What in the seven hells have you brought me?' | Ch. 003, exch. 0058 | 1 |
+| Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
+| Knows | Spoke low into Jon Snow's ear after the flogging (a taunt about her) | Ch. 003, exch. 0059 | 1 |

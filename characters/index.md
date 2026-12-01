@@ -61,3 +61,5 @@
 | Jeor Mormont | jeor-mormont.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Toad | toad.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Halder | halder.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Maester Aemon | maester-aemon.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Clydas | clydas.md | Night's Watch | Alive | 003 | 003 | Canon |

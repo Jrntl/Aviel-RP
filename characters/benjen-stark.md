@@ -39,6 +39,8 @@ Wry, direct.
 | Knows | Day 44 dusk: Cutjack Dunne dragged her by the hair at the stream; she threw him in; Ghost pinned him; Jon nearly killed him; she said 'I think he only wanted my bag… I'm sorry I threw him in'; Yoren knocked out Dunne's teeth, chains him at night, will give him to the Old Bear | Ch. 003, exch. 0055 | 1 |
 | Knows | Day 47: she would cook and put the dead down; needs oil, people who stand close, take heads and hands ('The hands keep going'); twice in the crypts, six the first time, more the second; lost Tam and Berric | Ch. 003, exch. 0057 | 1 |
 | Knows | Told Jon: train a year, then say the words at the weirwood with her watching — 'Can you do that?' Jon: 'I don't know' | Ch. 003, exch. 0057 | 1 |
+| Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
+| Knows | Heard her answer Aemon in an unknown tongue | Ch. 003, exch. 0059 | 1 |
 
 ## Relationship to the PC
 

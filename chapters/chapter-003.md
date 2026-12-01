@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0058, 2026-12-01T14:10:56Z
+- **Last checkpoint:** Exchange 0059, 2026-12-01T14:34:36Z
 - **Gaps:** none
 
 ---
@@ -763,6 +763,159 @@ And the raven on his shoulder spread its wings, and bobbed its head, and croaked
 <!-- /exchange 0058 -->
 
 <!-- session resumed at 2026-12-01T14:10:27Z | marker-id: resume:f50f06c6-eb07-4b7f-8b3c-338714bb6a92 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0059
+<!-- exchange: 59 | id: e642fe80-dcc6-4f85-8b9f-b42f377637a4 | kind: transcribed | label: jsonl-match | sha256: d6d8e0201aee4b7d30b7aee0e53f08b9aa8a379d246683d4b0bb4bbe66ccccd0 | time: 2026-12-01T14:12:09Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**MORMONT**
+
+The Lord Commander of the Night's Watch had held his office for eleven years, and in that time he had dealt with a great many things he had not wanted. Deserters. Wildling raids. Lords who sent him their thieves and their halfwits and called it service. A king who had not answered a raven in three years. A Watch that had dwindled from ten thousand men to under a thousand, holding a hundred leagues of ice with castles falling in round their ears. He had dealt with all of it. He was a Mormont of Bear Island, and Mormonts dealt with things.
+
+He did not know how to deal with this.
+
+"She refused the King," he said. "Refused him. To his face."
+
+"She refused the King," said Benjen Stark. He was standing by the window of the solar with his arms folded and his face grey with tiredness, as Jeor had seen it a hundred times after a long ranging. "A tower in the Red Keep, and a hundred dragons a year, and Robert's own protection. And came here instead. To cook."
+
+"Then she's mad."
+
+"She's not mad." Benjen shook his head slowly. "I thought so too, my lord, at first. I've ridden beside her for thirteen days. She's simple, maybe. Not stupid. Simple, the way a child's simple. She believes what you tell her. She says what she thinks. She doesn't know a jest when she hears one, half the time, and when she does she's so pleased about it you'd think she'd found gold." He paused. "And she knows the dead, Jeor. Knows them. The way I know the haunted forest. I've heard her talk. She talks about putting down the dead the way Hobb talks about mutton. As though she's done it a hundred times."
+
+"She says she's done it."
+
+"She says she's done it twice."
+
+Jeor Mormont grunted. On his shoulder, the raven shifted its feet and muttered *corn.* He scratched it under its beak without looking.
+
+"Gared," he said. "Royce. The wildlings running. The horses coming back without their riders." He did not say the rest: the dreams he had been having, the cold ones, in which he stood alone on top of the Wall in the dark and looked north and saw things moving in the snow. He did not tell anyone about those. "And now *this.* A girl with a face like a sept window and hair you could see from Eastwatch, who says she can put the dead down, and makes stew good enough to make Hake cry, and has a hundred men of my Watch standing in the yard with their tongues hanging out like dogs in summer." He turned on Benjen. "Do you know what you've done? Do you know what Thorne's saying? What every man in the barracks is saying, by now?"
+
+"I know what they're saying."
+
+"And the one in chains. Dunne. You brought me a man who's already laid hands on her, before she's so much as seen the Wall—"
+
+"Yoren brought you a man who laid hands on her," said Benjen evenly. "And who got thrown in a stream for it, by her, and stood on by a direwolf, and very near cut in half by my nephew. And Yoren gave him the back of his hand for good measure." A pause. "And he'll not be the last, Jeor. That's why I brought him to you in chains. So that every man in the castle sees what comes of it."
+
+The Lord Commander paced. The boards creaked under him. Outside the shutters, the wind was coming down off the Wall in long cold gusts, rattling them.
+
+"Mole's Town," he said at last. "She can cook in Mole's Town. There's a tavern. The whores'll make room for her, they always need hands. She can be a mile off, where the men can go and look at her on their own time and their own coin, and not under my roof."
+
+"In Mole's Town," said Benjen, "she'll be dead or worse inside a fortnight. You know it. I know it. There's no law in Mole's Town but what the brothers make, and the brothers who go there aren't going for the law."
+
+Jeor knew it. He had known it when he said it. He stopped pacing and stood by his table, glowering, with his fists on the wood.
+
+"Then what in the seven hells do you want me to do with her?"
+
+The voice that answered did not come from Benjen. It came from the chair by the fire, soft and dry and very old.
+
+"Bring her up," said Maester Aemon. "I should like to meet her before you decide anything at all."
+
+---
+
+**AEMON**
+
+He heard her before the door opened. Light footsteps on the stair, so light they were almost a child's; and then a pause on the landing, and a soft murmured voice, a young woman's, apologising to someone, he thought to the guard, for treading on his foot. Then the door, and Jeor's steward saying *the girl, my lord,* and the footsteps coming across the boards toward the fire, and stopping a little way off.
+
+And the warmth.
+
+He felt it before she spoke. He would think about that afterward, a great deal, in the long cold nights in his rooms below the rookery with the ravens muttering overhead. He was a hundred and two years old and he had been blind for nearly seventy of them, and in that time he had learned to feel the people in a room the way a man with eyes sees them: as warmth, as presence, a faint pressure on the face and the hands, like candles across a dark hall. Most people were faint. Jeor was a banked hearth, solid and steady. Benjen was a ranger's fire, low and watchful. The girl was neither. She stood six feet from his chair and he felt her on his face, on the backs of his hands and the lids of his useless eyes, like the sun through a window on a spring morning. Warm and gold and close.
+
+He had not felt the sun on his face like that since he was a young man in Oldtown, sitting in the window of the Citadel's library with a book in his lap and his whole life before him.
+
+"Hello," said a voice. Low and husky and very shy; he could hear the shyness in the way she swallowed before the word. "I'm Aviel. They said you wanted to see me. I'm sorry I'm— my hair's not— they all saw it, in the yard. I didn't mean to. I forgot. I'm sorry."
+
+"There's nothing to be sorry for, child," said Aemon. "I didn't see it. I don't see much of anything, these days." He held out his hand toward the warmth. "Will you come here? Closer. So I can know you a little."
+
+She came. He heard her hesitate, and then kneel, on the boards beside his chair, without being asked, so that her face would be level with his own; and her hand came into his. Small and calloused and warm, warmer than any hand had a right to be, warm as a loaf from the oven. He held it in both of his, which were cold and dry and spotted with age, and felt the calluses at the base of her fingers, a swordsman's calluses, and the old ridge of a burn on the inside of the wrist.
+
+"You're cold," she said, with sudden concern. "Your hands. They're very cold. Should I get you a blanket? Or something hot? I could make you something hot. I'm a cook."
+
+"I'm always cold," said Aemon. "I'm very old. It comes with it."
+
+"Oh." A pause. And then, quite simply, she put her other hand over his, so that his old cold hands were held between her two warm ones, and left it there. "There," she said. "That's better. Isn't it?"
+
+It was. Gods help him, it was.
+
+He sat a moment with her hands round his and the warmth of her on his face, and thought, for no reason he could name, of his brother. Not Egg the king. Egg the boy. Egg at nine, in the yard of the Red Keep in the summer, with his head shaved bald as an egg and the sun on it, laughing, sitting on Aemon's knee to be told a story in the tongue of their house, because their grandfather the king had said that a dragon who could not speak the dragon's tongue was no dragon at all.
+
+He had not spoken High Valyrian aloud to a living soul who could answer him in it in thirty years. Not since the last maester at Eastwatch who had the old tongue had died, and been burned. He did not know why he did it now. Perhaps it was the warmth. Perhaps it was Egg. Perhaps he was only very old, and very cold, and had been alone in the dark a very long time.
+
+"*Your hands are warm, little one,*" he said softly, in the tongue of the dragonlords. "*As warm as summer. Where did you find such warmth, so far north?*"
+
+And she answered him.
+
+In High Valyrian. Not the High Valyrian of the Citadel, learned from books by men who had never heard it spoken by anyone who spoke it in the cradle. Not his own, either, which he had learned at his grandfather's knee and was told was the purest in Westeros. Purer. Older. Every vowel shaped as the scrolls said vowels had been shaped in the Freehold before the Doom, every word set in its place with a cadence he had only ever seen described, never heard; and she said it, kneeling on Jeor Mormont's floorboards with his old hands held between hers, as easily and simply as a child says good morning:
+
+"*I've always been warm, Maester. Since I was little. I don't know why. Cook said I was born with a coal in my belly.*"
+
+Aemon Targaryen did not move.
+
+He sat in his chair by the fire with the girl's hands round his, and the warmth of her on his face like spring sunlight, and the sound of the old tongue, his tongue, the tongue of Aegon and Rhaenys and Visenya, of Daeron and Baelor and Egg, of every king and queen of his blood for three hundred years, still in the air of the cold room like the note of a struck bell. He thought he had perhaps stopped breathing. He was not sure.
+
+Across the room, he heard Jeor shift his weight, and say, impatiently: "Well? What's she saying? What tongue is that?"
+
+He heard Benjen say nothing at all.
+
+And he heard the girl, very softly, in the Common Tongue, in sudden distress: "Oh. Oh, I did it again, didn't I? The little lord said I wasn't to. I didn't mean to. You spoke to me in it, and I just—" Her hands tightened on his. "I'm sorry. I don't know how I do it. I don't even know I'm doing it, until somebody's face goes strange."
+
+*Somebody's face goes strange.* Aemon felt his mouth move, and did not know whether it was a smile.
+
+"Jeor," he said, without turning his head. "She's to stay."
+
+"Aemon—"
+
+"She's to stay. In my tower. Under my roof, in the room below mine, where Clydas sleeps when I'm ill; he can sleep in the rookery with the birds. Any man who wants her will have to come through my door to get to her, and up my stair, and past my ravens, and I don't believe there's a man in this castle who'd dare." He held the girl's warm hands between his cold ones. "She can cook for Hobb by day, if Hobb will have her, and Hobb will have her or I'll know the reason. And she can come up my stair at night, and sit with an old man by his fire, and keep his hands warm." He paused. "And you'll tell your brothers, Jeor, all of them, in the yard, before supper: that any man who lays a hand on her answers to you, and to me, and to the Wall."
+
+There was a long silence.
+
+"You're very sure," said Jeor Mormont at last. Gruffly. But Aemon had known him eleven years, and he heard what was under it.
+
+"I am a hundred and two years old," said Maester Aemon, "and I have been sure of very few things in my life. I am sure of this."
+
+---
+
+**MORMONT**
+
+He told them before supper, as Aemon had said.
+
+He called the whole castle into the yard: every brother who was not on the Wall, rangers and builders and stewards, the recruits from the practice yard, Hobb from his kitchens, Noye from his forge, Thorne from wherever Thorne went to sulk; two hundred men, near enough, in their blacks, standing in the cold under the grey Wall in the last of the light. He stood on the steps of the King's Tower with his raven on his shoulder and looked down at them. And in the middle of the yard, in front of them all, where every man could see, Yoren's man Dunne knelt in his chains in the frozen mud with his shirt stripped off his back.
+
+The girl was not there. Jeor had seen to that. She was in the maester's tower, with Aemon and Clydas and two of Benjen's rangers at the door. Jeor did not want her seeing this. He was not certain she would understand it, and he was very certain he did not want to explain it to her.
+
+The Stark bastard was there. Jeor marked him at once: standing at the edge of the recruits with his white wolf at his side, very still, with his long face set like stone and his eyes on the man in the mud.
+
+"You all saw her," said the Lord Commander. His voice carried; it always had. "This morning. Every one of you. I saw your faces. I saw what was in them." He let that sit. "She's a cook. She'll work in Hobb's kitchens. She'll sleep in Maester Aemon's tower, under his roof and his protection, and mine. She's here because the First Ranger asked it, and Lord Eddard Stark asked it, and I've said yes." He looked along the rows of faces, black-bearded and grey-bearded and beardless, hard and soft and stupid and sly. "And this man knelt here put his hand on her on the road. Grabbed her by the hair and dragged her toward the trees. Before he'd so much as seen the Wall."
+
+A murmur went through the yard. Jeor let it go, and die.
+
+"He's not sworn," he said. "Not yet. So I can't hang him for it, not by the law of the Watch. He'll take thirty lashes, here, now, where you can all watch. And then he'll go to Eastwatch, on the first boat, and say his words there, and never set foot in Castle Black again while I live." He looked down at Dunne. "He's lucky. He'll be the last man who is."
+
+He lifted his head, and raised his voice, so that it rang off the face of the Wall.
+
+"*Hear me.* Every man of you. Sworn brother or green boy, ranger or steward or builder or cook. Any man of the Night's Watch who lays a hand on that girl, any hand, for any reason, without her leave, will hang. From the top of the Wall. By my order. I'll do it myself, and I'll not ask his name first." He let the silence stretch. "That's not a threat. That's the law of Castle Black, from this hour. Does any man here not understand it?"
+
+Nobody spoke. Two hundred men of the Night's Watch stood in the cold yard in silence, and the wind came down off the ice, and the raven on Jeor's shoulder shifted its feet.
+
+Then the Lord Commander nodded to Donal Noye, who had the whip; and Noye stepped forward; and Jeor Mormont made himself stand on the steps and watch every one of the thirty strokes, as he always did, because a commander who could not watch his own justice done had no business ordering it.
+
+When it was over, and they had dragged Dunne away, and the yard began to break up into the dusk, Jeor looked for the Stark boy again. He was still there, at the edge of the recruits, very still. He had watched every stroke too. His face had not changed once.
+
+But as the men went past him into the hall, Jeor saw Ser Alliser Thorne go by, and stop, and lean close, and say something into the boy's ear, low, with a thin smile. Jeor could not hear what it was. He did not need to. He saw the boy's face go white, and his hand close on his sword hilt, and stay there, and not draw.
+
+And he saw the white wolf, at the boy's side, turn its head and look at Thorne's back as Thorne walked away; and look; and look, with its red eyes, all the way across the yard and up the steps and into the hall, until the door closed.
+
+On Jeor's shoulder, the raven made a low, rusty sound, like a laugh.
+
+"*Snow,*" it said.
+
+<!-- /exchange 0059 -->
+
+<!-- session resumed at 2026-12-01T14:32:11Z | marker-id: resume:1ccd72b0-d888-40cc-bd1e-ace64542cb93 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

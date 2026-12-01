@@ -81,6 +81,8 @@ House Stark; Robb above all.
 | Believes | She doesn't know what Dunne wanted; she has seen a face like his before, the last thing she saw when she died | Ch. 003, exch. 0055 | 1 |
 | Knows | Rode at her side, guarded her after the stream; she told him 'I'll keep Hake's knife… I won't go to the stream alone'; Benjen's question about the words | Ch. 003, exch. 0057 | 1 |
 | Knows | Night of day 50, middle watch: showed her the Ice Dragon ('That one's mine, now… It's the first one I know'); she leaned back against him; 'I can't think of anything to say to you either' | Ch. 003, exch. 0057 | 1 |
+| Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
+| Knows | Thorne said something in his ear after the flogging; he gripped his sword and did not draw | Ch. 003, exch. 0059 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
