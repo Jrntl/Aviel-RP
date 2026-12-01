@@ -16,3 +16,4 @@ Ranger, black-bearded, few words (canon)
 | Knows | Rides with the girl from Winterfell; she cooks for the company; the stream incident (day 44) | Ch. 003 | 1 |
 | Knows | Watched over her after the stream; watched Tyrion's letter lessons at the fire | Ch. 003, exch. 0057 | 1 |
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
+| Knows | Stayed at Castle Black (not on Benjen's ranging, per C2) | Ch. 003 | 1 |

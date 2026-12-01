@@ -61,8 +61,9 @@
 | # | Anchor | Status |
 |---|--------|--------|
 | 1 | The first moment she wakes after being found by the hunting party in the wolfswood (exact place and hour fixed by play; the snapshot is taken then) | **Current** from that moment |
-| 2 | Provisional: the morning after the royal court's arrival at Winterfell (the day after the welcome feast) | Planned; moves only if play makes another turning point fit better |
-| 3 | Provisional: the morning after Bran's fall, or after whatever event takes its place | Planned |
+| 2 | The morning after the welcome feast (day 32) | Set (anchor-02) |
+| 3 | The morning after Bran's fall (day 34) | Set (anchor-03) |
+| 4 | The ranging party passes through the Wall at dawn, day 55 (after Jon's kiss at the tunnel gate) | Set at the turning point (anchor-04) |
 
 - An anchor moves only forward, and only at turning points the GM sets here before they are reached.
 

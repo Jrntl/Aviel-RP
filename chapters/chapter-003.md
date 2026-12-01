@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0066, 2026-12-01T15:58:36Z
+- **Last checkpoint:** Exchange 0067, 2026-12-01T16:36:03Z
 - **Gaps:** none
 
 ---
@@ -1619,6 +1619,167 @@ It needs one small retcon: Benjen's departure at dawn (exchange 0064) is rewritt
 Which do you want: A, B or C?))
 
 <!-- /exchange 0066 -->
+
+#### Exchange 0067
+<!-- exchange: 67 | id: 5f2712a1-0699-4705-ae8e-edaf1e2b2de1 | kind: ooc | label: captured | sha256: 8a1d044d0ae95b9c89dce85fb3d9509bf78be4a00ddd2385f450afde791aabba | time: 2026-12-01T15:59:38Z -->
+
+**Player:**
+
+> ((I think a good possible roadmap would be (a) for now. Maybe if she dies, something different will happen if she doesn't die, she comes back even more positive that the kings needs to send people. At the point, Robert's death might be approaching (you keep track of those things)
+>
+> She mught go south or she might stay at the wall or she mught not go back to the wall because of her contact with the others. I want to say
+>
+> The others cannot be simply purely evil "oh destroy all mankind" they must be grey and have their reasons. This is on theory territory, up to GM))
+
+**GM:**
+
+((OOC: Agreed: **A**, with the swap. Bedwyck and Black Jack stay at Castle Black, and Benjen's party is Hake, Othor, Jafer Flowers, three unnamed rangers, and her. Your roadmap is noted, kept loose and driven by the fiction.
+
+**On the Others:** I agree, and I've settled their nature privately. They're grey, with reasons and grievances of their own, not a horde. That stays behind the screen and surfaces only through play. I'll say one thing, because it's already on your side of the screen: she understands every tongue in this world, and they have one.
+
+Here is the rewritten departure, replacing the scene at the tunnel mouth.))
+
+---
+
+**BENJEN**
+
+She came to him on the night before he rode, at the hour of the owl, while he sat alone in the armoury oiling his mail by the light of one candle; and she stood in the doorway in Lady Catelyn's grey cloak with her hood up and her hands knotted together in front of her, and he knew, before she said a word, what she had come to ask.
+
+"No," he said.
+
+She blinked at him. "I haven't said anything yet."
+
+"You were going to ask me to take you north. Beyond the Wall. Tomorrow." He did not look up from the mail. "No."
+
+She was quiet a moment. Then she came into the armoury, and sat down on the bench across from him, on the other side of the candle, and folded her hands in her lap, and looked at him. Not at the floor, the way she looked at the Old Bear, going red. At him. With her gold eyes, steady, in the candlelight.
+
+"The boy lord got up," she said.
+
+Benjen's hands stopped on the mail.
+
+"Gared said so," she said. "In the mud. Before Lord Eddard took his head. He said he was running, and he looked back, and he saw the boy lord get up." She was speaking slowly, carefully, the way she did when a thing mattered to her, as though she were laying out bowls on a table one at a time. "If you find him, Lord Benjen, and he's dead, he might not stay dead. And if he gets up, your rangers won't know what to do. They'll think he's a man. They'll try to talk to him, or help him, or cut him, once, and wait for him to fall down." She swallowed. "He won't fall down. That's how you lose people. That's how we lost Tam and Berric. They thought it was a man."
+
+He set the mail down on the bench beside him, very slowly.
+
+"I know what to do," she said. "Nobody else on the Wall does. You said so. The maester says so. I'm not very clever and I get lost and I can't ride very well and I'll probably be cold, everyone says I'll be cold, though I never am. But I know what to do when they get up." She looked at him. "So I should go where they might be. That's all. That's why."
+
+Benjen looked at her across the candle for a long time.
+
+He thought about the thing at the edge of the haunted forest last winter, at dusk, that had moved like a man and was not one, and turned its head toward him across the snow. He thought about Waymar Royce's horse, coming back to the Wall alone with its eyes white all round. He thought about Gared, forty years a ranger, weeping in the mud of a holdfast yard. He thought about the six men he was taking with him in the morning, good men, men he had ranged with for years, who would draw their swords on whatever they found out there and expect it to fall down.
+
+And he thought about Jon. Jon, who had asked him that same evening, in the yard, white-faced and stiff, to take him too; and whom he had refused, because the boy was not sworn, and because a ranging was no place for a green recruit, and because Ned would never forgive him.
+
+"You'd leave him," Benjen said quietly. "My nephew. You came a thousand leagues to be near him, and you'd leave him here, for a moon, maybe more, to go into the haunted forest with six crows looking for a dead man."
+
+She went red then. All at once, from her hood to her collar, the way she always did when anyone so much as said Jon's name. She looked down at her hands.
+
+"I promised Lady Catelyn I'd look after him," she said, very low. "If the dead are getting up, the best way to look after him is to know. And to stop them. Before they come to the Wall." She looked up again, and her eyes were wet, and very stubborn. "He'd go, if you'd take him. He'd go, for the same reason. You know he would."
+
+He did know. That was the trouble.
+
+Benjen sat a long while in the candlelight with his hands on his knees. Then he got up, and took the candle, and said: "Come. We'll ask the Old Bear. And if he says no, it's no, and you'll not ask me again."
+
+---
+
+**MORMONT**
+
+He did not say no.
+
+He wanted to. He sat in his bedrobe in his solar at the top of the King's Tower, roused from his bed by his First Ranger with a candle and a girl in a grey cloak, and listened to the pair of them, and every particle of sense he had told him to say no and send the both of them to bed. A woman beyond the Wall. A girl, in the haunted forest, with six rangers and a direwolf's worth of trouble behind her. If anything happened to her, Ned Stark would never forgive him, and the King would hear of it, and Aemon would never speak to him again.
+
+But he had sat at supper that evening and said, of her, *she's a danger to this castle. Because of what she is.* He had said it to Benjen. He had meant it. He had a hundred men in his barracks tonight dreaming of the maester's stair, and Rast on the Wall chipping ice, and Thorne smiling in corners; and his rangers going out in the morning, leaving her door to whoever he could find to put there. And he had a dead lord's son somewhere in the haunted forest, and a deserter's tale, and dreams he told no one about, of standing alone on the Wall in the dark, looking north, watching things move in the snow.
+
+"You say you can put them down," he said to her. Gruffly. "The dead. If they rise."
+
+"Yes, my lord." She went pink. "Your Grace. My lord."
+
+"How many have you put down?"
+
+"I don't know exactly. In the crypts it was dark and they were all together. A lot." She thought about it. "More than ten."
+
+Jeor Mormont looked at her for a long time: at the small round sweet face in the grey hood, at the gold eyes, at the small calloused hands folded in her lap. He looked at Benjen, standing by the door with his candle, grim and tired and not arguing; and that, more than anything, decided him. Benjen Stark had argued with him about everything for six years. Benjen was not arguing now.
+
+"Go, then," said the Lord Commander of the Night's Watch. "Gods help me. Go. A moon. No more. You find Royce or you find his bones or you find nothing, and you come back, the lot of you, before the first snows close the passes." He pointed a thick finger at the girl. "And you. You do exactly what Benjen tells you, the moment he tells you, without asking why. You understand? Exactly. If he says run, you run. If he says hide, you hide. If he says leave him and ride for the Wall, you leave him and ride for the Wall. Swear it."
+
+She looked at him gravely.
+
+"I swear it," she said. "On my oath."
+
+On his shoulder, the raven shifted its feet and croaked, very softly, in the dark: "*Swear. Swear.*"
+
+---
+
+**JON**
+
+He found out at dawn, from Grenn, of all people.
+
+Grenn came into the barracks in the grey light while Jon was pulling on his boots for the yard, and stood at the foot of his pallet, big and awkward and red, and said, without any good morning: "The cook's going with your uncle. Beyond the Wall. They're saddling her a garron now. I thought you'd want to know."
+
+Jon was out of the barracks before Grenn had finished, with one boot on.
+
+They were at the tunnel gate. Seven garrons, shaggy and patient in the frost, with their breath smoking, and six men in black beside them checking girths and packs, and Benjen at the head of them, mounted, with his long face set. And on the seventh garron, small and straight in the saddle in Lady Catelyn's grey cloak, with her mail on under it this time, he could see the glint of the rings at her throat, and her sword at her hip, and her strange bright shield slung on her back with its painted gold eye looking out over her shoulder, her.
+
+She saw him coming. He saw her see him. He saw her face change, and go red, and then go white, and her hands tighten on the reins.
+
+He did not stop running until he had her garron's bridle in his fist.
+
+"No," he said. He was breathless. He did not care. "No. You can't. Uncle, you can't take her—"
+
+"The Lord Commander gave his leave, Jon," said Benjen quietly, from his horse. "Last night. And she asked. And I said yes."
+
+"You told me no. Yesterday. In the yard. You said a ranging's no place for anyone who isn't sworn, you said—"
+
+"I did. And I meant it. And you're not going." Benjen's voice did not rise. "She is. Because she knows what the dead are, if there are dead, and you don't, and nor do I, and nor does any man on this Wall. That's the difference, Jon. That's all."
+
+Jon did not let go of the bridle. He looked up at her. She was looking down at him from the saddle, with her hood up and her face pale and her gold eyes very bright, and her lip caught in her teeth.
+
+"Why?" he said. It came out wrong. Hoarse. "Why would you— Aviel, you came here for— you said you came because—"
+
+"I know," she said. Very small. "I know. I'm sorry."
+
+"Then why?"
+
+She did not answer at once. She looked down at him, and he watched her think, the way she always did; he watched her turn it over, all the way to the bottom, while the garrons stamped and blew in the frost and the rangers pretended very hard not to listen.
+
+"Because of the old man," she said at last. "And the boy lord getting up. And the three for every mile." She swallowed. "And because I promised your lady mother— Lady Catelyn— I promised her I'd look after you. And I thought about it all night, how to do that. And I can't look after you from a kitchen, Jon. Not if they're getting up. I can only look after you by finding them first. Before they come here." She looked at him. "That's the only way I know."
+
+He stood there holding her bridle with his heart going like a hammer and could not say anything at all.
+
+Then she let go of the reins with one hand, and leaned down out of the saddle, and put her hand on his face. Her small warm hand, on his cold cheek. Her face had gone red again, scarlet, all of it, and her eyes were wet and burning; she was shaking. But she did not look away.
+
+"I'll come back," she said. "I promise. I swear it. Like the Lord Commander made me. On my oath." She swallowed. "And then I'll sit on the step. Or the tower. Or wherever there is. Until you go. Like I said."
+
+He let go of the bridle. He did not decide to. His hand came up and closed over hers, on his cheek, and held it there, and he looked up at her, and he did not care who was watching, his uncle, the rangers, Grenn, the whole of the Night's Watch on top of the Wall; he reached up with his other hand and caught the back of her neck, under the hood, in the warm curls there, and pulled her down out of the saddle the last few inches, and kissed her.
+
+Not on the forehead.
+
+He felt her gasp against his mouth. He felt her freeze, the way she had on the kitchen step, and then melt, all at once, and her hand on his cheek slide back into his hair and close there, and hold on. She tasted of honey and salt. She was crying. He did not know when she had started. He held her there, half out of the saddle, with the garron shifting under her and the frost smoking round them, and kissed her until he could not breathe; and then he let her go, and stepped back, and looked at her.
+
+She sat in the saddle with her hand pressed to her mouth and her face scarlet and her eyes like two lamps, and stared at him, and did not seem able to speak.
+
+"Come back," said Jon Snow. His voice was not steady. "You swore. Come back."
+
+She nodded. She could not do anything else. She nodded and nodded, with her hand over her mouth, until Benjen said, very quietly, "Aviel," and turned his garron toward the tunnel; and she looked at Jon a moment longer, one last time, and then turned hers too, and followed.
+
+He stood at the gate and watched them go in under the Wall, one after another, into the dark: Benjen first, and Hake with his one eye, and Othor, and Jafer Flowers, and the others; and her, small in the grey cloak, with her strange shield on her back and its painted eye looking back at him over her shoulder, until the dark took that too. He heard the hooves go away under the ice, echoing, smaller and smaller. Then nothing.
+
+Ghost came and stood beside him. He had not heard the wolf come. He put his hand down without looking and found the thick fur of Ghost's neck, and held on to it.
+
+Behind him, after a long time, somebody cleared his throat. He turned. It was Grenn, standing a little way off in the frost, big and red and awkward, with Pyp beside him, and Halder, and Toad; all of them, the recruits, standing in a little huddle in the grey dawn by the tunnel gate, looking at him. Not laughing. Not one of them.
+
+"She'll come back," said Grenn. He said it heavily, slowly, the way he said everything, as if he had thought about it a long time. "She said she would. She swore." He paused. "I don't reckon she's ever broke a promise in her life."
+
+Jon looked at him. At the big lump of a farm boy he had beaten black and blue in the practice yard the morning before, standing in the cold at dawn to tell him that.
+
+"No," he said. His throat was very tight. "I don't reckon she has."
+
+Grenn nodded, as if that settled it. Then he held out his hand. After a moment, Jon took it.
+
+Up on the top of the Wall, seven hundred feet above them, a horn blew, one long note, into the grey morning: *rangers going out.* The sound went away north over the haunted forest, and did not come back.
+
+<!-- /exchange 0067 -->
+
+<!-- session resumed at 2026-12-01T16:35:31Z | marker-id: resume:f724418f-c073-4fa6-a538-9fdc1d2b13a9 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

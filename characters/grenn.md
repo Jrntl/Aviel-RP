@@ -23,3 +23,4 @@ Big, slow, loyal (canon)
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
 | Knows | She said 'You're Grenn, aren't you? You walked into the door' | Ch. 003, exch. 0062 | 1 |
 | Knows | Beaten black to the elbows by Jon in practice (day 54 morning); saw Jon's face looking at her in the hall; heard the barracks talk; thinks he may have been wrong about Jon | Ch. 003, exch. 0063 | 1 |
+| Knows | Told Jon at dawn day 55 she was going; at the gate: 'She'll come back… She swore'; shook Jon's hand (with Pyp, Halder, Toad) | Ch. 003, exch. 0067 | 1 |

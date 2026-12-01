@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 003 (in progress); Chapter 002 *Until He Goes* closed
-**Last checkpoint:** Exchange 0066, 2026-12-01T15:58:36Z
-**Last saved exchange:** 66
+**Last checkpoint:** Exchange 0067, 2026-12-01T16:36:03Z
+**Last saved exchange:** 67
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -27,12 +27,12 @@
 - **Moon / day:** 9th moon, 25th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
 - **Campaign day:** 55
-- **Time of day:** evening
+- **Time of day:** dawn
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** Castle Black, at the foot of the Wall
+- **Place:** the tunnel under the Wall, riding north with Benjen's ranging
 - **Immediate surroundings:** returning at dusk with the pups
 
 ## Present in Scene

@@ -86,6 +86,7 @@ House Stark; Robb above all.
 | Knows | Night of day 53 at the foot of Aemon's tower (Ghost on her ledge): she warmed his bare hands; he told her Thorne said 'the Lord Commander had given the bastard his own whore… he'd see to it I earned her'; 'Because he said it about you'; asked to come every night 'like the step' — she nodded; he kissed her forehead | Ch. 003, exch. 0062 | 1 |
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
 | Knows | Barracks talk night of day 53: men lusting; one of Thorne's lot said a man might get up the maester's stair when the blind fool sleeps, 'the bastard couldn't be there every hour'; he followed Ghost to her tower. Day 54 morning: Thorne paired him with Grenn; he beat Grenn badly | Ch. 003, exch. 0063 | 1 |
+| Knows | Benjen refused to take him (day 54); dawn day 55 at the tunnel gate she was going: 'I can't look after you from a kitchen… only by finding them first'; she swore 'I'll come back… On my oath… Until you go'; he kissed her; 'Come back. You swore.' Grenn: 'I don't reckon she's ever broke a promise'; they shook hands | Ch. 003, exch. 0067 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
