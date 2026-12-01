@@ -623,7 +623,7 @@ She did not see it come down.
 ### Scene 1 — Aftermath of loop 1
 
 #### Exchange 0077
-<!-- exchange: 77 | id: 2d0d0e57-4d68-468e-9102-fa41c28c604d | kind: transcribed | label: needs-review | sha256: f1284ca09fb76319402bfc2092f9e210f5353da36c31e7bd1eea962f7ebfbc68 | time: 2026-12-01T18:53:11Z -->
+<!-- exchange: 77 | id: 2d0d0e57-4d68-468e-9102-fa41c28c604d | kind: transcribed | label: player-reviewed | sha256: f1284ca09fb76319402bfc2092f9e210f5353da36c31e7bd1eea962f7ebfbc68 | time: 2026-12-01T18:53:11Z -->
 
 > **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
 > - Part 2 below was written after a Stop hook blocked the end of the turn. It is recorded exactly, but may be technical text rather than narration; the player decides.
@@ -2006,3 +2006,8 @@ Reply with rulings 1–5 plus "rest as suggested".))
 - R3: Far-sense of the dead (looser wording): rough direction, a rough sense of many and of nearer or further; no number, no distance; only for a great mass.
 - R4: Four sleepless nights (Xanathar's, rolled openly): pass, fail, fail, fail — exhaustion 3 at the end of day 59.
 - R5: Milestone: level 5 (first death and return; a canon event changed). Prepared spells: six by the rule (Cha 4 + half level 2), not seven as the GM misstated: *bless*, *cure wounds*, *shield of faith*, *divine favor*, *protection from evil and good*, *lesser restoration*; *detect magic* set aside (swappable after any long rest).
+
+### Player Reviews
+
+> Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
+- Exchange 0077 (2026-12-01T21:43:11Z): Narration captured in full; the uncaptured text was the OOC report of the engine stop, not narration (player, 2026-12-01)
