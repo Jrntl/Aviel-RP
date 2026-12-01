@@ -121,6 +121,7 @@
 | A deserter's tale: white walkers beyond the Wall; the dead lord 'got up' | Gared, Stony Way, day 4 | Ned's party; Glover's men; gossip | Winterfell, a Glover holdfast | Mad talk to most; Aviel believes it | Wintertown and Deepwood within days; Benjen when he comes south |
 | Luwin's letter: a girl from no known land, eyes that burn, a map of no known coast | Winterfell, day 24 | Raven to Oldtown | In flight | Plain account to Marwyn | Oldtown in about two weeks; Marwyn's interest, and possibly Citadel gossip, after |
 | The cook healed the fallen boy with light from her hands | Broken tower, day 33 afternoon | Grooms, guardsmen, kitchen girls, Hodor, a Lannister guardsman; then everyone | The whole castle by nightfall; the court (Cersei, Jaime, Robert, Tyrion) by evening | 'Witch', 'saint', 'the Seven's hand'; the Lannister telling: 'she put him back together' | Wintertown next day; south with the court |
+| A woman at Castle Black: a beauty with hair like dawn and gold eyes, brought by Benjen Stark | Castle Black, day 53 | Brothers, ravens, Mole's Town | Castle Black and Mole's Town by nightfall | 'The Maiden come down out of the glass'; Thorne: 'a whore' | Shadow Tower and Eastwatch within days by rangers and ravens |
 
 ## Revealed Secrets [persists]
 

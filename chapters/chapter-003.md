@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0057, 2026-12-01T13:54:22Z
+- **Last checkpoint:** Exchange 0058, 2026-12-01T14:10:56Z
 - **Gaps:** none
 
 ---
@@ -638,6 +638,131 @@ He felt her laugh. Not out loud. Just a little shake, all through her, against h
 <!-- /exchange 0057 -->
 
 <!-- session resumed at 2026-12-01T13:53:24Z | marker-id: resume:452ad542-d125-487b-b189-983d2658e6c9 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0058
+<!-- exchange: 58 | id: 63dc1cfa-1ec6-49f5-9ba7-392477d72e4b | kind: transcribed | label: captured | sha256: 5f52579910808a994c5980d553b17d7f5b265603986d00712b452ffcb9f45434 | time: 2026-12-01T13:55:24Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+On the last day before the Wall, the hills flattened out and the trees thinned and then stopped altogether, and there was only grass, long and pale and bending in the wind, and snow in the hollows, and the sky. She had never seen so much sky. It went on in every direction, enormous and pale and empty, and the road went on under it, a brown thread, toward the north.
+
+And at the end of the road, at the end of the world, there was a line.
+
+She noticed it at noon. White, low down, all along the northern edge of everything, from as far as she could see on her left hand to as far as she could see on her right. She thought it was cloud. She looked at it a long time, riding, and it did not move, and it did not change, except that slowly, very slowly, as the afternoon went on, it grew. It grew taller. It grew whiter. It grew until it was not a line any longer but a cliff, a great pale shining wall of something across the whole north of the world, with the sun on its face, blue and white and silver; and it did not end. It went over the low hills and down into the dips between them and up again, on and on, straight as a rope stretched tight, out of sight in both directions.
+
+She had stopped humming. She had stopped doing anything. The grey mare wandered off the road to crop at the grass and she did not notice, and Jon had to come back and take her bridle.
+
+"Jon," she said. She could not take her eyes off it. "Jon. Is that—"
+
+"Aye," said Jon. "That's the Wall."
+
+"It's *ice.*"
+
+"Aye."
+
+"All of it?"
+
+"All of it. Seven hundred feet. A hundred leagues, coast to coast." He was looking at it too, and his face was strange; she saw it when she finally looked round. Not happy, exactly. Not sad. Like the face of a man who has dreamed of a place every night for years and is looking at it now for the first time, and finding it is real, and does not know yet what that means.
+
+"Who made it?" she said.
+
+"Bran the Builder. Eight thousand years ago." He did not look away from it. "With giants, some say. And magic. To keep out the Others."
+
+She looked at it, going pink and then gold in the long afternoon light, enormous, silent, shining.
+
+"It must have taken him a very long time," she said.
+
+Behind them, the little lord laughed so hard he nearly fell off his pony; and then, a moment later, the rangers were laughing too, all of them, Hake and Bedwyck and Black Jack and old Dywen clicking his wooden teeth, the whole column laughing in the long gold light under the Wall; and she did not know why, but she laughed with them, because it was a good sound. And Jon, beside her, with her mare's bridle still in his hand, put his head down on his horse's neck and shook.
+
+---
+
+That night the light did not come.
+
+She lay in her bedroll by the fire with Ghost at her back and Lady Catelyn's cloak over her, and closed her eyes, and waited, and it did not come. She opened them. The stars were out, hard and white, and the Wall was a great dark line across them now, blotting out the whole north of the sky, so that the Ice Dragon was gone behind it. She closed her eyes again. Nothing. Only the dark. And the cold, coming down off the ice like a breath, and, very far off, a sound like wind in leaves, though there were no trees anywhere, nothing at all for leagues but grass and snow.
+
+"Hesperiel," she whispered.
+
+Nothing.
+
+She lay awake a long time. Ghost lifted his head once, and looked at her with his red eyes in the dark, and put it down again on her ankle. When she slept, at last, she did not dream. It was the first night since the wolfswood she had not dreamed at all.
+
+---
+
+**PYP**
+
+Pypar had been at Castle Black for three moons, and in that time he had learned a number of things. He had learned that Ser Alliser Thorne hated him particularly and the whole world generally; that Three-Finger Hobb's mutton was three parts gristle and one part regret; that the wind at the top of the Wall would take your ears off if you let it; that Grenn was as thick as a plank and twice as loyal; and that nothing, nothing, ever happened at Castle Black. Every day was the same day. You got up in the dark and you trained in the yard till you couldn't lift your arms and you ate Hobb's mutton and you went to bed in the dark, and somewhere in the middle of it Thorne called you a mummer's monkey, and that was your life now, till you died.
+
+So when the horn blew from the top of the Wall at midmorning, one long note, *rangers returning*, he did not even look up. Rangers came and rangers went. He was in the practice yard with Grenn and Toad and Halder and the rest, getting his ribs beaten in by a blunted sword while Ser Alliser looked on with his face like a dried prune, and that was all he cared about.
+
+And then Grenn stopped hitting him.
+
+Not slowly. All at once, in the middle of a swing, the big lump simply stopped, with his sword half raised, and stood there with his mouth open, looking past Pyp at something in the yard. And Pyp, who had been braced for the blow, staggered, and nearly fell over, and turned round to see what had made Grenn forget he was trying to kill him.
+
+The rangers were coming in. First Ranger Stark in front on his garron, and a dozen more behind in their blacks, muddy and windburned, and the old crow Yoren and his lot of gutter-sweepings straggling on foot at the back with a big red-bearded lout in chains. And a dwarf. An actual dwarf, on a pony, in crimson and gold, with a head like a pumpkin and his nose in the air, looking about him at Castle Black as if he'd come to buy it and didn't think much of the price. That was strange enough. Pyp would have looked at that.
+
+But Grenn wasn't looking at the dwarf.
+
+There was a boy beside First Ranger Stark. Dark and long-faced and grim, in good wool and mail, with a white wolf the size of a pony walking at his stirrup. Pyp looked at the wolf. He looked at the boy, who had a face like a funeral. And then he looked at the one riding on the boy's other side, and the sword in his hand slid out of his fingers and clattered on the frozen ground and he did not even hear it.
+
+She had her hood up. Pyp would think of that afterward and laugh, because the hood made no difference at all. She was small, so small, on a little grey mare, in a long grey cloak with the hem pinned up so it would not drag, and her hood was up; but she had her head tipped right back, all the way back, looking up at the Wall, at the whole white shining impossible height of it going up and up over Castle Black into the sky; and her face was full of the sun.
+
+That was the only way he could put it, ever, afterward. Not that the sun was on her face; there was no sun, it was a grey morning. Her face was *full* of it. Like a window with a candle in it. She was looking up at the Wall with her mouth a little open and her eyes, her *eyes,* gods, they were gold, real gold, gold like a coin held up to a fire, and they were shining, lit, wide with wonder, like a child's at a feast. Her skin was soft and pale and warm, with a sort of glow on it, like the inside of a shell. Her face was round and sweet and lovely, the loveliest thing Pyp had ever seen in his life, in all the towns he'd played in with the mummers from Volantis to the Fingers; lovelier than the Maiden painted on the window of the great sept at Lannisport, which he had once spent a whole afternoon staring at as a boy. She looked like that. Exactly like that. Like the Maiden had climbed down out of the glass and got on a horse and ridden to the end of the world.
+
+And then she put up her hand, without looking, the way you do when something tickles you, and pushed back her hood, the better to see the top of the Wall.
+
+The hair came out.
+
+Pyp would remember the sound the yard made. It was not a sound, exactly. It was the sound of a great many men not making a sound, all at once, as though the whole of Castle Black had drawn in its breath and forgotten to let it out. The hair came tumbling out of the hood and down over her shoulders and down her back and over the grey mare's rump, curl after curl after curl, endless, the colour of the sky over the sea at dawn: pink and gold and a sort of burning paleness, like fire seen through rose glass. In the grey yard under the grey Wall it was the only colour in the world.
+
+On the stair of the Lord Commander's tower, a steward dropped a bucket. It bounced all the way down, clanging, and nobody turned to look.
+
+On the walkway along the top of the Wall, seven hundred feet up, Pyp could see tiny black figures, dozens of them, coming to the edge and leaning over, pointing.
+
+At the door of the kitchens, Three-Finger Hobb stood with his ladle in his hand and his mouth open, and gravy dripping off the ladle onto his boots.
+
+By the armoury, Donal Noye the smith had come out with his hammer in his one hand, and stopped, and stood very still.
+
+Somebody behind Pyp, one of the older brothers, whispered: *Seven save us.* Somebody else, further off, said a much coarser thing, and somebody else told him to shut his mouth, and he did.
+
+And the girl, sitting her little grey mare in the middle of Castle Black with her hair all down and her face turned up to the Wall, seemed to notice none of it. She was looking at the ice. At the great blue-white height of it, and the switchback stair going up and up its face, and the cage of the winch at the top, and the tiny black figures leaning over the edge. And then, slowly, she brought her gaze down, all the way down, to the yard; and she saw them.
+
+All of them. A hundred men, maybe more, standing frozen in the yard and on the stairs and in the doorways and along the top of the Wall, every one of them staring at her. In silence.
+
+Pyp watched her see them. He watched her understand, slowly, that they were all looking at *her;* and he watched the colour come up into her face, from her collar to her hairline, like wine into a cup, until she was scarlet. Her hands flew up to her hair. She tried to get the hood back over it, and it would not go; there was too much of it; it kept slipping out at the sides. She gave up. She sat there on her mare with her hands in her lap and her face burning and her eyes enormous, looking round at a hundred silent staring men, and then, in a small, hoarse, mortified voice that carried in that dead silence to every corner of the yard, she said:
+
+"Hello. I'm sorry. I'm the new cook."
+
+Pyp heard Grenn make a noise beside him. A sort of whimper.
+
+And from across the yard, on the steps of the practice yard where he had stood all morning with his face like a prune, Ser Alliser Thorne said, in a voice like a blade being drawn over a whetstone: "*Well.* Benjen Stark brings us a whore."
+
+The bastard boy with the funeral face turned his head.
+
+Pyp had never seen anyone look at Ser Alliser Thorne like that. He did not think anyone at Castle Black had ever dared. The boy did not say a word. He did not reach for his sword. He only turned in his saddle and looked across the yard at Thorne, with his long face gone white and his dark eyes gone flat and very still; and beside his stirrup, the great white wolf turned its head too, and looked at Thorne with its red eyes, and drew back its lips from its teeth, without a sound.
+
+Ser Alliser's mouth closed.
+
+Then the door of the King's Tower opened, at the top of the steps, and the Lord Commander came out.
+
+He was a big man, Lord Commander Mormont, old and bald and bearded, with a belly on him and a face like an old bear's, and a raven on his shoulder, as always, that muttered and shifted its feet. He came out onto the top step in his black wool and stood there, with his fists on his hips, and looked down at the yard: at the rangers and the dwarf and the bastard and the wolf, and at a hundred men of the Night's Watch standing frozen in the cold, staring at a girl on a grey mare with her hair all down and her face as red as a beet.
+
+He looked at her for a long time. The raven on his shoulder looked at her too, with its head cocked, and its bright black eye.
+
+Then the Lord Commander of the Night's Watch drew a long breath, and let it out through his nose, and said, in a voice that carried to the top of the Wall:
+
+"*Benjen.* What in the seven hells have you brought me?"
+
+And the raven on his shoulder spread its wings, and bobbed its head, and croaked: "*Corn! Corn! Snow!*"
+
+<!-- /exchange 0058 -->
+
+<!-- session resumed at 2026-12-01T14:10:27Z | marker-id: resume:f50f06c6-eb07-4b7f-8b3c-338714bb6a92 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

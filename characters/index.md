@@ -53,3 +53,11 @@
 | Bedwyck | bedwyck.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Black Jack Bulwer | black-jack-bulwer.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Hake | hake.md | Night's Watch | Alive | 003 | 003 | Original |
+| Pypar (Pyp) | pyp.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Grenn | grenn.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Alliser Thorne | alliser-thorne.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Three-Finger Hobb | three-finger-hobb.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Donal Noye | donal-noye.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Jeor Mormont | jeor-mormont.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Toad | toad.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Halder | halder.md | Night's Watch | Alive | 003 | 003 | Canon |
