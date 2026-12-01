@@ -76,6 +76,10 @@
 | A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
 | The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival; heard her thank the grove's heart tree (the tree answered with its leaves); watched through a raven in its branches as she left (ch. 001, exch. 0003) Winterfell's godswood tree stirred (no wind) on nights 2 and 4 while Ned sat beneath it | Watches Winterfell closely; after her first loops, begins to see echoes | Ch 001, day 4 |
 
+## Milestone triggers (GM-only)
+
+> Checked at each chapter end (`world/rules.md` → Level advancement: slow, mainly the GM's judgment). Level 4 granted at the arrival at the Wall (ch. 003). Candidate triggers for level 5 (any one major arc, not one fight): her first death and waking (Return by Death), surviving the first rising of the dead at the Wall, a great deed that changes a canon event at real cost, or a hard-won change in who she is.
+
 ## Plots in Motion
 
 > Schemes NPCs and factions are advancing off-screen, threads the PC does not know about, and pending delayed consequences of the PC's actions. Advanced at each chapter end and time skip (`CLAUDE.md` §4).

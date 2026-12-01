@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0060, 2026-12-01T14:39:24Z
+- **Last checkpoint:** Exchange 0061, 2026-12-01T14:54:55Z
 - **Gaps:** none
 
 ---
@@ -952,6 +952,137 @@ One wrinkle worth keeping: whether Aemon would *want* to see again, at a hundred
 If you agree with (2), I'll add it to her precedents and open questions at the chapter's end. Then "Continue", for her first night at Castle Black.))
 
 <!-- /exchange 0060 -->
+
+#### Exchange 0061
+<!-- exchange: 61 | id: 67153fa4-f5bd-4f7c-bdff-a55a905c0257 | kind: ooc | label: captured | sha256: 94cd4ccfee34448a531a7ec64eb3893e3bcc7d3f92f60288a60b55715a5b95d9 | time: 2026-12-01T14:40:24Z -->
+
+**Player:**
+
+> ((Agreed, continue.  
+>
+> Any milestones yet? Do you have them planned?
+>
+> A lot has happened already, and I am not sure if you have a system to track when a milestone is set to happen))
+
+**GM:**
+
+((OOC: Good question. Honestly, no: I haven't been tracking milestones, and I should have been. Here's a fix.
+
+**How I'll track them from now on:**
+- **Player-visible:** a **Milestones** log in her dossier (chapter, what she earned it for, the level gained), updated at chapter ends.
+- **GM-only:** a short list in `secrets/` of the kinds of turning points that count as milestones: surviving something truly deadly, a great deed, a hard-won change. I'll check it at every chapter end. You'll see the milestone when it lands, not before.
+- **Pace:** slow, per Session Zero. Roughly one level per major arc, not per fight.
+
+**Has she earned one already?** I think yes, one. In about fifty days she arrived in a world that isn't hers, saved Bran's life with everything she had, faced down a paid killer without shedding blood, refused a queen and a king, and crossed the North to the Wall. That's an arc. I'd make **level 4** her milestone for reaching the Wall.
+
+**Level 4 gives her:**
+- **Hit points:** 25 → 32 (+7, the 5e average).
+- **One choice that's yours to make:** an ability score increase *or* a feat (official 5e only). For her I'd suggest:
+  - **+2 Charisma** (16 → 18): stronger spells and Lay on Hands checks, better persuasion. *My pick;* it's the soul of a paladin.
+  - **Healer** (feat): mend people with a healer's kit, no magic needed. It suits who she is.
+  - **Tough** (feat): +8 hit points (+2 per level). For a girl who keeps getting grabbed.
+  - **Shield Master** (feat): fights with her shield as a weapon, and protects herself from blasts.
+  - **Lucky** (feat): rerolls when it matters.
+
+Tell me your pick whenever you like. It doesn't matter yet tonight, and I'll record it with the milestone at the chapter's end. **Level 5**, which brings *lesser restoration* and Aemon's eyes, is a long way off.
+
+On with her first night at Castle Black.))
+
+---
+
+**AVIEL**
+
+Her room was round.
+
+That was the first thing. It was in the maester's tower, below the old man's own rooms and above the place where he kept his books, and it was round, like the inside of a barrel, with one narrow window looking north at the Wall and a little hearth and a straw bed with furs on it, and shelves round the walls full of jars and bundles of dried herbs and a great many things in bottles she could not read the labels of yet. It smelled of dust and dried lavender and something sharp and medicinal, and up above, through the beams, she could hear the ravens muttering in the rookery. Somebody called Clydas had lived here, the old man said, and had gone up to sleep with the birds so she could have it. She had felt very bad about that and gone up the ladder to apologise, and Clydas, who was small and pink and soft, like a boiled ham, had gone red and said it was nothing, m'lady, the birds were better company than most of the brothers, and anyway the maester had asked.
+
+So now it was hers. A round room at the end of the world, at the bottom of a sea of ice.
+
+She went to the window and pushed open the shutter. The Wall was there, right there, so close and so tall she could not see the top of it from the window, only the face of it, going up and up, pale and blue and faintly shining in the dark, like a great sheet of glass with the moon behind it. The cold came in off it. It came in like a breath, like something alive breathing out, and it smelled of nothing at all, not earth or pine or snow, only cold, clean and enormous. She put her hand out of the window into it. It did not hurt her. Nothing cold ever had. But she felt it, all up her arm, like water.
+
+"Close the shutter, child," said the old man's voice, from the stair. "Or you'll freeze us both."
+
+She closed it, quickly, and turned round. He was standing at the top of the stair, very small and very bent, with one hand on his staff and the other on Clydas's arm. He was so old. She had never seen anyone so old. His face was all wrinkles, soft and folded like a winter apple, and his eyes were milky white, and his hands, on the staff and on Clydas's sleeve, were thin and spotted and trembling a little.
+
+"I'm sorry," she said. "I'm not cold. I forget other people are."
+
+"So I gathered." His face folded into something that might have been a smile. "Come up, when you're settled. I've a fire, and Clydas has brought up some of Hobb's mutton, which I don't recommend, and some mulled wine, which I do. And I find I've a great many questions."
+
+---
+
+She did not answer very many of them.
+
+She tried. She sat on a stool by his fire, in his room, which was round like hers but bigger and full of books, so many books, more than she had ever seen in one place, piled on shelves and tables and the floor; and she held her cup of mulled wine, which was hot and sweet and spiced, and very good, and she tried to answer. But his questions were not like Lord Benjen's, or the little lord's. They were very gentle and very quiet and they went round and round things, and came at them from the side, the way a cat comes at a mouse; and half the time she did not understand what he was asking at all, and the other half she did not know.
+
+Where was Baldur's Gate? On the Sword Coast. Where was the Sword Coast? In Faerûn. Where was Faerûn? She did not know. Far. How had she come here? She did not know. She had died, and then she was under the tree. Who had taught her the old tongue? Nobody. She did not know she knew it. When had she first spoken it? With the little lord, at Winterfell. Did she know any other tongues? She did not know. Probably. She did not know. She was sorry.
+
+"Don't be sorry," said the old man, at last, gently. He had his hands round his own cup, and he did not drink from it; she thought it was to warm them. "You've answered better than most. Most people, when they don't know a thing, invent something. You just say you don't know. It's very restful."
+
+"Cook always said that," said Aviel. "If you don't know, say so, and then find out. Making things up is how the soup gets burned."
+
+He laughed. It was a small, dry, rustling laugh, like leaves.
+
+She looked at his hands round the cup. They were still trembling. They were very thin and very white and the knuckles were swollen, and when she had held them in the solar they had been cold, so cold, as cold as the stones of the Wall.
+
+"Maester," she said. "Can I— May I try something? With your eyes?"
+
+He went still. Not much. She saw it, though; saw his old face go quiet, and his hands stop on the cup.
+
+"Benjen told us," he said, after a moment. "About the Stark boy. Your hands. The light." He did not turn his face toward her. "You think you could mend my eyes?"
+
+"I don't know," said Aviel honestly. "I've never tried with eyes. But I'd like to try. If you'd let me." She hesitated. "You don't have to."
+
+He sat a long time without answering. The fire cracked. Above them, in the rookery, a raven said something in its sleep.
+
+"I've been blind for sixty-seven years," said the old man at last. Quietly. "Since I was five-and-thirty. It came on slowly, the way the dark comes on in the evening, so slowly you don't notice until you go to read and can't see the page. I was angry, for a long time. Then I wasn't. I've grown used to the dark. It's very quiet, in the dark." He turned his milky eyes toward her, toward the warmth of her. "But yes, child. You may try. I'll not pretend I don't want you to."
+
+So she knelt by his chair, on the rushes, and put her hands up, very gently, one over each of his eyes. His skin was thin as paper and cool under her palms. She felt him hold his breath.
+
+And she reached for the warm pool under her breastbone, and lifted, and let it go.
+
+The light came out of her hands, rose and gold, soft, and went into him. She felt it go. It went down into his eyes, slow and careful, the way you pour water into a cracked cup, feeling for the cracks; it went looking for the sickness, or the hurt, the broken place she could close over, the way it had closed over Bran's bones. She followed it down with her mind like a lantern down a stair.
+
+It found nothing.
+
+Not nothing. It found his eyes. But there was nothing wrong with them, not the way there had been something wrong with Bran's legs. Nothing broken. Nothing sick, no fever, no rot, nothing that the light could take hold of and mend. They were simply old. Worn thin, the way a cloth wears thin when it has been washed and washed for a hundred years, until there is nothing left of it but threads and light comes through. The light poured in and found the threads and went through them and out the other side and there was nothing, nothing at all, for it to hold.
+
+She took her hands away.
+
+He did not say anything. He sat very still with his milky eyes open, turned toward the fire, toward her, and she saw them, and saw that they were the same. White. Blind.
+
+"I'm sorry," she whispered. "I'm sorry. I couldn't. There's nothing wrong with them. Not like with Bran. They're just—" She tried to find the word. "Tired. They're tired. They've been looking for a very long time and they're worn out. I can't mend tired. I don't know how." Her eyes were stinging. "I'm sorry. I thought I could."
+
+The old man did not answer at once. Then he put out his hand, the thin trembling hand with the swollen knuckles, and found her face, very gently, the way he might have found a book on a shelf in the dark. He touched her cheek. It was wet. He felt that too.
+
+"Tired," he said softly. "Yes. That's very like what my brother's maester told me, when it began. He used a longer word, and Old Valyrian, and charged a great deal of gold for it. But it came to the same thing." He brushed his thumb across her cheekbone, once. "Don't weep for my eyes, child. I've had sixty-seven years to weep for them, and I'm done. I'm not sorry you tried. I'll not forget that you tried."
+
+She caught his hand in both of hers, and held it. It was cold again already. She held it until it was not.
+
+---
+
+The light did not come that night either.
+
+She lay in her round room in the maester's tower with the furs pulled up and the ravens muttering overhead and the Wall breathing its cold breath against the shutter, and closed her eyes, and waited for him. She waited a long time. She said his name, out loud, into the dark, softly so the old man upstairs would not hear. *Hesperiel.* Nothing came. Only the dark, and the cold, and somewhere far off beyond the Wall, so faint she might have imagined it, the sound of wind in leaves.
+
+She thought about Bran, asleep, far away. About Arya on the kingsroad south, with Needle under her cloak. About Lady Catelyn, holding out the grey cloak. About the little lord with his slate, and Hake's knife on her belt, and the Ice Dragon pointing north. About Jon. Jon, somewhere below her in the dark, in the barracks with the other recruits, where the Lord Commander had said he was to sleep from tonight; where she could not see him, or sit with him, or say anything silly to him and go red.
+
+She had not seen him since the yard. Since the flogging, which she had not been allowed to watch but had heard, every stroke, from the window of the old man's room, and had sat with her hands over her ears and her eyes shut, humming *Little Lantern* very loudly, so that she would not hear the man cry out.
+
+She had promised Lady Catelyn she would look after him. She did not know how. He was in a barracks full of men and she was in a tower full of books and there was a whole castle in between.
+
+She lay awake a long time, in the dark, with her hand closed round the little wooden wolf.
+
+And then, somewhere toward the middle of the night, so softly she almost thought she had dreamed it, there was a sound at her shutter. A scratching. Small and careful. She sat up. It came again: something scraping very gently at the wood, outside, three times.
+
+She got up, and went to the window in her shift, and opened the shutter a crack.
+
+Ghost was sitting on the narrow ledge outside, in the cold, with the Wall shining blue-white behind him and his red eyes glowing in the dark. She did not know how he had got there. The ledge was barely wide enough for him. He looked at her, gravely, the way he always did. And then he put his head forward through the crack in the shutter, and laid it, very gently, on her hand on the sill.
+
+Down below, at the foot of the maester's tower, in the shadow of the wall, a figure in black was standing in the cold, looking up.
+
+<!-- /exchange 0061 -->
+
+<!-- session resumed at 2026-12-01T14:54:16Z | marker-id: resume:f131c120-d559-475c-af03-98c81669d989 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

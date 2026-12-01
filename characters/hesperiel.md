@@ -37,6 +37,7 @@ Low, clear, "like a struck bell under water"; tender, possessive; calls her "my 
 | Night of day 32: she told him of the queen, the hundred dragons and Jon, but kept Bran's climbing secret | 0027 | 1 |
 | Days 40–44 on the road north: thinner each night, gold gone silver, voice further off; 'It's the cold, I think. The further north you go' | 0055 | 1 |
 | Night of day 52, in sight of the Wall: could not reach her at all; she dreamed nothing | 0058 | 1 |
+| Night of day 53 at Castle Black: could not reach her; she called his name aloud | 0060 | 1 |
 | Ned is just: be grateful and careful; 'the lady will not' be fair; jealous aside about Jon | 0005 | 1 |
 
 
