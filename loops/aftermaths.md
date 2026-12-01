@@ -10,3 +10,14 @@
 - **What followed:** reactions, consequences, the fates of those involved
 - **Secrets shown (player knowledge only):**
 -->
+
+## Loop 1 — killed by wights in a wildling village a day north-east of Waymar Royce's clearing (day 59, 298 AC, 9th moon 29th day)
+
+- **Span explored:** in progress: the hollow at dusk (day 59) to Castle Black (night of day 62)
+- **Transcript:** chapter 004, from exchange 0077
+- **What followed:**
+  - An Other who had watched her for days knelt by her as she died, said 'Warm… she does not burn… What are you?', and did not raise her; it carried her body north into the ice.
+  - It killed Othor (who had survived the fight on her Lay on Hands) and raised him and Jafer Flowers, sending them south toward the Wall. Benjen's body was dragged into the trees by something else; a black feather lay in the snow.
+  - Lark and Garth fled as ordered, pursued by two of the dead; three days' ride; Garth's garron died; they reached Castle Black the night of day 62. Lark: 'They're dead. All of them… And her.'
+  - Jon, on the Wall every night since she left, heard it in the yard; Lark gave him the wooden wolf she had dropped on the ridge. It was cold.
+- **Secrets shown (player knowledge only):** the Others' point of view (old grievance: the Pact made without them, the long wrong of the Wall; they watch through the cold; they raise the dead and send them south); that one of them spared her body out of something like wonder.

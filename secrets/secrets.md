@@ -152,7 +152,7 @@
 
 | Secret | Revealed in | How | Who learned it |
 |--------|-------------|-----|----------------|
-|        |             |     |                |
+| The Others' nature and grievance (partly) | Ch. 004, exch. 0077 (aftermath of loop 1) | An Other's point of view | **The player only**, not the PC |
 
 ## Invented Names (GM-only, binding) [persists]
 

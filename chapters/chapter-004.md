@@ -620,6 +620,8 @@ She did not see it come down.
 
 <!-- session resumed at 2026-12-01T18:51:41Z | marker-id: resume:d1216193-4c9e-4a5a-a313-0a737267213d | machine restarted (boot id changed); the capture hook kept recording -->
 
+### Scene 1 — Aftermath of loop 1
+
 ---
 
 ## End-of-Chapter Notes
