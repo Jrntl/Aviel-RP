@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
-**Last checkpoint:** Exchange 0040, 2026-11-30T23:35:56Z
-**Last saved exchange:** 40
+**Last checkpoint:** Exchange 0041, 2026-12-01T00:11:25Z
+**Last saved exchange:** 41
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 9th moon, 5th day (campaign convention: 30-day moons)
+- **Moon / day:** 9th moon, 6th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 35
+- **Campaign day:** 36
 - **Time of day:** evening
 
 ## Current Location
@@ -52,7 +52,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 Day 16: after Theon's refused offer (day 13) and Jon's lost bout with Theon over it (day 15), Lady Catelyn came to the bakehouse, told her to keep to the kitchens with her hair covered while the court is here, and that Jon will take the black. She promised not to make it harder for him, and told Catelyn she loves Jon 'a bit too'. Day 20: Luwin copied her map and (day 24) wrote to Archmaester Marwyn. Day 27: royal outriders came (king four days off); on the step Jon told her she makes it harder and he'd rather it was hard; she will keep sitting there until he goes. Day 31 (event roll 70%, d100 81: quiet days): King Robert's court arrives; the welcome feast that night. Robert praised her honey cakes and wanted the cook fetched; Ned deflected. Past midnight Tyrion came to the kitchens (Theon had told him everything); he addressed her in High Valyrian and she answered in it, unaware; he warned her to hide it. In a dream Hesperiel claimed he gave her all tongues. Dawn of day 32: the morning after the feast; the king's hunt is gathering. Before noon the queen summoned her with honey cakes, made her unveil, and offered her a place as her cook in the Red Keep; she refused ('I promised someone I'd stay here. Until he goes'). By evening Ned has accepted the Handship (south with Sansa and Arya; Jon to the Wall). On the step she told Jon of the queen's offer and that he doesn't have to go. Bran told her, in secret, he'll climb the broken tower during tomorrow's hunt; she promised not to tell. Day 33, the hunt: Bran climbed, saw the queen with Ser Jaime, and Jaime pushed him. Aviel ran out at the wolves' howling and knelt by him at the tower's foot, her hands shining over him, as Luwin arrives. She healed him with everything she had (Healing Hands, Lay on Hands, three cure wounds): skull and bones knit, but his spine is beyond her and he does not wake. Many saw, including Catelyn and a Lannister guardsman. In Bran's room Catelyn told her to get up off the floor and take a chair. The queen visited Bran's room at night. Dawn of day 34: Jon, who waited all night at the stair's foot, held her; a fair-haired woman watched from the Great Keep. Catelyn has doubled her guard (Porther and Harwin). Day 34 afternoon: after Hesperiel's frightened dream ('You showed them'), the king summoned her to Ned's solar (Jaime at the door) and offered to make her King's healer in the Red Keep, holding out his hand. She said 'not now' (Bran; her promise); Ned stood between; Robert will ask again before the court rides. Day 35: she tried Bran again (felt him 'far away, falling'), sang to him; Catelyn asked her to share the night vigil. Tyrion warned Jon about Cersei. Night of day 35: the library tower set afire; the guards ran; a crooked-nosed sellsword with a Lyseni knife entered Bran's room ('There you are. The witch.').
 
-The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran.
+The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran. The sellsword (Sarro of Myr) confessed that a grey-silk maid with a crimson lion paid him. At dawn of day 36, as Ned brought him to Robert, the queen's maid Senelle was found hanged.
 
 **Fight rolls (exch. 0040):** initiative Aviel 19, Sarro 14+3=17, Catelyn 2. Aviel cast *sleep* (1st slot; pinch of scouring sand from her apron pocket as the component): 5d8 = 29 vs his 27 hp — he fell asleep.
 

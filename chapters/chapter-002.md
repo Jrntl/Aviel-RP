@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0040, 2026-11-30T23:35:56Z
+- **Last checkpoint:** Exchange 0041, 2026-12-01T00:11:25Z
 - **Gaps:** none
 
 ---
@@ -2941,6 +2941,159 @@ Then he wet his lips, and opened his mouth to answer.
 <!-- /exchange 0040 -->
 
 <!-- session resumed at 2026-11-30T23:35:20Z | marker-id: resume:07912cfe-afc0-402a-b81f-257a990479b4 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0041
+<!-- exchange: 41 | id: 399e7f07-9206-4e9b-81ea-49f98f9dc5cb | kind: transcribed | label: jsonl-match | sha256: 2351bece06fab668f24e0748b0270afd5e082ed9ea16e194599e6b0caec3ed09 | time: 2026-11-30T23:36:57Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+**CATELYN**
+
+"What do I get?" said the man.
+
+Ned did not move. "Get?"
+
+"For telling you." The sellsword's voice was hoarse; the rope across his throat had rubbed it raw. "You'll kill me either way, my lord. You've said so. So what do I get, if I tell you? A horse? A head start?" His crooked mouth twisted. "Or only a cleaner blade?"
+
+"A clean death," said Ned. "By my hand, with my own sword. And a grave, not a gibbet. And your name, if you'll give it, carved over you." He paused. "That's all you'll get from me. It's more than you meant to give my son."
+
+The man looked up at him a long moment in the torchlight. Then he laughed, short and ugly, and the rope pulled at his throat and he choked on it and coughed.
+
+"Not much of a bargain," he said, when he could. "But you northmen. You keep your word, they say. Even to men like me." He let his head fall back against the straw. "Sarro. Sarro of Myr. Carve it right."
+
+"Who sent you, Sarro of Myr?"
+
+Sarro looked at the ceiling of the cell, black and wet with damp.
+
+"A woman," he said. "In grey silk. Thin, pale, hair pulled back in a net so tight it makes her eyes slant. She came to my fire in the camp three nights since, at the back among the wagons, after the feast. Put a purse in my hand." His eyes went to Jory. "Your man has it. Fifty dragons. Gold. Not stags. Fifty more when it was done, and a horse at the postern."
+
+Jory nodded, very slightly. "There's fifty in his purse, my lord. Dragons. New-minted, most. The king's head on them."
+
+"She told me the healer," Sarro said. "The one with the hair. And the boy too, if I could, and make it look the witch's work. That she'd tried to finish what the fall began, and been caught at it." He rolled his head on the straw, and looked at Catelyn, and there was something almost like apology in his crooked face, or perhaps only weariness. "Nothing against you, my lady. Or the boy. Gold's gold."
+
+Catelyn did not trust herself to speak.
+
+"The woman," said Ned. "Did she give a name? Did she say whose gold it was?"
+
+"No name. And no." Sarro's mouth twisted again. "She didn't need to, my lord. She wore a lion on her breast. A little one, stitched in crimson, right here." He jerked his chin at his own chest. "I've been on the tail of this progress since the Crossroads. I know whose women wear the lion. There's only one lady in all that train keeps a maid in grey silk."
+
+The cell was very quiet. Somewhere under them, in the dark, the river ran.
+
+Catelyn knew the woman. She had seen her every day since the court came: at the queen's elbow at the high table, at the queen's door on the stair, at the queen's back in the godswood, thin and pale in her grey with her hair in its cruel tight net. She had not known the woman's name. She had not needed to. She had marked her the way you mark the shadow behind a candle.
+
+She looked at Ned. Ned was looking at the man on the floor, and his face had gone very still, stiller than she had ever seen it, as still as the stone faces of the kings in the crypts below them.
+
+"You'd know her again?" said Ned. "If you saw her?"
+
+"In my sleep," said Sarro of Myr. "My lord."
+
+---
+
+**NED**
+
+He did not sleep.
+
+He sat in the solar with the fire burned down to coals and Catelyn in the chair across from him, and the long thin Lyseni knife on the table between them where Jory had laid it, and the purse of fifty dragons beside it; and he looked at them both, the knife and the gold, for a very long time.
+
+"You'll go to Robert," Catelyn said at last. It was not a question.
+
+"Yes."
+
+"Ned." She leaned forward. Her face was pale and fierce in the last of the firelight, the face she had worn the night Lysa's letter came, when she put it in his hands with her fingers shaking. "Listen to me. Before you do. Lysa's letter. *The Lannisters murdered Jon Arryn.* You read it. You know it, in your heart, whatever you've told yourself since. And now this. A man with Lannister gold in his purse and a Lannister maid's orders in his ears, in our son's chamber, with a knife." Her voice dropped. "If you go to Robert with this, you go to the queen with it. She'll be in the room. Her brothers will be at the door. And all you have is the word of a Myrish sellsword who set fire to our library and tried to cut our son's throat, against the queen's own maid. What do you think she'll say?"
+
+"That he's lying."
+
+"That he's lying. And Robert will want to believe her. Not because he loves her. Because if he doesn't, he has to *do* something, and Robert has never in his life wanted to do anything about his wife but stay out of her bed." She gripped the arms of her chair. "And then you'll have accused the Queen of the Seven Kingdoms of murder in her husband's hearing, on the word of a hired knife, and she'll never forget it. Not ever. Not here, not in King's Landing. Not when you're Hand and she's at your elbow every day."
+
+Ned looked at the knife on the table.
+
+"And if I don't?" he said quietly. "If I say nothing? If I hang Sarro of Myr in the morning for setting a fire, and keep his tale to myself, and smile at the queen at the high table, and go south with my daughters at her side and my son lying here with men at his door who could be bought or burned away?" He looked up at her. "The girl too. The healer. Robert wants her south. You know he does. And the queen wants her dead. She'll try again, Cat. You know she will. Tonight failed, so she'll try again, and the next time the girl may not have a word to say in time."
+
+Catelyn was silent.
+
+"Jon Arryn was my father in all but blood," Ned said. "He taught me to be a lord. He taught me that a man who sees a wrong done in his own house and says nothing, for fear of what it will cost him, is no lord at all. Only a coward with a castle." He put his hand flat on the table, beside the knife. "I'll go to Robert. Privately. At first light, before the hunt. Not in the hall. With Sarro, and the knife, and the gold. I'll ask Robert to send for the maid, and set her before the Myrman, and let him say whether she's the woman. And I'll let Robert decide." He paused. "He's my king, Cat. And my friend. If I can't trust him with this, I can't trust him with anything, and I've no business going south to be his Hand."
+
+Catelyn looked at him for a long time. Then she rose and came round the table and knelt by his chair, as he had knelt by the girl's, and laid her head against his knee, and said nothing at all.
+
+They sat like that until the window turned grey.
+
+---
+
+**JAIME**
+
+He heard at the hour of the wolf, from Ser Boros Blount, who had heard it from a Stark guardsman coming off watch: the library tower afire, and an assassin in the Stark boy's chamber, and the assassin taken. Alive.
+
+*Alive.*
+
+He went down to the cells under the First Keep in his white cloak. He did not know, going, what he meant to do there. He told himself he meant only to look. To see the man, as a Kingsguard might; to see that the king's peace was being kept. He told himself that all the way down the stair. At the bottom there were four Stark guardsmen with spears, and a fifth, an old grizzled one with a white scar through his eyebrow, who stepped into the middle of the passage and stood there.
+
+"Ser," he said. "Lord Stark's orders. No one sees the prisoner. No one."
+
+"I'm the Lord Commander's sworn brother of the Kingsguard," said Jaime pleasantly. "I go where the king's peace takes me."
+
+"Then you'll take it up with Lord Stark, ser," said the old man. He did not move. "No one. His words. And I'll ask you to go back up the stair, ser, with respect."
+
+Jaime looked at him. At the four spears behind him. At the old man's face, grim and grey and not in the least afraid, the face of a man who had served Ned Stark for thirty years and would do so till he died. He thought, briefly, about how many of them he could kill before one of the spears found him. Three, perhaps. Four, if he was lucky. And then the fifth, and then Ned Stark coming down the stair with Ice.
+
+He smiled, and made the old man a little bow, and went back up the stair.
+
+Cersei was awake. She was standing in the middle of her chamber in her bedgown with a candle in her hand, white to the lips, as though she had been standing there all night waiting for him. Perhaps she had.
+
+"He's alive," Jaime said. "Stark has him in the cells. Five men on the stair. They'd not let me pass."
+
+His sister did not say anything. She did not scream, or curse, or throw the candle. She stood quite still in the middle of the room and looked at him, and he watched her think. He had watched her think all his life. It was the most beautiful thing about her, and the most terrible, and he had never once been able to look away from it.
+
+"What does he know?" she said at last. "The Myrman. What could he tell them?"
+
+"That a woman in grey silk with a lion on her breast gave him gold."
+
+"Senelle."
+
+"Senelle."
+
+Cersei closed her eyes.
+
+"Then it was Senelle," she said, very softly. "On her own. A jealous servant, who saw the king's eye fall on a pretty kitchen girl, and was afraid for her mistress's honour, and lost her wits. Or a spiteful one, who hated the Starks for their cold castle and their cold food, and wanted to hurt them." She opened her eyes. "I knew nothing of it. How could I? I was asleep. And when I learn of it, at dawn, I'll be as horrified as anyone. More. That my own maid could do such a thing. Under my own roof. Robert will see how horrified I am."
+
+Jaime looked at her. "And Senelle? What will Senelle say?"
+
+"Senelle," said Cersei, "will say nothing."
+
+She went to the door, and opened it. There was no one in the passage. There never was, at this hour; Senelle slept in a little room off the stair, and the queen's Kingsguard kept the watch at the end of the hall. Cersei stood in the doorway with the candle, looking down the dark passage toward the little room, for a long moment.
+
+Then she turned back to Jaime, and her face was perfectly calm.
+
+"Send Ser Meryn to me," she said. "Then go to your bed, sweet brother. You were asleep all night. You heard nothing. You know nothing. You'll be as horrified as anyone."
+
+---
+
+**NED**
+
+He went to the king at first light, as he had said, across the grey yard with the mist coming up off the pools in the godswood and Jory at his back with the prisoner between two guardsmen, still bound in the girl's rope. He had the knife in his belt and the purse in his hand. He climbed the stair of the Great Keep to the king's chambers, and Ser Boros Blount looked at the bound man, and at Ned's face, and stood aside.
+
+Robert was awake, after a fashion. He was sitting on the edge of his bed in his smallclothes with his belly hanging over his knees and his head in his hands, groaning. When the door opened he looked up, red-eyed, and saw Ned, and the Myrman behind him in the doorway between the two guards, and blinked.
+
+"Ned," he said thickly. "Gods. What hour is it? What's—who in seven hells is that?"
+
+"Your Grace," said Ned. "I'd ask a word. Privately. And I'd ask you to send for the queen's maid. The one in grey."
+
+Robert squinted at him. "The queen's maid? What do you want with—"
+
+And then, from somewhere below them, down the stair, along the passage, round the turn toward the queen's rooms, a woman began to scream. High and wild and broken, on and on, the scream of a serving girl who has opened a door in the dawn and found something on the other side of it that she will see every night for the rest of her life.
+
+Then voices. Running feet. A door banging. Someone shouting for a maester. Someone else, a man, shouting, *She's hanged herself! Gods, the queen's woman, she's hanged herself from the beam!*
+
+Robert stared at Ned. Ned stood in the doorway with the Lyseni knife in his belt and the purse of fifty golden dragons in his fist, and the Myrman bound between his guards behind him, and the screaming going on and on below them in the grey dawn.
+
+He did not move. He found that he could not.
+
+<!-- /exchange 0041 -->
+
+<!-- session resumed at 2026-12-01T00:06:57Z | marker-id: resume:05d84a03-4d9b-49ab-832e-e3d4e42705e7 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

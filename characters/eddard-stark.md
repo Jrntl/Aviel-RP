@@ -62,6 +62,8 @@ House Stark (and per book canon).
 | Knows | She refused the king 'not now': wants to try to wake Bran every day; promised someone to stay 'until he goes'. Ned stood between ('For my sake'); Robert: 'I'll ask again… before we ride south… I'm not used to asking twice.' She told Robert to bind his left knee before the hunt | Ch. 002, exch. 0037 | 1 |
 | Knows | Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can… You can't ask a dead man'; 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
 | Knows | Knelt and held her hands: 'You saved my son's life. Twice… I'll not forget it… Neither will my house' | Ch. 002, exch. 0040 | 1 |
+| Knows | Sarro's confession (cells, night of day 35): a thin woman in grey silk, hair in a tight net, crimson lion stitched on her breast, gave him 50 gold dragons (new-minted) at his camp fire three nights since, 50 more and a horse promised, to kill 'the healer… and the boy too… make it look the witch's work'; he would know her again | Ch. 002, exch. 0041 | 1 |
+| Knows | Decided with Catelyn to go to Robert privately at first light with Sarro, knife and gold; at dawn day 36 the queen's maid was found hanged as he stood in Robert's door | Ch. 002, exch. 0041 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

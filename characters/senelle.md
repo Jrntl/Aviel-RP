@@ -2,7 +2,7 @@
 
 - **Full name / titles:** Senelle, the queen's maid
 - **Canon or original:** Canon (minor)
-- **Status:** Alive
+- **Status:** Dead (found hanged from a beam, dawn of day 36; GM-only: strangled and hanged by Ser Meryn Trant on Cersei's order)
 - **First appeared:** Chapter 002
 
 ## Appearance

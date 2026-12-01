@@ -38,6 +38,9 @@
 | Joffrey Baratheon | joffrey-baratheon.md | Crown prince | Alive | 002 | 002 | Canon |
 | Sandor Clegane | sandor-clegane.md | Joffrey's shield | Alive | 002 | 002 | Canon |
 | Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 002 | Canon |
-| Senelle | senelle.md | Queen's maid | Alive | 002 | 002 | Canon (minor) |
+| Senelle | senelle.md | Queen's maid | Dead | 002 | 002 | Canon (minor) |
 | Ryman | ryman.md | Lannister | Alive | 002 | 002 | Original |
 | Wyl | wyl.md | Stark guard | Alive | 002 | 002 | Canon (minor) |
+| Meryn Trant | meryn-trant.md | Kingsguard | Alive | 002 | 002 | Canon |
+| Boros Blount | boros-blount.md | Kingsguard | Alive | 002 | 002 | Canon |
+| Sarro of Myr | (secrets; see sarro) | Sellsword | Prisoner | 002 | 002 | Original |

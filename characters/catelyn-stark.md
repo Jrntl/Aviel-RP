@@ -57,6 +57,7 @@ House Stark (and per book canon).
 | Knows | Day 35: the girl tried again (Lay on Hands): 'He's not here… He's going somewhere. He has to finish getting there before he can come back'; she sang 'Little Lantern'; Catelyn hummed her mother's Riverrun song; asked her to sit the night with her | Ch. 002, exch. 0038 | 1 |
 | Knows | Night of day 35: fire in the library tower; guards ran; a crooked-nosed stranger with a knife came in calling her 'the witch' | Ch. 002, exch. 0038 | 1 |
 | Knows | (present) Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can… You can't ask a dead man'; 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
+| Knows | Sarro's confession (cells, night of day 35): a thin woman in grey silk, hair in a tight net, crimson lion stitched on her breast, gave him 50 gold dragons (new-minted) at his camp fire three nights since, 50 more and a horse promised, to kill 'the healer… and the boy too… make it look the witch's work'; he would know her again | Ch. 002, exch. 0041 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
