@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0048, 2026-12-01T03:39:34Z
+- **Last checkpoint:** Exchange 0049, 2026-12-01T03:42:01Z
 - **Gaps:** none
 
 ---
@@ -3904,6 +3904,37 @@ One consequence to be aware of: under C3, C6 and C7, she now *trusts* the queen 
 Reply "approve" to apply all three changes, or adjust any of them.))
 
 <!-- /exchange 0048 -->
+
+#### Exchange 0049
+<!-- exchange: 49 | id: 920b6981-e35c-44b9-bb06-159492f6ae96 | kind: ooc | label: captured | sha256: 101e14846915c94ac6b6a939d7bde4fe0b669300a241fb38e238e282acd30a64 | time: 2026-12-01T03:39:48Z -->
+
+**Player:**
+
+> ((What are her feelings for Jon, because I would think she would be shy with someone she has feeling for))
+
+**GM:**
+
+((OOC: Good catch. That's the same drift, and it shows most in the kiss.
+
+**What she feels for Jon, from the records and her nature:**
+
+She loves him. It's her first real love, wholehearted the way she does everything. But she's simple and literal, so she doesn't have the courtly words for it, and she isn't analysing it. In her own head it's something like *I like being near him more than anywhere. When he's not on the step I keep looking at the gate.* She knows it's different from how she feels about Arya or Gage. She just doesn't fully understand what it is, or what the vows will truly take from it. She half believes being near him is enough.
+
+**Where I wrote it wrong:** when she told him her fourth reason, I had her look up and calmly "let him see all of it", and then say "I'm very stubborn" while he was shaken. That's poised and mature. It isn't shy.
+
+**How it should read:**
+- **Before the kiss.** When he asks about another reason, she goes scarlet. She stammers "yes" at the wolf, can't look at him, and her eyes blaze anyway because they always betray her. It's her face that gives her away, not a decision to show him.
+- **The kiss.** She freezes, startled, then melts into it. Afterwards she's flustered and breathless, and hides her face against his chest.
+- **After.** The stubborn part stays, because that's her: "I'm coming anyway." But she says it mumbled into his doublet, mortified, before she can lose her nerve. Her hand on his heart can stay, as long as it reads as clumsy, not knowing.
+- **From now on.** With Jon she's at her shyest: blushing, tongue-tied, and fidgeting with the wooden wolf, yet unable to keep away. She's chatty with everyone else and suddenly quiet with him.
+
+If you agree, I'll add this as **C8** (the kiss scene, in both her telling and Jon's) to the retcons, and add a line to the voice note:
+
+> *With people she loves, Jon above all, she is at her shyest: blushing, tongue-tied, fidgeting, unable to say what she feels, and unable to keep away. Her eyes give her away when her words can't.*
+
+The proposals I staged a moment ago went stale when this exchange was saved, so I'll stage everything fresh in one batch: C2–C8, the canon retcons, and the voice note. Reply "approve" and I'll stage and apply it all.))
+
+<!-- /exchange 0049 -->
 
 ---
 
