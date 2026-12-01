@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0050, 2026-12-01T03:46:07Z
+- **Last checkpoint:** Exchange 0051, 2026-12-01T04:11:37Z
 - **Gaps:** none
 
 ---
@@ -3960,6 +3960,161 @@ The proposals I staged a moment ago went stale when this exchange was saved, so 
 From here on I'll write her that way. The story is on the kingsroad north on day 40, with Benjen's rangers, Tyrion, Jon and Ghost, and Aviel on her grey mare in Catelyn's cloak, with her sword and shield back. Say "Continue", or **END CHAPTER** if the departure feels like the close of chapter 002.))
 
 <!-- /exchange 0050 -->
+
+#### Exchange 0051
+<!-- exchange: 51 | id: abd1509d-ef7e-4e72-b8b8-a886762c19e5 | kind: transcribed | label: jsonl-match | sha256: df329ac35203d9a3f261ff4a2fbd130704889029a1cdfdc9eb4ad309a3b9bb51 | time: 2026-12-01T03:47:08Z -->
+
+**Player:**
+
+> Rewrite the the "i am going with you" and kiss scene from Jon's POV. How she melts and how adorable she is with her shyness. It truly is disarming
+
+**GM:**
+
+((This is the rewrite you asked for of the kitchen-step scene from Jon's eyes, from "I'm coming with you" through the kiss. It replaces the earlier version and will be logged as retcon C9.))
+
+---
+
+**JON**
+
+He told her about Benjen. He told it to the steam on the walls, very levelly, the way he had practised it crossing the yard: *four days. We ride north the same morning the king rides south. So your promise is kept, then. I go. And then you can go where you like.*
+
+She said his name. He turned his head.
+
+And she said, all in a rush, as though it had been sitting behind her teeth for an hour and had finally got out without asking her leave: "I'm coming with you."
+
+Then she clapped her hand over her mouth.
+
+Jon stared at her. She stared back at him over her own fingers, with her gold eyes gone very round, as though she were as surprised as he was by what had just come out of her; and then, while he watched, the colour came up into her face. It came up from the collar of her grey dress, slowly and then all at once, like wine poured into a glass, into her throat and her cheeks and the tips of her ears where they showed under the kerchief, until she was scarlet. Pink to the hairline. She took her hand away from her mouth and looked down at her lap, very quickly, and found the little wooden wolf there in her fingers, and began turning it over and over as though she had never seen it before and needed very badly to know what it was.
+
+"What?" said Jon. It was all he could manage.
+
+"North," she said to the wolf. Very small. "To the Wall. With you. And your uncle." She swallowed. "I'm coming. With you. I've decided."
+
+"Aviel." His voice cracked. He did not care. "You can't."
+
+"Why not?" She still did not look up. The wolf went round and round.
+
+"Because—" He tried. Gods, he tried. "Because it's the Wall. It's the end of the world. It's cold, colder than anything you've ever felt, and there's nothing there, nothing, just ice and stone and men in black who've sworn never to take a wife, and the wildlings beyond—" *And me,* he did not say. "There are no women on the Wall. None. They don't allow it."
+
+That made her look up. Not at him. At the sky, the grey sky over the kitchen yard, with a little frown between her brows, as though she were consulting it.
+
+"There's a kitchen, though," she said. "Isn't there? At the castle. Where you'll be." She thought about it. "Is it big? Do they have a proper oven? Gage says the Wall's all ice. Is the kitchen made of ice? How do they keep the oven from melting it?"
+
+Jon opened his mouth. He shut it again. He had no idea whether the kitchens at Castle Black were made of ice. He had never thought about it in his life. He had thought about the Wall every day for twelve years and never once wondered where the bread came from.
+
+"I don't know," he said helplessly.
+
+"Oh." She seemed to find this a great pity. "Well. Every place has a kitchen. And every kitchen needs a cook. I've never once walked into a kitchen anywhere and had them turn me away when I asked to work. Not once." She went back to the wolf. "I'll ask your uncle. And if he says no, I'll ask whoever cooks at the Wall. And if they say no, there's a town, you said. Below it."
+
+"Mole's Town," said Jon. "Aviel, that's a brothel and a tavern and twenty hovels in the snow—"
+
+"I've cooked in worse," she said, quite serenely, to the wolf.
+
+He believed her. That was the trouble with her. He always believed her.
+
+He sat on the step beside her and looked at her, scarlet and earnest, with her head bent over his clumsy little carving, and he felt his whole careful life, twelve years of it, all the stones he had laid one on another, beginning very quietly to come apart, the way a wall of river-stones comes apart when the water gets in under it.
+
+"Why?" he said. It came out low.
+
+She did not answer at once. He watched her think. He had watched her do it a hundred times, and it was no less maddening now, and no less dear: the little frown, the pursed lips pushed to one side, the gold eyes turned inward, as though his question were a knot in a rope and she meant to work it out properly, one strand at a time, or not at all.
+
+"Because of the old man," she said at last. "In the mud. He said he saw the boy lord get up. I believed him. I still do. And I know what to do when they get up. Sergeant Brask showed me. Nobody here knows, they think it's stories." She frowned harder. "And you said a thousand men. For three hundred miles. That's not very many, Jon. That's only three for each mile. I counted. And you're going to be one of the three." She nodded to herself, firmly, as if that settled it. "So that's one."
+
+*One,* thought Jon. He held on to it.
+
+"And because of the queen," she said, and her face went troubled. "The man this morning, before he died. He said she wants me dead. I don't understand why." She turned the wolf over. "She was kind to me. She gave me— no, I gave her cakes. She offered me silk. But he said it, and Cook always said people don't lie when they're about to die. And the Wall's very far away." She looked up at him, anxiously. "That's two. Is that a good reason? It doesn't feel like a very good reason. I don't really understand it."
+
+*She trusts her,* Jon thought, with a cold jolt under the ribs. *Gods. A man told her the queen wants her dead, with his head on the block, and she still thinks the queen was kind.* He wanted to take her by the shoulders and shake her. He wanted to stand in front of her with a sword for the rest of his life. He did neither.
+
+"It's a good reason," he said, roughly.
+
+"Oh, good." She looked relieved. And then, quieter, her face changing: "And Bran. I can't wake him. I tried. He's somewhere far off, dreaming, and I can't follow. Lady Catelyn's with him, and Robb, and Rickon." Her eyes were wet. "He'll not need me when he wakes. So that's three."
+
+Three. The dead, and the queen, and Bran. All of them true. He knew her well enough by now to know she had never once in her life told him a reason that was not true.
+
+He waited. He did not know he was waiting until he heard his own voice.
+
+"Those are three reasons," he said. "Is there another?"
+
+She went still.
+
+Then she went red again. If he had thought she was red before, he had been wrong; that had been nothing. This was like watching a candle catch. It went up from her collar in a single burning rush, over her throat and her cheeks and her ears and her brow, until even the backs of her small hands where they held the wolf were pink with it; and she ducked her head so fast that the kerchief slipped, and a whole loose spill of rose-gold curls came tumbling out over her forehead and into her eyes, and she did not even push them back. She stared down at the wolf in her fingers as if she meant to fall into it.
+
+"Yes," she said.
+
+It was barely a word. It was more a breath, with a word somewhere inside it, said to the wolf.
+
+She did not say anything else. She did not seem able to. Her fingers had gone very tight round the little carving, the knuckles white, and her mouth had opened, twice, as though she meant to try, and closed again both times with nothing come out of it. He saw her swallow. He saw her lips press together. He saw her give up, entirely, and simply sit there on the step with her face on fire and her head bowed over the wolf and her shoulders up round her ears, as though if she made herself small enough he might not notice what she had not said.
+
+And her eyes were blazing.
+
+She could not see it. She was looking at the wolf. But he could see it, under the fallen curls, under the lowered lashes with their absurd gold tips: her eyes had lit up like two lamps in a dark room, bright, brighter than at the stream, brighter than at the foot of Bran's tower, so bright the shadows of her own lashes lay on her cheeks. Every single thing she could not make herself say was there. She did not know how to hide it. She had never known. Her face had always told the truth for her, whether she wanted it to or not, and it was telling it now, burning, to a bastard on a kitchen step, while she sat there with her head down and tried with all her small stubborn might to pretend it wasn't.
+
+Jon had been afraid of this moment. He had lain awake afraid of it. He had imagined her saying the thing, plainly, the way she said everything, looking him in the face; and he had not known what he would do.
+
+He had not imagined this. He had not imagined her unable to say it at all.
+
+It undid him completely.
+
+He did not decide. He put his hand out and pushed the fallen curls back from her face, very gently, with two fingers; and she jumped, a little, like a startled bird, and did not look up. So he put his hand under her chin, and lifted it, slowly, until she had no choice but to look at him. Her face was scarlet. Her eyes were burning. Her lower lip was caught in her teeth.
+
+"Aviel," he said.
+
+"I didn't say it," she whispered. Desperately. "I didn't."
+
+"I know."
+
+"I couldn't. I tried. I can't—"
+
+He kissed her.
+
+She froze. For one heartbeat she went completely still under his mouth, stiff as a frightened deer, her breath stopped; he felt her not breathe. A tiny startled sound came out of her, high and muffled, against his lips. He almost pulled back. He thought he had frightened her, he thought he had done the thing he had sworn all his life he would never do—
+
+And then she melted.
+
+There was no other word for it. He felt it happen, all through her, the way you feel ice give on a pond in spring: the stiffness went out of her all at once, from her shoulders down, and she simply came undone against him. Her mouth went soft under his. Her eyes, a finger's breadth from his own, fluttered closed, the gold-tipped lashes falling. The little wooden wolf dropped out of her fingers and rolled away down the step and she did not notice, because her hand had come up, blind, and found the front of his doublet, and closed there, tight, and held on, as though without it she might slide right off the step and away. She leaned into him. She tasted of honey and woodsmoke and something under them, clean and bright as morning. And she made a sound, low, at the back of her throat, so soft he felt it more than heard it: a small helpless astonished hum, as though she had not known kissing could be like this, and was finding it out all at once, and could not quite believe it.
+
+His hand slid round into her hair, into the warm heavy curls at the nape of her neck under the slipping kerchief, and held her there. He felt her whole small body give a little shiver at it. Her fist tightened in his doublet.
+
+When he drew back at last, not far, she did not open her eyes. She stayed exactly as she was, face tipped up, lips parted, eyes closed, swaying a very little toward him on the step, like a flower following the sun after the cloud has come over it.
+
+Then her eyes opened. They were dazed. Gold and enormous and dazed, swimming. She looked at him from a finger's breadth away as though she had never seen him before.
+
+"Oh," she said faintly.
+
+And then she remembered herself, all at once, and went red to the roots of her hair, redder than he would have believed possible, and gave a small strangled squeak, and buried her face in his chest.
+
+She did it so fast her forehead knocked against his collarbone. She did not seem to notice. She simply stayed there, with her face hidden in his doublet and both her fists knotted in the front of it and her shoulders up round her ears, and he could feel the heat of her cheeks through two layers of wool.
+
+Jon sat on the kitchen step with his arms full of mortified girl and his heart going like a smith's hammer, and began, helplessly, to laugh. Not at her. He could not have laughed at her for all the gold in Casterly Rock. He laughed because he did not know what else to do with what was happening inside his chest, which was too big for it.
+
+"Don't laugh," she said into his doublet. Muffled and wretched. "Please don't laugh. I don't know how to do that. Was I— was I doing it wrong?"
+
+"No," said Jon. "Gods. No. You weren't doing it wrong."
+
+"Oh." A pause. Her fists loosened a very little. "Good."
+
+He put his chin down on the top of her head, on the slipping kerchief and the warm curls under it, and closed his eyes, and made himself say it. He had to say it. He would not have it said that he had let her not know.
+
+"I'm going to take the black," he said into her hair. Hoarse. "Do you understand? I'm going to say the words. *I shall take no wife, hold no lands, father no children.* In a month. In two. I've meant to my whole life. Do you understand what that means?"
+
+"Yes," she said into his chest. Very small. "You told me."
+
+"Then why—"
+
+There was a long pause. He felt her breathe against him, in and out, quick and shallow. He felt her gathering herself up, the way you might gather up your skirts to jump a ditch.
+
+"Because you haven't said them yet," she mumbled into his doublet, all in a rush, before she could lose her nerve. "And I'm not asking you to be anything. I'm just coming." Her hand came off his doublet, and landed on his chest, flat, clumsily, over his heart, as though she had meant to put it somewhere else and it had got lost. "You don't have to want me to. But I'm coming anyway." A smaller pause. Then, even more muffled, very nearly inaudible, with the air of someone confessing a dreadful secret: "I'm very stubborn, Jon. Everyone says so."
+
+He laughed again. He could not stop it. It came up out of him cracked and wet and helpless, and he wrapped both arms round her and held her against him, tight, on the cold step, in the grey light, with the smoke in the air and half the castle very likely watching from the windows, and did not care one bit.
+
+"Gods help me," said Jon Snow into her hair. "I know you are."
+
+Down at the bottom of the step, where it had rolled, the little wooden wolf lay on its side on the cobbles. Ghost got up, padded over to it, and picked it up very carefully in his teeth. Then he brought it back, and laid it down on the step beside them, and lay down too, with his white head on his paws and his red eyes on the two of them, and waited, patient as snow, for them to notice.
+
+<!-- /exchange 0051 -->
+
+<!-- session resumed at 2026-12-01T04:11:30Z | marker-id: resume:528df00c-5bae-4871-a858-3b1fb0c501bd | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
