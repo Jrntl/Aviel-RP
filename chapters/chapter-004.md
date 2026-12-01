@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0080, 2026-12-01T19:29:33Z
+- **Last checkpoint:** Exchange 0081, 2026-12-01T20:04:59Z
 - **Gaps:** none
 
 ---
@@ -1032,6 +1032,118 @@ So: shall I write that northern section, or **wake her**?))
 <!-- /exchange 0080 -->
 
 ### Loop 2 — waking again: through-the-wall
+
+#### Exchange 0081
+<!-- exchange: 81 | id: 7cd1d671-973e-4a9f-959d-c26d60e71d8e | kind: transcribed | label: needs-review | sha256: cc5d2b942e2b00dc02ee3b8cbf503275aaa1d99c0185797ca863f0eaa0315153 | time: 2026-12-01T19:31:14Z -->
+
+> **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
+> - The app showed 1 more text block(s) in this turn (142 characters), written before a tool call or between parts. They are not in this transcript and have not been copied or reconstructed. Only the text below matched the session transcript.
+
+**Player:**
+
+> Wake her
+
+**GM:**
+
+((OOC: Two housekeeping notes before her waking.
+- **Body reset:** the engine staged a dossier change to reset her body and possessions to the return point. I won't apply it. It was built from an older copy and would wrongly remove things she really had at that moment (Hake's knife, the cloak, the mare note). At the return point she's simply whole, with full power, as her dossier already says, so no change is needed.
+- **The world records** are back at the moment of her return, with all our chapter 003 corrections kept. What she learned in loop 1 is logged in `loops/log.md`. I'll add it to her dossier's Knowledge, by proposal, at the chapter's end.))
+
+---
+
+### LOOP 2
+
+**AVIEL**
+
+The dark was blue, and smooth, and ringing, and she was riding through it.
+
+Hooves on frozen stone. The creak of harness. Somewhere far off, drip, drip, drip. The torch going ahead, Benjen's torch, sliding its light along walls of ice so smooth and so deep they seemed to have no surface at all, like the inside of a glass bottle full of night. The cold of the tunnel all round her, that she did not feel. Her garron's rough mane under her fingers. Lady Catelyn's grey cloak round her shoulders, whole. Her mail, whole. Her side—
+
+She put her hand to her side.
+
+Whole. Under the mail. No wet. No ribs grating. She pressed, hard, the way she had pressed in the wolfswood the first night, and felt nothing, nothing at all, only her own body, soft and warm and unhurt under the rings. Her breath went in. It went all the way in, deep, easy, with nothing broken in the way of it.
+
+She was riding through the tunnel under the Wall.
+
+She was riding through the tunnel under the Wall, and her mouth still tasted of Jon. Of honey and salt and his breath. Her lips were still warm from it. She could feel, still, his hand on the back of her neck, in her hair, under the hood, the way it had been a moment ago at the gate in the grey dawn, when he pulled her down out of the saddle and kissed her, *come back, you swore*; she could feel it like a brand.
+
+A moment ago.
+
+And four days ago, and a hollow, and the snow, and the blue eyes round the cold fire pit lifting all at once in the dusk, and the bearded man's fist in her side, and the crack of her ribs, and Hake going down under three of them with his torch rolling away across the snow, and Mallador's scream behind her, and the light going out of her wings feather by feather, and the snow on her cheek, cold and wet and white, with her blood in it, so much blood, and the dead boy's bare black foot in front of her face, and footsteps, light, like snow falling on snow, and a pale face, and blue eyes like stars, and a voice like ice cracking on a lake in spring saying *warm*—
+
+She made a sound.
+
+She did not know she had made it until Hake, riding behind her, said sharply, "Girl?" And she realised she had stopped her garron, in the middle of the tunnel, in the blue ringing dark, and was sitting there with both hands pressed to her side and her whole body shaking so hard her teeth were knocking together, though she was never cold, never, she had never been cold in her life.
+
+"Girl." Hake had brought his garron up beside hers. His one eye was on her face, close, in the torchlight. "What's wrong? Are you hurt?"
+
+She looked at him.
+
+He was alive. Hake was alive. His grey beard and his one eye and the horn-handled knife he had given her on the second morning on the road, on her belt now, she could feel it under her hand. He was alive, and whole, and looking at her with his face creased with worry, and he did not remember. She could see that he did not remember. He did not remember the hollow, or the snow, or going down under three of them with his voice saying *Ben* once and then nothing. He did not know.
+
+Nobody knew.
+
+"Ben," Hake called, ahead, over his shoulder. "Ben, hold. Something's wrong with the girl."
+
+The column stopped. She heard the hooves stop, all of them, ringing to silence off the ice. She heard Benjen's garron come back down the line toward her. She saw Othor's big bearded face turn round in the torchlight, and Jafer's sharp clever one, and Lark's, young and frightened, and she thought *Othor, he's alive, Jafer, Lark*; and she saw Benjen's long Stark face come out of the dark beside her, grave and worried, with the torch in his hand.
+
+"What is it?" he said. "Aviel. What's wrong?"
+
+And she opened her mouth to tell him.
+
+She was going to tell him. All of it. That they must not go. That there was a hollow a day north-east of a clearing on a ridge where Waymar Royce's sword lay shattered in the snow, and in the hollow there were dead, eighteen, twenty, sitting round a cold fire pit with snow on their shoulders, and that they would rise, all of them at once, at dusk, and that there were too many, far too many, and that Hake would die, and Mallador, and Othor, and Jafer, and Benjen, and she would die, she had died, she had lain in the snow with her blood going out of her and a pale thing with blue eyes kneeling beside her—
+
+"Benjen," she said. "Benjen, I died. We all—"
+
+The world stopped.
+
+Not slowly. All at once, between one word and the next, like a door slamming. The torchlight stopped flickering. It hung in the air, a frozen tongue of orange, perfectly still. Benjen's face stopped, half turned toward her, his mouth a little open, his eyes fixed. Hake stopped. The garrons stopped, mid-breath, with white clouds frozen at their nostrils. The drip, drip, drip of water somewhere far off in the tunnel stopped, and she saw a drop of it, hanging in the air beside the wall, not falling, a bright bead of light. Everything was grey. Grey and still and silent, like a picture drawn in ash.
+
+And something came up through the floor.
+
+White. Pale white, like bone, like the bark of the tree in the wolfswood where she had woken. Roots. They came up through the frozen stone of the tunnel floor without breaking it, the way a ghost comes through a wall, slowly, silently, uncurling, white and smooth and branching, and they were wet with something red that ran down them like sap, like tears, like the tears from the eyes of the face carved in the tree; and they came up and up, round her garron's legs, round her boots, round her knees. She could not move. She could not breathe. She tried to scream and nothing came. The roots came up round her waist, and her ribs, and closed, gently, and went *in.*
+
+Through the mail. Through the cloak. Through her skin, as though it were water. Into her chest. She felt them go in, cold, colder than anything, colder than the hollow, colder than the blue eyes, colder than the inside of the earth; the first cold she had ever felt in her life, real cold, cold to the bone, cold to the middle of her; and she felt them find her heart, and close round it, and squeeze.
+
+The pain was everything. It was the whole world. It was worse than the fist in her side and worse than the knife in the cellar and worse than the snow; it was her heart being held in a white cold hand and slowly, slowly crushed, and she could not breathe, she could not scream, she could not do anything at all but sit frozen in the grey still world with the white roots through her chest and feel it.
+
+And she heard them. Whispering. All round her. Like leaves. Like the leaves of the tree in the wolfswood, rustling with no wind, a great many voices, very old, very far off, talking all at once, very softly, in a tongue that was not a tongue, that she almost, almost understood.
+
+*No,* they said. Or something like no. *Not that. Not to them. Not ever.*
+
+She stopped trying.
+
+She did not decide to. Her mind simply let go of it, the way your hand lets go of a hot pan before you know you have touched it: *Benjen, I died, we all—* gone, let go, dropped. And the roots loosened. She felt them loosen round her heart. Slowly. Like fingers uncurling. She felt them draw back out of her chest, cold and wet and silent, and sink down, round her ribs, her waist, her knees, her boots, down through the garron's legs and into the stone, and vanish, the way they had come, without a mark.
+
+The torchlight flickered.
+
+The drop of water fell.
+
+Benjen's mouth closed, and opened again. "—Aviel?" he said. "Aviel. You were saying. What's wrong?"
+
+She sat on her garron in the blue dark of the tunnel with both hands pressed to her chest and stared at him.
+
+He had not seen. None of them had seen. She could tell from their faces. Hake's, worried. Othor's, puzzled. Lark's, frightened. Benjen's, grave and patient, waiting for her to finish what she had been saying, as though she had only paused for breath. For them there had been no grey, no stillness, no roots. Only a girl who had stopped her horse in the middle of a tunnel, and gone white, and said *Benjen, I*—and stopped.
+
+Her heart was going so fast she thought it would break her ribs. She could still feel it. The cold. Where the roots had been. Round her heart, like a ring of ice, fading.
+
+"I—" she said. Her voice was a whisper. "I—"
+
+She did not know what to say. She did not know anything at all. She was riding through a tunnel under the Wall on the morning of the day she had ridden through it before, and she had died, she had *died*, she knew it the way she knew her own name, and Jon's kiss was still warm on her mouth from a moment ago, and everyone she had watched die was alive and looking at her, and they did not know, and she could not tell them. She had tried. Something would not let her. Something in the floor. Something old and cold and white that whispered like leaves.
+
+She could not tell them.
+
+She looked at Benjen's grave face in the torchlight. At Hake beside her. At Othor and Jafer and Lark and the others, all of them, alive, waiting.
+
+They were riding north. To the clearing on the ridge, and the shards of Waymar Royce's sword in the snow. And then north-east, a day, to a hollow below a ridge where a stream came down through the rocks, and twenty dead men sat round a cold fire pit with snow on their shoulders, waiting.
+
+Four days.
+
+"Aviel," said Benjen again, gently. He put out his hand and laid it on her arm. "What is it, girl?"
+
+<!-- /exchange 0081 -->
+
+<!-- session resumed at 2026-12-01T20:04:26Z | marker-id: resume:f3b819ff-7689-4ca0-8de8-9777ea58b541 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

@@ -20,3 +20,4 @@ One-eyed, grey-bearded ranger of Benjen's escort; first to hand her his knife an
 | Knows | She rides with them beyond the Wall (day 55); Jon kissed her at the gate | Ch. 003, exch. 0067 | 1 |
 | Knows | The company's laugh at her first sight of the Wall ('It must have taken him a very long time'); arrival at Castle Black | Ch. 003, exch. 0058 | 1 |
 | Knows | Brought her a hot cup the night of the stream | Ch. 003, exch. 0055 | 1 |
+| Knows | In the tunnel (dawn day 55) she stopped her garron, shaking, white, hands to her side, and began 'Benjen, I—' and stopped, staring | Ch. 004, exch. 0081 | 2 |

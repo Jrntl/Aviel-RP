@@ -9,3 +9,4 @@
 ## Loop 2 — from anchor-04
 
 -
+- Loop 2, day 55: in the tunnel she tried to tell Benjen she had died; the roots stopped her (first attempt). The rangers saw her stop and go white.

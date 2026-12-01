@@ -43,6 +43,7 @@ Wry, direct.
 | Knows | Heard her answer Aemon in an unknown tongue | Ch. 003, exch. 0059 | 1 |
 | Knows | Night of day 54 in the armoury she asked to come ('The boy lord got up… That's how we lost Tam and Berric. They thought it was a man… I promised Lady Catelyn I'd look after him'); he took her to Mormont, who consented. Rode beyond the Wall at dawn day 55 with Hake, Othor, Jafer Flowers, three rangers and her (C2 retcon) | Ch. 003, exch. 0067 | 1 |
 | Knows | Yoren's oath on Dunne (day 44); 'Just Benjen. We've no lords on the Wall' (day 47); saw Jon's look at her; arrival at Castle Black; his case to Mormont; Mormont's supper (day 54); refused Jon (day 54); her oath to Mormont | Ch. 003, exch. 0055–0067 | 1 |
+| Knows | In the tunnel (dawn day 55) she stopped her garron, shaking, white, hands to her side, and began 'Benjen, I—' and stopped, staring | Ch. 004, exch. 0081 | 2 |
 
 ## Relationship to the PC
 
