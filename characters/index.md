@@ -64,3 +64,4 @@
 | Maester Aemon | maester-aemon.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Clydas | clydas.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Rast | rast.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Chett | chett.md | Night's Watch | Alive | 003 | 003 | Canon |

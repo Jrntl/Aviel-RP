@@ -41,6 +41,7 @@ Wry, direct.
 | Knows | Told Jon: train a year, then say the words at the weirwood with her watching — 'Can you do that?' Jon: 'I don't know' | Ch. 003, exch. 0057 | 1 |
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Heard her answer Aemon in an unknown tongue | Ch. 003, exch. 0059 | 1 |
+| Knows | Rode beyond the Wall at dawn day 55 with six rangers (incl. Hake, Bedwyck, Black Jack) to seek Waymar Royce; she gave him a pasty; 'look after my nephew' / 'I promised Lady Catelyn' | Ch. 003, exch. 0064 | 1 |
 
 ## Relationship to the PC
 

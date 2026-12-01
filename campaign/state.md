@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 003 (in progress); Chapter 002 *Until He Goes* closed
-**Last checkpoint:** Exchange 0063, 2026-12-01T15:36:17Z
-**Last saved exchange:** 63
+**Last checkpoint:** Exchange 0064, 2026-12-01T15:50:33Z
+**Last saved exchange:** 64
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 9th moon, 24th day (campaign convention: 30-day moons)
+- **Moon / day:** 9th moon, 25th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 54
+- **Campaign day:** 55
 - **Time of day:** evening
 
 ## Current Location
@@ -54,7 +54,7 @@ Chapter 003 opens on the kingsroad north with Benjen's company (day 40). Skip of
 
 **Retcon pending (player, exch. 0057):** exch. 0056 (the skip to the Wall, the arrival, and Maester Aemon's scene) is struck in full and its roll (d100 93) voided; the road north is played day by day instead, building Tyrion, Benjen, the rangers and above all Jon; the arrival at Castle Black must cause a great commotion. Log as C1 in chapter 003's End-of-Chapter Notes and in world/canon.md at chapter end.
 
-Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54.
+Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). Day 55 dawn: Benjen rode beyond the Wall with six rangers (Hake, Bedwyck, Black Jack among them). Night 55: Chett and another on her door; a man watched her tower from the hall door.
 
 **Pending for chapter end (player agreed, exch. 0061):** precedent — Lay on Hands, cure wounds and Healing Hands cannot cure Aemon's age-failed eyes (worn out, not sick or wounded); whether lesser restoration (paladin 5) can end such blindness is an open question, ruled when she has it; Aemon's own wish matters. Milestone: level 4 at the arrival at the Wall — player chose +2 Charisma (16→18): spell save DC 14, spell attack +6, Charisma save +6, Persuasion +6, Performance +6; HP 32. Proposed house rule (player asked): she may earn the Healer feat by sustained training with Maester Aemon (Xanathar's training: 10 workweeks of lessons, her Int penalty does not lengthen it), tracked from day 54; needs a healer's kit (Aemon's).
 

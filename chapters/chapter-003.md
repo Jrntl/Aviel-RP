@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0063, 2026-12-01T15:36:17Z
+- **Last checkpoint:** Exchange 0064, 2026-12-01T15:50:33Z
 - **Gaps:** none
 
 ---
@@ -1407,6 +1407,157 @@ And Grenn, who did not know a single song all the way through, found that he was
 <!-- /exchange 0063 -->
 
 <!-- session resumed at 2026-12-01T15:31:00Z | marker-id: resume:c6783aae-be09-43b8-9436-625a99653271 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0064
+<!-- exchange: 64 | id: 469ac095-0e51-4b86-9e2d-c2315c884dc4 | kind: transcribed | label: jsonl-match | sha256: 3b866eaa6bdb417fb49c11c0e326f7486d3c225b661b4f291d443405a2c421aa | time: 2026-12-01T15:37:23Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**TYRION**
+
+The Lord Commander's table was better than Tyrion had feared and worse than he had hoped, which was, he reflected, true of most things at the end of the world.
+
+The wine was a sour Arbor red that had been carried a thousand leagues on muleback and suffered for every one of them. The company was the Old Bear, scowling into his cup with his raven on his shoulder; old Maester Aemon, blind and small and bent in his chair with a cup of hot water and lemon he did not drink; and Benjen Stark, who would ride beyond the Wall in the morning to look for Ser Waymar Royce and was very plainly thinking of nothing else. But the food. Tyrion had braced himself for Hobb's mutton, of which he had heard a great deal on the road, and none of it good. Instead there was a pie. A great golden-crusted pie of hare and barley and onion, with something dark and rich in the gravy, and a dish of turnips roasted with honey until their edges went black and sweet, and bread with seeds in it.
+
+"She made this," said Tyrion. It was not a question.
+
+"She made this," said Mormont heavily. He took another slice of pie. "And the bread. And tomorrow, I'm told, there'll be some manner of cake, if the honey holds out. Hobb's been following her round the kitchen all day like a hound after a bitch, trying to see how she does it. He says she won't tell him. He says she does tell him, every time he asks, she's very obliging about it, but then he goes and does just what she said and it comes out mutton." He chewed, glowering. "Two hundred men ate in silence at noon, Lannister. Silence. In my common hall. In eleven years I've never heard my brothers silent at a meal. They're usually too busy complaining."
+
+"You're complaining now."
+
+"I'm the Lord Commander. It's my privilege." He drank. "And I'll tell you what else I've never heard. I've never heard a hundred men of the Night's Watch talk of nothing but a girl, the whole of a day, from the top of the Wall to the privies. Every man in my castle. Thorne's lot loudest. Rast and his friends were making wagers in the yard which of them could get up the maester's stair." His face darkened. "I've had Rast on the Wall chipping ice for that. He'll be there a fortnight. But it'll not stop it. Not for long." He set his cup down hard. "She's a danger to this castle, Maester. Not because of anything she does. Because of what she is."
+
+"She's a cook," said Aemon mildly, from his chair.
+
+"She's a cook who speaks the tongue of the Freehold better than you do," said Mormont, "and has a face men will kill for, and the King's own word that he'll send a hundred men to fetch her if she asks." He stopped. Tyrion saw the thought go across his bearded face like a cloud across a hill. "A hundred men," the Old Bear repeated, slowly.
+
+Tyrion put down his fork.
+
+He had seen that thought coming for some time. All through the pie, if he was honest; perhaps since the road. A man who had spent his life watching his father think learned to see a thought before it arrived. And there was only one thought a Lord Commander of the Night's Watch ever had about the King, in the end, the same thought every Lord Commander for three hundred years had had about every king: *men.* The Wall needed men. Mormont had written to King's Landing every year of his command, begging for them, and got back thieves and halfwits and a polite letter from Grand Maester Pycelle.
+
+"You're thinking," said Tyrion, "that the King told her: send me a raven, and I'll send you a hundred men."
+
+Mormont looked at him.
+
+"I heard that tale on the road," said Tyrion. "From Benjen, and from the girl herself, who tells everything to anyone who asks and some who don't. The King offered her a tower in the Red Keep and the post of King's Healer, and she said *not now*, and he told her: if the Wall's too cold, or the bastard breaks your heart, send a raven to me, not the queen, and I'll send a hundred men to fetch you." He refilled his own cup, since nobody else was going to. "And you're thinking, my lord, that a hundred men sent to fetch a cook might be persuaded to stay and fetch other things. Wildlings, for instance. Or that a King who'd send a hundred men for a cook might send a thousand for a cook who asked him nicely." He drank. "And you're thinking she might be persuaded to ask him nicely. In person."
+
+"I hadn't got so far," said Mormont. Gruffly. But he did not deny it.
+
+"I'm going south in a few days," said Tyrion. "As I'm sure you've noticed, since you've been pressing letters into my hands since I arrived. You'd have me take her with me. To King's Landing. To stand in front of Robert Baratheon with her hair down and say *please, Your Grace, the Wall needs men.*" He smiled. "It's a very good notion. He'd give her the men. He'd give her anything. And then he'd give her a tower, and a hundred servants, and my sister would have her dead inside a moon."
+
+The table went quiet.
+
+"Your sister," said Benjen Stark.
+
+"My sister." Tyrion turned his cup in his fingers. "You'll have heard about the queen's maid. The one who hanged herself, the very morning a Myrish knife was going to tell Lord Stark who'd paid him. Very sad. A devoted servant, overcome with remorse." He looked up. "I know my sister, my lords. I know her better than anyone alive, save one. The girl's alive now because she's a thousand leagues from Cersei, under the Old Bear's roof and the maester's, with a direwolf sleeping under her window. Send her south and she's dead. Not quickly. Not openly. But dead." He drank. "Robert can't protect her. Robert can barely protect his own wine cup."
+
+Mormont was silent a long time.
+
+"Then what would you have me do?" he said at last. "Waste it? The King's word?"
+
+"Not at all." Tyrion set his cup down. "I'd have her write him a letter."
+
+They looked at him.
+
+"She can't write," said Mormont.
+
+"She can write the alphabet. I've been teaching her. On the road, by the fire, on my slate. Every letter, from *A* to the end." Tyrion smiled crookedly. "She's dreadfully slow and she never forgets a thing. She can't spell yet, to speak of. But she can make her letters, and she can sign her name, and she can say what she wants in her own words, and I can help her put them on the page. And I'll carry it south myself and put it in the King's own hand." He spread his small thick fingers on the table. "Robert won't send a thousand men for a letter. But he might send a hundred. Or two. And she'll still be here, alive, cooking your pies, which I notice you've eaten three slices of."
+
+The Old Bear looked down at his plate. There was indeed very little pie left on it.
+
+From the chair by the fire, Maester Aemon made a small dry sound, like leaves. Tyrion realised, after a moment, that the old man was laughing.
+
+"Write it, then," said Mormont. "Gods help us all. Write it."
+
+---
+
+**AVIEL**
+
+"Lots of men," she said. "Can I say that? *Please send lots of men.*"
+
+"You can say anything you like," said the little lord. "It's your letter. But the King may want to know how many *lots* is."
+
+She thought about it. They were sitting in Maester Aemon's round room, the three of them, by the fire, with candles on the table and a sheet of real parchment in front of her, thick and creamy, and a quill, and a pot of ink that the old man had given her from his own desk. She had never written on parchment before. She was afraid of spoiling it. She had done the first three letters very slowly and very carefully, with her tongue between her teeth, and they were *Y*, *O*, and *U*, which the little lord said was the right way to start, *Your Grace*, and then she had stopped to think about what came after, and had been thinking ever since.
+
+"How many does the Wall need?" she asked.
+
+"Ten thousand," said the old man, from his chair. "Once. Now we have under a thousand. Anything you can get would be a blessing."
+
+"Ten thousand." She looked at the parchment. "Can I ask for ten thousand?"
+
+"You can," said the little lord, "but he'll laugh, and send you a hundred, and think you very sweet. Whereas if you ask for a thousand, he may laugh, and send you two hundred, and think you very sweet." He refilled his cup. "Kings are like that."
+
+"Oh." She frowned. "That's not very honest of him."
+
+"No," agreed the little lord. "It's not."
+
+She thought about it some more. Then she dipped the quill, very carefully, and wrote, under the *YOU,* very slowly, one letter at a time, with the little lord leaning over her shoulder and telling her each one when she got stuck, while the candles burned down:
+
+*YOUR GRACE.*
+
+*THIS IS AVIEL, THE COOK. THE ONE WITH THE CAKES. I AM AT THE WALL. I AM WELL. IT IS VERY BIG. THE LORD COMMANDER IS KIND AND THE OLD MAESTER IS KIND AND THE BROTHERS LIKE MY STEW.*
+
+*YOU SAID TO SEND YOU A RAVEN IF I WANTED A HUNDRED MEN. I DO NOT WANT THEM TO FETCH ME. I AM STAYING. BUT THE WALL NEEDS MEN VERY BADLY. THERE ARE NOT ENOUGH. THERE ARE ONLY THREE FOR EVERY MILE. I COUNTED. AND THE DEAD MAY BE GETTING UP. I THINK THEY ARE. IF THEY ARE THREE IS NOT ENOUGH.*
+
+*PLEASE SEND LOTS OF MEN. A THOUSAND IF YOU CAN. THE MAESTER SAYS ANY WOULD BE A BLESSING.*
+
+*THANK YOU. I HOPE YOUR KNEE IS BETTER. PLEASE BIND IT BEFORE YOU HUNT.*
+
+*AVIEL.*
+
+When she had finished, it had taken her the whole evening, and there were two blots and one place where she had spelled *COUNTED* with a K and the little lord had made her scratch it out, and her fingers were black with ink to the second knuckle, and the candles were stubs. She sat back and looked at it. It was the longest thing she had ever written in her life.
+
+"Is it all right?" she asked anxiously.
+
+The little lord read it over her shoulder. He read it twice. Then he did not say anything for a long moment, and when she looked round at him, his ugly face had gone very still and strange, the way it had in the kitchen at Winterfell, the night of the feast.
+
+"It's perfect," he said at last. Quietly. "Don't change a word."
+
+"Not even the knee?"
+
+"*Especially* not the knee."
+
+The old man in his chair, who could not see it, had asked the little lord to read it aloud, and so he had; and when he had finished, the old man sat very quietly in his chair by the fire with his milky eyes turned toward her, and his hands folded on his staff, and did not say anything at all. But after a while he put out one thin hand toward her, and she took it, and it was cold, and she held it until it was not.
+
+---
+
+Lord Benjen rode out in the morning, through the tunnel under the Wall, with six rangers behind him, to look for the boy lord who had not come back.
+
+She was there to see him go. She had made him a pasty, a big one, mutton and onion, and wrapped it in a cloth, and she stood at the mouth of the tunnel in the grey dawn in Lady Catelyn's cloak with her hood up and held it out to him when he came past on his garron; and he looked down at it, and at her, and laughed, the short surprised laugh he always gave, and took it.
+
+"You don't eat enough," she told him. "Jon says."
+
+"Jon says a great deal, for a man who says so little." He tucked the pasty into his saddlebag. Then he looked down at her a moment longer, with his long Stark face gone serious. "Mind the Old Bear," he said. "And the maester. Keep your hood up and your knife on your belt and don't go anywhere alone. And look after my nephew."
+
+"I promised Lady Catelyn I would," said Aviel.
+
+"Did you." His mouth moved. "Then I'll not worry."
+
+Hake was going with him. And Bedwyck, and Black Jack, and three others. She had not known that. She stood at the tunnel mouth and watched them go past her, one after another, into the dark under the ice: Hake last, with his one eye, who looked down at her as he passed and touched his brow and said nothing; and then they were gone, all of them, into the tunnel, and she could hear the hooves going away under the Wall, echoing, smaller and smaller, until there was nothing.
+
+She stood there a long time, in the cold, looking at the dark mouth of the tunnel.
+
+When she turned round, Jon was standing behind her.
+
+He had come up without her hearing, the way he always did. He was in his practice gear, padded leather and a blunted sword at his hip, and there was a new bruise on his jaw, purple, and his face was set and grim and very still, looking past her into the tunnel where his uncle had gone. He did not say anything. She did not either. She only stood beside him, not too near, and looked into the dark with him, until the bell rang for the yard and he had to go.
+
+That night there were two new men at the maester's door. Old ones: a grey steward called Chett with a face full of boils, and another she did not know, who sat on the bench with their backs to the wall and their cloaks pulled up and did not say a word to her as she went in. She said good night to them anyway.
+
+And when she looked out of her window, late, for Jon, he was there at the foot of the tower, with Ghost, as he had promised. But he was not looking up at her window. He was looking across the dark yard, very still, toward the common hall.
+
+She looked where he was looking. There was a man there, in the shadow of the hall door. Just standing. Looking up at the maester's tower. She could not see his face. Only the shape of him, black against the faint blue glow of the Wall; and that he was not moving.
+
+Then he turned, and went in, and the door closed behind him.
+
+Jon stayed where he was, at the foot of the tower, looking at the door, a long time after.
+
+<!-- /exchange 0064 -->
+
+<!-- session resumed at 2026-12-01T15:50:09Z | marker-id: resume:158136ca-70d8-42d7-a283-d05293f31b55 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
