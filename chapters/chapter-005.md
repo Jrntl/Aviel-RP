@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0088, 2026-12-01T23:15:27Z
+- **Last checkpoint:** Exchange 0089, 2026-12-01T23:19:45Z
 - **Gaps:** none
 
 ---
@@ -212,6 +212,32 @@ And then he heard her answer.
 <!-- /exchange 0088 -->
 
 <!-- session resumed at 2026-12-01T23:14:46Z | marker-id: resume:d38fe3ff-9582-49b2-a7df-3833f276de88 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0089
+<!-- exchange: 89 | id: 5a19cbfa-0629-4b06-aed1-234648d9be35 | kind: ooc | label: captured | sha256: 60df0cc91838ddde7f8d5cb5eec2497f5f4815055447567208d1af9a8443a652 | time: 2026-12-01T23:15:38Z -->
+
+**Player:**
+
+> ((I guess she also has immunity to heat, maybe fire too then?
+>
+> *it was hot, and it did not hurt, nothing hot or cold ever did*
+>
+> Another note: she will be so overwhelmed and happy next time she sees Jon, she will kiss him even when shy. She might be so overwhelmedthat she will forget to be shy and kiss him bodly and deeply without knowing,  THEN get shy))
+
+**GM:**
+
+((OOC: Good catch. That line was a slip of mine, not something her records support. Her dossier gives her full **cold** immunity only. It also records an old **burn scar** on the inside of her wrist, from the summer the big stockpot slipped in the tavern kitchen (chapter 001). Heat has hurt her before. So "nothing hot or cold ever did" contradicts her own past.
+
+**Options:**
+- **(a) Correct the line (my recommendation).** The broth had cooled enough to drink, and the slip is struck. Heat and fire hurt her as they hurt anyone. That keeps the scar true, and it keeps fire dangerous for her, which matters when she's standing beside burning dead.
+- **(b) A small, cook-sized grant.** Ordinary kitchen heat bothers her less (hot pots, steam, broth), but real burns and fire damage still hurt her, and the old scar stays. That's a new capability, so it's yours to grant.
+- **(c) Heat or fire immunity.** I'd advise against it. It contradicts the scar, and it would make fire (the one weapon everyone else has against the dead) no threat to her at all. It would also have huge effects later (wildfire, dragons). If you want it anyway, it's your call, but the scar would need a retcon.
+
+**The reunion with Jon:** noted, and recorded in the state as your direction. When she sees him again, she'll be so overwhelmed she forgets to be shy and kisses him boldly and deeply without thinking, and only *then* turns scarlet. I like it.
+
+Tell me (a), (b) or (c), and then "Continue" for her answer to the old woman.))
+
+<!-- /exchange 0089 -->
 
 ---
 

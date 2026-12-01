@@ -27,6 +27,13 @@
 - **Who knows:** the old gods. Not Hesperiel: he does not know its source, and on the night of day 31 he told her he gave it to her (a lie, to keep her trust; he whispered 'Forgive me'). Aviel now believes it was Hesperiel's gift. Tyrion Lannister has witnessed it (High Valyrian, Lyseni). Maester Aemon has witnessed it (High Valyrian, purer than his own), as have Mormont and Benjen (an unknown tongue).
 - **Clues:** she answers a Dothrak, a Valyrian, a wildling in their tongue without noticing; the leaves of a heart tree may, one day, almost make words; the Others' voices are words to her.
 
+### Ice and fire (player addition, 2026-12-01, ch. 005)
+
+- **Truth:** when the old gods bound her soul and gave her body back beneath the heart tree, they made her proof against the two great magics of this world: the cold of the Others and the fire of dragons, wildfire and the red god's flames. The greenseers meant to forge a weapon for the Long Night that neither side's magic could unmake; a thing to stand in the cold and in the fire both. In Faerûn she had neither gift (hence the stockpot burn on her wrist, which her restored body kept).
+- **Limits:** heat and fire of every kind cannot burn her; cold of every kind cannot harm her. Blades, blows, falls, drowning, smoke in the lungs and poison still can. Her clothes and gear are not protected (her hair and skin are).
+- **Who knows:** the old gods; Bloodraven may come to suspect. Not Hesperiel (he will assume it his doing, or the Morninglord's). Not Aviel: she only knows she does not feel the cold, and has not yet been tested by fire in Westeros (beyond hot broth).
+- **Consequences:** Melisandre's flames showed her a girl of pink and gold, a dawn in the north; the red priests will see meaning in a woman fire cannot burn.
+
 ### Her name, and her parentage (provisional, may be shaped by play)
 
 - **Truth:** her father was **Ormael**, a deva of Lathander who loved a mortal: **Wenna**, a Lower City singer, who died bearing her. Before she was born, Ormael named her soul **Aviel**; the name was spoken over her and she remembered it before she could remember anything. Ormael could not stay in the mortal world; he asked his companion Hesperiel to watch over her. The orphanage named her Nell. Ormael does not know what Hesperiel did at her death.
