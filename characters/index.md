@@ -65,3 +65,5 @@
 | Clydas | clydas.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Rast | rast.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Chett | chett.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Othor | othor.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Jafer Flowers | jafer-flowers.md | Night's Watch | Alive | 003 | 003 | Canon |

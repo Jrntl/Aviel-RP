@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0065, 2026-12-01T15:53:10Z
+- **Last checkpoint:** Exchange 0066, 2026-12-01T15:58:36Z
 - **Gaps:** none
 
 ---
@@ -1580,6 +1580,45 @@ There's one thing I should raise, though, because it's a slip of mine, not a sec
 I'd suggest (b): it keeps the canon cast where the books put them, and it means two of the rangers who guarded her on the road are still at Castle Black now that her door has new guards. But it's your call.))
 
 <!-- /exchange 0065 -->
+
+#### Exchange 0066
+<!-- exchange: 66 | id: 69a7f541-5db3-4956-a2a6-9188635124a8 | kind: ooc | label: captured | sha256: 0029d962cc4e86a892a8a766349e7f5b9c24255527c410a2931dded55ae1dca2 | time: 2026-12-01T15:53:25Z -->
+
+**Player:**
+
+> ((I want her to either go on the ranging, reasoning, her knowledge on the undead or go south with Tyrion.
+>
+> If none of those are possible. How are we planning on making things interesting in castle black without making it drag? There is not much going on at the wall at the beginning of AGOT))
+
+**GM:**
+
+((OOC: Both are possible, and you're right about Castle Black. In the books it's slow at this stage: months of training, Sam's arrival, and then the wights near the end of the book. Here are your options.
+
+**A. She rides with Benjen (my recommendation).** This is plausible from inside the story, not just convenient:
+- **Benjen** is afraid of what's out there. He has heard her talk about the dead the way nobody on the Wall can, and he's going to look for a lord's son who, by Gared's account, *got up*.
+- **Mormont** told Benjen at supper that she's "a danger to this castle because of what she is". Sending her beyond the Wall with his First Ranger solves his barracks problem and tests her claim in one stroke.
+- **She** would beg to go. Her reasons are simple and hers: "I know what to do when they get up. Nobody else does."
+- **Jon** can't go, since he's an unsworn recruit and Benjen refused him in the books too. That separation is the drama: he stays behind, furious and afraid, and she rides into the haunted forest without him.
+- **Stakes:** in the books this ranging is deadly. With her on it, it becomes the natural place for a major arc, and quite possibly her first death, with an aftermath to explore.
+
+It needs one small retcon: Benjen's departure at dawn (exchange 0064) is rewritten so that she rides out with him instead of watching from the tunnel mouth. The letter to the King stands, and Tyrion carries it south.
+
+**B. She goes south with Tyrion.** It's possible, but her own reasons are weak: she just promised to stay with Jon and wrote the King that she's staying. Tyrion argued at supper that Cersei would kill her within a moon. She'd have to insist, against everyone, and I don't think the current Aviel would. Better saved for later, when something calls her south: news of Arya, or Ned in trouble.
+
+**C. She stays, and Castle Black is paced with time skips (with event rolls) between real beats.** There's more there than the books show at this point:
+- Thorne's men and the threat on the maester's stair, now that the rangers have gone.
+- The recruits: Grenn, Pyp, and soon Samwell Tarly.
+- Aemon's lessons (the Healer feat) and his secret.
+- Hesperiel's silence at the Wall.
+- Jon's vows at the weirwood, with her watching.
+- News from the south: Bran waking, Ned's troubles, the King.
+- Eventually, the dead coming back to Castle Black.
+
+**On Bedwyck and Black Jack:** if you choose A, I'd take option (b) from before. They stay at Castle Black, and Benjen's party is Othor, Jafer Flowers, Hake and three unnamed rangers, plus her.
+
+Which do you want: A, B or C?))
+
+<!-- /exchange 0066 -->
 
 ---
 

@@ -76,6 +76,16 @@
 | A weapon against the Long Night | The old gods | Shape her through death into one who can face the Others | Binding made; she lies under the heart tree | First anchor set when she wakes | Session Zero |
 | The knot in the river | Bloodraven (three-eyed crow) | Understand the repeating stretch of time around Winterfell | Has felt her arrival; heard her thank the grove's heart tree (the tree answered with its leaves); watched through a raven in its branches as she left (ch. 001, exch. 0003) Winterfell's godswood tree stirred (no wind) on nights 2 and 4 while Ned sat beneath it | Watches Winterfell closely; after her first loops, begins to see echoes | Ch 001, day 4 |
 
+## The Others (GM-only answer; player asked they be grey, exch. 0066)
+
+> Settled privately under the canon-mysteries policy (strongest book evidence and sound theory), shaped by the player's wish that they not be purely evil.
+
+- **What they are:** not demons. An old people of the cold, born of the same deep magic as the children of the forest and the weirwoods — in the oldest tellings, made or awakened by the children in their war against the First Men, as the First Men's bronze and fire burned the weirwoods. They were a weapon that outlived the war and became a people.
+- **Their grievance:** the Pact was made without them. The Wall was raised against them alone; the children who called them forgot them. Every summer the warmth and the men creep north and burn, and every winter they take back what was theirs. They do not hate the living as such; they regard the living as heat, rot and fire — a sickness on the land that must be stilled for the land to sleep. The wights are not their soldiers out of malice; the dead are, to them, the land's own, returned to it.
+- **Their law:** they keep bargains (Craster's sons are a bargain). They honour courage in the cold. They speak; they have a tongue (Skroth, cracking ice), names, songs. They remember the children's betrayal and the long wrong of the Wall.
+- **What could change:** a living person who speaks their tongue, does not burn, and comes in peace is something they have not met in eight thousand years. They may parley; they may not. An oath-bound bargain is possible in principle and would cost something terrible. They will still kill: Waymar's party died because it drew steel in their wood.
+- **With Aviel:** she understands their speech (gift of tongues) and is warm like fire but does not burn — they will not know what she is. The old gods made her a weapon against them; whether she will be one is her choice.
+
 ## Milestone triggers (GM-only)
 
 > Checked at each chapter end (`world/rules.md` → Level advancement: slow, mainly the GM's judgment). Level 4 granted at the arrival at the Wall (ch. 003). Candidate triggers for level 5 (any one major arc, not one fight): her first death and waking (Return by Death), surviving the first rising of the dead at the Wall, a great deed that changes a canon event at real cost, or a hard-won change in who she is.

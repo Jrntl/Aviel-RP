@@ -1,0 +1,15 @@
+# Jafer Flowers
+
+- **Canon or original:** Canon
+- **Status:** Alive
+- **First appeared:** Chapter 003
+
+## Personality
+
+Ranger of the Night's Watch in Benjen's party, a bastard of the Reach (canon; in the books dies and rises)
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|---|---|---|---|
+| Knows | Rides with Benjen beyond the Wall, day 55, with the girl | Ch. 003 | 1 |
