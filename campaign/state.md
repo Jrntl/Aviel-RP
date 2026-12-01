@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 002 (in progress); Chapter 001 *For Snow* closed
-**Last checkpoint:** Exchange 0049, 2026-12-01T03:42:01Z
-**Last saved exchange:** 49
+**Last checkpoint:** Exchange 0050, 2026-12-01T03:46:07Z
+**Last saved exchange:** 50
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -55,6 +55,8 @@ Day 16: after Theon's refused offer (day 13) and Jon's lost bout with Theon over
 The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran. The sellsword (Sarro of Myr) confessed that a grey-silk maid with a crimson lion paid him. At dawn of day 36, as Ned brought him to Robert, the queen's maid Senelle was found hanged. Robert ruled publicly that the maid acted alone; Ned beheaded Sarro by the godswood gate while Aviel sat with him and sang (Sarro warned her: 'Watch the lion'). On the kitchen step she told Jon she is coming north with him to the Wall; they kissed. That afternoon she told the king; he let her go. That night Hesperiel came late and thin, afraid the north is 'theirs, the ones in the trees'. Departure: day 40, the court south, Benjen, Jon and she north. Days 37–40 skip: event roll 70% (busy, several days, +10 active plans), d100 19 — Benjen refused (day 37); Ned persuaded him (she rides under his orders, hair covered, Mormont decides). Day 39: Catelyn gave her a fur-lined grey hooded cloak: 'Look after him.' Day 40: Jon gave Arya Needle; Aviel told Arya to practise 'wrong, every morning'; the court rode south, Benjen's company (rangers, Tyrion, Jon, Ghost, Aviel on a grey mare) north. Her sword and shield were returned to her from the armoury at departure (player, OOC exch. 0047); she rides with her mail.
 
 **Voice recalibrated (exch. 0047–0050):** retcons C2–C8 in chapter 002 and a binding voice note in her dossier: naive, literal, cheerful, shy (shyest with Jon). She now trusts the queen and half-believes Sarro's warning.
+
+**Pending retcon to log (End-of-Chapter Notes and world/canon.md, by proposal):** C9 — exch. 0051, the player-requested rewrite of the kitchen-step scene from Jon's POV, supersedes Jon's section of exch. 0045 (and the matching passage of 0043) from 'I'm coming with you' through the kiss.
 
 **Fight rolls (exch. 0040):** initiative Aviel 19, Sarro 14+3=17, Catelyn 2. Aviel cast *sleep* (1st slot; pinch of scouring sand from her apron pocket as the component): 5d8 = 29 vs his 27 hp — he fell asleep.
 

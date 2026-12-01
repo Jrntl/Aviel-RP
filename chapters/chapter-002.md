@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0049, 2026-12-01T03:42:01Z
+- **Last checkpoint:** Exchange 0050, 2026-12-01T03:46:07Z
 - **Gaps:** none
 
 ---
@@ -3935,6 +3935,31 @@ If you agree, I'll add this as **C8** (the kiss scene, in both her telling and J
 The proposals I staged a moment ago went stale when this exchange was saved, so I'll stage everything fresh in one batch: C2–C8, the canon retcons, and the voice note. Reply "approve" and I'll stage and apply it all.))
 
 <!-- /exchange 0049 -->
+
+#### Exchange 0050
+<!-- exchange: 50 | id: 71ade812-2e5a-4db1-9c8d-4d7f12f6d224 | kind: transcribed | label: jsonl-match | sha256: ec757d3222a7ebed49bfd0920427055c811c1e9631230f65d10fdebe6cfab24b | time: 2026-12-01T03:42:25Z -->
+
+**Player:**
+
+> Approve
+
+**GM:**
+
+((OOC: All applied and pushed, and the integrity check passes (49 exchanges, 0 errors). What's now in place:
+
+- **Chapter 002 End-of-Chapter Notes:** retcons C2–C8.
+  - Theon (C2) and the queen (C3, C6, C7): she no longer reads either of them. She trusts the queen.
+  - Robert (C4): her drink line is literal, quoting Cook.
+  - After the attack (C5): "you can't ask a dead man" is gone.
+  - Her plain, muddled reasons for going north (C7).
+  - The shy kiss (C8): scarlet, stammering, and her face hidden in his doublet afterwards.
+- **`world/canon.md`:** the same seven retcons.
+- **Her dossier:** the binding voice note. She doesn't read people; she's literal and simple, cheerful by default, and shy with the highborn. She's shyest of all with Jon, and her eyes give her away when her words can't. She's stubborn, and keeps her practical cook's, healer's and soldier's sense.
+- **`campaign/state.md`:** notes the recalibration, and that she now trusts the queen and half-believes Sarro's warning.
+
+From here on I'll write her that way. The story is on the kingsroad north on day 40, with Benjen's rangers, Tyrion, Jon and Ghost, and Aviel on her grey mare in Catelyn's cloak, with her sword and shield back. Say "Continue", or **END CHAPTER** if the departure feels like the close of chapter 002.))
+
+<!-- /exchange 0050 -->
 
 ---
 
