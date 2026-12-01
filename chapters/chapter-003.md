@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0064, 2026-12-01T15:50:33Z
+- **Last checkpoint:** Exchange 0065, 2026-12-01T15:53:10Z
 - **Gaps:** none
 
 ---
@@ -1558,6 +1558,28 @@ Jon stayed where he was, at the foot of the tower, looking at the door, a long t
 <!-- /exchange 0064 -->
 
 <!-- session resumed at 2026-12-01T15:50:09Z | marker-id: resume:158136ca-70d8-42d7-a283-d05293f31b55 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0065
+<!-- exchange: 65 | id: f93d7521-e1f1-431e-b445-c06107750aa0 | kind: ooc | label: captured | sha256: 27101a73c703e8ab3a7389b543953d8f23a308ce9436dcd0154364361723d316 | time: 2026-12-01T15:50:47Z -->
+
+**Player:**
+
+> ((Is this the raiding where Benjen disappeared?))
+
+**GM:**
+
+((OOC: In the books, yes. In *A Game of Thrones*, Benjen rides beyond the Wall soon after Jon reaches Castle Black, to search for Waymar Royce, and never comes back. His horse returns alone, and later two of his men (Othor and Jafer Flowers) are found dead near the Wall, and they rise. That's the ranging this one corresponds to.
+
+In the campaign, I can't tell you how it ends. Whether it goes as in the books depends on whether its causes still hold, and that's tracked behind the screen. It will play out in the story.
+
+There's one thing I should raise, though, because it's a slip of mine, not a secret. I sent **Bedwyck and Black Jack Bulwer** with him. Both survive this ranging in the books and turn up later (Black Jack on the Old Bear's great ranging, Bedwyck after that). If this ranging goes badly, I'd have quietly written two canon survivors into it. Two options:
+
+- **(a) Keep them on the ranging.** Their fate then follows whatever happens to Benjen's party, and it's a divergence if they don't come back. (Hake is my own invention, so he's free either way.)
+- **(b) Retcon them off it.** Bedwyck and Black Jack stay at Castle Black. In their place ride the men the books put with Benjen (**Othor and Jafer Flowers**) plus three unnamed rangers. Hake still rides with him.
+
+I'd suggest (b): it keeps the canon cast where the books put them, and it means two of the rangers who guarded her on the road are still at Castle Black now that her door has new guards. But it's your call.))
+
+<!-- /exchange 0065 -->
 
 ---
 
