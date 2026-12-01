@@ -4388,8 +4388,12 @@ Reply "all as suggested", or give rulings by number.))
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Chapter title:** *Until He Goes* (GM, agreed by the player 2026-12-01).
+- **Where play stopped:** Day 40 (298 AC, 9th moon, 10th day): the court rode south; Benjen's company (a dozen rangers, Tyrion, Jon, Ghost, Aviel) rode north.
+- **Files updated:** chronicle (summary, timeline), secrets, canon clock, campaign/state.md, characters/ (knowledge backfill, new files incl. Hesperiel [GM-only], Cersei's court, Benjen, Sarro, Senelle, Wyl, Ryman, Mikken, Farlen, Sara, Old Nan, Rickon), relationships, locations (Winterfell, Mole's Town, the Mollens' holdfast), player/character.md (by proposal), world/canon.md (by proposal).
+- **Event and combat rolls:** 0016 days 6–13, 90%, d100 60 (event: Theon); 0017 rest of the month, 90%, d100 65 (event: Catelyn) and practice bout Jon 8 vs Theon 9; 0018 same stretch, d100 27 (event: Luwin); 0021 four days to the court, 70%, d100 81 (none); 0040 initiative Aviel 19 / Sarro 17 / Catelyn 2, *sleep* 5d8 = 29 vs 27; 0046 days 37–40, 70%, d100 19 (event: Benjen).
+- **Anchors set this chapter:** two (GM-only).
+
 
 ### Corrections and Retcons
 
@@ -4403,3 +4407,33 @@ Reply "all as suggested", or give rulings by number.))
 - **C6** (exch. 0042, agreed 2026-12-01): The bench by the godswood wall. In her thoughts, strike "*I think she meant it the same as Theon did,* she had told Jon. *Only she's better at saying it.*" Read instead: **"She had been kind. She had offered silk, and a hundred dragons. Aviel did not understand it at all."** Cause: she had been written too perceptive and too poised for her dossier (naive, simple, literal, shy; Int 8) (player).
 - **C7** (exch. 0043 / 0045, agreed 2026-12-01): Her reasons for going north (both tellings). The second reason reads instead: **"And because of the queen. The man this morning, before he died, he said she wants me dead. I don't understand why. She was kind to me. But he said it, and Cook always said people don't lie when they're about to die. And the Wall's very far away."** In the king's audience (0043), strike "that the queen's maid had paid a man to kill her, and that the Wall was a long way from the queen"; read: **"that a man had come in the night with a knife, and she would feel safer a long way off."** She did not mention the queen. Cause: she had been written too perceptive and too poised for her dossier (naive, simple, literal, shy; Int 8) (player).
 - **C8** (exch. 0043 / 0045, agreed 2026-12-01): The kiss (both tellings). She is shy, not poised. When Jon asks if there is another reason, she goes scarlet and stammers "yes" to the wooden wolf without looking up; her eyes blaze and give her away, not a decision to show him. At the kiss she freezes, startled, then melts into it; after, flustered and breathless, she hides her face against his chest. "Because you haven't said them yet… I'm just coming… I'm very stubborn, Jon. Everyone says so" stands, but mumbled into his doublet, mortified, before she loses her nerve; her hand on his heart is clumsy, not knowing. Jon's reply and laugh stand. Cause: she had been written too perceptive and too poised for her dossier (naive, simple, literal, shy; Int 8) (player).
+- **C9** (exch. 0051, agreed 2026-12-01): Player-requested rewrite of the kitchen-step scene from Jon's POV (her blurting, scarlet shyness, melting kiss). It supersedes Jon's section of exch. **0044** from "I'm coming with you" through the kiss, and the matching passage of 0043. The godswood part of 0044 stands. (Citations "0043 / 0045" in C7 and C8 should read **0043 / 0044**.)
+- **C10** (exch. 0015/0016, agreed 2026-12-01): Day counts: Ned's "as she had stood two nights before" reads **three nights**; Catelyn's "two nights ago" (the godswood talk) reads **last night**; "in Winterfell three days" (day 4) reads **two days**.
+- **C11** (exch. 0023, agreed 2026-12-01): "Jaime had told her" about the girl's eyes reads **"Senelle had told her, and the steward"** (Jaime had not yet seen her).
+- **C12** (exch. 0035, agreed 2026-12-01): Jaime's glimpse of her "this morning" reads **yesterday**; "practising for seventeen years" reads **fifteen years**.
+- **C13** (exch. 0038, agreed 2026-12-01): Tyrion: "holding her… this morning" reads **yesterday morning**; "I lied to her… yesterday" reads **three days ago**.
+- **C14** (exch. 0041/0042, agreed 2026-12-01): Sarro: the grey woman came to his fire **last night** (day 34), not "three nights since, after the feast".
+- **C15** (exch. 0043/0044, agreed 2026-12-01): "A fortnight ago" (the day-27 step talk) reads **nine days ago**; Jon's "a fortnight ago… That's not enough" (day 5) reads **a month ago**.
+- **C16** (exch. 0046, agreed 2026-12-01): Ned to Benjen: "I saw it in your face at the feast, when I told you about Gared" reads **in the solar, that morning, when I told you about Gared**.
+- **C17** (exch. 0021, 0046, agreed 2026-12-01): Spans per the canon-spans rule: Jon's "twenty years watching his father's face" and Catelyn's "never once in twenty years" read **fourteen years**.
+- **C18** (exch. 0046, agreed 2026-12-01): Catelyn's memories: "Jon at fifteen… below the salt among the squires" reads **Jon at fifteen, at the end of the high table, not looking at her**; Brandon "of eighteen" to her "twelve" reads **a wild young lord** (no ages; he was about two years older); the cloak "made three winters ago" reads **made for the last winter, years ago**.
+- **C19** (exch. 0022, agreed 2026-12-01): Tyrion's "Qyburn-like men" reads **hedge-wizards and bloodmages**; "the twenty-three surviving fragments of the *Lamentations of Galazza Galare*" reads **the surviving fragments of the Freehold's dragonlord songs**.
+- **C20** (exch. 0021, 0046, agreed 2026-12-01): Benjen: Waymar rode out **with** Gared and Will on the Old Bear's orders (not "to see what Gared said they saw"); "three moons since" reads **a moon and more**.
+
+**Adopted (campaign fact; see `world/canon.md`):**
+
+- A6 (0026): "the king's maester" on the progress is an unnamed travelling maester, not Pycelle.
+- A7 (0037–0042): Senelle — the canon name is reused for an older maid of Cersei's who dies here (divergence; the canon serving girl's fate is moot).
+- A8 (0021/0046): Benjen came south with two rangers; ten more joined from the Wall to escort him north (a dozen ride out).
+- A9 (0027): Aviel thought the scream came from the Great Keep; it was Catelyn at the sept window.
+- A10 (0051): she owns a grey dress as well as the grey skirt.
+- A11 (0046): she knew "stick them with the pointy end" because Jon told her about Needle beforehand.
+- A12 (0040): "Somebody set the fire… to make the guards go" stands as Flaming Fist sense (diversions in the crypts).
+- A13: earlier poise (holding the queen's and the king's eyes; "I should be the one to answer") stands; the voice note governs from here.
+
+**Rulings and precedents:**
+
+- R1 (0038): **Lay on Hands as a probe (precedent):** when her healing finds nothing to mend, she can sense that something is wrong beyond the body (Bran 'far away'), but not what.
+- R2 (0022): **Gift of tongues:** she speaks a tongue only when addressed in it or with cause, not at will, until she grows comfortable with the gift and learns to use it at will (player).
+- R3 (0035): **Cosmetic precedent:** when she has spent all her power, a faint gilt shine shows on her face and her eyes go dull; cosmetic only.
+- R4 (0046): Ned gave her the grey mare (his debt), and returned her sword, shield and mail at departure (0047).
