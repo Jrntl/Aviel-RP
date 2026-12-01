@@ -16,8 +16,4 @@
 | 298 AC, 9th moon, 5th day | 35 | A sellsword fires the library tower and comes for her and Bran; she puts him to sleep | Winterfell | 002 | Present |
 | 298 AC, 9th moon, 6th day | 36 | The queen's maid found hanged; the sellsword beheaded by Lord Eddard | Winterfell | 002 | Present |
 | 298 AC, 9th moon, 10th day | 40 | The court rides south; she rides north with Benjen Stark's company | Winterfell | 002 | Present |
-| 298 AC, 9th moon, 14th day | 44 | A recruit drags her by the hair at a stream on the kingsroad; she throws him in | Kingsroad north | 003 | Present |
-| 298 AC, 9th moon, 23rd day | 53 | Arrival at Castle Black; Mormont's decree that any man who touches her hangs | Castle Black | 003 | Present |
-| 298 AC, 9th moon, 24th day | 54 | She writes the King asking for men; Tyrion to carry it south | Castle Black | 003 | Present |
-| 298 AC, 9th moon, 25th day | 55 | She rides beyond the Wall with Benjen Stark's ranging to seek Waymar Royce | The Wall | 003 | Present |
 

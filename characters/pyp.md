@@ -22,4 +22,3 @@ Big ears, quick tongue (canon)
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
 | Knows | She called him 'the one with the ears… they're nice ears'; 'I'm Aviel'; Grenn walked into the door eleven times | Ch. 003, exch. 0062 | 1 |
-| Knows | Pulled Jon off Grenn in practice; at the tunnel gate for Jon (day 55) | Ch. 003, exch. 0063, 0067 | 1 |

@@ -1,0 +1,113 @@
+# Jon Snow
+
+- **Full name / titles:** Jon Snow
+- **House / affiliation:** House Stark (bastard of Lord Eddard)
+- **Canon or original:** Canon
+- **Age:** 21 (campaign age, `world/canon.md`)
+- **Status:** Alive
+- **Current location:** Castle Black (recruit)
+- **First appeared:** Chapter 001
+- **Last appeared:** Chapter 003
+
+## Appearance
+
+Lean, long solemn face, dark hair, dark grey eyes (book canon).
+
+## Personality
+
+Book Jon: observant, proud, brooding, sharp-tongued, ambitious, keenly aware of his bastardy and of Lady Catelyn's coldness; keeps the old gods.
+
+## Voice and Mannerisms
+
+Northern, educated with his brothers; terse; weighs his words; dry wit when provoked.
+
+## Motivations
+
+- **Wants:** a place and a name of his own; Father's regard.
+- **Fears:** being nothing; Lady Stark's judgement.
+- **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
+- **Current agenda:** Training under Thorne; friends with Grenn and the recruits; waiting for her to come back from beyond the Wall; the vows in a year.
+- **Agenda last updated:** Ch 001 end, day 4
+
+## Loyalties and Allegiances
+
+House Stark; Robb above all.
+
+## Knowledge
+
+> They must never act on information outside this section or plausibly available to them (`CLAUDE.md` §5).
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|-----------------------------|--------|----------------------|------|
+| Knows | A small woman in mail, pink-gold hair to the hips, lay unconscious and unhurt under a huge heart tree in a hidden grove of the wolfswood; the hounds would not enter the grove | Ch. 001, exch. 0001, the hunt | 1 |
+| Knows | Her shield bears unknown arms: a gold eye on pink and gold; her bag holds far more than its size (a harp, an unknown map, strange coin came out of it) | Ch. 001, exch. 0001 | 1 |
+| Knows | She is warm to the touch, warmer than he; sword calluses on her hands | Ch. 001, exch. 0001, he checked her | 1 |
+| Knows | She woke in the night; told him her name is Aviel ('just Aviel'; called Nell at an orphanage), that she comes from Baldur's Gate on the Sword Coast, that she died ('I think I died'; two wounds, under the ribs and lower, now gone), that she bought her bag from 'a wizard, in the Wide', that she can cook, sing and play and will work; she doesn't know the old gods or the stars; she agreed to come to Winterfell | Ch. 001, exch. 0002, by the fire on second watch | 1 |
+| Knows | Her eyes glow from within when she is frightened or moved | Ch. 001, exch. 0002 | 1 |
+| Believes | 'No one's looking for her' — said aloud without knowing why | Ch. 001, exch. 0001 | 1 |
+| Knows | She thanked the heart tree; its leaves moved without wind | Ch. 001, exch. 0003 | 1 |
+| Knows | She sang dockside songs on the ride ('Wait for Me at the Gate'); her account in Ned's solar ('I died… in a cellar'); Ned gave her guest house, guard, kitchen work if Gage will have her, his word | Ch. 001, exch. 0004 | 1 |
+| Knows | Told her Lady Catelyn is 'not my mother… She'll be careful… she has reason' | Ch. 001, exch. 0004 | 1 |
+| Knows | She sang in the hall at supper, day 3, at Robb's request; the hall banged cups; she works in Gage's kitchen | Ch. 001, exch. 0005 | 1 |
+| Knows | In the hall, day 3, she asked to come to the deserter: 'Where I come from… men who came back raving… sometimes it was real'; the dead walking in the crypts under her city; she went down twice with the sergeant; sat with dying children in a fever winter. Ned let her ride with Jory, unarmed, promising not to stay his hand | Ch. 001, exch. 0009 | 1 |
+| Knows | At the holdfast, day 4: she knelt to the deserter ('I'm Aviel. I'm a cook… I've been doing onions'); he said he saw the white walkers, 'never men… cold', and that he thought he saw the boy lord get up; she said 'I believe you'; she knelt and sang softly as Ice fell | Ch. 001, exch. 0009 | 1 |
+| Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
+| Knows | Bran asked if she was crying; Jon: 'She was singing him to sleep' | Ch. 001, exch. 0009 | 1 |
+| Knows | Her lore for putting down the dead: fire, oil, 'Light. Some kinds of light' | Ch. 001, exch. 0011, road home, day 4 | 1 |
+| Knows | He told her Benjen is First Ranger and 'I'm going to join them… Some day. Soon.' | Ch. 001, exch. 0011 | 1 |
+| Knows | 'White like snow… For Snow' | Ch. 001, exch. 0011 | 1 |
+| Knows | He told her Lady Catelyn is a Tully of Riverrun | Ch. 001, exch. 0004 | 1 |
+| Knows | (off-page) He told her of Arya: would rather a sword than a needle, looks like Father | before exch. 0005 | 1 |
+| Knows | He told her he means to ask Benjen to take him to the Watch; she: 'That's not enough… Not if they're getting up' (a thousand men for three hundred miles) | Ch. 002, exch. 0015, day 5, kitchen yard | 1 |
+| Knows | She gave Rickon his pup; she laughed aloud | Ch. 002, exch. 0015 | 1 |
+| Knows | Evenings on the kitchen step, days 6–13: he told her of Winterfell, the crypts, the Wall (700 ft of ice) and the Watch's vows; she told him of Pip, the little girl whose voice she heard going up the cellar stairs ('I think so… It's what I would do') | Ch. 002, exch. 0016 | 1 |
+| Knows | He carved and gave her a small wooden direwolf sitting with its tail round its feet (day 12) | Ch. 002, exch. 0016 | 1 |
+| Knows | She told him (day 14 evening) of Theon's salt-wife offer; asked 'Please don't'; he said 'All right' | Ch. 002, exch. 0017 | 1 |
+| Knows | Lost a practice bout to Theon (day 15), cut above the ear; Theon: 'Is that what she's paying you with?… she said no to me'; banned from the yard three days; Robb: 'Not yours, Jon' | Ch. 002, exch. 0017 | 1 |
+| Knows | Day 27, kitchen step: she asked 'Do I make it harder for you?'; told him Catelyn said so; he said yes, 'Everything about you makes it harder… I sit on this step every evening, and I don't think about the Wall at all… I'd rather it was hard'; she: 'Then I'll keep sitting here. Until you go.' Ghost rumbled for the first time | Ch. 002, exch. 0018 | 1 |
+| Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
+| Knows | Benjen: wildlings moving west; Waymar's ranging lost; a riderless horse; 'think… ask me again'; Benjen knows of the step from Ned | Ch. 002, exch. 0021 | 1 |
+| Knows | Saw Theon whisper to Tyrion Lannister at the feast, and Tyrion smile toward the kitchen door | Ch. 002, exch. 0021 | 1 |
+| Knows | Day 32 dusk: she told him the queen made her unveil and offered her a Red Keep place, refused 'Because I promised you… And because the queen was a little frightening. She was kind, I think… I didn't want to live in her house' (C3); she: 'You don't have to go… Nobody's making you' | Ch. 002, exch. 0026 | 1 |
+| Knows | Ned will be Hand and go south with Sansa and Arya; he has not yet asked Benjen (stood at his door and went away) | Ch. 002, exch. 0026 | 1 |
+| Knows | Waited all night at the foot of Bran's stair (Jory: 'She did it. He only sleeps'); at dawn she came down: 'Not his back. I didn't have enough'; he held her; 'You saved his life'. A fair-haired woman watched from a Great Keep window | Ch. 002, exch. 0035 | 1 |
+| Knows | Tyrion on the wall-walk (sunset day 35): he lied to Cersei that Theon was her sweetheart; Cersei watched Jon hold her; 'I've never in my life seen anyone so valuable as that girl, or anyone who knew it less'; 'keep that girl close… And I'd not go to the Wall a day before [the court's gone]' | Ch. 002, exch. 0038 | 1 |
+| Knows | Asked Benjen (morning day 36): yes, they ride north the morning the king rides south (4 days). Kitchen step (per C7–C9, exch. 0051): she blurted 'I'm coming with you', scarlet; asked if the Wall's kitchen is made of ice; reasons: the old man and the dead ('three for each mile. I counted'), the queen ('She was kind to me… I don't understand why… people don't lie when they're about to die'), Bran; could not say the fourth ('I didn't say it… I couldn't'); he kissed her; she froze then melted, hid her face in his chest, 'Was I doing it wrong?'; 'Because you haven't said them yet… I'm very stubborn, Jon. Everyone says so'. Ghost brought back the wooden wolf | Ch. 002, exch. 0051 (supersedes 0043/0044) | 1 |
+| Knows | Night of day 36: sat on Ned's root at the godswood heart tree; its leaves moved with no wind while Ghost watched | Ch. 002, exch. 0044 | 1 |
+| Knows | Ned told him the king's terms for her (day 36) | Ch. 002, exch. 0042 | 1 |
+| Believes | Senelle did not hang herself | Ch. 002, exch. 0044 | 1 |
+| Knows | Gave Arya Needle (made by Mikken in secret): 'Stick them with the pointy end'; told Aviel of it beforehand; steadied Aviel's stirrup; Tyrion and a dozen rangers ride with them | Ch. 002, exch. 0046 | 1 |
+| Knows | Day 44 dusk: Cutjack Dunne dragged her by the hair at the stream; she threw him in; Ghost pinned him; Jon nearly killed him; she said 'I think he only wanted my bag… I'm sorry I threw him in'; Yoren knocked out Dunne's teeth, chains him at night, will give him to the Old Bear | Ch. 003, exch. 0055 | 1 |
+| Believes | She doesn't know what Dunne wanted; she has seen a face like his before, the last thing she saw when she died | Ch. 003, exch. 0055 | 1 |
+| Knows | Rode at her side, guarded her after the stream; she told him 'I'll keep Hake's knife… I won't go to the stream alone'; Benjen's question about the words | Ch. 003, exch. 0057 | 1 |
+| Knows | Night of day 50, middle watch: showed her the Ice Dragon ('That one's mine, now… It's the first one I know'); she leaned back against him; 'I can't think of anything to say to you either' | Ch. 003, exch. 0057 | 1 |
+| Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
+| Knows | Thorne said something in his ear after the flogging; he gripped his sword and did not draw | Ch. 003, exch. 0059 | 1 |
+| Knows | Night of day 53 at the foot of Aemon's tower (Ghost on her ledge): she warmed his bare hands; he told her Thorne said 'the Lord Commander had given the bastard his own whore… he'd see to it I earned her'; 'Because he said it about you'; asked to come every night 'like the step' — she nodded; he kissed her forehead | Ch. 003, exch. 0062 | 1 |
+| Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
+| Knows | Barracks talk night of day 53: men lusting; one of Thorne's lot said a man might get up the maester's stair when the blind fool sleeps, 'the bastard couldn't be there every hour'; he followed Ghost to her tower. Day 54 morning: Thorne paired him with Grenn; he beat Grenn badly | Ch. 003, exch. 0063 | 1 |
+| Knows | Benjen refused to take him (day 54); dawn day 55 at the tunnel gate she was going: 'I can't look after you from a kitchen… only by finding them first'; she swore 'I'll come back… On my oath… Until you go'; he kissed her; 'Come back. You swore.' Grenn: 'I don't reckon she's ever broke a promise'; they shook hands | Ch. 003, exch. 0067 | 1 |
+| Knows | Told Tyrion she says she died in a cellar; Tyrion: 'nine hundred and ninety-nine more of Cutjack Dunne up there' (day 44); told her the rangers are careful 'because they're ashamed' (day 45) | Ch. 003, exch. 0055, 0057 | 1 |
+| Knows | Arrival day 53: the castle froze at her; Thorne: 'Benjen Stark brings us a whore'; he and Ghost stared Thorne down | Ch. 003, exch. 0058 | 1 |
+| Knows | Thorne's barracks rule ('a fortnight chipping ice'); Thorne's threat in full: 'The Old Bear's given the bastard his own whore… Don't fret; I'll see you earn her' | Ch. 003, exch. 0063 | 1 |
+| Knows | She swore to Mormont to obey Benjen | Ch. 003, exch. 0067 | 1 |
+
+- **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
+
+## Relationship to the PC
+
+- **Attitude:** Protective, unsettled, curious
+- **Basis:** He found her first and went to her without waiting; sat by her litter on watch
+- **How they met:** Found her under the heart tree, day 1
+
+## Secrets (GM-only)
+
+
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---------|-----------------|-------|
+| 001 | Gave her back her bag but not her sword ('not till my brother says'); shared her bread; told her he is a bastard; she asked if his father is kind | exch. 0002 |
+| 001 | Found her in the grove; took second watch beside her; was by her when she woke | The hunt (exch. 0001) |
+| 001 | Walked at her stirrup into Winterfell; followed her out of the solar unbidden | exch. 0004 |

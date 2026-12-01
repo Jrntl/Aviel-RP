@@ -87,11 +87,6 @@
 - **What could change:** a living person who speaks their tongue, does not burn, and comes in peace is something they have not met in eight thousand years. They may parley; they may not. An oath-bound bargain is possible in principle and would cost something terrible. They will still kill: Waymar's party died because it drew steel in their wood.
 - **With Aviel:** she understands their speech (gift of tongues) and is warm like fire but does not burn — they will not know what she is. The old gods made her a weapon against them; whether she will be one is her choice.
 
-## Beyond the Wall: the ranging (GM-only)
-
-- **The wights ahead (day 59–60):** the wildling band Waymar's party found dead (Will's 'raiders', about a dozen) and others taken since, risen: about fifteen wights gathered at a deserted wildling village in a hollow a day north-east of the clearing, sitting by cold fire pits as the Others left them. Waymar Royce's wight walks among them (his face ruined, one eye pierced by the shard Will saw). Stats (GM): zombie-like — AC 8, 22 hp, slam +3 (1d6+1), Undead Fortitude, relentless, see in the dark; vulnerable to fire and (campaign ruling: radiant 'especially effective, more than fire') to radiant; immune to sleep and charm; cut hands and heads keep moving.
-- **The Others:** one or two watch from the trees at dusk; they do not fight first. They have never met a living person who speaks their tongue.
-
 ## Milestone triggers (GM-only)
 
 > Checked at each chapter end (`world/rules.md` → Level advancement: slow, mainly the GM's judgment). Level 4 granted at the arrival at the Wall (ch. 003). Candidate triggers for level 5 (any one major arc, not one fight): her first death and waking (Return by Death), surviving the first rising of the dead at the Wall, a great deed that changes a canon event at real cost, or a hard-won change in who she is.
@@ -107,7 +102,7 @@
 | The cook who pleased the king | Cersei Lannister | Be rid of her (Maggy's prophecy) | Day 32: interviewed her; offer refused ('until he goes'); ground a cake underfoot; sent for Tyrion | Tyrion pointed her at Theon Greyjoy (a lie); she half believes it | Watch Theon; arrange an 'accident' outside Ned's walls when she can | Ch 002, day 32 |
 | The boy who saw | Jaime and Cersei | Bran must not tell what he saw | Jaime pushed him (day 33); the girl's light mended him and he may wake soon | Cersei visited Bran's room; Jaime silenced Ryman. Cersei watched Jon hold the girl at dawn from the Great Keep (she now sees Jon, not Theon, may be 'he') | Robert offered her the King's healer post; she said 'not now'. Cersei (now sure 'he' is Jon) set Senelle to hire a camp-follower sellsword | The hireling: Sarro, a Myrish sellsword of the progress's camp; plan to fire the library tower at night to draw the guards, then kill the girl and the boy in Bran's room (where she now keeps vigil). **Failed** night of day 35: she put him to sleep; taken alive to the cells under the First Keep; Ned and Catelyn question him | Ch 002, day 35 |
 | Theon's debt | Theon / Tyrion | Theon: a Lannister owes him | Told Tyrion all at the feast | Tyrion decides what to do with it | Ch 002, day 31 |
-| The maester's stair | Thorne's men (a crony of Rast) | Get to her at night when Aemon sleeps and Jon isn't there | Barracks talk night 53; Jon and Ghost now watch nightly; Hake and Bedwyck on the door for now | Rangers gone with Benjen (day 55; Bedwyck and Black Jack stayed); she is beyond the Wall, so the threat waits for her return | Ch 003, day 55 |
+| The maester's stair | Thorne's men (a crony of Rast) | Get to her at night when Aemon sleeps and Jon isn't there | Barracks talk night 53; Jon and Ghost now watch nightly; Hake and Bedwyck on the door for now | Rangers gone (day 55); a man watched the tower from the hall door that night | Ch 003, day 55 |
 | Men for the Watch | Jeor Mormont (and Tyrion) | More men from the king | Mormont writes the king for men every year; Robert's standing offer to her ('send a raven to me') is known to Benjen/Tyrion | May come up: Mormont might want her to go south with Tyrion to plead; Tyrion, knowing Cersei, would rather she write a letter (he is teaching her letters). Arises only naturally (player, exch. 0060) | Ch 003, day 53 |
 | The royal progress north | King Robert | Make Ned his Hand; betroth Joffrey and Sansa | Raven arrived day 4; the court is on the kingsroad, under a month away | Arrives about day 30 | Ch 001, day 4 |
 
@@ -129,7 +124,6 @@
 | Night of day 35 – dawn 36 | Sarro confesses to Ned and Catelyn (grey-silk lion maid, 50 dragons). Cersei, warned by Jaime, has Ser Meryn Trant strangle Senelle and hang her to look like self-murder; Cersei's story: a jealous maid acting alone | Cersei, Jaime (suspects), Meryn | Cersei's hireling |
 | Day 36 | Robert rules publicly the maid acted alone; privately cold to Cersei. Ned beheads Sarro. Aviel refuses the King's healer post and will go north with Benjen and Jon (Robert consents, 'send a raven to me, not the queen') | Court | |
 | Day 40 | The court rides south (Ned Hand, Sansa, Arya); Benjen's company rides north with Jon, Tyrion, Aviel. Cersei, with the girl gone north and of no use to Robert, turns her fear to Bran waking; she means to send word from King's Landing to have the girl watched or worse at the Wall when she can. Theon stays at Winterfell, sour | | Plots |
-| Day 55 | Off-screen: the court is on the kingsroad south, past the Neck; Tyrion leaves Castle Black for the south in a few days with Mormont's plea and her letter. At Winterfell Bran still sleeps; Catelyn, with no new attempt on Bran and Ned already knowing of Sarro, stays at Winterfell (no ride south; the Crossroads arrest of Tyrion will not happen as in canon). Bran will wake in his own time (the crow) | | Canon clock |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
@@ -145,8 +139,6 @@
 | Luwin's letter: a girl from no known land, eyes that burn, a map of no known coast | Winterfell, day 24 | Raven to Oldtown | In flight | Plain account to Marwyn | Oldtown in about two weeks; Marwyn's interest, and possibly Citadel gossip, after |
 | The cook healed the fallen boy with light from her hands | Broken tower, day 33 afternoon | Grooms, guardsmen, kitchen girls, Hodor, a Lannister guardsman; then everyone | The whole castle by nightfall; the court (Cersei, Jaime, Robert, Tyrion) by evening | 'Witch', 'saint', 'the Seven's hand'; the Lannister telling: 'she put him back together' | Wintertown next day; south with the court |
 | A woman at Castle Black: a beauty with hair like dawn and gold eyes, brought by Benjen Stark | Castle Black, day 53 | Brothers, ravens, Mole's Town | Castle Black and Mole's Town by nightfall | 'The Maiden come down out of the glass'; Thorne: 'a whore' | Shadow Tower and Eastwatch within days by rangers and ravens |
-| Her letter to the King asking for men ('A thousand if you can') | Castle Black, day 54 | Tyrion, by hand | Castle Black | Her own words | King's Landing in about a moon and a half by road |
-| The girl at Castle Black (Dunne's version) | Day 55 | Dunne, riding east | Castle Black | Bitter | Eastwatch within a week |
 
 ## Revealed Secrets [persists]
 

@@ -1031,6 +1031,8 @@ So: shall I write that northern section, or **wake her**?))
 
 <!-- /exchange 0080 -->
 
+### Loop 2 — waking again: through-the-wall
+
 ---
 
 ## End-of-Chapter Notes

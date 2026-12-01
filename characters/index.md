@@ -5,7 +5,7 @@
 | Name | File | Affiliation | Status | First appeared | Last appeared | Canon / Original |
 |------|------|-------------|--------|----------------|---------------|------------------|
 |      |      |             |        |                |               |                  |
-| Jon Snow | jon-snow.md | House Stark | Alive | 001 | 003 | Canon |
+| Jon Snow | jon-snow.md | House Stark | Alive | 001 | 002 | Canon |
 | Robb Stark | robb-stark.md | House Stark | Alive | 001 | 002 | Canon |
 | Theon Greyjoy | theon-greyjoy.md | Greyjoy / ward | Alive | 001 | 002 | Canon |
 | Jory Cassel | jory-cassel.md | Stark guard | Alive | 001 | 002 | Canon |
@@ -34,10 +34,10 @@
 | Robert Baratheon | robert-baratheon.md | King | Alive | 002 | 002 | Canon |
 | Cersei Lannister | cersei-lannister.md | Queen | Alive | 002 | 002 | Canon |
 | Jaime Lannister | jaime-lannister.md | Kingsguard | Alive | 002 | 002 | Canon |
-| Tyrion Lannister | tyrion-lannister.md | Lannister | Alive | 002 | 003 | Canon |
+| Tyrion Lannister | tyrion-lannister.md | Lannister | Alive | 002 | 002 | Canon |
 | Joffrey Baratheon | joffrey-baratheon.md | Crown prince | Alive | 002 | 002 | Canon |
 | Sandor Clegane | sandor-clegane.md | Joffrey's shield | Alive | 002 | 002 | Canon |
-| Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 003 | Canon |
+| Benjen Stark | benjen-stark.md | Night's Watch | Alive | 002 | 002 | Canon |
 | Senelle | senelle.md | Queen's maid | Dead | 002 | 002 | Canon (minor) |
 | Ryman | ryman.md | Lannister | Alive | 002 | 002 | Original |
 | Wyl | wyl.md | Stark guard | Alive | 002 | 002 | Canon (minor) |
@@ -64,9 +64,6 @@
 | Maester Aemon | maester-aemon.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Clydas | clydas.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Rast | rast.md | Night's Watch | Alive | 003 | 003 | Canon |
-| Chett | chett.md | Night's Watch | Alive (struck, C2) | — | — | Canon |
+| Chett | chett.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Othor | othor.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Jafer Flowers | jafer-flowers.md | Night's Watch | Alive | 003 | 003 | Canon |
-| Mallador | mallador.md | Night's Watch | Alive | 004 | 004 | Original |
-| Garth | garth.md | Night's Watch | Alive | 004 | 004 | Original |
-| Lark | lark.md | Night's Watch | Alive | 004 | 004 | Original |

@@ -4,7 +4,7 @@
 - **Canon or original:** Canon
 - **Age:** book canon (~30s)
 - **Status:** Alive
-- **Current location:** beyond the Wall, ranging (from day 55)
+- **Current location:** the kingsroad north
 - **First appeared:** Chapter 002
 
 ## Appearance
@@ -42,16 +42,14 @@ Wry, direct.
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Heard her answer Aemon in an unknown tongue | Ch. 003, exch. 0059 | 1 |
 | Knows | Night of day 54 in the armoury she asked to come ('The boy lord got up… That's how we lost Tam and Berric. They thought it was a man… I promised Lady Catelyn I'd look after him'); he took her to Mormont, who consented. Rode beyond the Wall at dawn day 55 with Hake, Othor, Jafer Flowers, three rangers and her (C2 retcon) | Ch. 003, exch. 0067 | 1 |
-| Knows | Yoren's oath on Dunne (day 44); 'Just Benjen. We've no lords on the Wall' (day 47); saw Jon's look at her; arrival at Castle Black; his case to Mormont; Mormont's supper (day 54); refused Jon (day 54); her oath to Mormont | Ch. 003, exch. 0055–0067 | 1 |
-| Knows | Day 58: the clearing on the ridge — shards of Waymar Royce's sword, frozen and shattered; no bodies; her face lit, she sensed 'a lot of something… cold like inside a grave… more than ten' far to the north-east; Benjen turned north-east; that night: 'You'll tell us what to do' — 'I will. I promise' | Ch. 004, exch. 0072–0074 | 1 |
 
 ## Relationship to the PC
 
-- **Attitude:** Trusts her lore; protective; worried for Jon
+- **Attitude:** Unmet; wary for Jon's sake
 
 ## Secrets (GM-only)
 
-Per book canon. Last year, in the snows beyond the Wall, he saw something at the Haunted Forest's edge that moved like a man and was not one, and told no one.
+Per book canon. Last winter he saw something at the Haunted Forest's edge that moved like a man and was not one, and told no one.
 
 ## History in Campaign
 

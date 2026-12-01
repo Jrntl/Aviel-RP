@@ -3,7 +3,7 @@
 - **Full name / titles:** Dunne, called Cutjack; Riverlands rapist given the black instead of the gelding knife
 - **Canon or original:** Original
 - **Status:** Alive
-- **Current location:** to Eastwatch with the next party riding east (flogged, 30 lashes by Donal Noye)
+- **Current location:** Castle Black, to Eastwatch by the first boat (flogged, 30 lashes)
 - **First appeared:** Chapter 003
 
 ## Appearance
