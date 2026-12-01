@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0078, 2026-12-01T19:11:05Z
+- **Last checkpoint:** Exchange 0079, 2026-12-01T19:27:26Z
 - **Gaps:** none
 
 ---
@@ -821,6 +821,189 @@ The aftermath stands at Castle Black on the night of day 62: Jon in the yard wit
 - Or say **wake her**.))
 
 <!-- /exchange 0078 -->
+
+#### Exchange 0079
+<!-- exchange: 79 | id: 0f126ff5-3ba6-4d8c-8ef8-e0ba43ea28e0 | kind: transcribed | label: jsonl-match | sha256: 68f97b2a76c0cbd47ff4ecb4ccad87196ee8a54d3f063f0996879f66c0d58011 | time: 2026-12-01T19:12:17Z -->
+
+**Player:**
+
+> Continue the aftermath at Castle Black,  Jon's POV. With some time skips on major events
+
+**GM:**
+
+**JON**
+
+The maester sent for him on the second morning.
+
+He did not go at first. He did not go anywhere. He lay on his pallet in the recruits' barracks with his face to the wall and the little wooden wolf in his fist, and did not get up when the bell rang for the yard, or for the meal, or for anything. Ser Alliser came and stood over him and said something. Jon did not hear what. Grenn came, later, and sat on the end of the pallet without saying anything, a big warm weight, and stayed there a long time, and went away. Pyp came, and said a great many things, quickly, the way Pyp did, jests mostly, and then stopped in the middle of one and did not finish it, and went away too. Ghost lay across his feet and did not move.
+
+Then Clydas came, pink and soft and anxious, and said the maester wished to see him; and when Jon did not answer, Clydas stood there a long while, wringing his hands, and then said, very low: "He's not eaten, my lord. Since. Not a bite. He sits in his chair by the fire with his hands in his lap and he won't eat. I thought, if you came—" He stopped. "I didn't know who else to ask."
+
+Jon got up.
+
+---
+
+The old man was sitting where Clydas had said, in his chair by the fire in the round room full of books, with a blanket over his knees and his thin spotted hands folded in his lap. The fire was burning high; Clydas must have built it up. It did not seem to be warming him. His milky eyes were turned toward the stool by the hearth, the low one, where she had sat every night for a week, drinking mulled wine and answering his questions with *I don't know*.
+
+"Jon Snow," said Maester Aemon, without turning his head. "Sit. Please."
+
+Jon sat. On the stool. He did not know where else to sit.
+
+They were quiet a long time.
+
+"I am a hundred years old," said the old man at last. "I have outlived my father, and my brothers, and my nephew the king, and every one of my blood but a few I have never met, far away, across the sea. I have outlived a great many people. I thought I had grown used to it." He was silent a moment. "She held my hands. Did you know? Every night, by this fire. Because they were cold. Nobody has held my hands because they were cold in seventy years." He turned his face toward Jon, at last, the milky eyes looking a little to one side of him. "And she wept. Because she could not mend my eyes. Wept, for an old man's eyes, that she had known a week."
+
+Jon could not answer.
+
+"I keep putting my hands out," said Aemon. Very quietly. "In the evenings. Toward the stool. Without thinking. And there's nothing there. Only the cold." He folded his hands again in his lap. "I'm sorry, Jon. I've no right to grieve her. Not beside you."
+
+"Yes, you have," said Jon. His voice came out strange, rough, like a stranger's. It was the first thing he had said since the yard. "She'd say you have. She'd say—" He stopped. He did not know what she would say. He knew exactly what she would say. *You should eat something. You'll be ill.* He could hear it.
+
+He got up, and went to the table where Clydas had left a bowl of something, porridge, cold, with a skin on it. He brought it back, and sat down on the stool again, and held it out.
+
+"You should eat something," he said. "You'll be ill."
+
+The old man's face did something, then. Jon could not have said what. It folded, the way old faces fold, all its lines going in at once, like a hand closing.
+
+But he took the bowl.
+
+---
+
+Ser Alliser said it in the yard nine days after.
+
+Jon had known he would. He had been waiting for it, since the night of the horn; he had seen it on Thorne's face every morning in the practice yard, behind the sneer, like a cat waiting at a hole. And on the ninth day, with the whole yard watching, with Jon flat on his back in the frozen mud for the fourth time that morning because he could not seem to make his arms do anything he told them, Thorne stood over him with his blunted sword and his thin smile and said, loud enough for every man to hear:
+
+"Get up, Lord Snow. Or are you still pining for your whore? Pity she went north. I hear the wildlings know what to do with a pretty—"
+
+He did not finish it.
+
+Afterward Grenn told him what had happened. Jon did not remember it. He remembered the mud, and the sky, and Thorne's voice; and then he remembered Halder and Grenn and Pyp and two of the builders all hanging off his arms and his shoulders, dragging him back, and Thorne on his back in the mud with his nose broken and blood all down his chin, and Jon's own hands, both of them, red to the wrist. He had not used the sword. He had dropped the sword. He had gone for Thorne with his bare hands.
+
+The Old Bear did not hang him. Jon had thought he would. He had half wanted him to. Instead Mormont had him brought up to the solar, and stood over him at the window for a long time with his raven on his shoulder, saying nothing; and then said, without turning round:
+
+"He said it in my yard. In front of my brothers. About a girl under my law." His voice was very rough. "I'd have hung any man who touched her. I said so. I didn't think to say what I'd do to a man who spat on her after." He was silent. "A fortnight confined to your cell, Snow. For striking a knight. And Thorne goes to the Shadow Tower, on the first party west, to help Ser Denys with his recruits, for as long as I please." He turned round. His bearded face was grey and very tired. "Don't thank me. I didn't do it for you."
+
+Jon did not thank him.
+
+---
+
+The fat boy came in the middle of the next moon.
+
+His name was Samwell Tarly, and he was the heir to Horn Hill in the Reach, and his father had sent him to the Wall because he was fat and soft and frightened of everything, and he cried the first night in the barracks so loudly that half the recruits came out of their pallets to throw boots at him. Jon did not throw a boot. He lay in the dark with the little wooden wolf in his fist and listened to the fat boy weep, and thought of her, the way he thought of her every hour, waking and sleeping; and he thought: *she'd have made him something to eat.*
+
+So the next morning, in the yard, when the new master-at-arms, a grim old knight from the Shadow Tower who was not Thorne, set Halder on the fat boy to see what he was made of, and Halder knocked him into the mud and stood over him, Jon went and stood between them.
+
+He did not know why. He did not much care. He only knew that she would have, and that she was not here, and that someone had to.
+
+The fat boy looked up at him from the mud with his round frightened face and said, "Why?"
+
+"Because you're crying," said Jon. And then, because it was the truth, and because there was no one else left in the world he could say it to: "Somebody I knew used to say nobody should be alone when they're frightened."
+
+---
+
+The raven came from King's Landing on the first day of the eleventh moon.
+
+Jon was not there when it came. He heard about it afterward, from Clydas, who was the one who carried it down from the rookery to the Lord Commander; Clydas who had been pink and soft and anxious and was now only soft, and quiet, and did not look anyone in the eye. It was sealed with a crowned stag, Clydas said. The king's own seal. It had come by raven from King's Landing to Winterfell, and been sent on by Maester Luwin.
+
+The Old Bear read it in the yard, standing, in front of everyone. Jon did not know why. He thought, afterward, that perhaps the Old Bear had not been able to make himself read it alone.
+
+*From Robert of the House Baratheon, the First of His Name, King of the Andals and the Rhoynar and the First Men, Lord of the Seven Kingdoms, to Jeor of House Mormont, Lord Commander of the Night's Watch.*
+
+*Her letter came to me by the hand of the Imp, a moon after your raven told me she was dead. I have it here before me. She asked for a thousand men. She said she counted. She asked after my knee.*
+
+*Three hundred men will come to the Wall by the kingsroad before the year turns. Not thieves and not rapers. Good men, from my own household and the Stormlands, sworn to me, who have agreed to take the black in her name. It is not a thousand. I am sorry it is not a thousand.*
+
+*I would have sent the thousand, if she had asked me in person. I would have sent ten thousand. I told her so. She did not come.*
+
+*Robert R.*
+
+Nobody in the yard said anything for a long time. Then the Old Bear folded the letter, very carefully, along its creases, and put it inside his doublet, and went back up the steps of his tower, and closed the door.
+
+Three hundred men came down the kingsroad to Castle Black on the twentieth day of the twelfth moon, in snow, under a banner of a crowned stag; and every one of them, when he knelt before the heart tree beyond the Wall to say the words, said her name first. The Old Bear had not told them to. Nobody had. They had decided it among themselves, on the road north. Jon heard them do it, one after another, in the white grove beyond the Wall, three hundred voices in the snow: *Aviel.* And then the words.
+
+Jon said his own words the same day. He had not meant to. He was not finished with his training; the new master-at-arms had said another moon, another two. But the Old Bear had looked at him across the yard the morning the king's three hundred came, and said *Snow. You'll go out with them. Today.* And so he had. He knelt in the snow in the white grove beside the fat boy, Sam, who was weeping again, and before the heart tree with its long red face and its red weeping eyes, and said them.
+
+*Night gathers, and now my watch begins. It shall not end until my death. I shall take no wife, hold no lands, father no children.*
+
+He said them very clearly. He did not stumble. He had the little wooden wolf in his fist, inside his glove, the whole time, and when he said *I shall take no wife* he held it so hard the edges cut his palm through the leather; and the leaves of the heart tree, above him in the white grove, moved, slowly, all of them, though there was no wind.
+
+He had thought, all his life, that it would be the hardest thing he ever said. It was not. It was only words. The hard thing had already happened, in a hollow a day north-east of a clearing on a ridge, a long way from here, while he stood on the Wall in the dark and looked north and saw nothing.
+
+---
+
+King Robert died in the spring, the ravens said. Gored by a boar, in the kingswood. Jon heard it from Clydas, in the yard, and felt nothing at all. He thought of the fat red-faced man in Father's solar, laughing, slapping the table: *By the gods, I like her.* He thought of the letter folded inside the Old Bear's doublet. *She did not come.* And he went up on the Wall, that night, and stood a long time looking south instead of north, for once, and did not know why.
+
+Then the other ravens came. Close behind, one after another, like crows following a plough. Lord Eddard Stark, the Hand, arrested for treason. Lord Eddard Stark, imprisoned in the black cells. The new king Joffrey. His mother the queen. Robb, his brother Robb, calling the banners of the North.
+
+Jon did not feel nothing then.
+
+---
+
+They found the dead men in the haunted forest a few days after, a mile from the Wall, lying in the snow under a weirwood. Ghost found them. He went off into the trees one morning while Jon and Sam and Grenn were out with a ranging party cutting wood, and would not come back when Jon called, and Jon went after him and found him standing over two bodies in black, very still, with his hackles up and his red eyes fixed.
+
+Jon knew them both. One was big, with a beard like a hedge; Othor, who had carved bears. The other was thin and dark, with a clever face; Jafer Flowers, who had said *we should've brought her years ago.* They were very cold. They did not smell. Their eyes were open, and they were blue.
+
+They brought them back to Castle Black on a pair of garrons, slung across the saddles. And Jon walked beside them the whole way back with his hand on his sword and the little wooden wolf in his glove, and her voice in his head, quite clear, from breakfast in a hollow by a stream a long way north, where he had never been, telling it to men he had never met. He did not know how he knew she had told them. He did not wonder. He only knew.
+
+*Fire is best. If you can set them alight, they burn. Heads first. Then hands. The hands are the worst.*
+
+"Lord Commander," he said, at the gate, to the Old Bear. "Burn them."
+
+The Old Bear looked at him. At the bodies, cold, in the snow. At the blue eyes.
+
+"The maester'll want to look at them first," he said. "See what killed them."
+
+"Burn them," said Jon Snow. "Tonight. Now. She told them. I know she did. Fire. And take the heads first. And the hands."
+
+But the Old Bear only looked at him a long time, and then shook his head, and had them carried in to the ice cells to wait for the morning.
+
+That night, in the dark, in the Lord Commander's Tower, Othor got up.
+
+Jon was there. He did not know why he was there; Ghost had woken him, scratching at the barracks door, and he had followed the white wolf across the dark yard and up the stair of the tower, and in at the Lord Commander's door, which was open, and there in the dark was a big shape with a beard like a hedge and blue eyes, with its dead hands round the Old Bear's throat. And Jon did not think. He went to the table. The lamp was there, the Old Bear's lamp, with oil in it; and he took it, and threw it, and the dead man went up.
+
+He burned his hand doing it. Badly. He did not feel it until after. He stood in the Lord Commander's solar with the burning thing on the floor at his feet, roaring up orange in the dark, and the Old Bear on his knees beside him choking, and the raven screaming *burn, burn, burn* from the rafters; and his hand on fire, and the little wooden wolf in the other hand, held so hard the edges cut him; and he thought, quite clearly, standing there:
+
+*She told them. She told them, and they listened, and it didn't help, because there were too many. And then she was gone. And now it's only us. And we don't know anything.*
+
+The burning thing on the floor stopped moving. It lay still, black, crackling, in the shape of a man. Jon looked down at it.
+
+*Heads first,* said her voice in his head. *Then hands. You think you're done and you're not.*
+
+He picked up the Old Bear's fire iron from the hearth with his good hand, and did it. All of it. The head, and then the hands, one after the other, carefully, the way she would have, without stopping, until there was nothing left on the floor of the solar that could move. Then he stood back, and stood there, with the iron in his hand, and the smoke going up round him, and the raven still screaming in the rafters; and found that he was crying, for the first time, at last, after all of it, all these moons, standing in the wreck of the Old Bear's solar with his hand burned to the bone and the little wooden wolf cutting into the other palm.
+
+He did not stop for a long time. Nobody asked him to.
+
+---
+
+The Old Bear gave him a sword, after. A bastard sword, Valyrian steel, with a pommel shaped like a wolf's head in pale stone. It had been the Old Bear's father's, and his, and his son's, and the son had shamed it, and fled. *It's yours,* the Old Bear said. *For my life.* Jon took it. He did not know what else to do.
+
+He took it out beyond the Wall the next day, alone, with Ghost, to the white grove where he had said his words, and sat down in the snow before the heart tree, and laid it across his knees. He had the little wooden wolf in his burned hand, wrapped in linen, and he held it.
+
+He did not pray. He did not know how, to these gods. He only sat there, in the snow, with the sword across his knees and the wolf in his hand and the weirwood's long red face above him, weeping its red tears; and he said, aloud, to nobody, to the tree:
+
+"You'd have known what to do. You'd have known everything."
+
+The leaves moved above him. Slowly. All of them. Though there was no wind.
+
+And far away, in the north, in the dark beyond the trees, in the places where the warm things had never been and the ice went down and down into the heart of the world, something that had been carried there out of a hollow long ago lay very still under the snow, wings folded, and did not move, and did not rot, and was still, after all this time, a little warm.
+
+---
+
+((OOC: That takes the erased timeline through about seven moons, into the spring after:
+- Aemon's grief.
+- Thorne's insult, Jon's attack on him, and Thorne's banishment to the Shadow Tower.
+- Sam's arrival.
+- **Robert's letter and the three hundred men who took the black in her name.**
+- Jon's vows.
+- Robert's death and Ned's arrest.
+- The dead coming home, and Jon burning Othor's corpse the way she had taught Benjen's rangers.
+- The sword with the wolf's-head pommel.
+
+I can go further (Ned's fate, Robb's war, the realm without her) or into other eyes (Robert, Catelyn, Hesperiel's silence). Or say **wake her**, and she opens her eyes at her return point, remembering all of it: her death, the cold, the voice in the snow saying *what are you?*. But she won't remember this. None of what you've just read is hers.))
+
+<!-- /exchange 0079 -->
+
+<!-- session resumed at 2026-12-01T19:27:10Z | marker-id: resume:f59476ae-504b-4bf8-ac35-40cb7ad83260 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
