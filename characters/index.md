@@ -52,7 +52,7 @@
 | Dywen | dywen.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Bedwyck | bedwyck.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Black Jack Bulwer | black-jack-bulwer.md | Night's Watch | Alive | 003 | 003 | Canon |
-| Hake | hake.md | Night's Watch | Alive | 003 | 003 | Original |
+| Hake | hake.md | Night's Watch | Alive | 003 | 004 | Original |
 | Pypar (Pyp) | pyp.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Grenn | grenn.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Alliser Thorne | alliser-thorne.md | Night's Watch | Alive | 003 | 003 | Canon |
@@ -65,5 +65,10 @@
 | Clydas | clydas.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Rast | rast.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Chett | chett.md | Night's Watch | Alive (struck, C2) | — | — | Canon |
-| Othor | othor.md | Night's Watch | Alive | 003 | 003 | Canon |
-| Jafer Flowers | jafer-flowers.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Othor | othor.md | Night's Watch | Alive | 003 | 004 | Canon |
+| Jafer Flowers | jafer-flowers.md | Night's Watch | Alive | 003 | 004 | Canon |
+| Mallador | mallador.md | Night's Watch | Alive | 004 | 004 | Original |
+| Garth | garth.md | Night's Watch | Alive | 004 | 004 | Original |
+| Lark | lark.md | Night's Watch | Alive | 004 | 004 | Original |
+| The Still One (GM-only) | the-still-one.md | the Others | Alive | 004 | 004 | Original |
+| Waymar Royce | waymar-royce.md | Night's Watch | Dead (burned) | 004 | 004 | Canon |

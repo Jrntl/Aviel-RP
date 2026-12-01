@@ -87,18 +87,18 @@
 - She **cannot tell anyone**. Trying brings something terrible.
 - Anchors are fixed and GM-only; she learns where she wakes only by dying. Her first anchor is the moment she wakes after being found.
 
-### Build: level 4 aasimar paladin (Oath of Redemption)
+### Build: level 5 aasimar paladin (Oath of Redemption)
 
 | | |
 |---|---|
 | **Ability scores** (point buy, racial bonuses applied) | Str 15 (+2), Dex 10 (+0), Con 13 (+1), **Int 8 (−1)**, Wis 11 (+0), **Cha 18 (+4)** (level 4: +2 Charisma) |
-| **Proficiency bonus** | +2 |
-| **Hit points** | 32 (a guideline, `world/rules.md` → Combat and Danger) |
+| **Proficiency bonus** | +3 |
+| **Hit points** | 39 (a guideline, `world/rules.md` → Combat and Danger) |
 | **Armour Class** | 18 (chain mail and shield) |
 | **Speed** | 30 ft; flying 30 ft while Radiant Soul lasts |
-| **Saving throws** | Wisdom +2, Charisma +6 |
-| **Longsword** | +4 to hit, 1d8 + 2 slashing (1d10 + 2 two-handed) |
-| **Spell save DC / spell attack** | 14 / +6 |
+| **Saving throws** | Wisdom +3, Charisma +7 |
+| **Longsword** | +5 to hit, 1d8 + 2 slashing (1d10 + 2 two-handed); **Extra Attack** (two attacks per Attack action) |
+| **Spell save DC / spell attack** | 15 / +7 |
 | **Proficiencies** | all armour, shields, simple and martial weapons; cook's utensils, harp |
 | **Senses** | darkvision 60 ft |
 | **Resistances** | necrotic and radiant damage; **immune to cold** (see Celestial warmth) |
@@ -112,12 +112,13 @@
 | **Radiant Soul** (aasimar, level 3) | Once per long rest, as an action, for 1 minute: her wings unfurl (flying speed 30 ft) and once on each of her turns one attack or spell deals extra radiant damage equal to her level. | Volo's; Session Zero |
 | **Angelic guide** (aasimar) | A being who speaks to her in dreams. A full character and a possible romantic interest; its true nature and aims are GM-only. | Volo's; brief §3 |
 | **Divine Sense** | 5 times per long rest (1 + Cha), as an action: senses celestials, fiends and undead within 60 ft and consecrated or desecrated places. | Paladin 1 |
-| **Lay on Hands** | A pool of 20 hit points per long rest, given by touch; 5 from the pool cures one disease or neutralises one poison. | Paladin 1 |
+| **Lay on Hands** | A pool of 25 hit points per long rest, given by touch; 5 from the pool cures one disease or neutralises one poison. | Paladin 1 |
 | **Fighting Style: Protection** | With a shield, as a reaction, imposes disadvantage on an attack against a creature within 5 ft of her. | Paladin 2 |
-| **Spellcasting** | Three 1st-level slots per long rest; prepares Cha + half level = **6** paladin spells a day, plus her oath spells. | Paladin 2 |
+| **Spellcasting** | Four 1st-level and two 2nd-level slots per long rest; prepares Cha + half level = **6** paladin spells a day, plus her oath spells. | Paladin 2 |
 | **Divine Smite** | On a melee weapon hit, spends a slot: +2d8 radiant (+1d8 per slot level above 1st; +1d8 more against undead or fiends). | Paladin 2 |
 | **Divine Health** | Immune to disease. | Paladin 3 |
-| **Oath spells** (always prepared) | *sanctuary*, *sleep*. | Redemption 3 |
+| **Oath spells** (always prepared) | *sanctuary*, *sleep*; *calm emotions*, *hold person* (level 5). | Redemption 3, 5 |
+| **Extra Attack** | Two attacks when she takes the Attack action. | Paladin 5 |
 | **Channel Divinity: Emissary of Peace** | Once per short rest (shared), as a bonus action: +5 to Persuasion for 10 minutes. | Redemption 3 |
 | **Channel Divinity: Rebuke the Violent** | Once per short rest (shared), as a reaction when an attacker within 30 ft damages someone other than her: the attacker makes a Wisdom save or takes radiant damage equal to the damage it dealt (half on a success). | Redemption 3 |
 | **Sentinel Shield** (magic item) | While she holds it: advantage on initiative rolls and on Wisdom (Perception) checks. No attunement. | DMG; player, Session Zero |
@@ -130,7 +131,7 @@
 - **She does not know she has it.** Speech in any tongue simply comes to her as meaning. When she is addressed in a tongue, she answers in it without noticing, unless someone points it out or she has cause to notice.
 - It comes up only in play, naturally and with reason. Its source and purpose are GM-only.
 
-- **Prepared spells** (six; player, Session Zero 2026-11-30 and 2026-12-01): *bless*, *cure wounds*, *shield of faith*, *detect magic*, *divine favor*, *protection from evil and good*. Oath spells always prepared: *sanctuary*, *sleep*. Cantrip: *light*. Paladins have no ritual casting, so *detect magic* uses a spell slot.
+- **Prepared spells** (player, 2026-12-01; six by the rule, Cha 4 + half level 2): *bless*, *cure wounds*, *shield of faith*, *divine favor*, *protection from evil and good*, ***lesser restoration*** (*detect magic* set aside for now). Oath spells always prepared: *sanctuary*, *sleep*, *calm emotions*, *hold person*. Cantrip: *light*.
 
 ### Oath of Redemption
 
@@ -159,6 +160,12 @@ Hers alone, sworn to no god or order. Tenets:
 | 002 (ruling, OOC, 2026-11-30) | Healing Bran after his fall (Healing Hands, Lay on Hands, *cure wounds*) | **Her healing restores what damage took** (wounds close, bleeding stops, skulls and bones knit, the dying come back) **but does not restore what is destroyed** (a severed spine, a lost limb or eye, a mind gone): those are lasting injuries, beyond her. Bran lives, his skull and bones knit; his legs stay dead. Whether *lesser restoration* (paladin level 5) could reach such an injury is an open question, ruled only when she has it | Player agreed (refined option a); `world/rules.md` → Combat and Danger (lasting injury) |
 | 002 (ruling, 2026-12-01) | Lay on Hands on the sleeping Bran | When her healing finds nothing to mend, she can sense that something is wrong beyond the body (he was 'far away… falling'), but not what | Player ruling R1 |
 | 003 (ruling, 2026-12-01) | Healing Maester Aemon's age-failed eyes | Lay on Hands, *cure wounds* and Healing Hands cannot: the eyes are worn out, not sick or wounded ('They're tired… I can't mend tired') | Ruling R1 |
+| 004 (ruling b, 2026-12-01) | Sensing the dead far off | Beyond the Wall, where the dead gather in great numbers, their presence presses on her faintly at a distance, like a voice through a wall: a rough direction, a rough sense of *many* and of *nearer or further*; no number, no distance; only for a great mass, not one or two | Player ruling |
+| 004 (ruling b) | Sensing an Other | A faint sense of an Other's cold presence nearby ('a lake under ice'), with no range or detail | Player ruling |
+| 004 | The wings and her gear | Radiant Soul's wings pass through her mail and cloak like light and leave them unharmed | Player ruling a |
+| 004 | The secrecy of Return by Death | A feeling or a fear that reveals nothing of the loop does not wake the roots; telling does. The roots unmake the telling words: the listener hears only the start ('Benjen, I—') | Exch. 0081–0083 |
+| 004 | Speaking the Others' tongue | When addressed in it she answers in it, like cracking ice; she now knows she does | Exch. 0085; ruling R2 |
+| 004 | An Other's touch | An Other's cold touch cannot harm her (celestial warmth) | Exch. 0077 (loop 1, her own perception) |
 | 002 (ruling, 2026-12-01) | Using the gift of tongues | She speaks a tongue only when addressed in it or with cause, not at will, until she grows comfortable with the gift and learns to use it at will | Player ruling R2 |
 | 002 | *sleep* without a focus | A pinch of scouring sand from her apron served as the component; cast with an old word in her own tongue | Exch. 0040 |
 | 002 | Spending all her power | A faint gilt shine shows on her face and her eyes go dull until she rests (cosmetic) | Ruling R3 |
@@ -172,10 +179,10 @@ Hers alone, sworn to no god or order. Tenets:
 
 | Skill | Proficiency | Notes |
 |-------|-------------|-------|
-| Athletics | Proficient (+4) | Paladin |
-| Medicine | Proficient (+2) | Paladin |
-| Performance | Proficient (+6) | Hearth and Song; a good singer, very good with the harp |
-| Persuasion | Proficient (+6) | Hearth and Song |
+| Athletics | Proficient (+5) | Paladin |
+| Medicine | Proficient (+3) | Paladin |
+| Performance | Proficient (+7) | Hearth and Song; a good singer, very good with the harp |
+| Persuasion | Proficient (+7) | Hearth and Song |
 | Cook's utensils | Proficient | Hearth and Song; a good cook |
 | Harp | Proficient | Hearth and Song |
 | Swordplay | Paladin training | Learned from watching the Flaming Fist drill at dawn; very talented physically |
@@ -188,12 +195,13 @@ Hers alone, sworn to no god or order. Tenets:
 | Chapter | Milestone | Level |
 |---------|-----------|-------|
 | 003 | Reached the Wall, having saved Bran, faced down a paid killer without bloodshed, refused queen and king, and crossed the North | 4 (+2 Charisma) |
+| 004 | Her first death and return; changed a canon event (Benjen's ranging lives); twenty dead burned without a loss | 5 |
 
 ## Condition
 
-- **Health / injuries:** whole (day 55), all powers restored by rest; the scalp hurt of day 44 has passed. The wounds of her death (under the ribs, and lower) are gone without a scar.
-- **Exhaustion / hunger / other:**
-- **Lasting effects:**
+- **Health / injuries:** unhurt (loop 2, day 59). Her body reset at her return point; the death of loop 1 left no mark.
+- **Exhaustion / hunger / other:** **exhaustion 3** at the end of day 59 (four nights without sleep, loop 2; Con saves: pass, fail, fail, fail): disadvantage on ability checks, attack rolls and saving throws; speed halved. Each long rest with food and drink removes one level. Barely eating since day 55.
+- **Lasting effects:** the memory of dying in the hollow (loop 1), and of the roots closing on her heart.
 
 ## Possessions
 
@@ -213,7 +221,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Trinkets | Small keepsakes from Baldur's Gate (details left to the GM, recorded when shown) |
 | Weirwood leaf | Taken from her hair on waking, kept inside her mail |
 | Hake's knife | Horn-handled, in a black sheath, on her belt (gift of the ranger Hake, day 45) |
-| Wooden direwolf | Small, sitting with its tail round its feet; carved by Jon over three evenings; kept in her apron pocket |
+| Wooden direwolf | Small, sitting with its tail round its feet; carved by Jon over three evenings; kept in the pouch on her belt |
 | Grey cloak | Lady Catelyn's, close-woven grey wool lined with grey squirrel, deep hood; too long, hem pinned up |
 | Faded blue kerchief | Covers her hair |
 | Sun moulds | Little cake moulds shaped like suns, in the bag |
@@ -221,7 +229,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Maps | Of Faerûn; no use in Westeros, and she gets lost easily anyway |
 | Potions of healing | 3 (2d4 + 2 each) |
 | Rope | 50 ft, hempen; used to bind Sarro (day 35), likely kept by the guards (not recovered) |
-| Survival gear | Bedroll, tinderbox, waterskin, mess kit, torches, a knife |
+| Survival gear | Bedroll, tinderbox, waterskin, mess kit, a knife. **Torches and both skins of lamp oil spent** burning the dead (loop 2, day 59); a few torches left |
 
 - **Coin:** a small purse of Faerûnian coin, strange to any Westerosi eye.
 - **Mounts / animals:** a small grey mare from Winterfell's stables, given by Lord Eddard (day 40); left at Castle Black. Rides a Watch garron on the ranging
@@ -239,9 +247,13 @@ Hers alone, sworn to no god or order. Tenets:
 - **The gift of tongues (shown, ch. 002):** she answered Tyrion in High Valyrian and in Lyseni without knowing; he told her to hide it.
 - **The Wall (chapter 003):** Castle Black and its people: Lord Commander Mormont (gruff; his law that any man who touches her hangs), Maester Aemon (blind, very old, kind; she sleeps below him), Ser Alliser Thorne (sour; called her a whore, and threatened Jon: 'I'll see you earn her'), Three-Finger Hobb, Donal Noye, Yoren; the recruits Grenn, Pyp, Halder, Toad. The Watch has under a thousand men, once ten thousand. The Ice Dragon star points north (Jon showed her; 'mine'). Benjen's ranging is to find Waymar Royce; a moon, back before the snows. Ask a king for a thousand and he sends two hundred (Tyrion).
 - **Rumours heard:** the deserter Gared's account: white walkers beyond the Wall, 'never men… cold'; he thought he saw the dead 'boy lord' get up. She believes him.
+- **Beliefs that may be mistaken (ch. 004):** that the dead do not move until dusk (wrong: they rose when the oil struck); that the pale one was surprised by her; that somebody gave her the tongues 'so I wouldn't be alone'; she does not know whether she will wake again if she dies.
 - **Beliefs that may be mistaken:** that Cutjack Dunne 'only wanted my bag'; that Hesperiel gave her every tongue; that the queen was kind to her (Sarro, before he died, said the queen wants her dead: 'Watch the lion'; she half believes him, because 'people don't lie when they're about to die', and does not understand it); that 'the north is theirs, the ones in the trees' (Hesperiel; she does not know who they are); that she cannot go home (Hesperiel: 'I don't think so'); that no god of her world can reach her here; that Hesperiel has never lied to her.
 - **Her guide (chapter 003):** Hesperiel grew thinner each night on the road north ('It's the cold, I think. The further north you go'), and could not reach her at all at the Wall.
 - **Her guide (chapter 001):** Hesperiel told her the girl she saved lived; that this world is beyond her gods' reach and only he can reach her; that it is cruel; to be careful with kindness and not to tell anyone what she is or of him. He did not say why the light did not take her where it should have.
+- **Loop 1 (erased world, ch. 004; what she perceived before dying):** the haunted forest is silent; Waymar Royce's sword lay shattered by cold in a ridge clearing four days north-west of the Wall; a day north-east, twenty dead sat round a cold fire pit in a wildling village in a hollow and rose together at dusk, fast and strong; her light put them down for good, and fire works; Hake and Mallador died; she poured all her Lay on Hands into Othor; then a tall pale being came with light footsteps, the dead stood still, and its touch on her cheek was cool, not cold: 'Warm. She is warm. And she does not burn… What are you?' She understood it. Dying, she felt the cellar again: the second time.
+- **Return by Death (ch. 004):** she died and woke in the tunnel under the Wall at dawn on the day she rode out, Jon's kiss still warm. The world repeats word for word unless she changes it. When she tried to tell Benjen ('Benjen, I died. We all—') the world went grey and still, white roots wet with red came up and closed round her heart, whispering like leaves: 'Not that. Not to them. Not ever.' Saying she had a bad feeling was safe; drawing the hollow was safe.
+- **Loop 2 (ch. 004):** they burned all twenty from the ridge; nobody died. An Other spoke to her across the hollow and she answered in its tongue, knowing now that she does: the dead 'are the land's'; the warm creep north every summer; a wall was built and the reason forgotten, 'we did not forget'; no warm thing has spoken their voice 'since the singers in the trees'; 'Go back… the cold will come… it will not stop at your wall… I will remember that you spoke with our voice, and that you were sorry for the boy.'
 - **Her death and her arrival:** what she remembers of her death in Faerûn, and of anything after it, surfaces in fragments in play. Surfaced so far (ch. 003): Cutjack Dunne's face coming up out of the stream was the face of a man she knew by name and had fed for two winters, in the cellar; she cannot remember the rest. Earlier: the pain, then cold; the smell of wet stone and rot in a cellar; a child's voice going up the stairs; a light; falling through endless white branches with red leaves and carved eyes, held by something warm.
 - **Return by Death:** she does not know of it until her first death.
 
@@ -283,6 +295,7 @@ Hers alone, sworn to no god or order. Tenets:
 
 | Chapter | Change |
 |---------|--------|
+| 004 | First death and return; first attempt to tell, stopped by the roots; changed the outcome by asking instead of telling; spoke with an Other; nobody went 'this time' |
 | 003 | Grabbed on the road and did not understand why; reached the Wall; chose to leave Jon to protect him; her first oath to the Watch; the kiss at the gate |
 | 002 | Spent everything to save Bran; spared and sat with the man sent to kill her (Peace); refused the queen and the king; first love; chose the Wall |
 | 001 | Arrived in Westeros; met the Starks; sat with a condemned man and watched him die without looking away, weighing her tenet of Wisdom against Peace |

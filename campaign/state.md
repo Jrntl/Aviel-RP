@@ -4,9 +4,9 @@
 
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
-**Last chapter played:** Chapter 003 *The Ice Dragon* (closed)
-**Last checkpoint:** Exchange 0071, 2026-12-01T17:13:20Z
-**Last saved exchange:** 71
+**Last chapter played:** Chapter 004 *This Time* (closed)
+**Last checkpoint:** Exchange 0087, 2026-12-01T21:31:27Z
+**Last saved exchange:** 87
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,32 +24,32 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 9th moon, 25th day (campaign convention: 30-day moons)
+- **Moon / day:** 9th moon, 29th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 55
-- **Time of day:** dawn
+- **Campaign day:** 59
+- **Time of day:** late afternoon
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** the tunnel under the Wall, riding north with Benjen's ranging
-- **Immediate surroundings:** the tunnel through the Wall, then the haunted forest
+- **Place:** beyond the Wall, the ridge above the hollow
+- **Immediate surroundings:** smoke from the burned hollow; the ranging about to ride for the Wall
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Riding north under the Wall | mail, sword, Sentinel Shield, Hake's knife, bag; a Watch garron |
-| Benjen Stark | Leading the ranging | |
-| Hake, Othor, Jafer Flowers, three rangers | Riding | |
+| Aviel | Collapsed on the ridge, unhurt; exhaustion 3 (four sleepless nights) | wings gone; gear whole |
+| Benjen, Hake, Othor, Jafer, Mallador | On the ridge above the burned hollow | |
+| Lark, Garth | Below with the garrons | |
 
 ## Current Situation
 
-Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen Harwin, Alyn, Cayn, Desmond) found Aviel unconscious under a heart tree in a hidden grove, carried her on a litter to their camp 200 paces away, and plan to ride for Winterfell at first light. She woke in the night, talked quietly with Jon (gave her name and origin, said she died), ate, slept again and dreamed of her guide Hesperiel. Day 2 morning: she met Robb, cooked for the camp, accepted that her sword is kept till Lord Eddard sees her, and thanked the heart tree. They reached Winterfell at sunset (day 2). Lord Eddard received her in his solar, gave her the guest house with a guard, kept her sword in the armoury, and offered work in Gage's kitchens if Gage will have her. Ned went to the godswood; the leaves moved without wind. Day 3: she got lost, found the glass gardens, then Gage's kitchens and was let work; met Arya; sang at supper. A Glover rider brought word of a Night's Watch deserter held on the Stony Way; Day 4: she rode with Jory, sat with the deserter and sang as Ned beheaded him; on the way home they found a dead direwolf and six pups by a stream (five for the trueborn Stark children, the white one Jon's; she carried Bran's home). At dusk they reached Winterfell. (Unknown to her: the raven announcing Jon Arryn's death and the king's coming arrived that evening.)
+**Loop 2.** She has woken at dawn on day 55, riding through the tunnel under the Wall with Benjen's ranging (Benjen, Hake, Othor, Jafer Flowers, Mallador, Garth, Lark), moments after Jon kissed her at the tunnel gate and made her swear to come back. The world is as it was then; only she remembers loop 1 (her death in the hollow on day 59). Loop 2, day 59 afternoon: fire from the ridge (rolls exch. 0084: second oil skin fell short, 5 in the oil; initiative party 1 vs wights -1; Benjen's torch lit the oil; every climbing wight set ablaze by thrown torches; all 20 burned by round 6; no one hurt; she used Radiant Soul and divine favor). An Other stepped out of the trees across the hollow and spoke to her in its own tongue: 'You. Warm one. What are you?' She understood it and answered in its tongue; it told them to go back south, said the cold will come and not stop at the Wall, and that it would remember she spoke with its voice and was sorry for the boy; it went back into the trees. Benjen ordered the ranging back to the Wall that night.
 
 ## Pending Player Decision
 
-Chapter 003 closed as the ranging rides through the Wall (dawn, day 55). Chapter 004 opens beyond the Wall.
+Chapter 004 closed on the ridge (loop 2, day 59). Chapter 005 opens on the ride back to the Wall.
 
 
 Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). 

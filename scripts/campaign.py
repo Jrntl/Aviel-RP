@@ -52,7 +52,8 @@ CAMPAIGN_PATHS = ["campaign", "chapters", "chronicle", "characters", "factions",
 PROTECTED = ("player/", "world/", "chapters/", "campaign/", "chronicle/", "secrets/", "loops/",
              "CLAUDE.md", ".claude/", "scripts/", ".capture/")
 # The GM's own records, writable during play. Anchor snapshots and erased loops are written only by campaign.py.
-RECORDS = ("campaign/state.md", "chronicle/", "secrets/", "loops/log.md", "loops/divergences.md")
+RECORDS = ("campaign/state.md", "chronicle/", "secrets/", "loops/log.md", "loops/divergences.md",
+           "loops/aftermaths.md")
 DOSSIER = "player/character.md"
 AUTH = os.path.join(ROOT, ".capture", "auth")
 PROPOSAL_MINUTES = 30
@@ -1017,6 +1018,7 @@ def cmd_scene(label):
     t = t.replace(END_NOTES, f"\n### Scene {n} — {label}\n" + END_NOTES, 1)
     write(rel, t)
     print(f"Added Scene {n} heading.")
+    commit_paths([rel], f"Scene heading: {label}")
 
 
 # ---------- Return by Death (world/rules.md -> Return by Death) ----------

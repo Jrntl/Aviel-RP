@@ -95,3 +95,19 @@
 
 **Threads advanced or closed:** Cutjack Dunne (flogged, to Eastwatch); the journey north (closed).
 
+## Chapter 004 — This Time
+
+- **In-world date / campaign days:** 298 AC, 9th moon 25th–29th days (days 55–59), lived twice
+- **Locations:** the tunnel under the Wall; the haunted forest; the ridge clearing with Waymar Royce's sword; the hollow of the wildling village a day north-east
+- **Characters:** Aviel; Benjen Stark; rangers Hake, Othor, Jafer Flowers, Mallador, Garth, Lark; the dead (Waymar Royce among them); an Other
+- **Transcript:** [chapter-004.md](../chapters/chapter-004.md)
+- **Transcript status:** complete (exchanges 0072–0085; loop 1, its aftermath, and loop 2)
+
+**Summary:** Beyond the Wall the ranging found Waymar Royce's sword shattered by cold in a ridge clearing, and she sensed a great mass of the dead to the north-east. **Loop 1:** at dusk in a wildling village twenty dead rose round a cold fire pit; she fought with wings of light and put several down, gave her healing to Othor, and fell; an Other knelt by her and asked what she was, and she understood it as she died. *(An aftermath, the player's knowledge only, followed that timeline for seven moons.)* **Loop 2:** she woke in the tunnel under the Wall at dawn on the day she rode out, Jon's kiss still warm. Trying to tell Benjen she had died, she was stopped by white roots that closed on her heart while the world stood still. Unable to tell, she asked instead: to scout by day and burn from high ground. Hake found the dead sitting where she said; from the ridge the rangers burned all twenty, none reaching them. An Other came to the edge of the trees and spoke; she answered in its own tongue. It told them to go back south, that the cold would come and not stop at the Wall, and that it would remember she spoke with its voice and was sorry for the boy. Benjen turned the ranging for the Wall. Nobody died this time.
+
+**Key decisions by the PC:** gave everything to Othor in loop 1; in loop 2 chose not to turn back, to ask rather than tell, and to burn from the ridge; spoke to the Other.
+
+**Threads opened:** Return by Death and the roots; the Other who will remember her; what the rangers saw and heard; the cold that 'will come'.
+
+**Threads closed:** the search for Waymar Royce (found and burned).
+
