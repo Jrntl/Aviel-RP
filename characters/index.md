@@ -48,3 +48,8 @@
 | Farlen | farlen.md | Winterfell | Alive | 001 | 002 | Canon |
 | Yoren | yoren.md | Night's Watch | Alive | 003 | 003 | Canon |
 | Cutjack Dunne | cutjack-dunne.md | Recruit | Alive | 003 | 003 | Original |
+| Ulmer | ulmer.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Dywen | dywen.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Bedwyck | bedwyck.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Black Jack Bulwer | black-jack-bulwer.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Hake | hake.md | Night's Watch | Alive | 003 | 003 | Original |

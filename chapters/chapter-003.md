@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0055, 2026-12-01T12:05:02Z
+- **Last checkpoint:** Exchange 0056, 2026-12-01T13:15:32Z
 - **Gaps:** none
 
 ---
@@ -252,6 +252,141 @@ After a moment, Jon Snow took it, and drank.
 <!-- /exchange 0055 -->
 
 <!-- session resumed at 2026-12-01T12:01:28Z | marker-id: resume:18aa774e-d2cc-4650-9f7a-c5db19e2c12e | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0056
+<!-- exchange: 56 | id: 6439922c-3688-455c-9589-f0d78c202fcb | kind: transcribed | label: jsonl-match | sha256: 2a7329b5d35db05ccc405081f1ccc70c3fa35272e618dac649aa08de4f93dd9c | time: 2026-12-01T12:06:02Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Time-skip roll for the rest of the road to the Wall: wilderness, a week or more, 90%. d100 = **93**. The road is quiet.))
+
+---
+
+**AVIEL**
+
+She saw the Wall on the thirteenth day, at noon, and did not know what it was.
+
+They had come up out of a long valley full of pines into open country, rolling and empty, with snow lying in the hollows though it was still summer and the sky a hard pale blue; and there, ahead, across the whole of the north, from one edge of the world to the other, was a line. White. Pale blue at the edges, where the sun struck it. It ran along the horizon like the line of a cliff, straight as a ruler, as far as she could see in both directions, and it did not end. It went over the hills and down into the valleys and up again, on and on, and it was so big that she thought at first it was cloud, or the edge of the sky itself, folded down.
+
+"What's that?" she asked Jon.
+
+He looked at her. Then at the line on the horizon. Then at her again, with the corner of his mouth going up the way it did.
+
+"That's the Wall," he said.
+
+She stared at it. She stared at it so long that the grey mare wandered off the road to crop at the grass and she did not notice, and Jon had to come and take her bridle and lead her back. It got bigger as they rode toward it. All afternoon it got bigger, and bigger, until by evening it filled half the sky in front of them, a great white cliff of ice seven hundred feet high, gone pink and gold and then deep blue as the sun went down behind it, with tiny black specks crawling along the top that Jon said were men.
+
+"It's made of ice," she said. It was the only thing she could think of to say. "The whole thing. You said. But I didn't— I didn't know you meant *that.*"
+
+"Nobody does," said Jon, "till they see it."
+
+"Who built it?"
+
+"Bran the Builder. Eight thousand years ago. With the help of giants, some say. And magic." He looked at it. "To keep out the Others."
+
+She looked at it, the whole great shining height of it in the sunset, going on forever into the dusk on both sides.
+
+"It must have taken a very long time," she said.
+
+Behind them, on his pony, the little lord laughed out loud.
+
+---
+
+That night, the last night before the Wall, the light did not come.
+
+She lay in her bedroll by the fire with Ghost warm at her back and the stars hard and white overhead, and closed her eyes, and waited. Nothing. She opened them and closed them again. Nothing. Only the dark behind her eyelids, and the cold coming down off the Wall like breath, and somewhere very far off a sound like wind in leaves, though there were no trees here, nothing at all for miles but grass and snow and stone.
+
+She lay awake a long time. When at last she slept, she dreamed of nothing. It was the first night since the wolfswood that she had dreamed of nothing at all.
+
+---
+
+**JON**
+
+Castle Black was a ruin.
+
+That was the first thing. Jon had imagined it, every night for twelve years: a great fortress at the foot of the Wall, towers and battlements and a hall full of black-cloaked men at long tables, with banners on the walls and fires roaring. What he found, when they came over the last rise in the grey morning, was a scatter of grey stone buildings huddled against the foot of the ice like sheep against a cliff in a storm. Half of them were roofless. There were weeds in the yard. A tower had fallen in on itself, long ago, and nobody had cleared the stones. There was no wall, no curtain, no gate, only the buildings, sullen and grey and scattered, and above them all, so close now that Jon had to tip his head right back to see the top of it, the Wall itself, white and blue and enormous, going up and up and up into the sky.
+
+He sat his horse and looked at it, and felt something in him go very quiet.
+
+Beside him, Aviel had stopped her mare. She was looking at the castle too, with her hood up and her gold eyes very wide. She looked at the roofless towers and the weeds and the fallen stones, and then up, all the way up, at the Wall; and then she looked at Jon.
+
+"Oh," she said. "Oh, it's lovely."
+
+He stared at her.
+
+"It's so *big,*" she said. "And look, there's a whole kitchen, I can see the chimney, that big one there, with the smoke. And a well. And look at the light on the ice." Her face was full of wonder, honest and absolute. "Jon, it's like living at the bottom of the sea."
+
+He did not know what to say. He looked at the castle again, the ruin of it, through her eyes; the smoke going up from the great chimney, white against the white ice; the sun just catching the face of the Wall and turning it, for a moment, to blue and silver and green like the inside of a shell. He had come to the end of the world, to the place he had dreamed of all his life, and it was a heap of grey stones in the cold. And she had come with him, for no reason in the world she would say out loud, and she thought it was lovely.
+
+"Aye," he heard himself say. "Aye, it is."
+
+---
+
+**AEMON**
+
+The Lord Commander's solar was cold. It was always cold, at the top of the King's Tower, in any season; the fire never quite reached the corners, and the wind off the Wall found every crack in the shutters. Maester Aemon had long ago stopped noticing. He was a hundred and two years old, and blind, and he had been cold for most of the last seventy of them, and there were worse things.
+
+He sat in his chair by the fire with his hands folded on his staff and listened.
+
+He listened to Lord Commander Mormont pacing, heavy and impatient, his boots on the boards. He listened to the raven on the Lord Commander's shoulder shift its feet and mutter *corn, corn.* He listened to Benjen Stark, standing by the window, telling the tale: the grove in the wolfswood, and the tree, and the girl beneath it; the deserter Gared and what he had said; the Stark boy's fall and his healing; the Myrish knife in the night; the queen's maid hanged; and a kitchen girl who had refused the King's own offer of a tower in the Red Keep to ride north to the Wall and cook for the crows, because, she said, she knew how to put the dead back down.
+
+He listened to Mormont, at the end of it, stop pacing.
+
+"Seven hells, Benjen," said the Lord Commander. "Seven bloody hells. You've brought a woman to Castle Black."
+
+"I've brought a cook to Castle Black. And whatever else she is." Benjen's voice was tired. "It's for you to say if she stays, my lord. I told her so. I told my brother so. But I'll tell you this: in fourteen years on the Wall I've never heard anyone talk of the dead as she talks of them. Not even old Dywen. Not even when he's drunk."
+
+"The dead." Mormont snorted. "Gared was a deserter and a madman, and Waymar Royce got himself killed by wildlings like a green boy, which is what he was. And now you bring me a girl from the gods know where with a head full of crypt-tales and a face like a sept window, and set her down among a thousand men who've not seen a woman's face since they took the black." He began pacing again. "I've had a recruit already brought me in chains for laying hands on her on the road. In chains! Before she's so much as set foot in the yard. How many more, Benjen? How long before one of them doesn't stop at her hair?"
+
+"Where is she now?" said Aemon.
+
+They both stopped. They had forgotten he was there, he thought; people often did. It was one of the few pleasures of great age.
+
+"In the yard, Maester," said Benjen. "With Jon. And three of my rangers, and Yoren, and that wolf."
+
+"Bring her up," said Aemon. "I should like to meet her."
+
+Mormont grumbled, but he sent for her. Aemon heard her come. Light footsteps on the stair, very light, lighter than any man's; then the creak of the door; then nothing, for a moment, as though whoever had come in had stopped on the threshold and was looking round the room with great interest. Then the footsteps again, coming across the boards toward the fire. They stopped a little way off.
+
+"Hello," said a voice. Low and a little husky, and shy; he could hear the shyness in it, the way she swallowed before the word. "I'm Aviel. Lord Benjen said you wanted to see me. I'm sorry. I don't know which of you is the Lord Commander. I'm not very good at knowing."
+
+"I am," said Mormont gruffly.
+
+"Oh! I'm sorry, my lord. Your Grace. My lord." She stumbled over it, all three, and Aemon heard her go quiet in confusion, and almost smiled. "I'm a cook," she said, finally, in a rush. "And I'd like to work in your kitchen. If you'll let me. I'm a good cook. Lord Benjen will tell you. And I'll be very good, I promise, and I'll keep my hood up, and I won't go anywhere alone, I only did once and that was a mistake. And if you don't want me here I'll go down to the town, Jon says there's a town, and cook there, and not bother anyone." A pause. "That's all. I'm sorry. I don't know what else to say."
+
+There was a silence. Aemon heard the Lord Commander breathing, heavily, through his nose. He heard the raven on his shoulder cock its head, the small rustle of its feathers. And he heard, under it all, something he had not heard in a very long time, so long he had nearly forgotten it could be heard.
+
+It was not a sound. Not truly. It was the thing a blind man learns to feel instead of sight, after seventy years in the dark: the presence of a person in a room. The warmth of them. Most people were a faint warmth, like a candle across the room. This one was not faint. This one was standing six feet away from him and he could feel her on his face, on his hands, on the backs of his old eyelids, like sun through a window in spring. Warm and gold and very close. He had not felt sun on his face like that in seventy years.
+
+He thought of Egg. He did not know why. He thought of his brother as a boy, laughing, with the sun in his bright hair, in the yard at King's Landing long ago, when the world was young and there were dragons in the songs, if not the sky.
+
+"Child," said Aemon Targaryen. "Come here. Closer. My eyes are no use to me, I'm afraid. Give me your hand."
+
+She came. He heard her kneel on the boards beside his chair, without being asked, so that her face would be level with his; he felt her small hand, calloused and very warm, warm as new bread, slip into his old cold dry one. He held it.
+
+And then, because the warmth of her had put his brother in his head, and because he was very old and had not spoken the tongue of his house aloud to anyone in thirty years who could answer him in it, he said softly, in High Valyrian, as he might have said it to Egg in the nursery at the Red Keep ninety years ago:
+
+"*You are very warm, little one. Where do you come from?*"
+
+And she answered him.
+
+Not in the Common Tongue. In High Valyrian. In the old high tongue of the dragonlords, pure and clear and perfect, with every vowel shaped as the books said it had been shaped in the Freehold before the Doom; better than Aemon's own, which he had learned at his grandfather's knee and polished for a century, and which was, he had always been told, the finest of his house. She answered him in it as easily as breathing, kneeling on the boards beside his chair with her hand in his, without the smallest pause or the faintest hint that she knew she was doing anything at all:
+
+"*From Baldur's Gate, Maester. It's a long way away. I'm always warm. I don't know why.*"
+
+Aemon Targaryen sat in his chair by the fire with the girl's hand in his, and did not move.
+
+Across the room, the Lord Commander's raven spread its wings, and cocked its head, and said, very clearly, in a voice like a rusty hinge:
+
+"*Snow.*"
+
+<!-- /exchange 0056 -->
+
+<!-- session resumed at 2026-12-01T13:15:04Z | marker-id: resume:bf5313c6-fd82-4ff1-a891-ac1c7513e150 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
