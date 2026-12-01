@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0081, 2026-12-01T20:04:59Z
+- **Last checkpoint:** Exchange 0082, 2026-12-01T20:19:25Z
 - **Gaps:** none
 
 ---
@@ -1144,6 +1144,173 @@ Four days.
 <!-- /exchange 0081 -->
 
 <!-- session resumed at 2026-12-01T20:04:26Z | marker-id: resume:f3b819ff-7689-4ca0-8de8-9777ea58b541 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0082
+<!-- exchange: 82 | id: e8b4392a-33e4-40d2-9d7d-748f2826ece6 | kind: transcribed | label: jsonl-match | sha256: 91318ab4b1dd52c9a242622bd09710d46144303736603a2a1d8e5c0bec61f3c8 | time: 2026-12-01T20:06:00Z -->
+
+**Player:**
+
+> Continue, other POVs as well
+
+**GM:**
+
+**AVIEL**
+
+"I can't say," she said.
+
+It came out of her in a whisper, before she had thought about it, because it was the only true thing she could find. Benjen's hand was on her arm, warm through the sleeve, and his face was so close and so grave and so worried, and she could not lie to him. She had never been able to lie to anyone. And she could not tell him. Something would not let her. So she said the only thing that was left.
+
+"I'm sorry. I can't say. I want to. I can't."
+
+Benjen looked at her for a long moment in the torchlight. She watched him think. She watched him look at her white face and her shaking hands pressed to her chest and her eyes, which she knew were burning, she could feel them burning, bright as two lamps in the blue dark of the tunnel.
+
+"Are you ill?" he said quietly. "Hurt?"
+
+"No." That was true. She was not. She had been. She was not now. "No. I'm not hurt."
+
+"Do you want to go back?"
+
+She looked past him, down the tunnel, the way they had come. Behind them, round a turn in the ice, there was a gate of black iron bars; and beyond the gate another tunnel, and another gate, and then the grey dawn, and the yard at Castle Black, and Jon standing in it with his hand on Ghost's neck, watching the dark where she had gone.
+
+*Come back. You swore.*
+
+She could go back. Now. She could turn her garron round and ride back down the tunnel to the gate and through it, and Jon would be standing there, and she would get down off the horse and go to him and put her face in his doublet and never, never go beyond the Wall again. And the rangers would go on without her. Seven of them. To the clearing on the ridge. And then north-east, a day, to the hollow.
+
+And none of them would know what to do when the dead got up. Because she would not be there to tell them.
+
+"No," she said. "No. I don't want to go back." She swallowed. "I'm sorry. I'm all right. I'll be all right. I just—" She did not know how to finish. "I'm coming."
+
+Benjen looked at her a while longer. Then he took his hand off her arm, and nodded, slowly, as though he had decided something, and turned his garron, and rode back up the line to the front, with the torch.
+
+The column moved on.
+
+---
+
+She did not sleep that night.
+
+She lay in the hollow by the stream, half frozen, between Lark and Garth, as she had lain the night before she died, with Lady Catelyn's grey cloak round her and her eyes open, looking up through the black branches at the stars. The stream had frozen solid at supper, with a sound like glass cracking, as it had before. Jafer Flowers had said *Seven save me, Benjen, we should've brought her years ago,* with his mouth full, as he had before, and everyone had laughed, as they had before, and she had laughed too, after a moment, because they were looking at her, and then she had had to get up and go and stand in the dark by the garrons for a while until her face was dry.
+
+Lark had been shaking with cold, as he had before. She had not waited this time. She had gone and sat beside him before his teeth started knocking, and taken his hand before he could ask why, and held it, and felt the warmth go out of her into him, and felt him stop shaking; and when he had looked at her with his young startled face and said *gods, it's like sitting by an oven,* exactly the way he had said it before, she had had to look at the fire very hard.
+
+*It's the same,* she thought, lying in the dark. *It's all the same. Everything. Every word.*
+
+Except her.
+
+She lay there and thought about it. She thought about it the way she had to think about everything, slowly, one piece at a time, turning it over and looking underneath. It was very hard. It was the hardest thing she had ever tried to think about, and she was not clever, she had never been clever, Cook had always said so.
+
+She had died. She knew that. She did not understand it, but she knew it, the way she knew her own name, the way she had known in the wolfswood that she had died before. She had died in the snow in the hollow, four days from now, with her blood going out of her and the pale thing kneeling beside her. And then she had been in the tunnel. Riding. On the morning she had ridden out. With Jon's kiss still warm on her mouth.
+
+The second time. That was the other thing she knew. She had died twice now. Once in a cellar, a long way away, in another world. And once in the snow. And both times, after, she had woken. The first time under the white tree in the wolfswood. The second time in the tunnel under the ice.
+
+She did not know why. She did not know how. She did not know if it would happen again.
+
+She thought about the roots. White, coming up out of the floor of the tunnel, wet with red. Going into her chest, through her mail, as though it were water. Closing round her heart. The cold. The first real cold she had ever felt. And the whispering, like leaves. *Not that. Not to them. Not ever.*
+
+She could not tell. That was the plainest thing of all. Whatever had happened to her, whatever she was now, she could not tell anyone. Not Benjen. Not Hake. Not Jon. Something would not let her. Something old, under the ground, that sounded like trees.
+
+*Then I won't tell,* she thought. *I'll just do it different.*
+
+She lay there in the dark between Lark and Garth and tried to think how.
+
+---
+
+**BENJEN**
+
+He watched her the next day. He could not help it.
+
+Something had happened to the girl in the tunnel. He did not know what. He had been a ranger fourteen years and seen men go strange in the dark under the Wall before, the first time through, green boys mostly, who had heard too many tales round the barracks fire; the ice closing in, the dark, the cold that got into your bones. He had seen men freeze in the tunnel and refuse to go on, and be carried back weeping. She had not refused to go on. But she had stopped in the dark with her hands pressed to her chest and her face gone the colour of whey and her eyes burning like two lamps, and said *Benjen, I*—and stopped, as though someone had put a hand over her mouth. And then she had said *I can't say.*
+
+Not *it's nothing.* Not *I'm frightened.* Not any of the things a frightened girl says. *I can't say.* As though there were a thing to say, and something stood between her and the saying of it.
+
+He did not know what to make of it. So he watched.
+
+She was quiet. That was the first thing. On the road north from Winterfell she had chattered; to Hake, to Dywen, to the dwarf, to anyone who would listen, about the trees and the geese and the shape of the clouds and whether there were fish in the streams. She did not chatter now. She rode in the middle of the column with her hood up and her hands on the reins, and looked at things. At the trees. At the quiet. At the men. She looked at the men, Benjen thought, the way he had seen mothers look at their children in a village with the fever in it; counting.
+
+And she knew things.
+
+He noticed that at the noon halt. Othor sat down beside her on a fallen log and took out the little bear he was always carving, the one nobody was allowed to see, and held it out to her on his palm without a word; and before Othor had so much as opened his hand all the way, before she could possibly have seen it, she said, very softly: "He's asleep. Isn't he. Sleeping through the winter."
+
+Othor's big bearded face went perfectly still. He looked at her. Then at the bear. Then at her again.
+
+"Aye," he said slowly. "That's right. How'd you—"
+
+But she had already got up, quickly, and gone to see to her garron, with her back to them all; and Benjen saw her shoulders shaking, under the grey cloak, though she made no sound.
+
+And in the afternoon, on the long slow rise, when young Lark began to whistle, she turned in her saddle before Benjen could, and looked at the boy, and said, very low: "Lark. Not here. Please."
+
+Lark stopped. He looked at her, startled. So did Benjen. It was what he had been going to say himself. Almost the very words.
+
+---
+
+**LARK**
+
+She held his hand every night, after that. Not when he was cold. Before. She would come and sit beside him at the fire as soon as they made camp, before his teeth had started knocking, before he had even noticed he was cold, and take his hand without asking, and hold it, the whole time they sat there, the whole time they ate, her fingers round his warm and strong and very tight. Too tight, sometimes. As though she were afraid he might go somewhere.
+
+He did not mind. Gods, he did not mind. He was seventeen, and she was the most beautiful thing he had ever seen in his life, and she held his hand every night by the fire and sat close enough that he could feel the warmth of her all down his side like the sun on a stone wall in Old Town in summer. He did not mind at all.
+
+But he noticed things.
+
+He noticed that she did not eat much. That she cooked for all of them, every night, the best food he had ever eaten in his life, and then sat with her own bowl in her lap and did not touch it, and gave it to Garth when he had finished his. He noticed that she did not sleep; he lay beside her in the dark, with his back to her back, and he could feel, through the hand's breadth between them, that she was awake. Lying very still, with her eyes open. All night. Every night.
+
+He noticed that she looked at them. All of them. Round the fire, every evening, one after another, slowly, the way you look at a thing you are trying to remember. Ser Benjen. Hake. Othor. Jafer. Mallador. Garth. Him. And then round again. And again.
+
+And on the third night, the night before they found the clearing, he woke in the dark and heard her crying.
+
+Very quietly. So quietly he would not have heard it if he had not been lying so close. A small, steady, hopeless sound, muffled in the grey cloak, like a child crying who has learned that nobody is coming.
+
+He lay still a long time, not knowing what to do. Then he turned over, very carefully, and said, into the dark, as softly as he could: "M'lady? Are you all right?"
+
+The crying stopped.
+
+"Yes," she whispered. "I'm sorry. I didn't mean to wake you."
+
+"What's wrong?"
+
+A long silence. Then, very small, so small he barely heard it, in a voice he would hear in his dreams for a long time after:
+
+"I can't say. I'm sorry. I want to. I can't."
+
+Lark did not know what to say to that. So he did what his mother used to do, in Old Town, when one of his sisters cried at night and would not say why. He reached out in the dark, and found her hand, and held it.
+
+It was the first time it had been him that took hers, and not the other way round. It was warm. It was always warm. She held on to his fingers so hard it hurt.
+
+They lay like that, in the dark, until the sky went grey.
+
+---
+
+**AVIEL**
+
+She tried to think of a way, the whole four days. She lay awake every night and tried.
+
+She could not tell them. She knew that now. She had tried once more, on the second night, very carefully, just a little: she had said to Benjen, by the fire, *I think we should go back. I think there's something bad ahead,* and nothing had happened, no roots, no grey, nothing; and Benjen had looked at her for a long time and said *we'll go as far as the clearing, and see.* So she could say that. *I think there's something bad.* She could say she had a feeling. She could not say *I know. I saw. I died.*
+
+And a feeling was not enough. Benjen was a ranger. Rangers went and looked.
+
+She thought about turning back on her own. She had sworn to the Lord Commander. *If he says leave him and ride for the Wall, you leave him.* But he had not said it. And she had sworn to obey him, and he had said *we go on.* And anyway, if she went back, they would go on without her, to the hollow, and they would not know.
+
+She thought about the hollow. About every piece of it, over and over, lying in the dark, the way you go over a dish that did not come out right, looking for where it went wrong. The dead sitting round the cold fire pit with snow on their shoulders. The dusk. The way they had all stood up at once, when the party came down into the village, as though they had been waiting. The way there had been too many. Eighteen. Twenty. She had put down six, or seven, and the rangers had burned some more, and it had not been enough. Hake had gone down. Then Mallador. Then her.
+
+And the tall pale thing, in the trees, watching. That had not fought. That had only watched. And then come, at the end, when it was over, and knelt beside her in the snow, and said *warm*, and *what are you.*
+
+She did not know what it was. She did not know what it wanted. She had understood it, the way she understood the little lord and the old maester; it was only talking. It had sounded—she thought about this a long time—it had sounded *surprised.* Not angry. Not hungry, the way the dead were hungry. Surprised. As though she were something it had not seen before.
+
+She did not know what any of that meant. She was not clever enough.
+
+But she knew some things now that she had not known before. She knew where the hollow was. She knew how many. She knew that they sat in the daylight, quite still, with snow on their shoulders, and did not move until dusk. She knew that the light put them down, and they stayed down, and that fire put them down too, if you were close enough and quick enough. She knew that there were too many for seven rangers and a cook to fight all at once, standing in the snow at dusk with the dead coming at them from every side.
+
+And she knew that she had a great many torches in her bag. And two skins of lamp oil. And that the huts in the village were turf and timber, old and dry, and that the dead sat round the fire pit, close together, all in a ring, the way people sit at the end of a long day, waiting for the meat to cook.
+
+She lay awake in the dark on the last night before the clearing, with Lark's hand in hers and the stars going round over the black branches, and thought about that for a very long time.
+
+Then she took a deep breath, and let it out, slowly, the way the sergeant had taught her to breathe before going down into the crypts, and looked up at the sky through the trees for the blue star, Jon's star, the Ice Dragon's eye, that always points north.
+
+She could not see it. The branches were too thick. But she knew where it was.
+
+*I can't tell them,* she thought. *But I can ask.*
+
+<!-- /exchange 0082 -->
+
+<!-- session resumed at 2026-12-01T20:19:01Z | marker-id: resume:791ec796-f372-492a-ad2f-394654a0dd87 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

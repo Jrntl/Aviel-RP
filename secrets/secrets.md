@@ -47,6 +47,7 @@
 - **Truth:** when she tries to tell anyone of the loop, by word, writing or sign, **time stops**: the world goes grey and still, and **white roots with red sap** come up through the floor, the earth, the air, and close through her chest around her heart: cold, old, whispering like a heart tree's leaves. It is the old gods keeping the river's secret. The pain is total; she cannot breathe. If she stops trying, time resumes and she is left shaking, the listener having seen nothing but a sudden pause.
 - **Escalation:** if she persists, the roots crush her heart and she dies (and loops). From the **third** attempt in any one loop, the roots may close on the **listener's** heart instead, and the listener dies of a stopped heart. Applies once established by in-play attempts; the escalation is GM-only until it happens.
 - **Attempts so far:** loop 2: 1 (day 55, the tunnel; she stopped at once).
+- **What does not trigger it (ruling, ch. 004):** a feeling or a fear that reveals nothing of the loop ('I think there's something bad ahead'), or advice drawn from her own trade. Saying she has died, seen it, or knows the future does.
 - **Exception:** heart trees already know. Speaking the truth aloud **to a heart tree alone** brings no roots. (She can learn this only by trying.)
 
 ### The late-game power (GM-only; form secret until earned)
