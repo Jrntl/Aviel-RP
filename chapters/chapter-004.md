@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0077, 2026-12-01T19:09:47Z
+- **Last checkpoint:** Exchange 0078, 2026-12-01T19:11:05Z
 - **Gaps:** none
 
 ---
@@ -789,6 +789,38 @@ Then I commit, revoke the grant, re-run the integrity check, and save. Reply **"
 <!-- /exchange 0077 -->
 
 <!-- session resumed at 2026-12-01T19:07:43Z | marker-id: resume:8de9c309-da52-4b16-b97d-428aed0649cd | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0078
+<!-- exchange: 78 | id: 9ba9a104-696f-42f6-b728-ce5098fd6704 | kind: transcribed | label: needs-review | sha256: b191ea726fff6249d573a9a98f8b8ec2636489e3b287ab5f6e561f9022567762 | time: 2026-12-01T19:09:58Z -->
+
+> **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
+> - The app showed 1 more text block(s) in this turn (113 characters), written before a tool call or between parts. They are not in this transcript and have not been copied or reconstructed. Only the text below matched the session transcript.
+
+**Player:**
+
+> approve the fix
+
+**GM:**
+
+((OOC: Fixed and saved.
+
+- **Engine fix:** two small changes to `scripts/campaign.py`.
+  - `loops/aftermaths.md` is now one of the records the GM may edit during play.
+  - The `scene` command now commits its own heading.
+- **Committed:** the engine fix, together with the aftermath scene heading, the aftermath log and the secrets entry, all pushed.
+- **The grant is revoked early.**
+- **Integrity: OK.** Exchange 0077 (the aftermath you read) is now saved.
+
+One thing to report honestly: the engine's own test suite shows 50 failures. They aren't caused by this fix. Each test copies the *live* repository and expects a fresh, empty campaign, so with three chapters of play in it they fail on their opening checks (for example, "chapter-001.md should not exist yet"). They've presumably been failing since play began. The suite needs a clean template fixture to be useful again. That's a separate maintenance job; tell me if you want it done some time.
+
+**Usage test:** the last two exchanges were maintenance, not story. If you're counting turns for the comparison, I'd leave them out, along with the earlier OOC turn about Divine Sense.
+
+The aftermath stands at Castle Black on the night of day 62: Jon in the yard with the cold wooden wolf in his hand. You can steer:
+- **How far:** days, the news going south, the dead coming home, or moons ahead.
+- **Whose eyes**.
+- Or say **wake her**.))
+
+<!-- /exchange 0078 -->
 
 ---
 

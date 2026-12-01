@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 004 (in progress); Chapter 003 *The Ice Dragon* closed
-**Last checkpoint:** Exchange 0077, 2026-12-01T19:09:47Z
-**Last saved exchange:** 77
+**Last checkpoint:** Exchange 0078, 2026-12-01T19:11:05Z
+**Last saved exchange:** 78
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
