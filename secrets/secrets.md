@@ -95,6 +95,10 @@
 - **The Others:** one or two watch from the trees at dusk; they do not fight first. They have never met a living person who speaks their tongue.
 - **Loop 2 outcome (day 59):** all twenty burned from the ridge; the watching Other (call it the Still One) spoke to her, was answered in Skroth, let the party go, and will remember her (this loop). It will tell its kind of a warm thing that does not burn and speaks their voice.
 
+## The wildling band (GM-only, loop 2, day 61)
+
+- About a dozen free folk, two families and stragglers, fleeing west from 'the cold that walks' toward the gathering in the Frostfangs (Mance Rayder; they have heard a king beyond the Wall is calling the free folk). Led by **Gerta**, a spearwife from the Milkwater (thirties, two spears, a dead husband); **Mother Rook**, an old woman of an old clan who speaks the Old Tongue and keeps the old ways (thinks the girl a spirit of the morning); a boy archer, **Wat**; three more men who can fight; women, children, a sick baby. Starving; two days without food. They hate crows but fear the cold more. They will not attack first unless cornered.
+
 ## Milestone triggers (GM-only)
 
 > Checked at each chapter end (`world/rules.md` → Level advancement: slow, mainly the GM's judgment). Level 4 granted at the arrival at the Wall (ch. 003). Candidate triggers for level 5 (any one major arc, not one fight): her first death and waking (Return by Death), surviving the first rising of the dead at the Wall, a great deed that changes a canon event at real cost, or a hard-won change in who she is.
@@ -177,4 +181,7 @@
 | Faerûn (ch. 002) | She climbed the Basilisk Gate tower at 15 (ran the wall circuit thirty times for it); saw a mason fall from the Upper City temple scaffold at 17, healed by Lathander's priests; the Duke's Midsummer feast at 19 (200 sweets); Cook taught her letters for receipts; earlier kisses (a carter's boy, a sellsword); the chandler on the Wide (rope); 'the sergeant's priest' | ch. 002 |
 | Cutjack Dunne | Yoren's recruit, Riverlands rapist | ch. 003 |
 | Tam and Berric | Flaming Fist men lost in her second descent into the Outer City crypts; Berric had a little boy she gave honey cakes | ch. 003 |
+| Gerta | Wildling spearwife from the Milkwater leading a fleeing band | ch. 005 |
+| Mother Rook | Old wildling woman who speaks the Old Tongue | ch. 005 |
+| Wat | Wildling boy archer in Gerta's band | ch. 005 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

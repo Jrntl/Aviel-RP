@@ -49,7 +49,7 @@
 
 ## Pending Player Decision
 
-Chapter 005 opens on the ride back to the Wall (about five days).
+Chapter 005 opens on the ride back to the Wall (about five days). Skip roll (exch. 0088): beyond the Wall with the Others aware of her, several days, 80% (danger column); d100 66 — event; type d4 (1 weather, 2 wildlings, 3 straggling dead, 4 a weirwood grove) = 2: a wildling band, day 61 midday. Exhaustion falls a level with each night's long rest (night 59: 3→2; night 60: 2→1).
 
 ## Thread Register
 
