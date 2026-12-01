@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 (in progress); Chapter 004 *This Time* closed
-**Last checkpoint:** Exchange 0087, 2026-12-01T21:31:27Z
-**Last saved exchange:** 87
+**Last checkpoint:** Exchange 0088, 2026-12-01T23:15:27Z
+**Last saved exchange:** 88
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -46,6 +46,8 @@
 ## Current Situation
 
 **Loop 2**, day 59, late afternoon. On the ridge above the burned wildling village beyond the Wall. All twenty dead (Waymar Royce among them) burned on the slope with no losses; an Other spoke to her across the hollow, she answered in its tongue, and it let them go ('Go back… the cold will come… I will remember that you spoke with our voice'). Benjen has ordered the ranging back to the Wall at once. She has exhaustion 3 (four sleepless nights) and collapsed into Othor's arms. Only she remembers loop 1 (her death in this hollow).
+
+**Player steering for the reunion with Jon (exch. 0089):** when she next sees Jon she is so overwhelmed and happy that she forgets to be shy and kisses him boldly and deeply without thinking, and only then goes shy.
 
 ## Pending Player Decision
 
