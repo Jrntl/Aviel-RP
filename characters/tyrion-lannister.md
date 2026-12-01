@@ -4,7 +4,7 @@
 - **Canon or original:** Canon
 - **Age:** about 24–25 (book canon)
 - **Status:** Alive
-- **Current location:** the kingsroad north
+- **Current location:** Castle Black, leaving south within days with her letter
 - **First appeared:** Chapter 002
 
 ## Appearance
@@ -42,6 +42,8 @@ Wry, self-mocking, quick.
 | Knows | Teaching her Westerosi letters on a slate each night (from day 46); she learned the whole alphabet by day 49 ('a C that's sat down'); rangers watch; 'Why are you being kind to me?' — 'nobody ever taught me anything for nothing' | Ch. 003, exch. 0057 | 1 |
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Her letter to the King (night of day 54, in Aemon's room, Tyrion guiding): 'I am staying… the Wall needs men very badly… three for every mile. I counted… the dead may be getting up… Please send lots of men. A thousand if you can… I hope your knee is better'; Tyrion carries it south | Ch. 003, exch. 0064 | 1 |
+| Knows | Arrival at Castle Black (day 53); at Mormont's supper argued she must not go south (Cersei); promised to put her letter 'in the King's own hand' | Ch. 003, exch. 0058, 0064 | 1 |
+| Knows | (C-adopt) she told him her age on the road | Ch. 003, off-page | 1 |
 
 ## Relationship to the PC
 
