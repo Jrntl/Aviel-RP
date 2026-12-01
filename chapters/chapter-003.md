@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0061, 2026-12-01T14:54:55Z
+- **Last checkpoint:** Exchange 0062, 2026-12-01T15:15:46Z
 - **Gaps:** none
 
 ---
@@ -1083,6 +1083,191 @@ Down below, at the foot of the maester's tower, in the shadow of the wall, a fig
 <!-- /exchange 0061 -->
 
 <!-- session resumed at 2026-12-01T14:54:16Z | marker-id: resume:f131c120-d559-475c-af03-98c81669d989 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0062
+<!-- exchange: 62 | id: d329620c-5c4e-4f4e-817c-edf25bfe8116 | kind: ooc | label: captured | sha256: 41cde39b0ab62234758cd3d7e75eb41130455e81c71c8a635dedee10ee17638c | time: 2026-12-01T14:56:05Z -->
+
+**Player:**
+
+> ((+charisma - would it be fair for her to earn the healer feat by learning from Maester Aemon very slowly? Maybe during the times the spend together))
+>
+> Aviel will be very happy to see ghost and maybe this fugure is Jon?
+>
+> Continue 
+
+**GM:**
+
+((OOC: **+2 Charisma** it is. At level 4 she's at 18 Charisma and 32 hit points. Her spell save DC rises to 14, and her spell attacks, Charisma saves, Persuasion and Performance go to +6.
+
+**The Healer feat through Aemon:** yes, I think that's fair and it suits her. Official 5e has a training rule (*Xanathar's Guide*, downtime): ten workweeks of regular lessons with a qualified teacher. Feats aren't normally learned that way, so it would be a small house rule. I'll propose it for `world/rules.md` at the chapter's end. The lessons count from tonight, I'll track them, and she'd need a healer's kit, which Aemon has. That's about two and a half moons of evenings with him: herbs, bandages, setting bones by hand. And it's earned, not given.
+
+And yes. He's there.))
+
+---
+
+**AVIEL**
+
+"Ghost," she whispered. "*Ghost.*"
+
+She did not know she was going to laugh until she was laughing, quietly, with both her hands in the great soft ruff of fur round his neck, through the crack in the shutter, and her face pressed against the top of his cold white head. He let her. He did not wag, or whine, or lick her; Ghost never did any of those things. He only stood on the narrow frozen ledge with his head through the shutter and his eyes half closed, and let her hold him, and breathed warm on her wrist. She could feel his heart going under her hands. She thought her own was going faster.
+
+Then she looked down past him, at the figure at the foot of the tower, and her heart did something else altogether.
+
+She knew him. Even from up here, even in the dark, small and black against the pale glow of the Wall, with his face turned up toward her window. She would have known him anywhere. She knew him the way you know your own hand.
+
+"Wait," she whispered to Ghost, absurdly, as if he might go anywhere. "Wait there. Don't fall."
+
+She did not stop to think. She did not stop to put on anything but Lady Catelyn's grey cloak, over her shift, and her boots, unlaced. She went down the stair of the maester's tower in the dark, past the old man's door, past the shelves of books and the smell of dust and lavender, as quietly as she knew how, which was not very quietly, because she tripped on the last step and caught herself on the wall with a thump and stood very still, listening, her heart hammering; but nobody woke. And at the bottom there was the door, and outside the door, on a bench in the cold with their cloaks pulled up round their ears, were Hake and Bedwyck, sitting watch.
+
+They both looked up at her. Then at each other.
+
+"I'm sorry," whispered Aviel. "I'm only going to the bottom of the tower. Just there. You can see me. I won't go anywhere else. I promise."
+
+Hake looked at her a long moment, with his one eye, in the dark. Then he looked past her, round the curve of the tower, toward the place where the shadow of the wall was. Then, very deliberately, he pulled his hood down over his face, and folded his arms, and leaned back against the stones, and began to snore.
+
+Bedwyck, beside him, grinned at her, and did the same.
+
+---
+
+Jon was standing where she had seen him, in the shadow at the foot of the tower, where the wall of the old building made a corner and the wind could not quite reach. He had his black cloak on, and his hands were bare and red with cold, and his breath smoked. When he saw her come round the curve of the tower in her grey cloak, he took a step toward her, and stopped.
+
+She stopped too. She did not know why. She had come down the stair so fast she had nearly fallen, and now she was here, three paces from him, and she could not move, and she could not think of a single thing to say, and her face was burning so hot she was sure he could see it glowing in the dark.
+
+"Hello," she said. It came out a squeak.
+
+"Hello," said Jon.
+
+They stood there. Up on the ledge, Ghost made a small soft sound, the first she had ever heard from him, and jumped down, landing in the snow beside Jon without a sound, and sat.
+
+"I wanted to see you were safe," said Jon. His voice was low and rough. "That's all. I'll go. I'm meant to be in the barracks. If Thorne finds I'm gone—"
+
+"Don't go," said Aviel. Too fast. Too loud. She clapped her hand over her mouth, and then took it away again. "I mean. You can go. If you have to. But don't. Not yet."
+
+He looked at her. She could not see his face properly in the dark; only the shape of it, long, and the shine of his eyes. But she saw the corner of his mouth.
+
+"All right," he said. "Not yet."
+
+She came the three paces. She did not decide to. She was just there, in front of him, in the corner where the wind could not reach, looking up at him; and he was looking down at her; and she did not know what to do with her hands, so she held on to the front of Lady Catelyn's cloak with both of them.
+
+"Your hands are cold," she said. She could see them. Red and raw in the dark. "You shouldn't stand out here without gloves."
+
+"I forgot them."
+
+"Give them here."
+
+He looked at her. Then, slowly, he held them out. And she let go of the cloak and took them, both of them, his big cold red sword-calloused hands, in her two small warm ones, and held them, the way she had held the old man's. They were like ice. She held them tighter, and pressed them between her palms, and rubbed them, quick and brisk, the way Cook used to rub hers on winter mornings when the kitchen fire had gone out; and she felt them begin, slowly, to warm.
+
+"There," she said, to his hands. She could not look at his face. "That's better."
+
+Jon did not answer. She felt his fingers move, in hers. Then they turned over, and closed round hers instead, and held on.
+
+"What did he say?" she asked, after a while. Very quietly. "Ser Alliser. In the yard. After." She had seen it, from the old man's window: the thin man with the sour face leaning close to Jon, and Jon's hand going to his sword. "Was it about me?"
+
+Jon's hands went still.
+
+"It doesn't matter," he said.
+
+"It does if it made you want to hit him."
+
+He was quiet a long time. She waited. She was good at waiting.
+
+"He said—" Jon stopped. She felt his hands tighten. "He said the Lord Commander had given the bastard his own whore, to keep him warm at nights. And that he'd see to it I earned her." His voice was very flat. "He said a great deal more. I'll not say it. Not to you."
+
+Aviel looked up at him.
+
+She did not entirely understand. She understood *whore;* she was not a child, she had lived in the Lower City, she knew what the women in the Blushing Mermaid did upstairs, and that some men said it to any woman they did not like. She understood that it was meant to hurt. But she did not understand why anyone would say it about her, when she had only come to cook, or why it would make Jon look like that, with his face gone white and his jaw tight and his eyes like the bottom of a winter river.
+
+"That's a horrible thing to say," she said. "And it's not true."
+
+"I know it's not true."
+
+"Then why does it make you so angry?"
+
+He looked down at her for a long moment. And then, very slowly, he let go of one of her hands, and put his own, which was warm now, almost, up to her face. To her cheek. The way he had on the step, at Winterfell. She went very still.
+
+"Because he said it about you," said Jon Snow. Very low. "That's why."
+
+She could not say anything. Her face was on fire under his hand. She looked up at him in the dark, and her eyes were burning too; she could feel them, she could see the faint gold glow of them on his fingers. He saw it too. She saw him see it.
+
+"Can I come?" he said. "Every night? Here? Like the step?"
+
+She nodded. She could not speak. She nodded so hard her hood fell back, and her hair came out, all of it, into the dark between them, and he laughed, very softly, and pushed it back from her face with his warm fingers, and then he bent his head and kissed her forehead. Just that. Just her forehead. Light and quick and warm, like a spark.
+
+Then he stepped back, and took his hand away, and pulled his own hood up.
+
+"Go in," he said. "Before you freeze."
+
+"I never freeze," she said, faintly.
+
+"I know." The corner of his mouth went up. "Go in anyway."
+
+She went in. She went round the curve of the tower, past Hake and Bedwyck snoring very loudly on their bench, and up the stair, past the old man's door, into her round room; and she shut the door behind her and leaned against it in the dark with both hands pressed to her burning face and Lady Catelyn's cloak falling off one shoulder, and stood there, and did not move, for a very long time.
+
+Then she went to the window and opened the shutter, and looked down.
+
+He was still there, at the foot of the tower, with Ghost beside him. Looking up. When he saw her face at the window he raised his hand. Just once.
+
+Then he turned, and went away across the dark yard toward the barracks, with the white wolf padding silent at his heels; and she watched him go until she could not see him any more, and then a while after that.
+
+---
+
+**PYP**
+
+By noon of the next day there was not a man in Castle Black who had not found some reason to go past the kitchen door.
+
+Pyp went past it six times. He counted. He went past it on the way to the practice yard, and on the way back, and to fetch water he did not need from the well that happened to be across from it, and to return a spoon to Hobb that he had not borrowed. Grenn went past it eleven times and on the eleventh time walked into the door frame and had to sit down. Halder, who was a stonemason's son and claimed to be above such things, went past it four times and stood outside it once for so long that Hobb came out with a cleaver and asked him if he was waiting for it to bake.
+
+She was in there. That was the thing. She was in Hobb's kitchen, the old smoke-black cavern of a room under the common hall where nothing had ever happened in the whole history of the Watch except mutton, and she was *cooking.* And you could smell it. That was the worst of it, or the best. All morning, from the practice yard, from the stables, from the top of the Wall for all Pyp knew, you could smell it: bread. Real bread, not Hobb's brown bricks; fresh bread, with a crust, and something in it, seeds maybe, and something sweet. And onions. And something else, warm and rich and spiced, that Pyp did not have a name for and that made his stomach growl so loudly during sword drill that Ser Alliser stopped and stared at him.
+
+At noon the bell rang for the meal, and every man in Castle Black was in the common hall before it had finished.
+
+Hobb was ladling out. Hobb always ladled out. He stood behind the great pot at the end of the hall with his ladle and his three fingers and his face like a ham left out in the rain, and he slopped whatever was in the pot into whatever bowl you held out, and you took it, and you ate it, and you did not complain, because the last man who complained had been put on the kitchen rota for a moon. That was how it had always been.
+
+He was ladling out today. But he was not the only one behind the pot.
+
+She was beside him. Small, in a grey dress and a kitchen apron, with a faded blue kerchief tied tight over her hair, every curl of it hidden, though a few had escaped at the temples and were glowing in the dim hall like coals. Her sleeves were pushed up past her elbows and her arms were floury and she had a great basket of bread on her hip, round brown loaves still steaming, and as each man came up with his bowl, Hobb slopped the stew in, and she put a loaf on top of it. And looked up. And smiled.
+
+At every man. Every single one.
+
+Pyp watched it happen all the way down the line in front of him. He watched big Black Jack Bulwer, who had killed eleven wildlings with his own hands, come up to the pot, and get his stew, and get his loaf, and get the smile; and stand there with his mouth open; and say, after a very long moment, "Thank you, m'lady," in a voice like a boy's. He watched Dywen get his, and click his wooden teeth, and look at her, and go away shaking his head and muttering. He watched one of Thorne's men, a sour sullen Riverlands thief called Rast who had never said a kind word to anyone in his life, come up to the pot with his face set in a sneer; and get his stew; and get his loaf; and get the smile, wide and bright and quite without guile, as though Rast were someone she was genuinely pleased to see; and Pyp watched the sneer fall right off Rast's face like a mask with the string cut, and Rast stand there blinking, and then go away with his bowl and his loaf without a word, looking as if somebody had hit him.
+
+Then it was Pyp's turn.
+
+He held out his bowl. Hobb slopped stew into it. It was not mutton. It was brown and thick and smelled of something warm and foreign and wonderful, and there were onions in it, and turnips, and dumplings, actual dumplings, fat and soft; and Pyp stared at it. Then she put a loaf on top of it. And looked up.
+
+He had seen her face from across the yard yesterday, under the Wall, and thought it was the loveliest thing he had ever seen. Close to, it was worse. She was so small, and her face was so soft and round and sweet, the cheeks pink from the ovens, and her eyes, gods, her eyes were gold, real gold, lit, and they were looking at *him,* Pypar the mummer's boy, as if he were a person.
+
+"Hello," she said. "You're the one with the ears. I mean—" She went scarlet. "I'm sorry. I didn't mean— they're nice ears. I only meant I saw you yesterday, in the yard, when I came. You dropped your sword."
+
+Behind Pyp, Grenn made a noise like a strangled ox.
+
+"I did," said Pyp. He found that he was grinning. He could not stop. "I dropped my sword. I'm Pyp."
+
+"I'm Aviel." She smiled again, all at once, like the sun coming out. "I hope you like the stew. It's not very good, there was only turnips and mutton and onions. Tomorrow I'll do better. Master Hobb says there's barley."
+
+"It smells like the best thing I've ever eaten in my life," said Pyp honestly.
+
+She went pink again, very pleased. "Thank you," she said. And then, to the man behind him: "Hello. You're Grenn, aren't you? You walked into the door."
+
+Pyp took his bowl and his loaf and went and sat down on the end of a bench, and ate, and did not say anything to anyone, for a long time. Neither did anyone else. The whole common hall of Castle Black, two hundred men of the Night's Watch, sat on their benches with their bowls and their loaves and ate in perfect silence, the way men eat in a sept, and the only sound was the scrape of spoons.
+
+The stew was the best thing he had ever eaten in his life.
+
+At the far end of the hall, at the table where the officers sat, the Lord Commander had a bowl in front of him too. Pyp watched him. He watched the Old Bear take a spoonful, frowning, and chew, and stop chewing; and take another; and another; and then put his spoon down, and sit back, and look across the hall at the small figure behind the pot in her kerchief and her apron, handing out bread. He looked at her for a long time. The raven on his shoulder leaned down and stole a dumpling out of his bowl, and he did not even notice.
+
+Then Pyp looked down the benches, to where the recruits sat, and saw the Stark bastard.
+
+He had his bowl, like everyone. He was not eating. He was sitting very still with his spoon in his hand, looking up the hall at her. And she, behind the pot, with her basket on her hip, between one loaf and the next, looked up too, and found him; and Pyp watched her go red, all at once, from her kerchief to her collar, so red it was like watching a candle catch, and drop the loaf she was holding, and pick it up, and drop it again.
+
+The bastard ducked his head and looked at his stew. But not before Pyp saw his face.
+
+Pyp sat back on his bench, and looked at Grenn, who had a dumpling halfway to his mouth and was staring at the bastard too; and at Toad, beside him; and at Halder, beside Toad. They all looked at each other. And Pyp, who had played every sad old love song there was in every inn from Volantis to the Fingers, and knew exactly how every single one of them ended, felt something he had not felt since he came to the Wall.
+
+He felt very, very sorry for someone.
+
+<!-- /exchange 0062 -->
+
+<!-- session resumed at 2026-12-01T15:15:15Z | marker-id: resume:b82bffd3-4ccd-4133-b249-6bfae42fa515 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
