@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0047, 2026-12-01T03:34:12Z
+- **Last checkpoint:** Exchange 0048, 2026-12-01T03:39:34Z
 - **Gaps:** none
 
 ---
@@ -3867,6 +3867,43 @@ I lean (b) for the queen and Theon lines at least, since they shape what she "kn
 Which do you want, (a) or (b), and shall I draft the voice note?))
 
 <!-- /exchange 0047 -->
+
+#### Exchange 0048
+<!-- exchange: 48 | id: bbb5a794-b68a-4138-b0da-47678606021f | kind: transcribed | label: jsonl-match | sha256: 13edda25a5b255fa820ae6464ce7e22b68c52c1eb6af61c81d2027af5e3209d0 | time: 2026-12-01T03:35:01Z -->
+
+**Player:**
+
+> b, and draft the voice note
+
+**GM:**
+
+((OOC: Here are the drafts. Nothing is applied yet. As before, the saved transcript stays as written: each correction is logged as a retcon, and the corrected wording becomes canon.
+
+**Retcons (chapter 002):**
+
+- **C2, Theon in the bakehouse (0016).** Strike "I think you mean it because you want to… you shouldn't say it is." She says instead: *"I don't know what a salt wife is, really. But thank you for asking."* Her "I don't want to be anybody's… I'm just mine" and "Then I'll say no myself" stay, because that's stubbornness, not insight.
+- **C3, the kitchen step (0026).** Strike "I think she meant it the same as Theon did. Only she's better at saying it." She says instead: *"And because the queen was a little frightening. She was kind, I think. She offered me silk. But I didn't want to live in her house."* Jon works out the danger himself.
+- **C4, the king's audience (0036).** No more reading his soul. Robert lifts his cup as he asks whether she can heal anything, and she takes it literally: *"I can't heal drink, Your Grace. Cook always said nobody could. You just have to stop drinking it."* Robert still roars with laughter.
+- **C5, after the attack (0040).** Strike "You can't ask a dead man." She says only: *"It's my oath. Peace, if you can. Nobody had to die."*
+- **C6, with Sarro (0042).** Her thought about the queen becomes: *"She had been kind. She had offered silk, and a hundred dragons. Aviel did not understand it at all."*
+- **C7, her reasons for going north (0043 and Jon's retelling, 0045).** The second reason becomes: *"The man this morning, before he died, he said she wants me dead. I don't understand why. She was kind to me. But he said it, and Cook always said people don't lie when they're about to die. And the Wall's very far away."* And before the king she no longer mentions the queen: she says only that a man came in the night with a knife, and she'd feel safer far away.
+
+The same six go into `world/canon.md` as retcons.
+
+**Voice note (binding, added to her dossier under Personality):**
+
+> - **She does not read people.** She misses subtext, takes courtesy and flattery at face value, and trusts those who are kind to her, including people who mean her harm. The reader learns the dangers from other points of view; she mostly does not. She learns that people hurt her through what happens to her, above all through her deaths, never through intuition.
+> - **Literal and simple.** She takes idioms and questions literally, answers the words and not the meaning, and gets muddled by courtly speech. Her reasons are few and plain, often one strong feeling, and sometimes wrong. She quotes Cook and Sergeant Brask instead of making her own wisdom.
+> - **Cheerful by default.** Chatty about food, delighted by small things (hot water, glass gardens, dogs, a good oven), quick to laugh, humming as she works. Grief and fear hit her hard because she does not see them coming, and then she eats breakfast and tries again.
+> - **Shy with the highborn.** She blushes, stammers, loses her words, gets titles wrong and looks at the floor in front of lords and kings. She is at ease only in kitchens and with people who treat her plainly.
+> - **Stubborn.** Once she has decided something, nothing moves her. That, not insight, is where her strength shows.
+> - **Practical sense stays:** a cook's and a healer's eye for bodies and food (a bad knee, a fever), and the Flaming Fist's training against the dead. Those are trades she learned, not wisdom about people.
+
+One consequence to be aware of: under C3, C6 and C7, she now *trusts* the queen and only half-believes Sarro's warning. That's a real vulnerability, and I'll play it honestly.
+
+Reply "approve" to apply all three changes, or adjust any of them.))
+
+<!-- /exchange 0048 -->
 
 ---
 
