@@ -2,10 +2,10 @@
 
 > Cooperative marker for the one active play session (`CLAUDE.md` §8, Git workflow). Written only by `scripts/campaign.py`. It is **not an atomic lock**: it is pushed before capture starts so other sessions can see it, but two sessions started at the same moment could both pass the preflight. Run only one play session at a time.
 
-**Status:** paused
-**Branch:** —
-**Current chapter:** none
-**Since:** 2026-12-01T11:18:22Z
+**Status:** active
+**Branch:** ccr-8ba9ba22-5d4d9a
+**Current chapter:** chapter-003.md
+**Since:** 2026-12-01T11:19:37Z
 
 ## History
 
@@ -17,3 +17,4 @@
 | 2026-11-30T16:08:08Z | active | ccr-8ba9ba22-5d4d9a | play started |
 | 2026-12-01T11:18:06Z | paused | ccr-8ba9ba22-5d4d9a | paused at end of chapter |
 | 2026-12-01T11:18:22Z | paused | ccr-8ba9ba22-5d4d9a | paused |
+| 2026-12-01T11:19:37Z | active | ccr-8ba9ba22-5d4d9a | play started |
