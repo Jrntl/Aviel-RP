@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
-**Last chapter played:** Chapter 003 *The Ice Dragon* (closed)
+**Last chapter played:** Chapter 004 (in progress); Chapter 003 *The Ice Dragon* closed
 **Last checkpoint:** Exchange 0071, 2026-12-01T17:13:20Z
 **Last saved exchange:** 71
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -49,7 +49,7 @@ Night of day 1. The Winterfell hunting party (Robb, Jon, Theon, Jory, guardsmen 
 
 ## Pending Player Decision
 
-Chapter 003 closed as the ranging rides through the Wall (dawn, day 55). Chapter 004 opens beyond the Wall.
+Chapter 004 opens beyond the Wall (day 55).
 
 
 Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). 
