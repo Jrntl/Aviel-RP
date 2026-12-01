@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** Winterfell
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 002
 
 ## Appearance
 
@@ -50,14 +50,18 @@ House Stark (and per book canon).
 | Knows | In the bakehouse (day 16): she wears a kerchief 'because of Jon'; Jon is 'my friend… He made me a wolf. Out of wood'; she knows the Watch vows; promised 'I won't make it harder for him'; said: 'You love him a bit too. Don't you, my lady. Under it.' | Ch. 002, exch. 0017 | 1 |
 | Knows | Told her: keep to the kitchens, no hall, yard, godswood or walls; hair covered; eyes down to the king's people | Ch. 002, exch. 0017 | 1 |
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
-| Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0029 | 1 |
-| Knows | Luwin's findings; the girl sat weeping in Bran's room, eyes dull; Catelyn told her to get up and take the chair | Ch. 002, exch. 0029 | 1 |
+| Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0030 | 1 |
+| Knows | Luwin's findings; the girl sat weeping in Bran's room, eyes dull; Catelyn told her to get up and take the chair | Ch. 002, exch. 0030 | 1 |
 | Suspects | The queen's interest in whether Bran will wake, and in the girl, is not kindness | Ch. 002, exch. 0035 | 1 |
 | Knows | Ordered two Stark guards on Bran's door, one at the stair's foot; the girl to the guest house with Porther and a second man | Ch. 002, exch. 0035 | 1 |
 | Knows | Day 35: the girl tried again (Lay on Hands): 'He's not here… He's going somewhere. He has to finish getting there before he can come back'; she sang 'Little Lantern'; Catelyn hummed her mother's Riverrun song; asked her to sit the night with her | Ch. 002, exch. 0038 | 1 |
 | Knows | Night of day 35: fire in the library tower; guards ran; a crooked-nosed stranger with a knife came in calling her 'the witch' | Ch. 002, exch. 0038 | 1 |
-| Knows | (present) Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can… You can't ask a dead man'; 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
+| Knows | (present) Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can. Nobody had to die' (C5); 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
 | Knows | Sarro's confession (cells, night of day 35): a thin woman in grey silk, hair in a tight net, crimson lion stitched on her breast, gave him 50 gold dragons (new-minted) at his camp fire three nights since, 50 more and a horse promised, to kill 'the healer… and the boy too… make it look the witch's work'; he would know her again | Ch. 002, exch. 0041 | 1 |
+| Knows | Lysa's letter in a lens, from Luwin, night of day 31 | Ch. 002, exch. 0040 | 1 |
+| Knows | The kiss on the kitchen step (castle gossip, day 36) | Ch. 002, exch. 0046 | 1 |
+| Knows | She tried healing Bran daily at sunset ('He's nearer. Maybe'); day 39: Jon 'said he'd rather it was hard… I don't think I'm clever enough to know' | Ch. 002, exch. 0046 | 1 |
+| Knows | Gave her the grey squirrel-lined cloak: 'Look after him… He's never had anyone'; she: 'I will, my lady. I promise' | Ch. 002, exch. 0046 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

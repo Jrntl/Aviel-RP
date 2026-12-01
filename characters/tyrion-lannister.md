@@ -4,7 +4,7 @@
 - **Canon or original:** Canon
 - **Age:** about 24–25 (book canon)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** the kingsroad north
 - **First appeared:** Chapter 002
 
 ## Appearance
@@ -36,6 +36,7 @@ Wry, self-mocking, quick.
 | Knows | From Theon at the feast: 'Snow sniffs round her'; stable gossip: Jon sits with her each evening and goes to the Wall | Ch. 002, exch. 0026 | 1 |
 | Knows | He lied to Cersei: pointed her at Theon Greyjoy, and called the girl a lost ship-girl from the east | Ch. 002, exch. 0026 | 1 |
 | Knows | Warned Jon (day 35) of Cersei; did not tell him what he saw in the kitchens | Ch. 002, exch. 0038 | 1 |
+| Knows | Court gossip: the healing, the king's wish, Jon holding her at dawn while Cersei watched; Senelle hanged; Sarro beheaded; he rides north with Benjen's company | Ch. 002, exch. 0038–0046 | 1 |
 
 ## Relationship to the PC
 

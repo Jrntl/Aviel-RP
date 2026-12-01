@@ -5,9 +5,9 @@
 - **Canon or original:** Canon
 - **Age:** 15 (campaign age)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** the kingsroad south
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 002
 
 ## Appearance
 
@@ -40,8 +40,10 @@ House Stark (and per book canon).
 | Knows | Ned's answer: not now, ask again when the court has gone; she told Arya; also the Fist sergeants' shouts | Ch. 002, exch. 0016, days 6–9 | 1 |
 | Knows | Saw the court arrive from the wall-walk; her pup is Nymeria; Tyrion saluted her | Ch. 002, exch. 0021 | 1 |
 | Knows | Threw her arms round her in Bran's room, night of day 33 | Ch. 002, exch. 0035 | 1 |
+| Knows | Needle, from Jon | Ch. 002, exch. 0046 | 1 |
+| Knows | Aviel's farewell: Sergeant Brask's advice ('do it wrong, every morning… someone will come and show you'); will write through Jon; promised not to tell about Needle; 'Stick them with the pointy end'. Saw Jon's face at her stirrup | Ch. 002, exch. 0046 | 1 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 

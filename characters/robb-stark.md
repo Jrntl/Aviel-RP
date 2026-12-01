@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** Winterfell
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 002
 
 ## Appearance
 
@@ -50,6 +50,7 @@ House Stark.
 | Knows | The pups: each carried one; Jon's 'five trueborn children' speech; the white pup; her 'For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
 | Knows | From Jon: Theon went to her bakehouse at night with the salt-wife offer; he spoke to Theon; told Catelyn | Ch. 002, exch. 0017, day 15 | 1 |
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
+| Knows | Day 32: the Handship; he rules Winterfell. Night 33 in Bran's room: saw her by the hearth, Arya hugging her | Ch. 002, exch. 0026, 0035 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

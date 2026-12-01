@@ -4,7 +4,7 @@
 - **Canon or original:** Canon
 - **Age:** book canon (~30s)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** the kingsroad north
 - **First appeared:** Chapter 002
 
 ## Appearance
@@ -32,6 +32,10 @@ Wry, direct.
 | Knows | Beyond the Wall: wildlings emptying west; Waymar Royce's ranging did not return; a ranger's horse came back riderless | Before the campaign | 1 |
 | Knows | Jon sits with her every evening (from Ned); Jon asked to go to the Wall; he said 'think… ask me again' | Ch. 002, exch. 0021 | 1 |
 | Knows | Jon asked again (day 36 morning); he agreed: they ride north the morning the court rides south | Ch. 002, exch. 0043 | 1 |
+| Knows | Night 36: Ned asked him to take Jon north 'and see that he lived' | Ch. 002, exch. 0046 | 1 |
+| Knows | Day 37: she asked to go; he refused; she told him how the dead move (no tiring, cut apart or burn), that they 'hate light… another kind' (would not say which), holding a corridor three abreast with oil and fire, feeling the cold of one behind you | Ch. 002, exch. 0046 | 1 |
+| Knows | Day 37 evening: Ned's case (the hanging, Sarro, 50 dragons, 'you're afraid'); 'it's on you' / 'It's on me'. Conditions: she obeys his orders, the Old Bear decides at Castle Black, hair covered | Ch. 002, exch. 0046 | 1 |
+| Knows | Day 38: she brought him a mutton pasty ('You don't eat enough, Jon says') | Ch. 002, exch. 0046 | 1 |
 
 ## Relationship to the PC
 
@@ -39,7 +43,7 @@ Wry, direct.
 
 ## Secrets (GM-only)
 
-Per book canon.
+Per book canon. Last winter he saw something at the Haunted Forest's edge that moved like a man and was not one, and told no one.
 
 ## History in Campaign
 

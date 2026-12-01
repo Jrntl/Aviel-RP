@@ -5,28 +5,28 @@
 | Name | File | Affiliation | Status | First appeared | Last appeared | Canon / Original |
 |------|------|-------------|--------|----------------|---------------|------------------|
 |      |      |             |        |                |               |                  |
-| Jon Snow | jon-snow.md | House Stark | Alive | 001 | 001 | Canon |
-| Robb Stark | robb-stark.md | House Stark | Alive | 001 | 001 | Canon |
-| Theon Greyjoy | theon-greyjoy.md | Greyjoy / ward | Alive | 001 | 001 | Canon |
-| Jory Cassel | jory-cassel.md | Stark guard | Alive | 001 | 001 | Canon |
-| Harwin | harwin.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
-| Alyn | alyn.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
-| Cayn | cayn.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
-| Desmond | desmond.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
-| Eddard Stark | eddard-stark.md | House Stark | Alive | 001 | 001 | Canon |
-| Catelyn Stark | catelyn-stark.md | House Stark | Alive | 001 | 001 | Canon |
-| Maester Luwin | maester-luwin.md | Winterfell | Alive | 001 | 001 | Canon |
-| Sansa Stark | sansa-stark.md | House Stark | Alive | 001 | 001 | Canon |
-| Arya Stark | arya-stark.md | House Stark | Alive | 001 | 001 | Canon |
-| Bran Stark | bran-stark.md | House Stark | Alive | 001 | 001 | Canon |
-| Septa Mordane | septa-mordane.md | Winterfell | Alive | 001 | 001 | Canon |
-| Gage | gage.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
-| Porther | porther.md | Stark guard | Alive | 001 | 001 | Canon (minor) |
-| Hodor | hodor.md | Winterfell | Alive | 001 | 001 | Canon |
-| Ser Rodrik Cassel | ser-rodrik-cassel.md | Winterfell | Alive | 001 | 001 | Canon |
+| Jon Snow | jon-snow.md | House Stark | Alive | 001 | 002 | Canon |
+| Robb Stark | robb-stark.md | House Stark | Alive | 001 | 002 | Canon |
+| Theon Greyjoy | theon-greyjoy.md | Greyjoy / ward | Alive | 001 | 002 | Canon |
+| Jory Cassel | jory-cassel.md | Stark guard | Alive | 001 | 002 | Canon |
+| Harwin | harwin.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
+| Alyn | alyn.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
+| Cayn | cayn.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
+| Desmond | desmond.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
+| Eddard Stark | eddard-stark.md | House Stark | Alive | 001 | 002 | Canon |
+| Catelyn Stark | catelyn-stark.md | House Stark | Alive | 001 | 002 | Canon |
+| Maester Luwin | maester-luwin.md | Winterfell | Alive | 001 | 002 | Canon |
+| Sansa Stark | sansa-stark.md | House Stark | Alive | 001 | 002 | Canon |
+| Arya Stark | arya-stark.md | House Stark | Alive | 001 | 002 | Canon |
+| Bran Stark | bran-stark.md | House Stark | Alive | 001 | 002 | Canon |
+| Septa Mordane | septa-mordane.md | Winterfell | Alive | 001 | 002 | Canon |
+| Gage | gage.md | Winterfell | Alive | 001 | 002 | Canon (minor) |
+| Porther | porther.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
+| Hodor | hodor.md | Winterfell | Alive | 001 | 002 | Canon |
+| Ser Rodrik Cassel | ser-rodrik-cassel.md | Winterfell | Alive | 001 | 002 | Canon |
 | Gared | gared.md | Night's Watch (deserter) | Dead | 001 | 001 | Canon |
 | Glover's men | glover-men.md | Glover vassal | Alive | 001 | 001 | Original |
-| Hullen | hullen.md | Winterfell | Alive | 001 | 001 | Canon (minor) |
+| Hullen | hullen.md | Winterfell | Alive | 001 | 002 | Canon (minor) |
 | Hesperiel (GM-only) | hesperiel.md | — | Bound | 001 | 001 | Original |
 | Rickon Stark | rickon-stark.md | House Stark | Alive | 002 | 002 | Canon |
 | Old Nan | old-nan.md | Winterfell | Alive | 002 | 002 | Canon |
@@ -43,4 +43,6 @@
 | Wyl | wyl.md | Stark guard | Alive | 002 | 002 | Canon (minor) |
 | Meryn Trant | meryn-trant.md | Kingsguard | Alive | 002 | 002 | Canon |
 | Boros Blount | boros-blount.md | Kingsguard | Alive | 002 | 002 | Canon |
-| Sarro of Myr | (secrets; see sarro) | Sellsword | Prisoner | 002 | 002 | Original |
+| Sarro of Myr | sarro.md | Sellsword | Dead | 002 | 002 | Original |
+| Mikken | mikken.md | Winterfell | Alive | 002 | 002 | Canon |
+| Farlen | farlen.md | Winterfell | Alive | 001 | 002 | Canon |

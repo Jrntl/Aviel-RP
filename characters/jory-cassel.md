@@ -47,7 +47,7 @@ House Stark.
 | Knows | Found a dead direwolf with a stag's antler in its throat by the stream; she took a living pup from under it: 'There are more' | Ch. 001, exch. 0009 | 1 |
 | Knows | The pups: each carried one; Jon's 'five trueborn children' speech; the white pup; her 'For Snow' | Ch. 001, exch. 0011, day 4 | 1 |
 | Knows | Lord Eddard put her in his charge for the holdfast, unarmed; he heard her low talk with the deserter | Ch. 001, exch. 0009 | 1 |
-| Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0029 | 1 |
+| Knows | Saw her kneel by Bran at the broken tower's foot (day 33), light pouring rose-gold from her hands, his bones grinding back into place, colour returning; she said she could not mend 'something in his back… I didn't have enough' | Ch. 002, exch. 0030 | 1 |
 | Knows | Kept Jon from Bran's stair (family only); Catelyn's guard orders | Ch. 002, exch. 0035 | 1 |
 | Knows | The sellsword taken bound in Bran's room; Lyseni knife; she put him to sleep 'with a word' | Ch. 002, exch. 0040 | 1 |
 | Knows | Sarro's confession (cells, night of day 35): a thin woman in grey silk, hair in a tight net, crimson lion stitched on her breast, gave him 50 gold dragons (new-minted) at his camp fire three nights since, 50 more and a horse promised, to kill 'the healer… and the boy too… make it look the witch's work'; he would know her again | Ch. 002, exch. 0041 | 1 |

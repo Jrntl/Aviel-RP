@@ -5,9 +5,9 @@
 - **Canon or original:** Canon
 - **Age:** 35 (book canon)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** the kingsroad south
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 002
 
 ## Appearance
 
@@ -58,13 +58,15 @@ House Stark (and per book canon).
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | Told Benjen everything about her (day 31 morning); deflected Robert's wish to have the cake-maker fetched | Ch. 002, exch. 0021 | 1 |
 | Knows | Luwin's account in the yard of the healing; saw her in Bran's room; did not question her yet | Ch. 002, exch. 0035 | 1 |
-| Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert: 'I can't heal drink, Your Grace… Nobody can.' Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
+| Knows | In Ned's solar (day 34 afternoon): she confirmed the healing, 'not all of him… I didn't have enough… Light'; 'I've always had it. A little. More, since I took my oath… My own. To myself. To keep the peace if I can. To believe people can be good. To be patient. And to know when they can't'; 'Only hurts. Wounds. Broken things, if they're broken and not gone'; to Robert, lifting his cup: 'I can't heal drink, Your Grace. Cook always said nobody could. You just have to stop drinking it' (C4) Robert offered to make her King's healer in the Red Keep | Ch. 002, exch. 0036 | 1 |
 | Knows | She refused the king 'not now': wants to try to wake Bran every day; promised someone to stay 'until he goes'. Ned stood between ('For my sake'); Robert: 'I'll ask again… before we ride south… I'm not used to asking twice.' She told Robert to bind his left knee before the hunt | Ch. 002, exch. 0037 | 1 |
-| Knows | Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can… You can't ask a dead man'; 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
+| Knows | Night of day 35: the sellsword came into Bran's room with a Lyseni knife ('There you are. The witch.'); she put him to sleep with a word and glittering sand, bound him with her rope; she said it's her oath, 'Peace, if you can. Nobody had to die' (C5); 'Somebody set the fire… to make the guards go' | Ch. 002, exch. 0040 | 1 |
 | Knows | Knelt and held her hands: 'You saved my son's life. Twice… I'll not forget it… Neither will my house' | Ch. 002, exch. 0040 | 1 |
 | Knows | Sarro's confession (cells, night of day 35): a thin woman in grey silk, hair in a tight net, crimson lion stitched on her breast, gave him 50 gold dragons (new-minted) at his camp fire three nights since, 50 more and a horse promised, to kill 'the healer… and the boy too… make it look the witch's work'; he would know her again | Ch. 002, exch. 0041 | 1 |
 | Knows | Decided with Catelyn to go to Robert privately at first light with Sarro, knife and gold; at dawn day 36 the queen's maid was found hanged as he stood in Robert's door | Ch. 002, exch. 0041 | 1 |
 | Knows | Robert's ruling (maid acted alone; healer south under his guard); Ned beheaded Sarro by the godswood gate, day 36; she sat with Sarro and sang. She told Robert she goes to the Wall; Ned knew it was for Jon | Ch. 002, exch. 0042–0043 | 1 |
+| Knows | Lysa's letter ('The Lannisters murdered Jon Arryn') | Ch. 002, exch. 0041 | 1 |
+| Knows | Night 36 / day 37 talks with Benjen; told her Benjen's conditions; gave her the grey mare and had her sword, shield and mail returned | Ch. 002, exch. 0046–0047 | 1 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

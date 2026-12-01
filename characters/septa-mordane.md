@@ -39,8 +39,9 @@ House Stark (and per book canon).
 | Knows | Found Arya in the kitchens with her | Ch. 001, exch. 0005 | 1 |
 | Knows | Her supper song and kitchen-girl curtsey | Ch. 001, exch. 0005 | 1 |
 | Knows | Castle talk: the bastard and the Greyjoy fought over the cook | Ch. 002, exch. 0017 | 1 |
+| Knows | Day 10 song lesson; caught Arya at Bran's door night 33 | Ch. 002, exch. 0016, 0035 | 1 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 

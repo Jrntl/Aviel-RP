@@ -30,6 +30,7 @@ Gruff; runs his kitchen hard.
 | Knows | She wears a faded blue kerchief over her hair since day 15 | Ch. 002, exch. 0017 | 1 |
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | The queen summoned her with cakes; she went | Ch. 002, exch. 0023 | 1 |
+| Knows | Threatened a royal steward with a cleaver over the ovens; the healing (castle talk) | Ch. 002, exch. 0021, 0030 | 1 |
 
 ## Relationship to the PC
 

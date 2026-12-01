@@ -45,8 +45,10 @@ House Stark (and per book canon).
 | Knows | He told Mother everything, twice | Ch. 001, exch. 0011 | 1 |
 | Knows | Told her (only her) he'll climb the broken tower during the hunt; she made him promise to hold on with both hands and come down if anything feels wrong; she'll make him a sun cake | Ch. 002, exch. 0026, night of day 32 | 1 |
 | Knows | Saw her and Jon on the step, not touching | Ch. 002, exch. 0026 | 1 |
+| Knows | Climbed the broken tower (day 33); saw the queen and Ser Jaime coupling; Jaime asked 'How old are you, boy?' ('Fourteen') and pushed him | Ch. 002, exch. 0027 | 1 |
+| Knows (dream) | Falling; the crow: 'Fly… Or die'; a rose-gold light slowed his fall; her voice: 'Hold on with both hands. You promised'; something said 'Ah… There you are' | Ch. 002, exch. 0030 | 1 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding; that Jon Arryn is dead or that the king is coming (news not yet arrived)
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 

@@ -141,4 +141,6 @@
 | Sergeant Brask | Flaming Fist sergeant with one ear who taught her the sword after nearly two years of her watching | ch. 001 |
 | The Mollens' holdfast | A Mollen holdfast at the edge of the wolfswood (named by Catelyn) | ch. 002 |
 | Sarro | Myrish sellsword among the royal progress's camp followers, crooked nose; Cersei's hireling via Senelle. Stats (GM): AC 13 (leather), 27 hp, Dex +3, Wis save +1, two knife attacks +5 (1d4+3), sneak attack 2d6 with advantage, init +3 | ch. 002 |
+| The Crossroads Inn joining | Sarro joined the progress there | ch. 002 |
+| Faerûn (ch. 002) | She climbed the Basilisk Gate tower at 15 (ran the wall circuit thirty times for it); saw a mason fall from the Upper City temple scaffold at 17, healed by Lathander's priests; the Duke's Midsummer feast at 19 (200 sweets); Cook taught her letters for receipts; earlier kisses (a carter's boy, a sellsword); the chandler on the Wide (rope); 'the sergeant's priest' | ch. 002 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

@@ -5,9 +5,9 @@
 - **Canon or original:** Canon
 - **Age:** 21 (campaign age, `world/canon.md`)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** the kingsroad north
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 002
 
 ## Appearance
 
@@ -68,12 +68,15 @@ House Stark; Robb above all.
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | Benjen: wildlings moving west; Waymar's ranging lost; a riderless horse; 'think… ask me again'; Benjen knows of the step from Ned | Ch. 002, exch. 0021 | 1 |
 | Knows | Saw Theon whisper to Tyrion Lannister at the feast, and Tyrion smile toward the kitchen door | Ch. 002, exch. 0021 | 1 |
-| Knows | Day 32 dusk: she told him the queen made her unveil and offered her a Red Keep place, refused 'Because I promised you… And because I don't think she meant it to keep me safe'; she: 'You don't have to go… Nobody's making you' | Ch. 002, exch. 0026 | 1 |
+| Knows | Day 32 dusk: she told him the queen made her unveil and offered her a Red Keep place, refused 'Because I promised you… And because the queen was a little frightening. She was kind, I think… I didn't want to live in her house' (C3); she: 'You don't have to go… Nobody's making you' | Ch. 002, exch. 0026 | 1 |
 | Knows | Ned will be Hand and go south with Sansa and Arya; he has not yet asked Benjen (stood at his door and went away) | Ch. 002, exch. 0026 | 1 |
 | Knows | Waited all night at the foot of Bran's stair (Jory: 'She did it. He only sleeps'); at dawn she came down: 'Not his back. I didn't have enough'; he held her; 'You saved his life'. A fair-haired woman watched from a Great Keep window | Ch. 002, exch. 0035 | 1 |
 | Knows | Tyrion on the wall-walk (sunset day 35): he lied to Cersei that Theon was her sweetheart; Cersei watched Jon hold her; 'I've never in my life seen anyone so valuable as that girl, or anyone who knew it less'; 'keep that girl close… And I'd not go to the Wall a day before [the court's gone]' | Ch. 002, exch. 0038 | 1 |
-| Knows | Asked Benjen (morning day 36): yes, they ride north the morning the king rides south (4 days). Kitchen step: she: 'I'm coming with you'; reasons: the dead (she knows how to put them down), the queen (Sarro: 'Watch the lion'), Bran is dreaming and she can't follow; and 'Yes' to another reason. He kissed her; told her he'll take the black; she: 'I'm not asking you to be anything. I'm just coming… I'm very stubborn' | Ch. 002, exch. 0043 | 1 |
+| Knows | Asked Benjen (morning day 36): yes, they ride north the morning the king rides south (4 days). Kitchen step (per C7–C9, exch. 0051): she blurted 'I'm coming with you', scarlet; asked if the Wall's kitchen is made of ice; reasons: the old man and the dead ('three for each mile. I counted'), the queen ('She was kind to me… I don't understand why… people don't lie when they're about to die'), Bran; could not say the fourth ('I didn't say it… I couldn't'); he kissed her; she froze then melted, hid her face in his chest, 'Was I doing it wrong?'; 'Because you haven't said them yet… I'm very stubborn, Jon. Everyone says so'. Ghost brought back the wooden wolf | Ch. 002, exch. 0051 (supersedes 0043/0044) | 1 |
 | Knows | Night of day 36: sat on Ned's root at the godswood heart tree; its leaves moved with no wind while Ghost watched | Ch. 002, exch. 0044 | 1 |
+| Knows | Ned told him the king's terms for her (day 36) | Ch. 002, exch. 0042 | 1 |
+| Believes | Senelle did not hang herself | Ch. 002, exch. 0044 | 1 |
+| Knows | Gave Arya Needle (made by Mikken in secret): 'Stick them with the pointy end'; told Aviel of it beforehand; steadied Aviel's stirrup; Tyrion and a dozen rangers ride with them | Ch. 002, exch. 0046 | 1 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
