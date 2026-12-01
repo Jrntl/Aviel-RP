@@ -45,3 +45,4 @@
 | 2026-12-01T17:03:06Z | `world/canon.md` | d2b072a4cf94 |
 | 2026-12-01T17:03:07Z | `world/rules.md` | 5ce6cb2f07ec |
 | 2026-12-01T17:15:34Z | `player/character.md` | 38082e44485b |
+| 2026-12-01T21:33:48Z | `player/character.md` | 89d9ac2b1430 |
