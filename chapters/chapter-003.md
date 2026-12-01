@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0056, 2026-12-01T13:15:32Z
+- **Last checkpoint:** Exchange 0057, 2026-12-01T13:54:22Z
 - **Gaps:** none
 
 ---
@@ -387,6 +387,257 @@ Across the room, the Lord Commander's raven spread its wings, and cocked its hea
 <!-- /exchange 0056 -->
 
 <!-- session resumed at 2026-12-01T13:15:04Z | marker-id: resume:bf5313c6-fd82-4ff1-a891-ac1c7513e150 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0057
+<!-- exchange: 57 | id: 12a6cfc4-0832-449a-acf1-32bf6adae864 | kind: ooc | label: captured | sha256: 78004e3a4bd33a3821bb6d0f24e301006175eb3b63722ed23e71424532734147 | time: 2026-12-01T13:17:11Z -->
+
+**Player:**
+
+> ((Rewrite this whole thing. The ride to the wall should be an opportunity to expand on the relationships. Tyrion, Benjen, the black bothers and most of all Jon.
+>
+> The skip is too drastic.
+>
+> ------
+>
+> On another note, her arrival should make a lot of commotion. A woman at castle black. And not a regular woman. An extraordinarily beautiful and angelic at that))
+
+**GM:**
+
+((This replaces exchange 0056 as you asked; it will be logged as a retcon. There's no skip this time: the road north is played day by day, beginning the morning after the stream.))
+
+---
+
+**AVIEL**
+
+In the morning everyone was very careful of her, and she did not know why.
+
+She woke at first light, as she always did, under Lady Catelyn's grey cloak with Ghost's warm back against hers, and sat up, and found that somebody had already lit the fire and hung her pot over it and filled it with water from the stream. The pot was clean. Someone had scoured it. She looked round. The rangers were all busy with their horses and their bedrolls, the way they always were in the morning; but every one of them, as she looked round, seemed to have been looking at her a moment before and was now very busy looking somewhere else.
+
+She got up, and put her hood up, and went to see to the porridge.
+
+Hake was by the fire. He was the one-eyed ranger with the grey beard, the one who had handed her his knife on the first night and asked where she had been all his life. He squatted on his heels by the pot, feeding it sticks, and when she came he did not look up. He held out something instead, without a word. It was his knife: the long plain one with the horn handle, in a sheath of old black leather on a thong.
+
+"Keep it," he said, gruffly, to the fire. "On your belt. Not in your bag. Your bag's too deep. Takes too long."
+
+Aviel looked at the knife. Then at him. "But it's yours."
+
+"I've another." He still did not look at her. "Keep it. In case anyone else wants your bag."
+
+She took it. She did not understand why he was giving it to her, or why his face had gone dull red over his beard, or why his voice was strange. But it was a gift, and you said thank you for gifts. So she said thank you, and tied it to her belt beside the bag, where he showed her, so that her hand fell on the horn handle when she let her arm hang; and he grunted and got up and went away to his horse, and did not speak to her again until noon, when he rode up alongside her mare for no reason and rode there in silence for an hour, and went away again.
+
+They were all like that. All of them. Black Jack Bulwer, who had a beard as black as his name and never said more than three words together, rode on her other side all morning, saying nothing. Bedwyck, who was the smallest man in the company and whom everyone called Giant, brought her a handful of blackberries he had found by the road, and gave them to her without a word, and rode off grinning. Old Dywen, with his wooden teeth, told her at the midday halt that she wasn't to go further from the fire than he could spit, and when she asked how far that was, he showed her, and it was very far, and everyone laughed, and then nobody laughed and they all looked at their boots.
+
+And Jon did not leave her side.
+
+He had been beside her a great deal since Winterfell. But this was different. He rode so close that their stirrups nearly touched, and his hand was never far from his sword, and his face was set and grim the way it had been in the yard at Winterfell when he went to fight Theon. He did not talk much. When they stopped at noon he stood between her and Yoren's men without seeming to, with his back to her, while she ate; and when she went behind a hillock to relieve herself he stood at the bottom of it with his back turned and his arms folded, and Ghost stood beside him, and would not let anyone come within twenty paces.
+
+At the bottom of the column, on foot, in chains, Cutjack Dunne walked with his mouth swollen black and his eyes on the ground.
+
+She looked at him once, in the afternoon, when the column bunched at a ford. He did not look back. She thought about him a long time after, riding. About his face when he came up out of the water. She did not like thinking about it. It made her stomach go tight and cold, the way it went in the crypts sometimes, when something moved in the dark ahead and you did not know yet what it was. She did not know why. He had only wanted her bag.
+
+"Jon," she said at last, quietly, so the others would not hear. "Why is everyone being so careful? Is it because of the man yesterday?"
+
+Jon did not answer at once. He rode with his eyes on the road ahead, and she watched his jaw move.
+
+"Yes," he said.
+
+"But I'm all right. I threw him in the stream."
+
+"I know you did."
+
+"Then why—"
+
+"Because they're ashamed," said Jon. Very low. "All of them. That a man who rides with them did that. That they didn't see it coming. That it was Ghost who stopped him, and not one of them." He looked at her, for the first time all day. His eyes were very dark. "And because they don't want it to happen again. None of us do."
+
+She thought about that. She did not entirely understand it. But Jon looked so grim, and so tired, that she reached across between the horses, without thinking, and put her hand on his arm, on the black wool of his sleeve.
+
+"It won't," she said. "I'll keep Hake's knife on my belt. And I won't go to the stream alone. I promise."
+
+He looked down at her hand on his arm. Then up, at her face.
+
+And then she remembered, all at once, that it was *Jon's* arm, and that she was touching it, in front of everyone, and that two days ago she had kissed him on a kitchen step and buried her face in his doublet; and she went scarlet to the roots of her hair, and took her hand back so fast she nearly fell off the mare, and stared very hard at the mare's ears for the next mile.
+
+When she dared look up again, Jon was still looking at her. The grim had gone out of his face. Something else had come into it, at the corner of his mouth.
+
+---
+
+**BENJEN**
+
+He rode beside her on the third day after the stream, because he had decided that he needed to know what he had brought north, and there was no one else he could ask.
+
+It was a grey day, with low cloud and a thin cold wind off the hills, and the column was strung out along the road in a long black line, the rangers in front and Yoren's lot behind and the dwarf on his pony somewhere in the middle with his nose in a book. Jon was riding at the back with Yoren, at Benjen's order, for an hour; the boy had not liked it, and had made that very clear, and had gone anyway. The girl rode alone on her grey mare, with her hood up, humming.
+
+Benjen brought his garron up alongside her. She looked round, and her face lit up, and she said "Oh! Lord Benjen," and then went pink and corrected herself, "I mean, ranger. Ser. I mean—"
+
+"Benjen," said Benjen. "Just Benjen. We've no lords on the Wall."
+
+"Oh." She seemed to find that very interesting. "None at all?"
+
+"Not once you've said the words. Then you're a brother. Lord's son or thief's son, it's all the same." He looked at her sidelong. "That's why men come."
+
+She thought about that. He watched her do it; Ned had told him about it, and the dwarf too, and he had seen it himself a dozen times now, by the fire, over the stewpot, at the ford. The small frown. The lips pressed to one side. The gold eyes turned inward. As though every question were a pot that needed stirring properly to the bottom before she would say whether it was done.
+
+"Is that why Jon wants to come?" she said at last.
+
+"Partly."
+
+"What's the other part?"
+
+Benjen did not answer that. He rode a while in silence. Then he said: "Tell me what you'll do. At the Wall. If the Old Bear lets you stay."
+
+"Cook," she said at once. "And if the dead come, put them back down." She frowned again. "Do you have a lot of oil? At the Wall? You need oil. For the fire. And people who aren't afraid to stand close, because they're very fast when they want to be, and if you're too far off with the torch they're on you before it catches. And you have to take the heads, after, even if you've burned them. And the hands. The hands keep going." She looked at him, earnestly. "Sergeant Brask said the hands are the worst. You think it's done and it isn't."
+
+Benjen looked at her. At the small serious face in the grey hood, and the gold eyes, and the earnestness, as though she were telling him how much salt to put in a stew. He thought of the thing he had seen last winter at the edge of the Haunted Forest, at dusk, among the trees, that had moved like a man and turned its head toward him across the snow. He thought of Waymar Royce's horse, coming back to the Wall alone, with its eyes white all round.
+
+"How many times," he said quietly, "have you put them down? In your city?"
+
+"Twice," she said. "In the crypts. With the sergeant and the others. The first time there were six. The second time—" She stopped. Her face changed; went still. "The second time there were more. A lot more. We lost two. Tam and Berric." Her voice had gone very small. "They were nice. Berric had a little boy. I used to give him honey cakes at the kitchen door."
+
+Benjen said nothing for a long time.
+
+"I'm sorry," he said at last.
+
+"It's all right." She swallowed. And then, in a different voice, brightly, as though she had decided to put the thing down and pick up something else: "Is there honey? At the Wall? For cakes?"
+
+He laughed. He had not meant to. It came out of him short and surprised, the way it had at the stable door at Winterfell, when she held out the mutton pasty.
+
+"I doubt it," he said. "Three-Finger Hobb thinks honey's a southron vice. And there's not a bee within a hundred leagues."
+
+"Oh." Her face fell. Then, after a moment, it brightened again. "I've got a pot in my bag. A big one. Cook gave it me." She paused. "And I can make it last."
+
+He rode beside her a while longer, saying nothing, and she began to hum again. He did not know the tune. When Jon came back up the line from Yoren at the end of the hour, riding fast, with his face set, Benjen watched the girl see him coming. He watched her stop humming. He watched her go pink, all at once, from collar to hood, and look down at her mare's ears, and fumble with the reins, and drop them, and pick them up again; and he watched his nephew rein in on her other side, and look at her, and look at her, the way Benjen had once, a long time ago, seen Brandon look at a girl at Riverrun, and Ned at none, and Lyanna at a man in a crown of winter roses.
+
+That night, when she was asleep by the fire, he took Jon out past the horse lines into the dark, and stood with him a while under the stars, and said nothing; and then he said it.
+
+"When we come to Castle Black, you'll train. With the other recruits. A year, maybe less, if you're as good as Ned says. And then you'll go beyond the Wall, to the weirwood grove, and kneel in front of the heart tree, and say the words." He looked at his nephew in the starlight. "*I shall take no wife.* Out loud. With her standing there. Watching you." He paused. "Can you do that, Jon?"
+
+Jon did not answer for a long time.
+
+"I don't know," he said finally. Very low. "I don't know, Uncle."
+
+Benjen put his hand on the boy's shoulder, hard, and left it there.
+
+"Then you've a year to find out," he said. "Use it."
+
+---
+
+**TYRION**
+
+"Again," said Tyrion. "From the beginning."
+
+The girl frowned at the slate. It was his slate, a little one in a wooden frame that he carried in his saddlebag for working sums; he had dug it out on the second evening after the stream, when she had said, quite casually, over the stewpot, that she was going to write to Arya Stark through Jon but would rather write to her herself, only she could not read the letters here, they were all *almost* letters, like faces in a crowd you thought you knew. And Tyrion, who had been lying on his back by the fire with his wineskin, had heard himself say: *I'll teach you.*
+
+He had regretted it within the hour. She was the slowest pupil he had ever had.
+
+Not stupid. He had decided that very early, and had not changed his mind. She was not stupid. She simply took everything one piece at a time, all the way to the bottom, and would not move to the next piece until she had turned the first one over and looked underneath it and was sure. It made for very slow going. It had taken her the whole of the first evening to learn the letter *A,* because she wanted to know why it was shaped like that, and Tyrion did not know, and had to make something up, and she had looked at him with her strange gold eyes and said *are you sure? That doesn't sound right,* and he had admitted he was not, and she had said *then it's all right, we'll just learn it,* and drawn it forty times.
+
+But she remembered everything. Every letter he taught her, she had. The next night she had drawn the *A* perfectly, first time, and every letter after it, and gone on.
+
+"*A,*" she said now, drawing it with her tongue between her teeth, the chalk squeaking. "*B.* *C.* *D.*" She stopped. "That's the one like a belly."
+
+"It is."
+
+"*E.*" She drew it. "*F.* That's the one like a broken *E.*" She drew it. "*G.*" She stopped again. Frowned. "I don't remember *G.*"
+
+"Yes, you do."
+
+"I don't." She looked at the slate. "Wait." Her face cleared. "It's like a *C,* but it's sat down."
+
+Tyrion looked at her. "Sat down?"
+
+"Like it's tired." She drew it: a C with a little foot. "There. It's a *C* that's sat down to rest." She looked up at him, delighted. "That's how I'll remember."
+
+He did not say anything for a moment. He was thinking about Maester Creylen at Casterly Rock, sixty years old and dry as parchment, rapping his knuckles with a rod when he forgot a declension; and how it had never once occurred to either of them that a letter might be tired.
+
+"*H,*" he said. "Go on."
+
+The rangers had taken to watching the lessons. Tyrion had noticed it on the third night. They sat round the fire as they always did, mending tack and sharpening blades and passing a skin of something foul from hand to hand, and every one of them, as the lesson went on, drifted a little nearer, and went a little quieter, and pretended not to be listening. Bedwyck, the little one they called Giant, had started mouthing the letters along with her. Tyrion suspected none of them could read. He suspected most of them would rather have been flayed than admit it. He said nothing about it, and neither did she, but on the fourth night he drew the letters a little larger, and held the slate a little higher, so that the whole fire could see.
+
+When she had done the alphabet twice, start to finish, without a single mistake, she set the slate down and looked at it with enormous satisfaction, and then at him.
+
+"Thank you," she said. "You're a very good teacher."
+
+"I'm an appalling teacher. You're a very stubborn pupil."
+
+"Everyone says I'm stubborn," she agreed, quite happily. Then, after a moment, more quietly, looking at the fire: "Why are you being kind to me? You don't have to. I'm only a cook."
+
+Tyrion turned his wineskin over in his hands.
+
+He could have said a great many things. *Because you're the most extraordinary creature I've ever met and I want to know what you are.* *Because my sister wants you dead and I'd like to spite her.* *Because you brought me milk instead of wine and a stool the right height and didn't look at my legs.* All of them true. None of them, quite, the truth.
+
+"Because nobody ever taught me anything for nothing," he said at last. "Not once. Every lesson I ever had was paid for, or meant to make me useful, or meant to make me sorry. I thought I'd see what it was like the other way round." He drank. "It's very tiresome, mostly. You're dreadfully slow."
+
+She laughed. The whole fire looked round at the sound of it; she did not seem to notice.
+
+"That's a jest," she said. "I got it that time."
+
+"You did," said Tyrion, and found, to his considerable annoyance, that he was smiling.
+
+---
+
+**JON**
+
+On the sixth night after the stream he could not sleep, and neither, it turned out, could she.
+
+He had taken the middle watch, at the edge of the camp, where the horses were picketed. It was very cold. The sky had cleared after three days of cloud and the stars were out, more stars than he had ever seen, even at Winterfell, so many and so bright and so close that the dark between them seemed thin, as though you could put your hand up and through it. The fire had burned down to a red glow behind him. Somewhere a horse stamped. And then there were footsteps on the frosted grass, very light, and he knew whose they were without turning round, the way he would have known Robb's, or Arya's.
+
+"I couldn't sleep," she said. She stood a little way off, in Lady Catelyn's cloak with the hood up, with her arms wrapped round herself. Not from cold. She was never cold. "Is it all right if I stand here? I won't talk. I'll be quiet."
+
+"You can talk," said Jon.
+
+She came and stood beside him. Not too close. She looked up.
+
+"There are so many," she said, after a while, softly. "There weren't this many at home. There's too much light in the Gate. You can only see the big ones." She was quiet. "I still don't know any of them."
+
+He looked at her. In the starlight her face was pale and soft and very young under the hood, and turned up to the sky, and her eyes had a faint glow in them, gold, like the last of a fire. She looked lost. Not unhappy. Just lost, the way a child looks in a great hall full of strangers.
+
+"That one," said Jon. He did not know he was going to say it. He stepped behind her, a little, so that she could follow his arm, and pointed. "The bright blue one. Low down, there, in the north. Do you see it?"
+
+She looked along his arm. "Yes."
+
+"That's the Ice Dragon's eye. The rest of him is round it. There's his wing, those three. And his tail, going down to the hills." He traced it in the air, slowly. "His eye always points north. Always. No matter the season. If you're ever lost, at night, you find the Ice Dragon, and you know where north is."
+
+She looked at it for a long time.
+
+"The Ice Dragon," she said. Then: "Is he real?"
+
+Jon felt his mouth twitch. "Old Nan says he was. Once. A dragon made of ice, as big as a mountain, that breathed cold instead of fire. And when he died, he went up into the sky."
+
+"Oh." She looked at the blue star with enormous seriousness, as though it might hear her. "I'm glad he's up there, then. It must be lonely, being the only one made of ice." She thought about it. "That one's mine, now. The blue one. Because you showed it me. It's the first one I know."
+
+He did not say anything. He could not. He stood behind her in the dark, with his arm still half raised, and his hand, without his telling it to, came down and rested on her shoulder, on the grey wool of Lady Catelyn's cloak. Very lightly. As though she might startle.
+
+She did not startle. She went very still. He felt her go still under his hand, and then he felt her breathe, in and out, once, slow, the way you breathe before you go into cold water. And then, very slowly, so slowly he hardly felt it, she leaned back. Just a little. Just enough that her back was against his chest, and her head, in its hood, rested against his collarbone.
+
+Neither of them said anything.
+
+He could feel her warmth through the cloak and his own doublet and the mail beneath it, warm as a hearthstone, warm as if he were standing with his back to a fire. He could smell her hair, through the hood: honey and woodsmoke, and the clean bright morning smell under it. She was so small. The top of her head did not reach his chin. He looked down, and could see, under the edge of the hood, the curve of her cheek, and that it had gone pink, and that her eyes were closed.
+
+"Jon," she said. Barely a whisper. "Is this all right?"
+
+He had to try twice before his voice would come.
+
+"Yes," he said.
+
+"Good," she whispered. She did not open her eyes. "I didn't know if it was. I don't know how to do any of this." A pause. "I'm sorry I'm so bad at it."
+
+"You're not bad at it."
+
+"I go red all the time."
+
+"I know."
+
+"And I can't think of anything to say. To you. Only to you. I can talk to Hake and Dywen and the little lord all day and I never stop, everyone says I never stop, and then you say *that's the Long Lake* and I can't think of a single word." Her voice was very small and very mortified. "It's very silly."
+
+Jon looked up at the Ice Dragon, blue and bright and cold in the north, pointing the way to the Wall and the black cloak and the words he had wanted all his life to say; and he put his other arm round her, round the front of her, over Lady Catelyn's grey cloak, and held her back against him, and rested his chin on the top of her hood.
+
+"It's not silly," he said. "I can't think of anything to say to you either."
+
+He felt her laugh. Not out loud. Just a little shake, all through her, against his chest. And then her hand came up, and found his arm where it lay across her, and held on to it, the way she held on to the front of his doublet; and they stood there, the two of them, at the edge of the camp, in the frost, under more stars than either of them had ever seen, and did not say anything else at all, until the watch changed.
+
+<!-- /exchange 0057 -->
+
+<!-- session resumed at 2026-12-01T13:53:24Z | marker-id: resume:452ad542-d125-487b-b189-983d2658e6c9 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

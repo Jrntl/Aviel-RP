@@ -145,4 +145,5 @@
 | The Crossroads Inn joining | Sarro joined the progress there | ch. 002 |
 | Faerûn (ch. 002) | She climbed the Basilisk Gate tower at 15 (ran the wall circuit thirty times for it); saw a mason fall from the Upper City temple scaffold at 17, healed by Lathander's priests; the Duke's Midsummer feast at 19 (200 sweets); Cook taught her letters for receipts; earlier kisses (a carter's boy, a sellsword); the chandler on the Wide (rope); 'the sergeant's priest' | ch. 002 |
 | Cutjack Dunne | Yoren's recruit, Riverlands rapist | ch. 003 |
+| Tam and Berric | Flaming Fist men lost in her second descent into the Outer City crypts; Berric had a little boy she gave honey cakes | ch. 003 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |

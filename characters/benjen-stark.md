@@ -37,6 +37,8 @@ Wry, direct.
 | Knows | Day 37 evening: Ned's case (the hanging, Sarro, 50 dragons, 'you're afraid'); 'it's on you' / 'It's on me'. Conditions: she obeys his orders, the Old Bear decides at Castle Black, hair covered | Ch. 002, exch. 0046 | 1 |
 | Knows | Day 38: she brought him a mutton pasty ('You don't eat enough, Jon says') | Ch. 002, exch. 0046 | 1 |
 | Knows | Day 44 dusk: Cutjack Dunne dragged her by the hair at the stream; she threw him in; Ghost pinned him; Jon nearly killed him; she said 'I think he only wanted my bag… I'm sorry I threw him in'; Yoren knocked out Dunne's teeth, chains him at night, will give him to the Old Bear | Ch. 003, exch. 0055 | 1 |
+| Knows | Day 47: she would cook and put the dead down; needs oil, people who stand close, take heads and hands ('The hands keep going'); twice in the crypts, six the first time, more the second; lost Tam and Berric | Ch. 003, exch. 0057 | 1 |
+| Knows | Told Jon: train a year, then say the words at the weirwood with her watching — 'Can you do that?' Jon: 'I don't know' | Ch. 003, exch. 0057 | 1 |
 
 ## Relationship to the PC
 
