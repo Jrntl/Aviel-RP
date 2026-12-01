@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0053, 2026-12-01T11:14:49Z
+- **Last checkpoint:** Exchange 0054, 2026-12-01T11:18:03Z
 - **Gaps:** none
 
 ---
@@ -4383,6 +4383,70 @@ Reply "all as suggested", or give rulings by number.))
 <!-- /exchange 0053 -->
 
 <!-- session resumed at 2026-12-01T11:13:54Z | marker-id: resume:d5e8c2ce-088e-4509-9197-e365ce49e79a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0054
+<!-- exchange: 54 | id: 9f54660e-6676-4136-a9d5-442bff0c85fb | kind: transcribed | label: jsonl-match | sha256: 6de8a958cf990d4e8ddf7af157d05815d4ddfe8d1fae4928be02efe8ed328f80 | time: 2026-12-01T11:16:32Z -->
+
+**Player:**
+
+> All as suggested, even title 
+>
+> 13. (a)
+> 15. Confirm until she grows more comfortable with it and learns to use it at will
+
+**GM:**
+
+I'm closing chapter 002. Everything is applied and pushed except Aviel's dossier, which needs your approval:
+
+- **The knowledge fixes:** I applied them all. Rows quoting lines struck by C2–C8 now carry the corrected wording. Healing citations are fixed to exchange 0030. Missing records are added: Bran's memory of the push and his dream, Benjen's whole thread, Cersei, Catelyn, Arya's Needle, and more. I created files for Mikken and Farlen. Relationships and current locations are updated.
+- **End-of-Chapter Notes:** the title *Until He Goes*, every roll, retcons C9–C20, adopted slips A6–A13, and the rulings below.
+  - R1: Lay on Hands can sense trouble beyond the body.
+  - R2: the gift of tongues works only when she's addressed, until she grows comfortable with it.
+  - R3: the gilt shine when she's emptied is cosmetic.
+  - R4: Ned gave her the mare.
+- **`world/canon.md`:** the same retcons and adopted errors, plus three new divergences (Bran's healing, Sarro taking the catspaw's place, Aviel riding north) and the chapter's established facts.
+- **Locations:** Winterfell updated (the burned library tower, the broken tower's bridge, the cells), plus Mole's Town and the Mollens' holdfast.
+
+**For your approval, the dossier update:**
+
+- **Background (chapter 002):** she climbed the Basilisk Gate tower at fifteen and ran the wall circuit thirty times for it. At seventeen she saw Lathander's priests heal a fallen mason. She made the Duke's two hundred Midsummer sweets. Cook taught her letters to read the receipts. She'd been kissed before, but never loved.
+- **Goals (short-term):** go north with Jon; cook at Castle Black if they'll have her; put the dead down if they rise.
+- **Possessions:**
+  - Her longsword, shield and mail, returned.
+  - Jon's wooden direwolf.
+  - Catelyn's squirrel-lined grey cloak, hem pinned.
+  - The faded blue kerchief and her sun moulds.
+  - Her rope, likely kept by the guards after binding Sarro.
+  - **The grey mare, given by Lord Eddard.**
+- **Knowledge:**
+  - The court as she saw it; Ned as Hand, gone south; Robb ruling.
+  - Bran mended but sleeping "far away".
+  - The Wall and its vows; Mole's Town; Luwin's letter to Oldtown; Needle (a secret).
+  - That she answered Tyrion in High Valyrian and Lyseni.
+- **Beliefs that may be mistaken:**
+  - Hesperiel gave her the tongues.
+  - **The queen was kind.** She only half-believes Sarro's "Watch the lion".
+  - "The north is theirs, the ones in the trees."
+- **Reputation:**
+  - House Stark: grateful. Ned: "I'll not forget it… Neither will my house." Catelyn: trust.
+  - Robert: fond. Tyrion: protective. Theon: a grudge.
+  - Winterfell's people: witch and saint.
+- **Promises:**
+  - To Catelyn: "I won't make it harder for him", and "I will, my lady. I promise", to look after Jon.
+  - To Jon: "I'm coming anyway."
+  - To Arya: keep Needle secret, and write back through Jon.
+  - To Tyrion and Hesperiel: hide the tongues.
+  - To Benjen: ride under his conditions.
+  - From the king: a raven to him, not the queen.
+- **Precedents:**
+  - R1 and R2.
+  - *Sleep* cast with scouring sand as the component.
+  - R3: the gilt shine when she's emptied.
+- **Development log:** she spent everything to save Bran, spared the man sent to kill her, refused queen and king, found her first love, and chose the Wall.
+
+Reply "approve" and I'll apply it and run `end-chapter`. That marks the transcript complete, turns capture off and pauses the session. Reading copies remain on request only.
+
+<!-- /exchange 0054 -->
 
 ---
 
