@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0043, 2026-12-01T00:40:58Z
+- **Last checkpoint:** Exchange 0044, 2026-12-01T02:55:33Z
 - **Gaps:** none
 
 ---
@@ -3406,6 +3406,183 @@ She woke in the dark, with her face wet, and the fire dead, and the leaves of th
 <!-- /exchange 0043 -->
 
 <!-- session resumed at 2026-12-01T00:40:29Z | marker-id: resume:b09dc2a0-e8be-47bf-a4f1-864eb4306a46 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0044
+<!-- exchange: 44 | id: fdd99f61-0096-4c80-b38c-d7e3735f1534 | kind: transcribed | label: jsonl-match | sha256: 0aa90fa002c3313af9361495b3f96cbc0407efa5376101e925d5a53866a5480c | time: 2026-12-01T00:42:17Z -->
+
+**Player:**
+
+> Jon's POV when Aviel said she is coming with, her reasons, the kiss, and after by himself 
+
+**GM:**
+
+**JON**
+
+He had known she would say something. He had not known it would be that.
+
+He had sat down on the step beside her the way he had sat down every evening for a month, with Ghost dropping onto her feet before Jon was even settled, and he had told her the thing he had been carrying since the morning like a stone in his chest: that he had asked Benjen, and Benjen had said yes. Four days. He had made his voice very level when he said it. He had practised the levelness on the walk across the yard. *So your promise is kept, then. I go. And then you can go where you like.* He had said it to the steam on the walls and not to her, because he had not trusted himself to say it to her face.
+
+And she had said his name. And he had turned his head.
+
+And she had said: "I'm coming with you."
+
+For a moment he did not understand the words at all. They were plain Common, five of them, the simplest words in the world, and they went into him and sat there making no sense, like a stone dropped into a well that never strikes the bottom. He looked at her. She was turning the little wooden wolf over and over in her fingers, the one he had whittled for her on three evenings in the kennels with his belt knife and given her without a word because he had not known what word to give with it. She was not looking at him. She was looking at the wolf.
+
+"What?" he said.
+
+"North. To the Wall. With you and your uncle." She turned the wolf again. "I'm coming with you."
+
+The stone struck bottom.
+
+"Aviel," he said. He heard his own voice come out wrong, too high, cracked at the edge like a boy's. "You can't."
+
+"Why not?"
+
+Why not. He opened his mouth to tell her why not, and found that every reason he had was standing in a crowd at the back of his head, shoving, and none of them would come forward. "Because—" he said, and stopped, and tried again. "Because it's the Wall. It's the end of the world. It's cold, colder than anything you've ever felt, and there's nothing there, nothing, just ice and stone and men in black who've sworn never to take a wife, and the wildlings beyond, and—" *And me,* he did not say. *And me, in a black cloak, saying words that will put the whole width of the world between us forever, while you watch.* "There are no women on the Wall," he said instead. "None. They don't allow it."
+
+"There's a kitchen, though," said Aviel. "Isn't there? At the castle where you'll be. The men have to eat."
+
+He stared at her. He did not know what his face was doing.
+
+"Every place has a kitchen," she said. "Every castle, and every inn, and every barracks. And every kitchen needs a cook. They always do. I've never once walked into a kitchen anywhere and had them turn me away when I asked to work." She was looking at the wolf, very seriously, as though she were telling it, and not him. "I'll ask your uncle. And if he says no, I'll ask whoever cooks at the Wall. And if they say no, there's a town, you said. Below it. Where the men go." A pause. "I can cook there."
+
+*Mole's Town.* He saw it in his head as Benjen's rangers had described it, laughing, over their ale in the hall: a huddle of hovels and holes dug into the frozen ground, a tavern that was half a brothel, and a brothel that was the other half, and the wind coming down off the ice day and night like a blade. He saw her there. Small, in her plain grey skirt and her kerchief, standing at some stinking fire in a hole in the ground with her hands in a pot, and men coming down off the Wall in the dark with their eyes on her.
+
+"Mole's Town," he said. "That's—Aviel, that's a brothel and a tavern and twenty hovels in the snow. That's not—you can't—"
+
+"I've cooked in worse," said Aviel.
+
+And he believed her. That was the thing. He looked at her face, at the small round soft lovely face that looked as though nothing bad had ever happened to it, and he believed her absolutely. He thought of everything she had told him on this step, in pieces, over the evenings: the orphanage, and the fever winter, and the tavern kitchen in the Lower City of a city that did not exist, and the crypts under it where the dead got up. He thought of her on her knees in the mud of the holdfast yard with the old deserter's head on the block beside her. He thought of her kneeling in the weeds at the foot of the broken tower with her hands shining and Bran's bones grinding back into place under them. She had cooked in worse. She had done everything in worse. She just did not look it.
+
+He did not say anything for a long time. He could not think of anything to say that would not be a lie, or a plea, or both. The steam went up from the springs. The smith was hammering, somewhere across the yard. Ghost lifted his head from her feet and looked at Jon with his red eyes, and Jon had the strange, foolish feeling that the wolf was waiting for him to say the right thing, and was not sure he would.
+
+"Why?" he said at last.
+
+He meant it as a real question. He did not know, yet, what he wanted the answer to be. He thought he did. He was afraid to know.
+
+She thought about it. He watched her do it. Gods, he had watched her do it a hundred times, at the long table in the kitchens and here on the step and in Father's solar: the small frown between the brows, the lips pressed to one side, the gold eyes turned inward, as though the question were a knot in a rope and she meant to untie it properly or not at all. She did not hurry. She never hurried, with a thing that mattered. It was one of the things about her that made him want to put his fist through a wall, and one of the things he—
+
+He did not finish the thought.
+
+"Because of the old man," she said. "In the mud. He said he saw the boy lord get up. I believed him. I still believe him. And I know what to do when the dead get up. Nobody here does. Your father doesn't, or your uncle, or the maester, or anybody. They think it's tales for children." She swallowed. "And there's a thousand men on that Wall, for three hundred miles, and you're going to be one of them. And I'm good at putting them back down. It's the thing I'm best at, after cooking. So I should go where they are. That's one reason."
+
+*One reason.* He held on to that. *One.*
+
+He thought of the old man, Gared, forty years a ranger, on his knees in his rusty black with his bitten-off ears, weeping. *I thought I saw him get up.* He thought of Benjen in the hall on the night of the feast, not smiling, with his cup in his hand. *A ranger's horse come back to the Wall without its rider, and its eyes white with fear.* He thought of her saying, a fortnight ago, on this same step, very simply: *That's not enough, Jon.* And he had felt cold then, thinking of the Wall, for the first time in his life.
+
+He did not answer. He did not trust himself to.
+
+"And because of the queen," she said. "The man this morning, before he died. He told me to watch her. He said she wants me dead, and Bran, and she'll not stop. And the king wants me to go south, into her house, where she lives. With guards round me. But you can't watch somebody every hour of every day. Not even a king can." She looked at him, then, for the first time since she had begun. "The Wall's very far from the queen. That's another reason."
+
+*Two.* The dwarf on the wall-walk, last night, in the red sunset, not smiling: *My sister has never once in her life let anyone have a thing she didn't want them to have.* And this morning, in the grey, the queen's maid hanging from her beam with her bare feet turning slowly. *She hanged herself,* they were saying in the yards. Jon had not believed it for a moment, and he did not think anyone in Winterfell with a pair of eyes in their head did either.
+
+He thought, with a sudden cold clarity: *She's right. The Wall's the safest place in the realm for her. Further from King's Landing than anywhere in the world but Skagos and the Lands of Always Winter. And a thousand sworn men round her who'll not touch her, because they've sworn not to touch any woman, and a Lord Commander who'll hang them if they do.*
+
+It was a good reason. It was a very good reason. It was not the one he wanted.
+
+"And Bran?" he said. He made himself say it. He had to know she had thought of it.
+
+That one took her longer. He watched her face change while she thought about it, watched it go soft and then sad and then still, the way it had been at dawn at the foot of the tower stair, when she came down and said *not his back, I didn't have enough* and he had held her.
+
+"I can't wake Bran," she said finally. "I tried. Twice. There's nothing left in him for me to mend. He's dreaming. He's somewhere far away and he has to get there on his own. I can't follow him." Her eyes were shining, wet; he saw it. "Lady Catelyn's with him. And Robb, and Rickon, and the maester. He'll not be alone. And when he wakes, he'll not need me. He'll need them."
+
+*Three.*
+
+He looked at her. He looked at her for a long time, there on the kitchen step in the grey light with the smoke from the library tower hanging over the yard, sour and black, and her hair coming down out of its braid in the wind, and the little wooden wolf in her small hands. Three reasons. All of them good. All of them true; he knew her well enough by now to know she did not tell him reasons that were not true. The dead, and the queen, and Bran.
+
+He waited for the fourth. He did not know he was waiting for it until he heard himself ask.
+
+"Those are three reasons," he said. "You said that was one reason. Then another. Then Bran." His voice cracked. He let it. "Is there another?"
+
+She looked down at the wolf.
+
+He watched her. He had never in his life been so afraid of anything as he was, in that moment, of what she was going to say. Not of the Wall. Not of the cold, or the dark, or the things in the old man's eyes. Not of Lady Stark, or the queen, or the king, or of Father's grave grey disappointment. Of a girl from a city that did not exist, sitting on a kitchen step, looking at a piece of wood he had carved for her because he did not know how else to say a thing he was not allowed to say.
+
+*Don't,* he thought. *Don't say it. Don't. If you say it I'll not be able to go. If you say it I'll not be able to stay. Gods help me. Don't.*
+
+*Say it.*
+
+"Yes," she said.
+
+And she looked up at him.
+
+She did not say what it was. She did not need to. She simply looked up at him, from a foot away on the step, with her face open and her gold eyes lit and burning in the grey day, burning like he had never seen them, not at the stream with the pups, not in the yard at the foot of Bran's tower, not ever; and she let him see it. All of it. She hid nothing. She did not know how. He had known that about her from the first night in the wolfswood, by the fire, when she told him she had died, and then told him the stars were wrong. She did not know how to hide a single thing she felt. And she was not hiding this.
+
+Jon made a sound. He did not know what it was. It came out of him small and broken, like the sound a man makes when an arrow takes him and he has not yet felt where.
+
+And then he was leaning across the space between them.
+
+He had kept that space every evening for a month. *Not too near.* He had measured it with his eyes the way Ser Rodrik had taught them to measure the reach of a blade, and kept it, every night, on this step, like a vow before the vow; because he knew what he was, and he knew what he was going to be, and he knew what Lady Stark's face looked like when she looked at him, and he had sworn to himself he would never, never be the thing that face believed he was. A bastard's son, getting bastards. Taking what he had no right to. He had kept the space.
+
+He crossed it now. He did not decide to. He put his hand up to her face, to the side of it, his palm against her cheek; and her skin was so warm, warmer than anyone's, warm as bread from the oven, soft as nothing he had ever touched, and his hand was shaking against it and he could not make it stop. And he kissed her.
+
+He had kissed a girl once before. A miller's daughter at a harvest fair in the Wintertown, when he was fifteen, on a dare from Theon, quick and clumsy behind a cart; he had gone home after and lain awake all night in shame and fury, thinking of his mother, whoever she was, and of what he had nearly done, and of the bastards who were made at harvest fairs behind carts. It was not like that. It was not like anything. Her mouth was soft and full and warm under his, and it tasted of honey, faintly, and woodsmoke, and something underneath that he had no name for, clean and bright as morning; and she did not pull away. She leaned into him. He felt her breath go in, sharp and surprised, through her nose, and felt it go out again against his cheek, and felt her hand come up, blindly, and close in the front of his doublet, the way it had closed there at the foot of Bran's stair, tight, as though she would never let go of him again.
+
+He heard her make a sound. Low, in her throat. Soft, and wondering. As though she had not known she could make it.
+
+It went through him like lightning through the broken tower. All the way down. He felt his other hand come up into her hair, into the warm heavy soft impossible mass of it at the back of her neck, and close there, and hold her, and his thumb moved on her cheekbone, once, of its own accord, and he heard himself breathe her name against her mouth, *Aviel,* and did not know whether he had said it aloud or only thought it.
+
+Somewhere far off, the smith's hammer stopped.
+
+He drew back. Not far. He could not have gone far if the king himself had ordered it. He leaned his forehead against hers and closed his eyes, and breathed, ragged, like a man who has run a long way; and her breath was on his face, quick and warm and sweet, and her fist was still knotted in his doublet over his heart.
+
+*What have you done. What have you done. What have you done.*
+
+"I'm going to take the black," he said. He did not open his eyes. His voice was hoarse and he did not care. "Do you understand? I'm going to say the words. *I shall take no wife, hold no lands, father no children.* In a month. In two. I've meant to my whole life. Do you understand what that means?"
+
+"Yes," said Aviel. "You told me."
+
+"Then why—"
+
+"Because you haven't said them yet," she said. And then she let go of his doublet. He felt her fingers open, and her hand slide down, and come to rest flat on his chest, over his heart, which was going like a war drum and which she could certainly feel, gods help him. "And because I'm not asking you to be anything. I'm just coming." A pause. "You don't have to want me to. But I'm coming anyway. I'm very stubborn, Jon. Everyone says so."
+
+He laughed. He could not help it. It came out of him cracked and wet and helpless and utterly astonished, like a wave breaking, and he opened his eyes and she was right there, a finger's breadth away, with her gold eyes burning and her face as solemn as a septa's, as though she had just explained to him the right way to fold a pie crust.
+
+"Gods help me," said Jon Snow. "I know you are."
+
+---
+
+He did not go back to his bed. He did not go to the hall for supper. He did not go to Benjen's chamber in the guest house, or to Father's solar, or to Robb, though he knew Robb would be looking for him, because Robb was always looking for him when something happened, and something had.
+
+He went to the godswood.
+
+Not to pray. He told himself so, going in through the iron gate with Ghost padding silent at his heel. He did not pray, much. He was not sure the old gods listened to bastards any more than the new ones did, and he had never felt, at the heart tree, what Father seemed to feel there: the stillness, the being heard. But it was the one place in Winterfell where no one would come looking for him at this hour, and he had to be somewhere where no one would come looking.
+
+It was dark under the trees. The sentinels and the soldier pines stood close and black, and the moss was thick and wet underfoot, and the hot pools steamed among the roots, so that the air was warm and close and smelled of earth and stone and green growing things. He went down the path he had walked ten thousand times, and came out into the clearing by the black pool, and there was the heart tree: pale in the dark, its great white trunk and its spread of red leaves, black now in the night, and its long red-eyed face looking out over the water.
+
+He sat down on the root where Father always sat. He had never sat there before. He did not know why he did it now.
+
+Ghost lay down at his feet, as he had lain at hers.
+
+*What have you done.*
+
+He had kissed her. He had kissed her on the kitchen step in the grey middle of the afternoon with the smith's hammer going and gods knew how many servants watching from gods knew how many windows. He would be the talk of the castle by supper. He was probably the talk of it already. Lady Stark would hear it, and she would look at him across the hall with that face, the cold one, the one that said *I knew it. I always knew it. Bastard blood. Bastard ways.* And Father would hear it, and Father would look at him and say nothing, which would be worse.
+
+He did not care. That was the terrible thing. He sat on the root in the dark with his hands hanging between his knees and tried to make himself care, and could not. He could feel her mouth still. He could feel her hand on his chest, and the sound she had made, low, in her throat, and the warm weight of her hair in his fist. He could feel all of it, as though she had left it on him like a brand, and he did not want it to fade.
+
+*I'm going to take the black.*
+
+He had meant to his whole life. Since he was nine years old and Uncle Benjen had come down from the Wall for the harvest feast in his blacks, lean and windburned and laughing, and Jon had looked at him and thought: *there. That. A man nobody asks the name of his mother.* He had wanted it so long he did not remember what it was like not to want it. On the Wall a man was what he made of himself. On the Wall a bastard was as good as a lord's son, better, if he was better with a sword. On the Wall nobody would ever look at him the way Lady Stark looked at him. He had built his whole life on the Wall, the way the Night's Watch built its castles: stone on stone, year on year, until it stood.
+
+And now she was coming. To the Wall. Where he was going to stand in front of the heart tree beyond it, in the haunted forest, and say the words. *I shall take no wife, hold no lands, father no children.* In front of her.
+
+*Because you haven't said them yet.*
+
+"Gods," he said aloud, to the dark. His voice sounded strange among the trees. "Gods. What am I to do?"
+
+The heart tree did not answer. The heart tree never answered. It looked out over the black pool with its long red-eyed face, as it had looked out over the black pool for eight thousand years, and kept its counsel, as the old gods always did.
+
+And then, above him, the leaves began to move.
+
+Not much. Not at first. A long slow rustle, starting somewhere high up in the dark of the crown and coming down, like a breath let out; and then more, the whole great canopy of red stirring and whispering over his head, slowly, steadily, as if a wind were going through it. There was no wind. There was never any wind in the godswood. The sentinels round the clearing stood black and perfectly still. The steam rose straight up off the pool like a white thread. Only the heart tree moved, its leaves turning and turning in the dark above him, and the sound of them going on and on, soft and patient and enormous, like many voices talking very low in a great hall, far away, in a tongue he did not know.
+
+Ghost had lifted his head. He was looking up into the leaves with his red eyes, very still, his ears pricked forward.
+
+Jon sat on his father's root and looked up too, and listened, and did not move until long after the leaves had gone quiet again; and when at last he got up and went back through the dark trees toward the iron gate and the lights of the castle, he found that his face was wet, and that he did not know, any more than she would have, why.
+
+<!-- /exchange 0044 -->
+
+<!-- session resumed at 2026-12-01T02:55:24Z | marker-id: resume:502d6a19-d184-4bc3-8b9f-0320fed9031e | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
