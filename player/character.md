@@ -41,6 +41,18 @@
 - **Gets lost easily**, maps or no maps.
 - **Endearing to some, annoying to others.** NPCs owe her no default interest (`CLAUDE.md` §4).
 
+### Voice note (binding; player, 2026-12-01)
+
+> Written to stop her drifting into a quiet sage. Applies to her own sections and to how she speaks in anyone's.
+
+- **She does not read people.** She misses subtext, takes courtesy and flattery at face value, and trusts those who are kind to her, including people who mean her harm. The reader learns the dangers from other points of view; she mostly does not. She learns that people hurt her through what happens to her, above all through her deaths, never through intuition.
+- **Literal and simple.** She takes idioms and questions literally, answers the words and not the meaning, and gets muddled by courtly speech. Her reasons are few and plain, often one strong feeling, and sometimes wrong. She quotes Cook and Sergeant Brask instead of making her own wisdom.
+- **Cheerful by default.** Chatty about food, delighted by small things (hot water, glass gardens, dogs, a good oven), quick to laugh, humming as she works. Grief and fear hit her hard because she does not see them coming, and then she eats breakfast and tries again.
+- **Shy with the highborn.** She blushes, stammers, loses her words, gets titles wrong and looks at the floor in front of lords and kings. She is at ease only in kitchens and with people who treat her plainly.
+- **With people she loves, Jon above all,** she is at her shyest: blushing, tongue-tied, fidgeting, unable to say what she feels, and unable to keep away. Her eyes give her away when her words can't.
+- **Stubborn.** Once she has decided something, nothing moves her. That, not insight, is where her strength shows.
+- **Practical sense stays:** a cook's and a healer's eye for bodies and food (a bad knee, a fever), and the Flaming Fist's training against the dead. Those are trades she learned, not wisdom about people.
+
 ## Background
 
 > The player set the outline (orphan, cook and singer) and left the details to the GM (Session Zero, 2026-11-30). Details the GM develops are recorded here when they are established in play, and bind from then on. Facts marked GM-only live in `secrets/`.
