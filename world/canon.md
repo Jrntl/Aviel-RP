@@ -102,6 +102,7 @@
 | The journey north | Benjen, Jon, Tyrion | Aviel rides north with them | Earned in play | 002 |
 | Benjen's ranging | Benjen rides out with his rangers and vanishes | Aviel rides with him (Hake, Othor, Jafer Flowers and three rangers) | Earned in play | 003 |
 | Catelyn's ride south and Tyrion's arrest | Catelyn rides to King's Landing with the dagger and seizes Tyrion at the Crossroads Inn | Prevented: no dagger, no new attempt on Bran; she stays at Winterfell | Earned in play | 003 |
+| Benjen's ranging (loop 2) | Benjen vanishes beyond the Wall; Othor and Jafer return as wights and attack Mormont | All return alive; Waymar Royce and nineteen dead burned in the hollow; an Other parleyed with her (loop 2). Loop 1 went as canon, and was erased | Earned in play | 004 |
 | Radiant energy and wights | Fire (and dragonglass, Valyrian steel) are the known ways to destroy wights; there is no radiant power in Westeros | Radiant energy, which comes only from outside Westeros (the PC), is especially effective against wights, which count as undead; the Others are not undead and take radiant damage only as ordinary damage. Westerosi lore is unchanged: nobody in Westeros knows this | Player decision (OOC), 2026-11-30 | 001 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
@@ -170,6 +171,15 @@
 | 2026-12-01 | 003 | C6: Dunne goes to Eastwatch **with the next party riding east**, not "on the first boat". | Player ruling |
 | 2026-12-01 | 003 | C7: Benjen's memory: **Lyanna, who wore a crown of winter roses a prince had given her** (not "Lyanna at a man in a crown"). | Player ruling |
 | 2026-12-01 | 003 | C8: Benjen's sighting was **last year, in the snows beyond the Wall**, not "last winter" (the summer has lasted about nine years). | Player ruling |
+| 2026-12-01 | 004 | C1: The roll header's "Othor falls the same round" (round 7) is wrong: she poured her Lay on Hands into him in round 7, so he survived until after her death (the Other killed him). | Chapter-end check |
+| 2026-12-01 | 004 | C2: The dead in the hollow number **twenty** in every record (not fifteen or eighteen). | Chapter-end check |
+| 2026-12-01 | 004 | C3: Rangers on the ridge: **five** (Benjen, Hake, Othor, Jafer, Mallador), not six. | Chapter-end check |
+| 2026-12-01 | 004 | C4: Hake's knife was given **the morning after the stream (day 45)**, not "on the second morning". | Chapter-end check |
+| 2026-12-01 | 004 | C5: Lark is **seventeen**, not "not much older than Jon" (Jon is 21). | Chapter-end check |
+| 2026-12-01 | 004 | C6: Benjen's thought of "the Old Bear… with his dreams he told no one" reads **the Old Bear, and his worries over the riderless horses**. | Chapter-end check |
+| 2026-12-01 | 004 | C7: Strike her sensing the Other's loneliness under its anger (voice note: she cannot read faces); she hears only how its voice sounds. | Chapter-end check |
+| 2026-12-01 | 004 | C8: Typo: "They want you round you" reads **"They want to get round you."** | Chapter-end check |
+| 2026-12-01 | 004 | C9: "The full roll log is saved in the campaign state" — the log is kept in the GM's scratch scripts, summarised in the header; the campaign state holds the summary. | Chapter-end check |
 
 ## Unresolved Canon Questions
 
