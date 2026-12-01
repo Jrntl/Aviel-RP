@@ -791,7 +791,7 @@ Then I commit, revoke the grant, re-run the integrity check, and save. Reply **"
 <!-- session resumed at 2026-12-01T19:07:43Z | marker-id: resume:8de9c309-da52-4b16-b97d-428aed0649cd | machine restarted (boot id changed); the capture hook kept recording -->
 
 #### Exchange 0078
-<!-- exchange: 78 | id: 9ba9a104-696f-42f6-b728-ce5098fd6704 | kind: transcribed | label: needs-review | sha256: b191ea726fff6249d573a9a98f8b8ec2636489e3b287ab5f6e561f9022567762 | time: 2026-12-01T19:09:58Z -->
+<!-- exchange: 78 | id: 9ba9a104-696f-42f6-b728-ce5098fd6704 | kind: transcribed | label: player-reviewed | sha256: b191ea726fff6249d573a9a98f8b8ec2636489e3b287ab5f6e561f9022567762 | time: 2026-12-01T19:09:58Z -->
 
 > **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
 > - The app showed 1 more text block(s) in this turn (113 characters), written before a tool call or between parts. They are not in this transcript and have not been copied or reconstructed. Only the text below matched the session transcript.
@@ -2011,3 +2011,4 @@ Reply with rulings 1–5 plus "rest as suggested".))
 
 > Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
 - Exchange 0077 (2026-12-01T21:43:11Z): Narration captured in full; the uncaptured text was the OOC report of the engine stop, not narration (player, 2026-12-01)
+- Exchange 0078 (2026-12-01T21:43:13Z): Uncaptured text was a one-line progress note before the tool calls, not narration (player, 2026-12-01)
