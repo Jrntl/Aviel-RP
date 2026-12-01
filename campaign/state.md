@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 001
 **Last updated:** 2026-11-30
 **Last chapter played:** Chapter 004 (in progress, loop 2); Chapter 003 *The Ice Dragon* closed
-**Last checkpoint:** Exchange 0083, 2026-12-01T20:34:14Z
-**Last saved exchange:** 83
+**Last checkpoint:** Exchange 0084, 2026-12-01T20:52:50Z
+**Last saved exchange:** 84
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -46,7 +46,7 @@
 
 ## Current Situation
 
-**Loop 2.** She has woken at dawn on day 55, riding through the tunnel under the Wall with Benjen's ranging (Benjen, Hake, Othor, Jafer Flowers, Mallador, Garth, Lark), moments after Jon kissed her at the tunnel gate and made her swear to come back. The world is as it was then; only she remembers loop 1 (her death in the hollow on day 59). Loop 2, day 59 afternoon: fire from the ridge (rolls exch. 0084: second oil skin fell short, 5 in the oil; initiative party 1 vs wights -1; Benjen's torch lit the oil; every climbing wight set ablaze by thrown torches; all 20 burned by round 6; no one hurt; she used Radiant Soul and divine favor). The Other watching from the trees.
+**Loop 2.** She has woken at dawn on day 55, riding through the tunnel under the Wall with Benjen's ranging (Benjen, Hake, Othor, Jafer Flowers, Mallador, Garth, Lark), moments after Jon kissed her at the tunnel gate and made her swear to come back. The world is as it was then; only she remembers loop 1 (her death in the hollow on day 59). Loop 2, day 59 afternoon: fire from the ridge (rolls exch. 0084: second oil skin fell short, 5 in the oil; initiative party 1 vs wights -1; Benjen's torch lit the oil; every climbing wight set ablaze by thrown torches; all 20 burned by round 6; no one hurt; she used Radiant Soul and divine favor). An Other stepped out of the trees across the hollow and spoke to her in its own tongue: 'You. Warm one. What are you?' She understood it.
 
 ## Pending Player Decision
 

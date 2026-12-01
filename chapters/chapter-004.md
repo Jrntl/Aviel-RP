@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0083, 2026-12-01T20:34:14Z
+- **Last checkpoint:** Exchange 0084, 2026-12-01T20:52:50Z
 - **Gaps:** none
 
 ---
@@ -1444,6 +1444,117 @@ And round the ring, all at once, in the grey light of the afternoon, twenty head
 <!-- /exchange 0083 -->
 
 <!-- session resumed at 2026-12-01T20:31:42Z | marker-id: resume:2ab06093-66ff-4dcc-8c38-8cf6daf3c28e | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0084
+<!-- exchange: 84 | id: 7746ef56-3e2f-4209-aa09-e8260e98c1a0 | kind: transcribed | label: captured | sha256: 95e4d50c09ac157f1668a4845711577547db289b77958d463325d13270ca19b1 | time: 2026-12-01T20:35:06Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Rolls, all open. **Second oil skin:** Othor rolls 1 + 4 against DC 10 and falls short, so only 5 of the dead are in the oil. **Initiative:** party 1, the dead −1; the ridge acts first. **Round 1:** Benjen's torch (11 + 4) lights the oil, and Aviel raises her wings and calls on *divine favor*. **Rounds 1–4:** the four rangers throw a torch a round at the dead climbing the slope and hit every time (rolls from 4 to a natural 20; the dead are slow on the scree). **Rounds 2–6:** all twenty burn, Royce last. None reaches the lip, and no one on the ridge is touched. She never strikes a blow.))
+
+---
+
+**BENJEN**
+
+The oil went up like a breath.
+
+He had thrown torches onto oil before; at wildling caches, at stores they could not carry home, at the bodies of brothers too long dead to bring back to the Wall. He had never seen it go up like this. The first skin had burst on the stones of the fire pit in the middle of the ring, and the second had fallen short, Othor cursing, onto the snow at the near edge; and when Benjen's torch came down end over end and touched the dark wet stain spreading through the snow among the dead, there was a sound like a great wind drawing in, *whump*, and the middle of the ring was fire.
+
+And the dead in it went up as the girl had said they would. Like kindling. Like dry leaves in autumn. Faster than living men ever burned; faster than anything he had seen burn in his life. Five of them, sitting in the oil, with snow on their shoulders, simply went up where they sat, all at once, a ring of roaring orange in the grey afternoon, and they did not even stand. They lifted their heads, and their blue eyes opened, and they burned.
+
+The others stood.
+
+All at once, as she had said. Up out of the snow round the burning fire pit like puppets lifted on strings, fifteen of them, with their blue eyes open and the fire behind them throwing their shadows up the slope toward the ridge, long and black and reaching. And they came.
+
+Up the slope. Toward the ridge. Toward the fire.
+
+Benjen had never seen the dead walk. He had heard Gared's tale, and the girl's, and the old men's in the barracks; he had believed them, after a fashion, the way you believe in winter in the ninth year of summer. He had not known. He knew now. He lay on the lip of the ridge and watched them come up the long steep slope of snow and scree toward him, not running, not climbing, as a man climbs, with his hands and his feet and his breath; only coming, upright, stiff, steady, their bare feet and their rag-wrapped feet and their frozen boots slipping on the scree and finding it again, with their arms hanging and their blue eyes fixed on him, and on the men beside him, and on the girl, and he felt something go through him that he had not felt since he was a boy of nine in the crypts of Winterfell with a candle in his hand and the stone kings looking down at him. Not fear. Older than fear.
+
+"*Torches,*" he heard himself say. "Now. All of you. *Throw.*"
+
+They threw.
+
+Hake first, with his one eye narrowed and his face like iron, and a torch spinning down the slope end over end into the furs of a big bearded man in bearskin, who went up like a pine in a lightning storm. Then Othor, with his great arm, and Jafer, and Mallador, one after another, torch after torch from the bundles the girl had laid along the lip of the ridge, lit from the one in Benjen's hand and passed down the line and thrown, and thrown, and thrown. And the dead on the slope burned. One after another. Each one went up where it was struck and stood a moment on the scree with the fire roaring up round it, still coming, still reaching, and then fell, and rolled, and lay burning in the snow, and did not rise.
+
+He did not count. He did not need to. He threw, and lit, and passed, and threw again, and the slope below him filled with fire, roaring, crackling, a terrible sweet stink coming up off it on the wind like burnt fat and old leather, and the smoke going up black into the grey sky; and none of them reached the lip. Not one. They came up the slope and they burned on it, and not one of them came within a sword's length of the ridge.
+
+And the girl stood above it all.
+
+He looked round at her, once, between one torch and the next. She had stood up on the lip of the ridge when Othor threw the first skin, while the rest of them lay flat; and when the dead had lifted their heads she had made a sound, low, in her throat, and her back had—
+
+He did not have words for what her back had done. He would never have words for it. He would try, once, years afterward, to tell it to the Old Bear, in the solar at Castle Black with the fire burning low, and fail, and stop, and the Old Bear would not ask him to go on.
+
+Wings. That was the plainest word. Two great sheets of light, out of her back, through her mail and Lady Catelyn's cloak as though they were nothing, white at the roots and rose in the middle and gold at the tips, wider than she was tall, wider than two men with their arms out, every feather edged with fire; but not fire. Not burning. The light came off them onto the snow and the rocks and the faces of the men beside her and it was warm, warm like the first morning of spring, and it was not like any light he had ever seen. And she stood there in it, small and straight on the lip of the ridge with her strange shield on her arm and her sword in her hand, and the sword lit too, faint gold along the edge; and her face was wet, and her eyes were burning, and she was looking down the slope at the dead coming up toward her through the fire, and her lips were moving.
+
+He thought she was praying. Later, much later, he would understand that she was not praying. She was counting. Under her breath. One after another, as they burned. As though she were keeping a tally she had kept before.
+
+---
+
+**AVIEL**
+
+The boy burned last but one.
+
+She watched him come. She could not look away. She had promised herself, on the ridge, before Othor threw, that she would not look away, because you did not look away; the sergeant had said so. *The moment you look away is the moment it gets you.* So she watched him. The small one. In rags. With his bare black feet. He came up the slope through the smoke and the burning with his arms hanging and his blue eyes fixed on her, on her wings, on the light, and his face was a child's face, round and soft and grey, with snow still in his hair; and he was coming for her. Only her. Not Benjen or Hake or any of them. Her.
+
+Mallador's torch took him in the chest when he was twenty paces down the slope.
+
+He went up like a candle. All at once. And stood there, a moment, on the scree, in the fire, with his small arms still reaching up toward her through the flames. And then he fell, and rolled, and was still.
+
+Aviel stood on the ridge with her wings open and her sword in her hand and her face wet, and did not look away.
+
+*Eighteen,* she thought. *Nineteen.*
+
+And then the last. The one on the far side of the ring, who had stood up last and climbed slowest, in black gone grey with frost, with the darkness on one side of his face where an eye should be. Waymar Royce. The boy lord. Who had ridden out from Castle Black with Will and Gared after wildlings, and gone to the pale things in the trees with his new sword, and been killed, and got up; and the old man in the mud had seen him get up, and run, and been beheaded for it at a holdfast on the Stony Way while she sang him to sleep.
+
+Benjen's torch took him in his good black cloak, halfway up the slope. He burned too. Slower than the others; his blacks were wool, wet with snow. But he burned. He stood on the slope in the fire with his ruined face turned up toward her, and his one blue eye fixed on the light in her wings, and he did not reach for her. He only stood there, burning, looking up. Then he fell.
+
+*Twenty.*
+
+The slope was quiet.
+
+Fire, still, here and there, crackling. Smoke, going up black into the grey sky. The terrible sweet smell, on the wind. Down in the hollow the turf huts had caught from the oil and were burning too, low and red, and the fire pit in the middle was a ring of black ash with things in it she did not look at. But nothing moved. Nothing came up the slope. Nothing at all.
+
+Beside her on the ridge, Othor let out a long breath, like a bellows emptying. Somebody laughed, high and cracked, and stopped; Jafer, she thought. Hake was on his knees in the snow with his face in his hands. Mallador was sitting down, quite suddenly, as though his legs had gone. And Benjen was standing beside her with the last of the torches in his hand, very still, looking down at the slope, and then at her, at her wings, at her face; and his own face was something she had never seen on it before.
+
+Nobody was hurt. Nobody at all. She looked at them, one after another, Benjen and Hake and Othor and Jafer and Mallador, the way she had looked at them every night for four days round the fire; counting. Five. And Lark and Garth, below the ridge with the garrons. Seven.
+
+All of them.
+
+She did not know what she felt. It was too big. She stood on the lip of the ridge with her wings still open behind her and the light still coming off them onto the snow, and her sword hanging from her hand, and could not move, could not speak, could not do anything but stand there and shake.
+
+And then she felt it again.
+
+The cold. The old cold. Not the dead; the dead were gone, all of them, she could feel that they were gone, the slope was empty of them like a room after the people have left. This was the other thing. The thing in the trees. The lake under the ice. She had felt it on the ridge before Othor threw, far off, at the edge of everything, watching. It was not far off now.
+
+It was close.
+
+She turned her head.
+
+On the far side of the hollow, beyond the burning huts and the black ring of the fire pit, where the trees came down to the edge of the clearing at the foot of the opposite slope, something was standing at the edge of the wood. Tall. Taller than any man. Pale as the moon, pale as ice on a deep lake, so pale it seemed to shine faintly in the grey afternoon with a light of its own, blue-white. Armour that moved like water, grey and white and silver, changing as she looked at it. And eyes. Even from here, across the whole width of the smoking hollow, she could see the eyes. Blue. Bluer than anything. Blue like stars.
+
+It was looking at her. At the light in her wings.
+
+Beside her, she heard Benjen draw in his breath, very slowly, the way you draw in breath when you have seen a thing you have been told about all your life and never once believed.
+
+The pale thing at the edge of the trees did not move. It did not draw its sword, if it had a sword. It did not come forward. It only stood there, on the far side of the burning hollow, very still, looking up at her across the smoke; and she felt it looking, the way she had felt it kneel beside her in the snow, the way she had felt its cold hand on her cheek, gently, *warm, she is warm, and she does not burn.*
+
+It did not know her. She understood that, standing there. It had not knelt beside her. It had never touched her face. None of that had happened. It was all still to come, or never to come at all. It was only a pale thing at the edge of a wood, looking for the first time at a warm thing with wings of light, standing on a ridge above twenty burning dead.
+
+And then it spoke.
+
+Across the hollow. Not loudly. It did not need to be loud. Its voice came across the smoke and the snow like the sound of ice cracking on a lake in the first warm wind of spring, and the rangers beside her flinched from it, all of them, as though from a blade, and Hake put his hands over his ears.
+
+She did not flinch. She heard it. She understood it. It was only talking.
+
+"*You,*" it said. "*Warm one. What are you?*"
+
+<!-- /exchange 0084 -->
+
+<!-- session resumed at 2026-12-01T20:52:35Z | marker-id: resume:0139ef14-60ca-41d2-adc3-73ba650d5e23 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
