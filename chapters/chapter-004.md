@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0084, 2026-12-01T20:52:50Z
+- **Last checkpoint:** Exchange 0085, 2026-12-01T21:10:51Z
 - **Gaps:** none
 
 ---
@@ -1555,6 +1555,151 @@ She did not flinch. She heard it. She understood it. It was only talking.
 <!-- /exchange 0084 -->
 
 <!-- session resumed at 2026-12-01T20:52:35Z | marker-id: resume:0139ef14-60ca-41d2-adc3-73ba650d5e23 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0085
+<!-- exchange: 85 | id: 50863465-523e-4e63-a410-f45f07419a9a | kind: transcribed | label: jsonl-match | sha256: 407964c0c81cf2960274abc2333bec86c1197ce32277c897b3fc89e5e7c00a5b | time: 2026-12-01T20:53:49Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+"I'm Aviel," she said. "I'm a cook."
+
+She did not think about it. It was what she always said. It came out of her the way it always came out, plainly, because it was true; and it went across the hollow, over the burning huts and the black ring of the fire pit and the smoke, to the pale thing at the edge of the trees.
+
+But it did not come out the way it always came out.
+
+She heard it, after. Not while she was saying it; while she was saying it, it was only talking, the way it had been only talking with the little lord in the kitchen at Winterfell and the old maester by his fire. But afterward, in the silence, she heard what had come out of her mouth, still hanging in the cold air over the hollow; and it was not words. Not her words. It was a sound like a sheet of ice on a pond groaning under a weight. Like the crack that runs across a frozen lake in the night, long and singing, from one shore to the other. It came out of her own throat, in her own husky voice, and it was the same sound the pale thing had made, the same cracking, splintering, ringing cold, and she had not known she could make it.
+
+Beside her on the ridge, Hake made a noise like a man who has been struck. Somebody else, Jafer, she thought, said *gods* in a whisper, and then nothing. And Benjen, at her shoulder, went perfectly still.
+
+Across the hollow, the pale thing went still too.
+
+It had been still before. It was a different kind of still now. Like a hound that has heard its own name called in a voice it does not know. It stood at the edge of the trees with its moving armour gone quiet and its blue eyes on her, and she felt it look at her, harder than before, the way you look at something you thought you understood and find you do not.
+
+"*Aviel,*" it said. Slowly. As though it were tasting the word. As though it had never had a name in its mouth before that was not a name of ice. "*Cook.*"
+
+"Yes," said Aviel. In the cracking tongue; she could hear it now, coming out of her, and could not seem to stop it. "Yes. I make bread. And stew. And honey cakes." She did not know why she said that. It was the next thing that was true. "What are you?"
+
+The pale thing did not answer at once. It looked at her across the smoke. Then it looked down, at the slope below her, at the twenty black shapes lying burned in the snow and the scree, still smoking; and then back up at her.
+
+"*You burned them,*" it said.
+
+"Yes," said Aviel. Her eyes stung. She did not look away. "I'm sorry. I didn't want to. There was a little boy. And a woman with a mitten. But they were dead, and they were going to kill everyone, and I couldn't let them." She swallowed. "Why did you make them get up?"
+
+Something moved in the pale face. She could not read it; she could not read the faces of people, not properly, everyone said so, and this was not a person's face. But it moved.
+
+"*They are the land's,*" it said. "*The dead belong to the cold. The cold took them. The cold gives them back to the land, to walk on it, to keep it.*" The blue eyes did not leave her. "*Every summer the warm things come north. With their fires. With their stinking smoke. With their steel. A little more, every summer. They burn the trees. They break the ice. They do not belong here. They never did. They made a wall to keep us from what was ours, and they forgot why, and they forgot us.*" A pause. The voice, like ice, went quieter. "*We did not forget.*"
+
+Aviel did not know what to say. She did not understand most of it. She did not know what had been made, or forgotten, or by whom. She stood on the ridge with her wings open and listened to it, the way she had listened to the old deserter in the mud; with her whole face; and she understood only that it was angry, very old and very angry, and that underneath the anger there was something else, something that sounded, in the cracking cold of its voice, like it had been alone for a very long time.
+
+"I didn't know," she said. "I'm not from here. Nobody told me. I'm sorry."
+
+The pale thing looked at her.
+
+"*You are not from here,*" it said. Slowly. "*No. You are not.*" It took a step forward, out of the trees, onto the snow at the edge of the clearing. Only one step. The rangers on the ridge all moved at once, swords coming up, Othor stepping forward to her shoulder. The pale thing did not look at them. It looked only at her. "*You are warm. And you do not burn. And you speak with our voice.*" Something in its own voice changed. "*No warm thing has spoken with our voice since the singers in the trees. Since before the wall. Since before the long wrong. Who taught you?*"
+
+"Nobody," said Aviel. "I don't know. I just understand it. I understand everybody." She thought about it. "I think somebody gave it me. When I came here. So I wouldn't be alone."
+
+The pale thing was silent for a long time. The smoke drifted between them. Somewhere down in the hollow a burning roof fell in, with a soft crump and a shower of sparks.
+
+"*Go back,*" it said at last. "*South. Beyond your wall. You and your warm men. Take them. Go.*"
+
+"Will you let us?"
+
+"*I have not come against you.*" Very quiet. "*You came against the land. You burned what was the land's. And I watched. And I have not come.*" The blue eyes burned. "*Go back, Aviel the cook. Before the cold comes down. It will come. Not today. Not this summer. But it will come, as it always comes, and then it will not stop at your wall, and it will not ask what you are.*" A pause. "*But I will remember that you spoke with our voice. And that you were sorry for the boy.*"
+
+And then it turned, and went back into the trees.
+
+She watched it go. It did not walk as people walk. It moved like snow falling, like mist moving over a lake, very light and very quiet, and the grey trunks closed round it, and the pale blue light of it went in among them, further and further, dimmer and dimmer, until she could not see it any more.
+
+She felt it go. The old cold. The lake under the ice. Further, and further, and then gone, past the edge of where she could feel anything at all.
+
+The hollow was empty.
+
+She let go of the warm place under her breastbone. She did not decide to; it simply let go of her. And the wings went. Not slowly, the way they had gone in the snow, feather by feather, dimming. All at once. Folded in, and gone, back into her, the way a breath goes out. And the light went out of the snow, and out of the rocks, and out of the men's faces; and the grey afternoon came back, cold and dim and smoking, and she was only a small girl on a ridge in a torn grey cloak with a sword hanging from her hand.
+
+Her knees went.
+
+Othor caught her. She felt his big arm come round her before she reached the snow, and hold her up, solid as a wall; and she leaned on him, and shook, and shook, and could not stop.
+
+---
+
+**BENJEN**
+
+He did not say anything for a long time.
+
+He stood on the lip of the ridge with the last torch burning down in his hand and the smoke going up round him and looked at the trees where the pale thing had gone, and then at the girl, leaning on Othor with her face white and her whole small body shaking; and then at the trees again. He did not know what he was waiting for. For it to come back, perhaps. For the trees to move. For himself to wake.
+
+It did not come back. The trees did not move. He did not wake.
+
+He had seen an Other.
+
+He thought the word for the first time in his life without the small inward smile a man keeps for Old Nan's tales. *An Other.* A white walker. Out of the stories the old women told at Winterfell on winter nights, when the snow came down and the children sat round the fire with their eyes huge; out of the tales of the Long Night that the maesters said were nothing but tales. He had stood on a ridge beyond the Wall in the ninth year of summer and watched one step out of the trees, pale as death, with eyes like blue stars, and look up at a girl with wings of light. And speak.
+
+And she had answered it.
+
+That was the part he could not make sit still in his head. Not the wings; he had seen the wings now, and they were not a thing a man could argue with, any more than you argue with the sun. Not the dead burning on the slope, or the girl knowing the hollow before they found it, or knowing the bear in Othor's palm before he opened it. Those were strange, and he would think about them for a long time, and not understand. But this was the thing.
+
+She had opened her mouth, and out of it had come the voice of the Other.
+
+Not words. Not any tongue a man could speak, or learn, or write down. The sound of ice. The groan of a frozen lake under a weight in the dead of night; the long singing crack that runs across it from shore to shore. Out of her mouth. Her own small husky voice, that said *would anybody like more stew,* and *I promise,* and *thank you, Benjen*; and out of it, that.
+
+And the Other had understood her. He had seen it understand her. He had seen its pale face change.
+
+"Ben," said Hake, very low, beside him. The one-eyed ranger's face was grey as ash. "Ben. What did she— what did it— what did they *say*?"
+
+Benjen did not answer. He did not know. He turned instead, and went across the snow to where the girl leaned on Othor's arm, and crouched down in front of her, so that his face was level with hers.
+
+She looked at him. Her eyes were gold again, only gold, not burning, the light gone down in them like the light in a banked fire. Her face was wet. She was still shaking.
+
+"Aviel," he said. Gently. As gently as he knew how. "You spoke to it."
+
+"Yes," she whispered.
+
+"In its own tongue."
+
+She looked at him, puzzled. Her brows drew together, a little, the way they did. "I don't know," she said. "Did I? It was only talking. It talked to me, and I talked back. I didn't know it was different until I heard it." Her voice cracked. "I'm sorry. The little lord said I wasn't to. I didn't mean to. I never mean to."
+
+Benjen looked at her for a long moment.
+
+*The little lord said I wasn't to.* So the dwarf knew. The dwarf had heard her do it before, in some other tongue, and told her to hide it. And Aemon, he supposed. And Jon, perhaps. And now six rangers of the Night's Watch, on a ridge beyond the Wall, and whatever it was that had walked back into the trees.
+
+"What did it say?" he asked her. "Tell me. All of it. As near as you can."
+
+So she told him.
+
+She told it plainly, the way she told everything, kneeling in the snow on the ridge with Othor's arm round her, with the smoke going up behind her from the twenty dead burned on the slope. That it had asked what she was. That she had told it she was a cook. That it had said the dead belonged to the cold, and the land, and that the warm things came north every summer with their fires and their steel and did not belong here, and had built a wall to keep the cold from what was its own, and forgotten why. That it had said *we did not forget.* That it had asked who taught her to speak with its voice, and said no warm thing had done it since the singers in the trees, since before the wall. That it had told them to go back south. That it had said the cold would come, not today, not this summer, but it would come, and it would not stop at the Wall.
+
+And that it had said it would remember that she spoke with its voice, and that she was sorry for the boy.
+
+When she had finished, nobody on the ridge said anything at all.
+
+Benjen knelt in the snow in front of her and thought about it, the whole of it, slowly, the way his brother Ned thought about things in the godswood with Ice across his knees. *The cold will come. It will not stop at your wall.* He thought about the Old Bear, at Castle Black, with his dreams he told no one. He thought about the wildling villages, empty, the doors left open on the snow. He thought about nine hundred men on the Wall, holding three hundred miles. *Three for every mile,* she had written to the king. *I counted.*
+
+And he thought about the girl in front of him, who had stood on a ridge and burned twenty dead men without losing a single brother of the Watch, and then spoken to an Other in its own tongue and been answered, and been let go.
+
+"We ride for the Wall," he said. "Now. Tonight. All of us."
+
+Nobody argued.
+
+He got up, and turned, and looked down the far slope of the ridge to where Lark and Garth were waiting with the garrons in the stand of sentinels below, small and dark against the snow, with their torch lit. Both of them were standing. Both of them were staring up at the ridge, at the smoke, at the place where the light had been. He lifted his hand to them. After a moment, Lark lifted his.
+
+Behind him, he heard the girl speak again. Very small. Not to him; to Othor, he thought, whose arm was still round her.
+
+"They're all here," she was saying. "All of them. Hake, and Jafer, and Mallador, and you, and Benjen, and Lark, and Garth. All of them. Nobody went." Her voice broke. "Nobody went this time."
+
+Benjen did not turn round. He stood on the lip of the ridge with his back to her and the smoke going up past him into the grey sky, and the last torch burned out in his hand; and he thought about the words, *this time,* for a very long time after, all the long cold road south to the Wall, and did not ask her what she meant by them.
+
+He did not think she could tell him.
+
+<!-- /exchange 0085 -->
+
+<!-- session resumed at 2026-12-01T21:10:36Z | marker-id: resume:2219f21f-3f5b-4365-9f36-b53180e7b241 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

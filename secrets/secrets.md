@@ -93,6 +93,7 @@
 
 - **The wights ahead (day 59–60):** the wildling band Waymar's party found dead (Will's 'raiders', about a dozen) and others taken since, risen: about fifteen wights gathered at a deserted wildling village in a hollow a day north-east of the clearing, sitting by cold fire pits as the Others left them. Waymar Royce's wight walks among them (his face ruined, one eye pierced by the shard Will saw). Stats (GM): zombie-like — AC 8, 22 hp, slam +3 (1d6+1), Undead Fortitude, relentless, see in the dark; vulnerable to fire and (campaign ruling: radiant 'especially effective, more than fire') to radiant; immune to sleep and charm; cut hands and heads keep moving.
 - **The Others:** one or two watch from the trees at dusk; they do not fight first. They have never met a living person who speaks their tongue.
+- **Loop 2 outcome (day 59):** all twenty burned from the ridge; the watching Other (call it the Still One) spoke to her, was answered in Skroth, let the party go, and will remember her (this loop). It will tell its kind of a warm thing that does not burn and speaks their voice.
 
 ## Milestone triggers (GM-only)
 
