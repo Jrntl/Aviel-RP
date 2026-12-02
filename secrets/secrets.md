@@ -197,6 +197,7 @@
 | Cutjack Dunne | Yoren's recruit, Riverlands rapist | ch. 003 |
 | Tam and Berric | Flaming Fist men lost in her second descent into the Outer City crypts; Berric had a little boy she gave honey cakes | ch. 003 |
 | Gerta | Wildling spearwife from the Milkwater leading a fleeing band | ch. 005 |
-| Mother Rook | Old wildling woman who speaks the Old Tongue | ch. 005 |
+| Mother Rook | Old wildling woman who speaks the Old Tongue; half blind twenty winters; a faint touch of the old sight (she 'hears it in the leaves'): her guess that 'they made you… out of the morning, for the long night' is a hunch, not knowledge (adopted A1) | ch. 005 |
+| Wigg | Brother on the winch at the top of the Wall | ch. 005 |
 | Wat | Wildling boy archer in Gerta's band | ch. 005 |
 | Pip | Little girl of the Baldur's Gate orphanage whom she saved | Active Secrets |
