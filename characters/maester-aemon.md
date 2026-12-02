@@ -9,11 +9,11 @@
 
 ## Appearance
 
-Blind, ancient, frail; chain of many metals (book canon).
+Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 of the campaign; now sees with old eyes, dim at a distance (exch. 0099). Ink on the second finger.
 
 ## Motivations
 
-- **Current agenda:** shelter the girl in his tower; learn what she is; keep her tongues secret.
+- **Current agenda:** shelter the girl in his tower; learn what she is; keep her tongues, and now his own healing, out of every letter south; teach her (lessons resume after two nights in a bed); see what he can, while he can.
 
 ## Knowledge
 
@@ -29,6 +29,8 @@ Blind, ancient, frail; chain of many metals (book canon).
 | Knows | Mormont's solar, day 63 evening: Benjen's report — Royce's shattered sword; straight barefoot tracks; twenty dead in the hollow, Royce among them; she knew where and told them to burn from above; none reached the ridge; her wings of light; an Other at the trees; she answered in its tongue; her account of its words (the dead are the land's; 'we did not forget'; the cold will come and not stop at the Wall; it will remember her and that she was sorry for the boy). Mormont ordered ravens to Winterfell (for Lord Eddard) and to the King's own hand, signed by Benjen, the ridge rangers and her | Ch. 005, exch. 0093 | 2 |
 | Knows | Heard the yard fall silent, Jon laugh, the Watch roar (day 63); felt her return like spring sun; had stopped eating again in her absence; asked Clydas to bring her up with mulled wine and bread | Ch. 005, exch. 0094 | 2 |
 | Knows | Night of day 63 in his room: she fed him wine sops ('you have to *eat*'); Clydas told her he had hardly eaten; asked of the wings: 'Someone told me not to… I can't say who' (as corrected, OOC exch. 0098); she understands the Other as plainly as him ('the words are just words'; 'It sounded… old… as if it had been waiting a long time for someone to say something back'); her knees knocked; he told her the vaults hold no account of anyone who spoke with them; lessons resume after two nights in a bed; her light has 'a new door… for taking things away… poisons, sicknesses, ears… eyes'; he consented ('I should like very much to see your face. Just once. Before I die'); she would promise only to cry no more than half an hour if it failed; he laughed | Ch. 005, exch. 0096 | 2 |
+| Knows | Night of day 63–64: her *lesser restoration* lifted the clouding from his eyes; he sees with a hundred-year-old man's eyes (near things, faces, firelight clear; dim at a distance). First sights: her face ('Yes, child. I can see you'); his own old hands (ink still on the second finger); the coloured books; from the window the Wall as a faint grey ghost, and the Ice Dragon's blue eye ('That's Jon's… it points north'). 'It worked. So it doesn't count' (her half-hour promise) | Ch. 005, exch. 0099 | 2 |
+| Knows | Saw Mormont for the first time ('I'd thought you'd be taller'; 'you look exactly like a bear') and Jon (a Stark face; saw how Jon looks at her, as Egg once looked); asked Mormont to put no word of his sight in any letter — the queen (Tyrion's warning), the archmaesters, the High Septon, every lord with a blind mother or crippled son; 'She'd say yes to all of them'. Mormont agreed. Asked Jon and her to sit by the fire 'where I can see you' | Ch. 005, exch. 0099 | 2 |
 
 ## Relationship to the PC
 
@@ -39,3 +41,4 @@ Blind, ancient, frail; chain of many metals (book canon).
 | Chapter | Event or change | Cause |
 |---|---|---|
 | 003 | Ruled she stays, in his tower; Clydas to the rookery | Her warmth; the old tongue |
+| 005 | **Sees again** (dimly at a distance), after sixty-five years blind; asked Mormont to keep it out of every letter | Her *lesser restoration*, night of day 63–64 (exch. 0099) |

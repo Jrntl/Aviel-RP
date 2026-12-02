@@ -55,6 +55,8 @@
 
 **Continuity error (3), ruled CORRECT with replacement (b) (OOC, exch. 0097–0098):** in Aemon's room (exch. 0096) she said the wings were forbidden by 'the little lord' (Tyrion), and described a guardian who 'looks after me… I haven't seen him since we came to the Wall' who warned of 'a cage, or burn me'. Tyrion never knew of the wings. Replacement, agreed: *"I'm sorry," she said. "I wasn't supposed to let anyone see. Someone told me not to." She turned the cup round in her hands. "I can't say who. I'm sorry." / "Then don't," said the maester.* — the lines from 'The little lord.' through Aemon's 'No… It's not the same.' are struck; the scene resumes at 'He was quiet a long while.' Aemon learns only what Jon knows (someone told her to hide them; she won't say who). Log in chapter 005 End-of-Chapter Notes and `world/canon.md` at chapter end; the reading copy applies it.
 
+**Further slips to raise at chapter end:** (4) exch. 0099, Mormont remembers her in the yard telling Dunne 'I forgive you', and Dunne trying 'to cut her purse' — she was not in the yard (Mormont kept her in the tower, ch. 003 exch. 0059), and Dunne grabbed her by the hair and dragged her toward the trees. (5) exch. 0094 and 0099, Mormont's law 'nine days ago' — it was day 53, ten days before day 63. (6) exch. 0094 and 0099, Aemon on Egg: Betha Blackwood was of a great Riverlands house ('no name worth the having' is wrong); 'a gangling boy with a shaved head' and Aemon's 'chain half forged' at the time of the match are doubtful canon.
+
 **Ruling (exch. 0098), for the dossier at chapter end:** *lesser restoration* on Aemon's age-clouded eyes **works (a)**: the clouding lifts and he sees with a hundred-year-old man's eyes — near things, faces, firelight; dim at a distance. Precedent: it lifts what *covers or blocks* a sense (clouding, sickness, poison) but cannot regrow what is *gone*; Bran's severed spine stays beyond it.
 
 Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard. Spell slots: one 2nd-level spent (*lesser restoration*, night 63); Lay on Hands and the rest as after the long rest of night 62, less what she spent since (none on-page at the Wall).
@@ -79,7 +81,7 @@ Chapter 005 opens on the ride back to the Wall (about five days). Skip roll (exc
 | Her letter to the King asking for men (with Tyrion, going south) | 003 | active | Tyrion, Robert | 003 | |
 | Thorne's enmity; the barracks and the maester's stair | 003 | active | Thorne, Rast | 003 | |
 | Healer training with Aemon (paused beyond the Wall) | 003 | active | Aemon | 003 | Ten workweeks from day 54 |
-| Aemon's eyes and Bran's spine: can *lesser restoration* reach them? | 002 | active | Aemon, Bran | 005 | Ruled (exch. 0098): it lifts Aemon's clouding (he sees, dimly); it cannot regrow Bran's severed spine. Aemon's healing is cast, its effect not yet narrated |
+| Aemon's eyes and Bran's spine: can *lesser restoration* reach them? | 002 | active | Aemon, Bran | 005 | Ruled (exch. 0098): it lifts Aemon's clouding (he sees, dimly); it cannot regrow Bran's severed spine. Aemon sees again (exch. 0099), dimly at a distance |
 | Bran asleep at Winterfell, dreaming | 002 | active | Bran, Catelyn | 002 | |
 | The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
 | Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |
