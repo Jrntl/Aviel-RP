@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0120, 2026-12-02T20:08:07Z
-**Last saved exchange:** 120
+**Last checkpoint:** Exchange 0121, 2026-12-02T20:09:55Z
+**Last saved exchange:** 121
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.

@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0120, 2026-12-02T20:08:07Z
+- **Last checkpoint:** Exchange 0121, 2026-12-02T20:09:55Z
 - **Gaps:** none
 
 ---
@@ -1662,6 +1662,32 @@ I also caught another slip of mine in the same turn: Mormont says Tyrion sat at 
 The scene is paused in Mormont's solar, on the King's offer. She has just turned to look at Jon. Say **Continue**, or tell me which way she leans.))
 
 <!-- /exchange 0120 -->
+
+#### Exchange 0121
+<!-- exchange: 121 | id: 06435e6a-2b90-456c-990f-42bb7c490712 | kind: ooc | label: captured | sha256: ba2feba0eb42b502a12efe2f0237686e4ce078a66bc47c477ad7faa692929a66 | time: 2026-12-02T20:08:18Z -->
+
+**Player:**
+
+> ((Thorne's bad intentions seem more heavy than just saying a few words to Jon. But also, there is the lord commanders law.
+>
+> I want some interactions with Sam from his POV))
+
+**GM:**
+
+((OOC: Agreed on both.
+
+**Thorne:** you're right, a knight with his hatred doesn't stop at taunts. He also knows the Old Bear's law exactly. It hangs any man who lays a hand on her without her leave. So his next moves will be ones the law can't reach him for. He'll arrange things, and let other men take the risks. I've set out his plan in the GM-only records, so it's fixed and will play out with dice, not be made up as we go. You'll see its first signs soon, and probably before she does.
+
+**Sam:** the next turn opens from Sam's POV. That will include:
+- his first evening, when she sat down beside him with a honey cake;
+- what he makes of her, of Jon, and of the maester's new eyes;
+- what a frightened boy whom nobody bothers to watch happens to see around Castle Black.
+
+Then it goes back to the solar and her answer to the King.
+
+Say **Continue** when you're ready.))
+
+<!-- /exchange 0121 -->
 
 ---
 
