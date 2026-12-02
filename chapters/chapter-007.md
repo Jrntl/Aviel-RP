@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0129, 2026-12-02T23:15:17Z
+- **Last checkpoint:** Exchange 0130, 2026-12-02T23:30:20Z
 - **Gaps:** none
 
 ---
@@ -224,6 +224,109 @@ Ser Alliser Thorne watched her go into the forge, and drew the whetstone down hi
 <!-- /exchange 0129 -->
 
 <!-- session resumed at 2026-12-02T23:14:38Z | marker-id: resume:71380683-5f75-46c2-b152-24ac638a0673 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0130
+<!-- exchange: 130 | id: e4733a8d-3f88-4cc7-8a38-5df247e4fc9a | kind: transcribed | label: jsonl-match | sha256: 1d6defcf07233ba57deef2d5db56226213bb80acef17f68429c42f43216e0c52 | time: 2026-12-02T23:16:59Z -->
+
+**Player:**
+
+> Jon's POV when he hears all of this
+
+**GM:**
+
+**((Rolls, shown openly. Jon keeping himself from going after Morrec: d20 **1** + 2 = 3 vs DC 16. **He breaks.** How far he goes, d6 = 1: **he draws steel.** Morrec draws a knife: d20 12, needing 12+. **Yes.** Jon's sword: d20 6 + 5 = 11 vs AC 11, **hit**, 8 damage (Morrec has 11 hit points). Morrec's knife: d20 **1** + 3 = 4 vs AC 14, **miss**. They're pulled apart: d6 1, **after the first exchange**.))**
+
+---
+
+**JON**
+
+He heard it from Pyp, in the noon break, with his helm off and the sweat freezing in his hair.
+
+Pyp did not mean to tell him. Pyp did not know there was anything to tell. He came over to the rail of the practice yard where Jon was sitting with his back to the post and a heel of bread, and sat down beside him, bright and pleased the way he always was when he had a piece of news nobody else had yet.
+
+"You'll never guess," said Pyp. "The Old Bear had Morrec up this morning. Turned out every rag he owns. Noye and Hake, an hour at it. Something about the maester's sweetsleep, and Sam, and a jar. They say Sam saw him on the stair. They say there's a lock on the storeroom now, and the Old Bear's put Hake back on the tower door at night." He took a bite of Jon's bread without asking. "And Morrec's sleeping in the builders' hall from tonight, under Othell, and he's not allowed on the maester's stair. Not ever. Not for kindling. Funny, that. What would Morrec want with sweetsleep?"
+
+Jon looked at him.
+
+He did not say anything. He did not need to. He felt it arrive all at once, the way you feel the ice give under you on a frozen pond: not slowly, crack by crack, but in one piece. The maester's stair. The storeroom at the foot of it. Morrec, leaning on the armoury wall in his mild voice: *what did you promise them?* The door end of the barracks the first night at Castle Black, and the talk that had sent Jon to sit at the foot of that stair till dawn with Ghost. Rast's wager. Thorne on the Wall stair: *a bastard who's not even sworn sleeping at the bottom of it every other night.*
+
+Sweetsleep.
+
+He got up. He did not remember getting up. He was looking for Grenn.
+
+Grenn was at the far end of the yard, by the armoury door, with Sam, who was white as a candle and holding his bandaged hand. They both saw him coming. Jon saw Sam's face crumple. He saw Grenn step in front of Sam, slow and heavy, and set his feet.
+
+"Tell me," said Jon.
+
+"Jon," said Grenn. "Noye said—"
+
+"*Tell me.*"
+
+And Grenn told him. Grenn had never been able to lie to his face, not since the day in the practice yard when Jon beat him black to the elbows and then sat down beside him afterward. He told it slowly, all of it, the way Grenn told everything. Sam on the stair. *Fat lads fall down stairs, you know.* The jar. Two-thirds. Her holding it up to the candle. *He must not be able to sleep.* And then the maester's solar, and the maester saying *enough to stop the hearts of twenty men*, and the hour's search that found nothing, and her on her stool asking *who was it for?* and nobody in the room able to look at her.
+
+When Grenn finished, Jon was not in the practice yard any more.
+
+He was walking. He did not know where at first. Then he did. East, past the armoury and the old stables, toward the long sheds by the east wall where the builders kept their timber and their tar and their winches. He did not run. He walked. He thought, quite clearly, from somewhere far behind his own eyes, *this is how it happens. This is how a man throws away his life. One step and then another.* He kept walking.
+
+He heard Grenn behind him calling his name. He did not stop.
+
+Morrec was in the first shed, with three other builders, stacking pine. He saw Jon come in at the door and put down the log he was carrying, slowly. He straightened, and wiped his hands on his breeches, and looked at Jon with his sallow face mild and patient.
+
+"Lord Snow," he said.
+
+Jon stopped in front of him.
+
+"You were on her stair," said Jon. His voice did not sound like his own. It was very quiet. "With the maester's sweetsleep. Enough for twenty men."
+
+Morrec looked at him. He looked at the other builders, who had stopped stacking. He smiled, a little. Sorry. Almost kind.
+
+"The Old Bear turned my bed out this morning, Snow," he said. "Found nothing. You can ask him." He tilted his head. "Ask her, if you like. Who it was for. She asked the whole room. I heard." His voice dropped, soft, friendly, just for Jon. "Maybe she knows better than you do whose she—"
+
+Jon's sword was in his hand.
+
+He did not remember drawing it. He would never, afterward, remember drawing it. He remembered the sound of it coming out, the long hiss of steel on leather, loud in the shed. He remembered Morrec's face changing at last, the mildness going out of it like a candle blown out, and something else coming up underneath, quick and cold and very old, a convict's face. He remembered Morrec's hand going down to his boot and coming up with something short and grey.
+
+He remembered swinging.
+
+It was not a practice cut. It was not anything Ser Rodrik had ever taught him in the yard at Winterfell. It was a stroke from the shoulder, with everything in him behind it, and it took Morrec high on the left arm as he twisted away, and went through his sleeve and into the meat of the arm to the bone and out across his ribs, and there was a sound Jon would hear in the dark for a long time afterward. Blood. A great deal of it, all at once, bright on the pale sawdust of the shed floor.
+
+Morrec screamed. The knife in his other hand came round at Jon's face. Jon saw it coming, too late, and could not have moved if he'd tried. But Morrec's feet went out from under him on his own blood, and the knife went wide, past Jon's ear, and spun out of Morrec's fingers and away across the shed and clattered into the pine.
+
+Then there were hands on Jon. A great many hands. Grenn's arms round his chest from behind, crushing, pinning his elbows. A builder hanging on his sword arm. Somebody wrenching the sword out of his fingers, finger by finger, and somebody shouting, and Morrec down in the sawdust with his arm clamped to his side, screaming, and blood coming out between his fingers in a slow dark spreading pool.
+
+Jon stood in Grenn's arms and looked at it. He was breathing as if he had run a league. His hand, the empty one, was shaking.
+
+*Father,* he thought. *Father, I—*
+
+"Well," said a voice from the door of the shed. "Well, well. Lord Snow."
+
+Ser Alliser Thorne stood in the doorway with the noon sun behind him, and two of his men at his back, and his thin face perfectly composed. He looked at Jon. He looked at Morrec on the floor. He looked at the blood. And Jon, watching him, saw nothing in his face at all except a kind of quiet, long-awaited satisfaction, like a man who has walked out to his snares at dawn and found something in every one.
+
+"Drawing steel on a sworn brother," said Ser Alliser softly. "In Castle Black. Before witnesses." He stepped aside from the door. "Take him. To the ice cells. The Lord Commander will want to—"
+
+Someone pushed past him. Small, in grey wool, with a basket on her hip and a blue kerchief coming off her hair.
+
+She had come running from the forge. Jon saw that in the half of a heartbeat before he saw anything else. Her face was white and her breath was coming short and there was flour on her hands. She stopped in the doorway of the shed and looked at it all: at Jon in Grenn's arms with his empty hands, at the sword in a builder's fist dripping on the sawdust, at the knife in the pine, at Morrec on the floor in his blood.
+
+She looked at Morrec.
+
+Jon saw her understand who it was. He saw it go across her face: the solar that morning, the man between Hake and Bedwyck with his mild voice, the jar held up to the candle, *who was it for?* He saw her stand there in the door with all of it in front of her.
+
+Then she dropped her basket in the sawdust, and went down on her knees beside Morrec in his blood, and put her two floury hands over the wound in his arm.
+
+The light came. Rose and gold, pouring out of her palms into him, lighting the whole dim shed so that every builder in it threw a shadow on the wall. Morrec stopped screaming. He stared up at her. His face had gone the colour of tallow, and his eyes were enormous, and he stared at her the way Jon had once seen a hare stare at a lantern.
+
+She did not look at him. She was looking at the wound under her hands, closing, the way she looked at bread rising. Her lips were moving. Jon could not hear what she was saying. He thought it might be *there*, *there*, *there*, over and over, the way you say it to a child.
+
+Nobody in the shed moved. Not the builders. Not Grenn. Not Thorne's men in the doorway. Not Ser Alliser himself, standing just inside the door with his hand half raised and his mouth a little open, as if he had forgotten what he had been going to say.
+
+Jon stood in Grenn's arms with his hands shaking, and watched her heal the man he had tried to kill, the man who had meant to do something to her in the dark that Jon could not even let himself think the shape of. She was kneeling in Morrec's blood, with it soaking into Lady Stark's grey wool to the knees.
+
+And then Hake was in the doorway, and Bedwyck, and behind them, coming across the yard with his raven on his shoulder and his face like the end of the world, the Old Bear.
+
+<!-- /exchange 0130 -->
+
+<!-- session resumed at 2026-12-02T23:29:44Z | marker-id: resume:4e38613f-d9f7-4aff-96a0-23212f502f49 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
