@@ -51,6 +51,8 @@
 
 **To raise OOC at chapter end:** (1) exch. 0091, Mother Rook 'hears it in the leaves' that the trees made her for the long night — a near-reveal of a GM-only truth through an invented channel (she has a touch of the old sight?); rule adopt or soften. (2) exch. 0091, Lay on Hands: she said she lacked enough to cure two more children's fevers; her pool is 25 (5 per disease) — either she poured most into the baby's starved body, or it under-used her ability.
 
+**Continuity error, player ruled CORRECT (OOC after exch. 0096):** in Aemon's room she said the wings were forbidden by 'the little lord' (Aemon: 'The little lord.'), then described a guardian who 'looks after me… I haven't seen him since we came to the Wall' and warned of 'a cage, or burn me'. 'The little lord' is Tyrion; he never knew of the wings and gave no such warning. The warning about what she is came from Hesperiel (exch. 0002: 'don't tell them what she is or about him'; exch. 0022: 'They'd take you apart'). Replacement wording proposed to the player, awaiting confirmation; do not build on the struck lines. Log in chapter 005 End-of-Chapter Notes and `world/canon.md` at chapter end. Also pending: the *lesser restoration* ruling on Aemon's eyes (exch. 0096).
+
 Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard.
 
 ## Pending Player Decision
