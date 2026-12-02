@@ -9,6 +9,11 @@
 
 Ranger in Benjen's party; sour, stringy, squints; distrusts 'witches' (original)
 
+## Motivations
+
+- **Current agenda:** No longer calls her a witch.
+- **Agenda last updated:** Ch 005 end, day 64
+
 ## Knowledge
 
 | Knows / suspects / believes | Detail | How and when learned | Loop |

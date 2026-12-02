@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
-**Last chapter played:** Chapter 005 (in progress); Chapter 004 *This Time* closed
+**Last chapter played:** Chapter 005 *You Brought Us Home* (title proposed), closing
 **Last checkpoint:** Exchange 0102, 2026-12-02T14:09:22Z
 **Last saved exchange:** 102
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 3rd day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 4th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
 - **Campaign day:** 64
-- **Time of day:** afternoon
+- **Time of day:** afternoon (chapter end)
 
 ## Current Location
 
@@ -39,15 +39,11 @@
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Kneeling by Aemon's chair, her hands over his eyes, *lesser restoration* going in; exhaustion 0 | 2nd-level slot spent |
-| Maester Aemon | In his chair by the fire; consented; laughed for the first time on-page | Thin; had stopped eating; ate two sops |
-| Clydas | In the rookery above | Saw her hold a cup straight off the coals bare-handed |
-| Jon, Ghost | At the foot of the maester's stair, sword across his knees | Carried her up with her leave ('Yes, please'); she kissed his cheek at the door |
-| Hake | On the bench outside the tower door | Witness to her leave |
+| Aviel | Asleep in her room below Aemon's since dawn (sent to bed: 'one night in a bed… I said two'); unhurt; exhaustion 0 | One 2nd-level slot spent (night 63) |
 
 ## Current Situation
 
-**Loop 2**, night of day 63 (past midnight), Castle Black. The ranging came home early, all eight alive; the reunion kiss in the yard; Benjen's report in Mormont's solar (wings, the Other, its words); Mormont is sending ravens to Winterfell and to the King's own hand, signed by Benjen, the ridge rangers and her. She fell asleep on Jon's shoulder on the tower bench; Jon carried her up the stair with her leave. In the barracks, unnamed voices stirred resentment ('Rast's down off the ice in three days'); Grenn heard and has not decided whom to tell. In Aemon's room she fed him sops, told him the Other's speech is 'just words', and offered her new light (*lesser restoration*) for his eyes; he consented ('I should like very much to see your face. Just once'); she promised to cry no more than half an hour if it fails. **Ruled (a): it works** — not yet narrated. Only she remembers loop 1.
+**Loop 2**, chapter 005 closed at day 64, afternoon, Castle Black. The ranging is home, all eight alive. The yard kiss; Benjen's report; Mormont's ravens (signed by her) flew at first light. Her light restored Aemon's sight (night 63–64); at his asking Mormont keeps it out of every letter. At dawn she took Aemon up the Wall to see the sunrise and held Jon's hand; Jon is back chipping ice off the Wall stair (until about day 70). She is asleep. Unknown to her: the barracks talk, Thorne's new question ('what she promised them'), Grenn's report to Noye (Rast to Noye's bellows from day 66; Grenn to share Jon's watch at the stair). Healer lessons resume after two nights in a bed (about day 66). Only she remembers loop 1.
 
 **Player steering for the reunion with Jon (exch. 0089):** when she next sees Jon she is so overwhelmed and happy that she forgets to be shy and kisses him boldly and deeply without thinking, and only then goes shy.
 
@@ -77,7 +73,7 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-Chapter 005 opens on the ride back to the Wall (about five days). Skip roll (exch. 0088): beyond the Wall with the Others aware of her, several days, 80% (danger column); d100 66 — event; type d4 (1 weather, 2 wildlings, 3 straggling dead, 4 a weirwood grove) = 2: a wildling band, day 61 midday. Exhaustion falls a level with each night's long rest (night 59: 3→2; night 60: 2→1).
+Chapter 006 opens at Castle Black on day 64 or after, as the player chooses (she wakes; the first night Grenn takes Jon's place at the foot of the stair; Rast comes down day 66; Healer lessons resume).
 
 ## Thread Register
 
@@ -86,20 +82,22 @@ Chapter 005 opens on the ride back to the Wall (about five days). Skip roll (exc
 | Thread | Opened in | Status (active / dormant) | Key characters | Last touched | Notes |
 |--------|-----------|---------------------------|----------------|--------------|-------|
 | Her death in Faerûn | 001 | active | Aviel | 003 | Fragments: the cellar, a child on the stairs, a light; a man's face she knew (Dunne's, ch. 003) |
-| Return by Death: she died and woke in the tunnel; the roots stop her telling | 004 | active | Aviel | 004 | She does not know if she will wake again |
+| Return by Death: she died and woke in the tunnel; the roots stop her telling | 004 | active | Aviel, Jon | 005 | She does not know if she will wake again |
 | Hesperiel's silence since the Wall; his warnings | 001 | active | Hesperiel | 003 | Absent at and beyond the Wall |
-| The Other who spoke to her ('the cold will come') | 004 | active | an Other | 004 | It will remember her; she speaks its tongue and knows it now |
-| The rangers saw her wings and heard her speak like cracking ice; 'Nobody went this time' | 004 | active | Benjen and his rangers | 004 | |
-| Her oath to Mormont (obey Benjen) and her promise to Jon to come back | 003 | active | Mormont, Jon | 004 | Both kept so far |
-| Jon and the vows | 002 | active | Jon, Benjen | 003 | Benjen: 'Can you say them with her watching?' |
+| The Other who spoke to her ('the cold will come') | 004 | active | an Other | 005 | It will remember her; she speaks its tongue and knows it now |
+| The rangers saw her wings and heard her speak like cracking ice; 'Nobody went this time' | 004 | active | Benjen and his rangers, Mormont, Aemon, Jon | 005 | |
+| Jon and the vows | 002 | active | Jon, Benjen, Aemon | 005 | Benjen: 'Can you say them with her watching?'; the yard kiss; Aemon: 'Before another year is out… you'll kneel in the grove and say them' — 'Yes, Maester'; her promise to Lady Catelyn not to make it harder |
 | Her letter to the King asking for men (with Tyrion, going south) | 003 | active | Tyrion, Robert | 003 | |
 | Thorne's enmity; the barracks and the maester's stair | 003 | active | Thorne, Rast | 003 | |
-| Healer training with Aemon (paused beyond the Wall) | 003 | active | Aemon | 003 | Ten workweeks from day 54 |
-| Aemon's eyes and Bran's spine: can *lesser restoration* reach them? | 002 | active | Aemon, Bran | 005 | Ruled (exch. 0098): it lifts Aemon's clouding (he sees, dimly); it cannot regrow Bran's severed spine. Aemon sees again (exch. 0099), dimly at a distance |
+| Healer training with Aemon | 003 | active | Aemon | 005 | Ten workweeks from day 54; paused days 55–63; resumes after two nights in a bed (about day 66) |
 | Bran asleep at Winterfell, dreaming | 002 | active | Bran, Catelyn | 002 | |
 | The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
 | Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |
 | Theon's grudge | 002 | dormant | Theon | 002 | |
+| Aemon sees again; Mormont keeps it out of every letter (the queen, the archmaesters, the High Septon, every lord would want her) | 005 | active | Aemon, Mormont | 005 | She heard Aemon's reasons |
+| Mormont's letters of the dead and an Other, to Winterfell and the King's own hand, with her name under his | 005 | active | Mormont, Robert, Robb | 005 | Flew at first light day 64 |
+| Gerta's band and Mother Rook (the true tongue), gone west | 005 | dormant | Gerta, Mother Rook | 005 | |
+| Grenn, Othor, Lark and the ranging men: friendships (player steering, exch. 0101) | 005 | active | Grenn, Othor, Lark, Hake, Jafer, Mallador, Garth | 005 | |
 | The King's standing offer ('send a raven to me') | 002 | active | Robert | 003 | |
 
 ## Resolved Threads
@@ -112,6 +110,8 @@ Chapter 005 opens on the ride back to the Wall (about five days). Skip roll (exc
 | Bran's climb (her promised secret) | 002 | 002 | He fell; she healed his body |
 | Ned south as Hand; Jon to the Wall | 002 | 003 | Both done |
 | The search for Waymar Royce | 003 | 004 | Found and burned (loop 2) |
+| Her oath to Mormont (obey Benjen) and her promise to Jon to come back | 003 | 005 | Both kept: all eight home, day 63 |
+| Aemon's eyes: can *lesser restoration* reach them? | 002 | 005 | Yes: he sees, dimly at a distance (ruling a). Bran's severed spine stays beyond it (she does not yet know) |
 
 ## Wider Realm (as commonly known)
 

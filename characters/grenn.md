@@ -12,7 +12,8 @@ Big, slow, loyal (canon)
 
 ## Motivations
 
-- **Current agenda:** per book canon.
+- **Current agenda:** Keep his ears open; report to Noye, not Jon; take turns with Jon at the foot of the maester's stair, every other night ('his own idea').
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 

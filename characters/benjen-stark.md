@@ -21,8 +21,8 @@ Wry, direct.
 
 ## Motivations
 
-- **Current agenda:** Bring the ranging home (about day 63); report to Mormont the dead, the Other, and her; what an Other means to the Watch.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** Rest his rangers; press Mormont on what an Other at the Wall means (more men, the Great Ranging's question); keep his eye on Jon and on her; he cannot see the end of this one ('He'll swear the oath… And then what?').
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 

@@ -12,7 +12,8 @@ Big ears, quick tongue (canon)
 
 ## Motivations
 
-- **Current agenda:** per book canon.
+- **Current agenda:** Mimicry and jokes; Jon's friend; uneasy at the door end's talk.
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 

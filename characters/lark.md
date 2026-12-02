@@ -9,6 +9,11 @@
 
 Youngest ranger in Benjen's party, seventeen, from Oldtown; whistles beautifully; on the Wall a year and a half for stealing a septon's goose (original)
 
+## Motivations
+
+- **Current agenda:** In love with her, and glad she is happy; whistles at Castle Black.
+- **Agenda last updated:** Ch 005 end, day 64
+
 ## Knowledge
 
 | Knows / suspects / believes | Detail | How and when learned | Loop |

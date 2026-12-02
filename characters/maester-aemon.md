@@ -13,7 +13,8 @@ Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 
 
 ## Motivations
 
-- **Current agenda:** shelter the girl in his tower; learn what she is; keep her tongues, and now his own healing, out of every letter south; teach her (lessons resume after two nights in a bed); see what he can, while he can.
+- **Current agenda:** Shelter her; resume her Healer lessons after two nights in a bed; keep her tongues and his own healing out of every letter south; see what he can while he can; decide what to say to Jon before the vows (he thinks of Egg).
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 

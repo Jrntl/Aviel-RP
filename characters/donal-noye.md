@@ -12,7 +12,8 @@ One-armed, broad (canon)
 
 ## Motivations
 
-- **Current agenda:** per book canon.
+- **Current agenda:** Ask the Old Bear for Rast at his bellows from day 66; Grenn to share Jon's watch at the stair; watch the door end of the barracks; suspects Thorne.
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 

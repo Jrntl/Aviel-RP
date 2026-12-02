@@ -5,6 +5,11 @@
 - **Status:** Alive
 - **First appeared:** Chapter 003
 
+## Motivations
+
+- **Current agenda:** Serve Aemon; the ravens; keep his counsel (he saw her hold a cup off the coals bare-handed).
+- **Agenda last updated:** Ch 005 end, day 64
+
 ## Knowledge
 
 | Knows / suspects / believes | Detail | How and when learned | Loop |

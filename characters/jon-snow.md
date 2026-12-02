@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black (recruit)
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 003
+- **Last appeared:** Chapter 005
 
 ## Appearance
 
@@ -26,8 +26,8 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** Training under Thorne; friends with Grenn and the recruits; waiting for her to come back from beyond the Wall; the vows in a year.
-- **Agenda last updated:** Ch 001 end, day 4
+- **Current agenda:** Training under Thorne; chipping ice off the Wall stair until about day 70 (caught on the Wall at night looking for the ranging); keeps watch at the foot of the maester's stair at night (now alternating with Grenn, by Noye's design); in love with her before the whole Watch; the vows 'before another year is out' (Aemon) — he answered 'Yes, Maester', but they no longer sound the same to him.
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Loyalties and Allegiances
 
