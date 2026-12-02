@@ -23,5 +23,6 @@
 | Knows | Night of day 63: warmed the wine three times; came down for her; heard her give Jon leave to carry her ('Yes, please'); told her Aemon had hardly eaten; saw her take a cup that had stood in the coals bare-handed and hold it under her chin ('Oh, that's *lovely*') without flinching; heard Aemon laugh from the rookery | Ch. 005, exch. 0096 | 2 |
 | Knows | Night of day 63–64: Aemon can see (he looked at Clydas for the first time in twenty years: 'balder than he'd pictured'); ran down to have Jon fetch Mormont | Ch. 005, exch. 0099 | 2 |
 | Knows | Dawn day 64: protested the Wall ('it's seven hundred feet'); noon: brought Aemon into the common hall on his arm | Ch. 005, exch. 0100 | 2 |
+| Knows | Day 66 noon: found Aemon and her on their knees over a row of plants (he smiled) | Ch. 006, exch. 0110 | 2 |
 
 - **Note:** the day-64 hall talk credits him with 'he can read… he cried' and with seeing 'the light under the door' (exch. 0100). He was up in the rookery when she laid her hands on Aemon's eyes (0096), so the light under the door is hall rumour, not his knowledge; whether the rest came from him is not on-page (Mormont calls him 'a clam', 0099).

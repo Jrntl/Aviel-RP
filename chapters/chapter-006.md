@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0109, 2026-12-02T17:22:30Z
+- **Last checkpoint:** Exchange 0110, 2026-12-02T17:45:52Z
 - **Gaps:** none
 
 ---
@@ -540,6 +540,187 @@ Across the yard, slowly, someone closed the barracks door.
 <!-- /exchange 0109 -->
 
 <!-- session resumed at 2026-12-02T17:21:46Z | marker-id: resume:93918e9f-36b4-495e-8033-daa4b12ff10f | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0110
+<!-- exchange: 110 | id: e4f7160e-e494-463f-ad52-e414ae2b2ad3 | kind: transcribed | label: jsonl-match | sha256: feca332d81000a678064f252114ac3f6c1f53a2bf85416d5aa545e2eae6a7c80 | time: 2026-12-02T17:23:46Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**RAST**
+
+They let him down off the ice on the twelfth day, in the morning, with his hands cracked open across the knuckles and his face burned raw by the wind, and the first thing he saw at the bottom of the Wall stair was the one-armed smith.
+
+Rast stopped on the last landing. He had been looking forward to the bottom of that stair for twelve days. He had thought about it every morning when they sent him up with his pick, and every evening when they let him down, numb to the hips, to eat and sleep and go up again. He had thought about the hall, and a fire, and a full night's sleep, and Ser Alliser saying *well, lad,* in that dry way of his that meant he was pleased with you.
+
+He had not thought about Donal Noye standing at the foot of the stair with his one arm folded over his leather apron, waiting for him.
+
+"Rast," said Noye.
+
+"Smith."
+
+"You're mine," said Noye. "From now. A moon. You'll work my bellows from first light to the supper bell, and you'll sleep in the forge loft where it's warm, and you'll eat when I tell you." He unfolded his arm. "Lord Commander's orders. Come on."
+
+Rast stood on the bottom step and stared at him.
+
+"Ser Alliser—"
+
+"Ser Alliser can take it up with the Lord Commander," said Noye. "Come on."
+
+There was nothing to do but go. Rast went. He went across the yard behind the smith's broad back with his cracked hands balled in his sleeves, and his face burning worse than the wind had ever made it burn, because men were looking. Brothers by the woodpile. Recruits at the practice yard rail. They knew. They all knew what it meant, a man taken off the ice and put straight to the forge under the smith's eye. It meant somebody had said something.
+
+He knew who it was for, too.
+
+He had been on the stair when the horn blew, four days ago. Halfway up, chipping, a hundred feet below the Stark bastard. He had come down the stair at the horn like everyone else, slipping and cursing, because it was rangers and nobody stayed on the Wall when rangers came in. He had stood at the edge of the yard with his pick in his hand and watched her run across the frozen mud to Lord Snow, and seen what she did when she got there.
+
+He had laughed, like the rest of them. He hadn't been able to help it. Something about her face afterward, when she saw them all. He had laughed, and then he had stopped laughing and stood there with his pick and watched the bastard put his head back and laugh at the sky with her hiding in his doublet, and something had come up in Rast's throat like sick.
+
+He thought about the first day she served in the hall. He had sneered at her over the bread basket, the way he sneered at everything, because that was how you got by in a place like this. And she had smiled at him. Right at him, with her whole face, as if he'd done something to deserve it. And the sneer had fallen off his face before he knew it was going, like a mask with the string cut, and he had sat there with his mouth open and his bread in his hand and two hundred men watching, and hated her for it from that day on.
+
+He had wagered on the stair because of that. He knew it, a little, somewhere. He did not look at it.
+
+They had kept him on the ice twelve days for it. And the bastard got the girl.
+
+And now Rast got the smith.
+
+The forge was hot and red and stank of coal. Noye pointed at the great leather bellows by the hearth and went back to his anvil without another word, and Rast took hold of the handles and pumped, and the fire roared up white. He worked the bellows. He did not think about anything. Ser Alliser's men had come up the stair the evening before last, two of them, while he was coming down. They had walked past him going the other way and one of them had said, without turning his head, very quietly: *Ask yourself what she promised them, Rast. The Others. Ask yourself why they let her walk away.*
+
+He had not understood it then. He was not sure he understood it now.
+
+He worked the bellows, and watched the fire go white and red and white, and thought about it.
+
+---
+
+**AEMON**
+
+"That one," he said. "No. The other one."
+
+The girl held up the second bundle. Grey-green, dry, crumbling at the edges, smelling faintly of a cellar.
+
+"That's the one for wounds," she said. "The grey moss. You pack it in, and it stops the bleeding, and the wound doesn't go bad."
+
+"And this one?"
+
+She held up the first bundle. It was nearly the same. Nearly. He had to bring it right up to his face, a hand's breadth from his eyes, and turn it in the window light, before he could see the difference: a faint yellow at the tips, as though something had breathed on it.
+
+"That's the one that makes you sick," said the girl, triumphant. "It looks the same. But it's yellow at the ends. You mustn't ever put it in a wound, or the man gets a fever and his jaw goes stiff."
+
+"Good," said Maester Aemon, and was astonished to find his eyes stinging.
+
+He had taught this lesson perhaps a hundred times, to a hundred stewards and novices, in this same chair, by touch and smell alone. He had never once seen the moss. He had known it was grey-green because the books said so. He had known about the yellow tips because his own master had told him at the Citadel eighty years ago, and he had remembered it, as he remembered everything, without seeing it. Now he held it in front of his face in the thin morning light and saw it. Grey-green. Yellow at the tips. Exactly as his master had said.
+
+And beyond it, a little out of focus, the girl's face, with her tongue between her teeth in concentration and a smear of moss dust on her nose.
+
+"Again," he said. "From the beginning. All twelve. And this time tell me what each one is called in High Valyrian."
+
+"I don't *know* what they're called in High Valyrian, Maester. You only told me once."
+
+"Then you'll guess," said Maester Aemon, "and I'll tell you how wrong you are. Begin."
+
+They worked through the morning. She guessed most of them wrong. She did not seem to mind; she laughed every time, and said the right word after him three times under her breath, and twice she remembered it the next time round. Clydas brought up bread and broth at noon and found them with every plant in the room laid out across the floor in a long row, and the maester on his knees beside it with his nose an inch from a sprig of dried hemlock, and the girl on her knees opposite him saying *conium, conium, conium.*
+
+Clydas looked at them. Then he put the tray down on the only bare corner of the table and went out without a word. But Aemon, who could see now, saw that he was smiling.
+
+---
+
+**BENJEN**
+
+He had expected a dozen men.
+
+The Old Bear had told him the night before, in his solar, with his raven on his shoulder: *I want every ranger who goes beyond the Wall to hear what she has to say. You'll stand by her. They'll listen if you do.* And Benjen had gone round the rangers' tables at supper and told them: the yard by the armoury, an hour past noon tomorrow. The girl will tell you about the dead. Come and listen. He had expected the men of his ranging, who would come because they loved her now, all six of them. A few more who would come because the First Ranger asked. Perhaps a dozen.
+
+There were more than fifty.
+
+They stood in a rough half-ring in the cleared space before the armoury, stamping in the cold, rangers and builders and stewards and recruits from the practice yard, with more on the steps and along the wall and leaning out of the windows above. Othor was in the front with his arms folded like a wall. Lark beside him. Hake and Jafer and Mallador and Garth. Old Dywen with his wooden teeth, and Black Jack Bulwer, and Bedwyck. Grenn and Pyp and the Stark boy's other friends, at the back, craning. And at the edges, in ones and twos, men Benjen knew less well, men from the door end of the barracks. They stood with their arms folded and their faces closed, the way men stand at a hanging.
+
+And in the middle, on a mounting block, because otherwise nobody past the front row would have seen her at all, the girl.
+
+She stood up on the block in her grey cloak with her hood back and her braid down her back, looking out at fifty men of the Night's Watch, and went white. Then red. Then white again.
+
+Benjen stood at her elbow and waited.
+
+She drew a deep breath. She squared her small shoulders. She lifted her chin.
+
+"*RIGHT!*" she bellowed.
+
+It came out about as loud as a sparrow. A sparrow that had been practising. Fifty men stared at her. Then somebody in the second row snorted, and somebody else laughed, and in a moment the whole half-ring was laughing. Not cruelly. The way men laugh when a child picks up a sword twice its length and tries to swing it.
+
+The girl went scarlet. She looked down at Benjen with her eyes enormous.
+
+"Sergeant Brask could do it," she whispered. "He could make the windows shake."
+
+"Don't shout," said Benjen quietly. "Just tell them."
+
+She looked at him a moment longer. Then she looked out at the men again. She didn't shout. She just told them.
+
+She told them about the dead. Not the way a septon tells a sermon or a singer tells a tale. The way a cook tells her scullions how to gut a fish: plainly, in order, step by step, as if there were nothing strange in it at all. The dead don't tire. They don't feel pain, so don't wait for them to fall down from a wound; they won't. They want you in the middle, so they can get round you; never go down among them. Fight from high ground. Fight by day if you can. Fire is best, oil and fire, from above, upwind. If you cut one, cut off the hand that holds you, because they don't let go. And if you cut off the hand, step on it, because it keeps crawling.
+
+Somebody near the back laughed nervously at that. Nobody joined him.
+
+"And burn your own," said the girl. "Your own dead. Every man who dies beyond the Wall, or here, or anywhere. Burn him before he's cold. Don't bury him and don't leave him. Sergeant Brask said the worst thing that ever happened to the Flaming Fist was when they buried their own in the crypts with honour, and then had to go down and fight them." She looked round at them, very seriously. "It's not unkind. It's the kindest thing you can do. So they can't be made to get up."
+
+The yard had gone very quiet.
+
+Benjen looked at the faces. At Othor and Hake and the others of his ranging, who had seen it, and were nodding slowly. At the older rangers, who hadn't, and were frowning, but listening. At the recruits at the back with their mouths open. He had stood in this yard a hundred times while some old ranger told the green boys about wildlings and snow and how to keep your toes. He had never once heard it this quiet.
+
+Then a voice came from the edge of the ring, from the armoury side, where the men from the door end of the barracks stood in their ones and twos.
+
+"And what did you promise them?"
+
+Every head turned.
+
+It was a man Benjen knew by sight and name only: Morrec, a sallow, narrow-faced builder with a broken nose who had come up from Oldtown on a convict ship three winters back and never once, to Benjen's knowledge, gone beyond the Wall. He was leaning against the armoury wall with his arms folded. He did not look angry. He looked mild, and interested, like a man asking the price of a horse.
+
+"The Others," said Morrec. "On the ridge. Eight thousand years they've not let a living man walk away. That's what the old rangers say, isn't it, Dywen? And then they let eight." He shrugged. "Seems to me a man might want to know what she said to them. In their own tongue. That none of you lot could understand." He looked up at the girl on her block. "What did you promise them, girl?"
+
+There was a murmur. It went round the ring like wind going through grass. Benjen saw men glance at each other. He saw some of them look at the girl, quickly, and away.
+
+He opened his mouth.
+
+But she answered first. She stood on her mounting block and looked at Morrec with her head on one side, the way she looked at the maester when he asked her the name of a herb, and her face had nothing in it at all except puzzlement.
+
+"Nothing," she said.
+
+Morrec smiled. "Nothing."
+
+"It didn't ask me for anything," said the girl. "It only talked. It said the dead were the land's, and the warm things come north every summer and built a wall and forgot why. And it said to go back. And it said it would remember that I spoke with its voice, and that I was sorry for the boy." She frowned. "Why would I promise it anything? It made those poor people get up. It made a little boy with no shoes come up the hill at me. I wouldn't promise it a cup of water."
+
+The murmur stopped.
+
+"Then why'd it let you go?" said Morrec. Still mild.
+
+"I don't know," said the girl. Honestly, plainly, the way she said everything. "I've thought and thought. I think—" She stopped. "I think maybe nobody had talked to it in a long time. Properly. Like a person. And I did, because Cook said you always answer people properly. And it didn't know what to do about that." She looked down at Benjen, suddenly uncertain. "But I don't know. I'm only a cook."
+
+Benjen stepped forward, then, before the silence could turn into anything else.
+
+"Every man of my ranging was on that ridge or below it," he said. He did not raise his voice. He did not need to; the yard was quiet enough to hear a man breathe. "I stood beside her. I heard every word that came out of her mouth, in its tongue and in ours. She promised it nothing. She asked it nothing. She told it her name, and that she was a cook, and that she was sorry for a dead child. And then it went away, and we came home. All of us." He looked at Morrec. "If any man here has a question about what happened on that ridge, he can bring it to me. Or to the Lord Commander. Not to her."
+
+"I'll stand to that," said Hake, from the front. His one eye was hard.
+
+"And me," said Othor. He didn't unfold his arms.
+
+Morrec looked at them. Then he shrugged again, the same mild shrug, and pushed himself off the armoury wall.
+
+"Only asking, First Ranger," he said. "A man's allowed to ask." And he went off across the yard toward the barracks with his hands in his sleeves, unhurried, and two or three of the others from the door end drifted after him.
+
+The girl stood on her block looking after them, with her face puzzled and a little hurt, as if someone had pushed past her in a market without saying sorry.
+
+Benjen looked the other way. Toward the armoury door.
+
+Ser Alliser Thorne was standing in it. He had been there, Benjen thought, the whole time. Leaning in the doorway in the shadow with his arms folded, watching the yard. His face was perfectly still. He did not look at Morrec, going. He did not look at Benjen. He was looking at the girl on her mounting block.
+
+He was smiling very slightly. It was the smile of a man who has planted something and come back to find it has come up.
+
+Then he saw Benjen looking, and the smile went away, and he turned and went back into the dark of the armoury.
+
+Benjen stood in the cold yard with fifty men round him and the girl at his elbow, and thought: *That didn't start with Morrec.*
+
+<!-- /exchange 0110 -->
+
+<!-- session resumed at 2026-12-02T17:45:07Z | marker-id: resume:41009890-336c-4b5b-96d1-c6c52d0d4888 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

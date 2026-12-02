@@ -20,5 +20,6 @@
 | Knows | Sent to chip ice on the Wall 'a fortnight' for wagering on the maester's stair (the sentence ran twelve days: he comes down day 66, ch. 005 A5) | Ch. 003, exch. 0064 | 1 |
 | Knows | Arrival; Mormont's decree; her smile at the pot made his sneer fall 'like a mask' | Ch. 003, exch. 0058–0062 | 1 |
 | Knows | Day 63, late afternoon (he came down the Wall stair at the horn, like Jon): Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; nobody else laughed, 'Not even Rast', until Dywen: 'Reckon that's one oath he'll have trouble with'; then the yard laughed | Ch. 005, exch. 0092 (A5) | 2 |
+| Knows | Day 66 morning: let down off the ice after twelve days; Noye took him to the forge bellows for a moon by the Lord Commander's order, sleeping in the forge loft; men saw. On the stair the evening of day 64 two of Thorne's men told him: 'Ask yourself what she promised them, Rast. The Others' | Ch. 006, exch. 0110 | 2 |
 
 - **Does not know:** that the door-end talkers in the barracks used his name ('Rast's down off the ice in three days… he'll have a few more [things to say about that stair] now'); that Noye means to ask the Old Bear for him at the bellows

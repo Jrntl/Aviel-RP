@@ -76,4 +76,5 @@
 | Mother Rook | mother-rook.md | Free folk | Alive | 005 | 005 | Original |
 | Lida | lida.md | Free folk | Alive | 005 | 005 | Original |
 | Wat | wat.md | Free folk | Alive | 005 | 005 | Original |
+| Morrec | morrec.md | Night's Watch (builder) | Alive | 006 | 006 | Original |
 | Wigg | wigg.md | Night's Watch (winch) | Alive | 005 | 005 | Original |
