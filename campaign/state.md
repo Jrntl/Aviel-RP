@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
-**Last chapter played:** Chapter 006 *A Lamp in the Window* (closed 2026-12-02)
+**Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
 **Last checkpoint:** Exchange 0128, 2026-12-02T21:48:58Z
 **Last saved exchange:** 128
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 28th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 29th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 88
-- **Time of day:** night (chapter end)
+- **Campaign day:** 89
+- **Time of day:** first light
 
 ## Current Location
 
@@ -39,7 +39,7 @@
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Gone up to bed after walking Sam to the barracks (night 88); unhurt; exhaustion 0 | Means to tell Aemon in the morning that someone took sweetsleep |
+| Aviel | Waking in her room below Aemon's, day 89; unhurt; exhaustion 0; full slots and Lay on Hands | Means to tell Aemon that someone took sweetsleep |
 | Grenn | On the step (his night) | Will tell Noye at first light |
 | Sam | Awake on his pallet in the barracks | Morrec's threat |
 
