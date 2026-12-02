@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0098, 2026-12-02T04:10:30Z
+- **Last checkpoint:** Exchange 0099, 2026-12-02T11:17:27Z
 - **Gaps:** none
 
 ---
@@ -1387,6 +1387,283 @@ I've logged it as a continuity error you've ruled **correct**. The transcript st
 Say **Continue** and I'll write the moment he opens his eyes.))
 
 <!-- /exchange 0098 -->
+
+#### Exchange 0099
+<!-- exchange: 99 | id: 13428728-8471-4bf3-9311-a669f0db8f7c | kind: transcribed | label: captured | sha256: 1744185e2d3a2ced504c7b8a71e02dd76d92c161eb723e4920b240aedbe4d289 | time: 2026-12-02T04:12:41Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AEMON**
+
+It came the way morning comes.
+
+He had told her once, on this rug, that the dark had come on him slowly, the way evening comes, so slowly that a man doesn't notice until he goes to read and can't find the page. He had not thought about the other half of that. He had never let himself. It had been sixty-five years, and in all that time it had not crossed his mind that the dark might lift the same way, that there could be a morning at the end of it.
+
+Her hands were on his eyes. The warmth went in under the lids, and it was not like the first time. The first time, the night she came, her light had poured into him and gone round and round in the dark behind his eyes like water looking for a drain, and found none, and run out of her, and she had wept. This was different. This had a shape. He felt it go in and *take hold* of something, the way a woman takes the edge of a cloth that has been lying over a table for a very long time, and lift.
+
+The black went grey.
+
+He felt his breath stop. He did not move. He did not dare. Her palms were still over his eyes, so that there was nothing to see but the inside of her hands. And the inside of her hands was *red*. A deep warm red, the red of firelight through skin, with the darker lines of her fingers across it, and at the edges, where her fingers did not quite meet, gold. Thin bright threads of gold. He had forgotten red. He had forgotten that it was a thing a man could see. He had known it for sixty-five years as a word in books, *red, rubrum, the colour of blood and of fire and of the dragon on the banners*, and he had forgotten, completely, that it was a thing you could *see.*
+
+"Maester?" Her voice was very small. "I don't know if it's done. I can't feel anything more to take. Shall I—may I take my hands away?"
+
+He could not speak. He nodded.
+
+She took her hands away.
+
+Light came in at him, enormous and soft and blurred, gold and rose and moving. He shut his eyes against it at once, like a child, and sat there in his chair with the fire on his face and his hands knotted on his staff, breathing like a man who has run up a stair. Behind his lids it was not black. It was red, still, red and gold, and the shapes of the light swam there, and did not go away.
+
+He opened his eyes again. Slowly.
+
+And there she was.
+
+She was very close. She was kneeling up on the rug in front of his chair with her hands held a little way off from his face, as though she did not know where to put them, and her face was a hand's breadth from his. It swam, at first. It would not hold still. Then it did, a little, the way a reflection in a basin steadies when the water stops moving, and he saw her.
+
+He had been told. He had heard the men. He had heard what the brothers called her in the yard when they thought he was out of earshot, which was never: *the Maiden come down out of the glass.* He had heard Jeor, gruff and uneasy, say *she's too beautiful by half, Aemon, it'll make trouble,* and Benjen Stark say *you'll not have seen anything like her, Maester; beg pardon; I meant—* and stop. He had thought he understood them. He had thought they were men a long way from women, and very cold, and that any girl with a warm voice would look like a goddess to them by the second winter.
+
+He had not understood anything.
+
+Her face was small, and pale as new cream, and shaped like a heart; and her hair came down round it in a great loosened tumble, half out of its braid, a colour he had no name for, rose and gold together, like the sky in the east at the very edge of dawn. Her eyes were gold. Not brown, not amber, not hazel catching the light. *Gold,* like a new coin. And they were lit from inside: two small steady lamps, burning, shining on the wet of her cheeks, which were running with tears. Her mouth was open a little. She was holding her breath. She was looking at him the way a child looks at a cake it has just taken from the oven, not daring to believe it has risen.
+
+She was the most beautiful living thing he had ever seen.
+
+He had seen a great many beautiful things. He had been born a prince of the blood of the dragon, in a house famous for its beauty. He had seen his mother's face, and his sisters' and his cousins', silver-gold and violet-eyed and lovely, and the great ladies of the court in their jewels at the Red Keep, and the sun come up over Blackwater Bay. He had thought, as a young man, that he knew what beauty was.
+
+He looked at the girl kneeling on his rug, with her face blotched and wet and her hair coming down and a smear of wine on her chin, and understood that he had known nothing at all.
+
+"Oh," he said.
+
+That was all. It was all that would come.
+
+"Can you see me?" she whispered. "Maester? Can you—"
+
+"Yes," said Maester Aemon. His voice cracked in the middle like a boy's. "Yes, child. I can see you."
+
+She made a sound. It was not a word. Then she sat back on her heels and put both hands over her face and burst into tears.
+
+He sat and looked at her. He could not stop. He looked at the top of her bowed head, the rose-gold hair with the firelight caught in it, the small shaking shoulders under Lady Stark's grey wool, the hands pressed over her face. Small hands. A cook's hands, red at the knuckles, a white old burn scar across the back of one. He had held those hands every night for a week before she went north and never known they were red at the knuckles.
+
+He looked down at his own hands, on his staff.
+
+He did not know them. He stared at them. They were a stranger's hands, an old, old man's: thin as birds' feet, knotted and twisted at every joint, the skin as fine and spotted as a pear gone soft in a bowl, every blue vein standing up. The last time he had seen his hands they had been a man's of five-and-thirty, smooth and strong, with ink on the second finger. He turned them over, slowly, in the firelight. Ink on the second finger. Still. After all these years. He had never known.
+
+A laugh came out of him. It surprised him as much as it would have surprised anyone. A thin, dry, cracked old laugh.
+
+"Gods," he said. "Look at me. I'm *old.*"
+
+She took her hands down from her face and stared at him with her wet gold eyes, and then, of all things, she laughed too, a little hiccup of a laugh in the middle of the crying, and wiped her nose on her sleeve like a scullery girl.
+
+"You're a *hundred*, Maester," she said. "You said."
+
+"I know I said. I didn't know it." He held one of the knotted hands up to the firelight and turned it about. "I've been carrying a young man's hands about in my head for sixty-five years. I'm going to have to bury him, I think. Poor fellow. He'd no idea."
+
+She laughed again, wetly, and cried harder at the same time, both at once, and he watched her do it. He had heard her do it a dozen times. He had never seen it. Her whole face did it. He thought he could have sat and watched it for a year.
+
+He looked past her, at the room.
+
+It was a mess.
+
+The near things were clear: the arm of his chair, the edge of the hearth, the jug in the coals with the steam coming off it, the stool by the fire, the cup she had set down on the hearthstone with a dark ring of wine in the bottom. Further off, the room went soft, like a painting someone had left out in the rain. But he could see enough. He could see books. Books everywhere: on the shelves and the floor and the table and the windowsill and the other chair, stacked and leaning and fallen over, a whole wall of soft blurred colour, red and brown and green and gilt, more colour than he had ever imagined his own room held. He had known where every one of them was by touch. He had not known they were *coloured.*
+
+"Clydas," he said, "has been lying to me about the dusting for twenty years."
+
+She made a sound into her sleeve that might have been a laugh or a sob.
+
+He took hold of his staff and got up out of his chair.
+
+She was on her feet at once with her hand under his elbow, the way she always was, warm and steady. He let her. He went across the room with her, slowly, step by step, past the soft blur of the table and the shelves, to the window. He knew it was eleven steps. He had counted them ten thousand times. He counted them now, out of habit, and at the eleventh he put out his hand, and there was the cold stone sill, where it had always been, and he looked out.
+
+The yard was black. He could see nothing in it. Above the yard there was a great pale shape, very faint, going up and up into the dark until it stopped. Not white, not blue. Grey, the faintest grey, barely lighter than the sky behind it, so dim he would not have known it was there if he had not known it was there.
+
+He had come to the Wall with his eyes already going. He had seen it once, from the kingsroad, riding north at five-and-thirty, a long grey line on the edge of a grey sky, and thought it smaller than the songs. Then the dark had come down the rest of the way. He had lived at the foot of it for sixty-five years and never seen it again.
+
+He looked at it now. It was no more than a faint grey ghost against the night. He could not see the top. He could not see the edge. He did not care. He looked at it until his eyes ran.
+
+Above it, there was a star.
+
+Only one. The rest of the sky was a soft black blur to him, smeared and empty. But there was one, very bright, too bright for an old man's eyes to lose, low over the top of the Wall: a small, hard, blue point of light, like a chip of ice with the sun in it.
+
+He knew it. He had never seen it in his life, and he knew it from the charts in the Citadel, from a hundred winters' reading by other men's candles.
+
+"The Ice Dragon," he said. "Its eye. The blue one."
+
+"That's Jon's," said the girl beside him, at his elbow, very quietly. "He showed me. On the road. He said it points north."
+
+Aemon looked at the star for a long time.
+
+Then he looked down at her, standing at his elbow in the dark by the window, with her hand under his arm and her face turned up to him and her eyes giving off their two small lights. He knew the warmth of her as well as he knew his own name; he had felt it on his face every night for a week like the sun through glass. And now, for the first time, he could see where it came from.
+
+"You promised me," he said, "half an hour."
+
+"That was if it *didn't* work," she said at once, scandalised, through her tears. "It worked. So it doesn't count."
+
+He put back his head and laughed until the ravens woke.
+
+---
+
+**JON**
+
+He was half asleep on the bottom step, with his sword across his knees and his back against the cold wall and Ghost's head on his boot, when the ravens went up.
+
+All of them at once, in the rookery at the top of the tower, a great startled racket of wings and croaking that came rolling down the stair like a barrel. Ghost's head came up. Jon's hand closed on his sword hilt. Out on the bench Hake swore.
+
+And under the ravens, coming down the stair from the maester's room, faint and cracked and unmistakable, an old man laughing.
+
+Jon sat very still.
+
+He had heard the maester laugh perhaps twice in a moon. A dry small sound, like dead leaves. This was not that. This went on. It went up and down and cracked in the middle and kept going, and under it, very faintly, he could hear her: crying, or laughing, or both, the way she did.
+
+Then feet on the stair. Running.
+
+He was on his own feet with his sword half drawn before Clydas came round the last turn of the stair. Jon had known Clydas for a moon. He had never seen him run. He had not known Clydas *could* run. He came down the last steps all knees and elbows like a heron taking off from a pond, with his lantern swinging wildly and the light going everywhere, and his long grey face doing something Jon had never seen it do before.
+
+It was smiling.
+
+"The Lord Commander," said Clydas. He was out of breath. "Fetch him. Now. Wake him."
+
+"What's happened?" Jon had his hand on the steward's arm. "Is she— is it the maester? Is he—"
+
+Clydas looked at him. His face did the strange thing again. It looked very much, Jon thought, as if it hurt him.
+
+"The maester," said Clydas, "has just looked at me across his room for the first time in twenty years, and told me I'm balder than he'd pictured." He swallowed. "He can *see*, boy. Go. Fetch the Old Bear."
+
+---
+
+**MORMONT**
+
+He had been asleep for perhaps an hour, and dreaming of Bear Island, when the bastard started hammering on his door.
+
+He came up out of the dream swearing, with his heart going and his hand on the axe he kept by his bed, because nobody hammered on the Lord Commander's door after midnight unless the Wall was falling down. His raven was shrieking on its perch. The man on his door was shouting. And under it all Ned Stark's boy was saying, over and over, not loud, but steady and urgent as a drum, *My lord. My lord, it's the maester. Clydas says come. My lord.*
+
+He went.
+
+He went in his nightshirt and his boots and the first fur he put his hand on, with the raven on his shoulder complaining all the way, across the black frozen yard and in at the door of the maester's tower and up that cursed narrow stair. His knees creaked at every turn, and the boy went ahead of him with a torch. He had not asked what had happened. The boy's face had told him it was not a death, and anything else could wait the length of a stair.
+
+The maester's door stood open at the top. Firelight was coming out of it. And laughter.
+
+Jeor Mormont stopped on the threshold.
+
+Aemon was standing at the window. *Standing*, with one hand on his staff and the other on the sill, and the girl beside him holding his elbow. He had turned when the door opened. He was looking at the door.
+
+Mormont had known Maester Aemon for more years than he cared to count. He had known him longer than he had been Lord Commander. He had sat across a table from him a thousand times, ten thousand, and watched those milky eyes turn toward a voice and stop a little to the side of a man's face, always, the way a blind man's do. He had grown so used to it that he no longer saw it.
+
+He saw it now, because it had stopped.
+
+The old man's eyes were looking at him. Not at his voice. At *him.* They were still pale. They were still the washed-out colour of an old man's eyes, red-rimmed and wet, and they were narrowed, a little, as if to make him out at the distance. But the milk was gone out of them. They were clear. They were looking at his face, and moving. Down. Up. Across. At the raven on his shoulder. At the fur. At his bare knees.
+
+"So," said Maester Aemon. "*That's* what you look like."
+
+Mormont found he could not answer.
+
+"I'd thought you'd be taller," said the maester. "From the voice."
+
+Behind him the bastard made a sound, very small. The raven on Mormont's shoulder put its head on one side, looked at the maester with one black eye and then the other, and said, quite distinctly, "*Corn.*"
+
+"Aemon," said Mormont. His voice came out like a rusty gate. "Aemon. What— how—"
+
+But he knew. He was not a fool. He looked past the maester at the girl, standing by the old man's elbow in her grey cloak, with her hair half down and her face blotched with crying and her two gold eyes shining at him in the dim. She was smiling. It was the same smile she had given him in the hall the second day, over the bread basket, so wide and so glad that a man forgot to be suspicious of it. She looked at him over the maester's shoulder and gave him a small, wet, shy nod, the way a scullery girl tells the steward that the bread has risen.
+
+He came across the room. He did not remember deciding to. He stood in front of the maester, close, and looked into his face; and the old man looked back up at him, and the pale clear eyes went over him again, slowly, as if he were a page of a book.
+
+"Grey," said Aemon. "Your beard. Benjen said you'd gone grey. I didn't believe him."
+
+"I have," said Mormont. "Gone grey. And bald." He did not know why he said it. "There's a great deal of me that's gone, Aemon."
+
+"There's a great deal of you that's left," said the maester, and smiled. Mormont had seen him smile ten thousand times. He had never seen him smile *at* someone. "You look like a bear, Jeor. They never told me that. Sixty-five years, and nobody thought to tell me the Lord Commander looks exactly like a bear."
+
+The girl made a small sound behind her hand.
+
+Mormont sat down. There was a stool by the fire, and he sat on it, heavily, because his legs had decided for him. His raven flapped and resettled. He sat with his big hands hanging between his knees and looked at the floor, and then at the fire, and then at the girl, who had brought the maester back to his chair and was settling him into it with his furs round him, the way a daughter settles a father. She did it without looking. Her hands knew where every fold went.
+
+*Eyes,* he thought. *She's given a hundred-year-old man back his eyes.* He tried to fit it into his head with the rest. Twenty dead burned on a slope beyond the Wall. Wings of light. A thing out of the oldest songs standing at the edge of the trees and talking to her in its own tongue, and listening when she talked back. The yard this afternoon. And now this.
+
+He thought about the letters.
+
+They were on his table in the Lord Commander's Tower, written in Clydas's neat dry hand and sealed with black wax, the marks of six rangers at the bottom of each, crosses and shaky scrawls, and the First Ranger's name, and under them all, in great careful wobbling capitals like a child's, the letters of a name. AVIEL. The birds would go at first light. One north and east to Winterfell. One south, to King's Landing, to the King's own hand.
+
+*If he won't believe the Lord Commander,* he had said in his solar, at dusk, *maybe he'll believe the girl who made his honey cakes.*
+
+He thought: *There's room at the bottom of the page. A line. Two. "And she has given Maester Aemon his sight, that he lost before the King's grandsire was born."* He thought of Robert Baratheon reading it, Robert who had loved her honey cakes and offered her a raven. He thought: *let him laugh at the dead walking, then. Let the whole council laugh. They'll not laugh at that.*
+
+"Jeor," said the maester.
+
+He looked up. The old man was looking at him from his chair. Mormont had the uncomfortable, unfamiliar sense of being *seen* by him, which he had not had in all their years together. Aemon's blindness had been, he understood suddenly, a kind of privacy, and it was gone.
+
+"The letters," said Aemon. "Have they flown?"
+
+"First light."
+
+"Then they'll fly as they are." The maester's voice was very quiet. "Not a word of this in them. Not tonight, not in any letter after. Not to the King, not to Winterfell, not to the Citadel. Above all not to the Citadel."
+
+"Aemon. If the King knew—"
+
+"If the King knew," said Aemon, "the King would tell his council, and his council would tell their households, and the queen would know it by supper." He did not raise his voice. He never had to. "You heard the little lion at your own table. You heard what he said about his sister, and the maid she hanged. And there are other men in the south who'd want her for this, Jeor, for worse reasons than that one. The archmaesters would want to know how it's done, and they'd not much mind what they had to open to find out. The High Septon would want to know which god she serves. And every lord between here and Dorne with a blind mother or a crippled son would want her in his castle. And not one of them would ask her." He turned his head toward the girl. "She'd say yes to all of them. You know she would."
+
+The girl, kneeling by his chair with her hands round the cold wine jug, looked up, puzzled, from one of them to the other.
+
+Mormont looked at her a long time.
+
+He thought of her in the yard nine days ago, with Dunne on his knees in the mud and two hundred men staring. *Her*, saying in that small clear voice to a man who had tried to cut her purse and worse: *I forgive you.* He thought of her standing on a ridge beyond the Wall with wings of light coming out of her back, telling a thing from the oldest songs that she was sorry for a dead boy. She would say yes. She would say yes to anyone. She would say yes to the queen.
+
+"Not a word," he said at last. "Not in the letters." He rubbed his face with both hands. "Gods. Inside these walls it'll be across the yard by breakfast. Clydas is a clam, but you'll not keep a thing like this in a tower. You'll walk into the hall tomorrow and look a man in the face, and every brother at Castle Black will know it by noon."
+
+"Then they'll know it," said the maester. "The Watch keeps its own counsel. It's had eight thousand years' practice." He paused. "It will go south in the end, I know. Everything does. But slowly, Jeor, and by rangers' talk and rumour, as a tale, with nobody's mark at the bottom of it. Not on the King's table under his Lord Commander's seal."
+
+Mormont sat on the stool and breathed out through his nose, long and slow, the way he breathed before he put his name to anything.
+
+"As you say," he said. "Not in the letters."
+
+---
+
+**AEMON**
+
+He had forgotten the boy.
+
+He became aware of him slowly, the way he was becoming aware of everything tonight, piece by piece, coming up out of the blur. A dark shape in the doorway, at the edge of the light, standing very still with a torch burning low in his hand. Too far off to see properly. He had been there, Aemon realised, the whole time. Since the stair. He had not come in. He had stood on the threshold and not made a sound.
+
+"Come here, boy," said Aemon. "Into the light. These eyes are a hundred years old, and they don't reach to the door. Let me look at you."
+
+The boy came.
+
+He came slowly, as though he were not sure he was allowed, and stopped by the hearth where the light fell on him, and Aemon looked at him.
+
+A long face. Grave and solemn, too grave for one-and-twenty, with a mouth that looked as though it did not open much. Dark hair, untidy, curling a little where the cold had got into it. Grey eyes, so dark in the firelight they looked nearly black. A Stark face. He had been told so, and he saw it now: a Northern face, cut out of the same hard plain stuff as Benjen's. There was a bruise coming up on his cheekbone, and a dark wet patch on the knee of his breeches where he had bled through.
+
+Aemon looked at him, and the boy looked back. Steady. Wary. Proud. Then his eyes went past the old man's chair, as though he could not help it. As though they had been pulled.
+
+To the girl.
+
+She was still kneeling by the chair, with the empty wine jug in her lap and her face lifted, and she had looked up when he came into the light. She was smiling at him. Not the wide, glad smile she gave the whole world over a bread basket. A different one. Smaller, and shy, and so unguarded it hurt to look at. Her two gold eyes were shining in the dim like lamps in a window, the kind of window a man sees from far off, coming home across the snow.
+
+And the boy looked at her.
+
+Aemon had heard it. Hours ago, in the afternoon, from his chair, through the shutters: a solemn young man laughing in the yard like a dam breaking, with the whole Watch roaring round him. He had heard it and known what it was. He had thought of Egg.
+
+He had not seen it.
+
+He saw it now. It was there in the boy's face for anyone with eyes, plain as a fire on a hill. He did not hide it. Aemon thought he did not know how; or did not know he had to; or had stopped, sometime today, caring whether anyone saw it. The hard plain Stark face, which looked as though it had been taught to give away nothing, had come open. Every guard was down. He looked at her as a man looks at the one warm thing in a cold country.
+
+Aemon had seen that look once before in his life. A long time ago, on another face, a gangling boy's with a shaved head, at a time when his own eyes were still young: his little brother, looking down the length of a hall at a girl from the Riverlands with no name worth the having.
+
+He had been at the Citadel then, with his chain half forged and his vows half taken, and he had looked at Egg's face and thought: *fool.*
+
+He looked at Ned Stark's son now, standing in the firelight with his bleeding knee and his torch burning down, looking at a girl with wings as though she were the sun coming up. He thought of the grove beyond the Wall, and the heart tree, and the snow, and the words the boy would kneel and say there before another year was out. *I shall take no wife.*
+
+He did not think *fool.*
+
+He did not know what he thought. He was a hundred years old and had his eyes back, and he was too old and too tired and too full of red and gold and firelight to think anything more tonight. He only sat in his chair with his furs round him and looked at the two of them, the boy by the hearth and the girl on the floor, for as long as he could, because he could. He found he was memorising them, the way he had once memorised pages, against the dark.
+
+It would be in the barracks by noon, Jeor had said. Let it be.
+
+"Sit down, Jon Snow," said Maester Aemon. "There, by the fire, where I can see you. Both of you. The Lord Commander will want his bed, and I find I do not want mine." He held out his hand, the stranger's hand, knotted and spotted and old, toward the jug in her lap. "And child, if there's a drop of that wine left, I should like to watch you pour it."
+
+<!-- /exchange 0099 -->
+
+<!-- session resumed at 2026-12-02T11:16:26Z | marker-id: resume:5553cf3a-3cb0-4ae7-8958-70f6e10c770d | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
