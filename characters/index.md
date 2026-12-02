@@ -72,3 +72,7 @@
 | Lark | lark.md | Night's Watch | Alive | 004 | 004 | Original |
 | The Still One (GM-only) | the-still-one.md | the Others | Alive | 004 | 004 | Original |
 | Waymar Royce | waymar-royce.md | Night's Watch | Dead (burned) | 004 | 004 | Canon |
+| Gerta | gerta.md | Free folk | Alive | 005 | 005 | Original |
+| Mother Rook | mother-rook.md | Free folk | Alive | 005 | 005 | Original |
+| Lida | lida.md | Free folk | Alive | 005 | 005 | Original |
+| Wat | wat.md | Free folk | Alive | 005 | 005 | Original |

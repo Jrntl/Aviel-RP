@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 (in progress); Chapter 004 *This Time* closed
-**Last checkpoint:** Exchange 0090, 2026-12-01T23:43:23Z
-**Last saved exchange:** 90
+**Last checkpoint:** Exchange 0091, 2026-12-02T00:25:06Z
+**Last saved exchange:** 91
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -48,6 +48,10 @@
 **Loop 2**, day 59, late afternoon. On the ridge above the burned wildling village beyond the Wall. All twenty dead (Waymar Royce among them) burned on the slope with no losses; an Other spoke to her across the hollow, she answered in its tongue, and it let them go ('Go back… the cold will come… I will remember that you spoke with our voice'). Benjen has ordered the ranging back to the Wall at once. She has exhaustion 3 (four sleepless nights) and collapsed into Othor's arms. Only she remembers loop 1 (her death in this hollow).
 
 **Player steering for the reunion with Jon (exch. 0089):** when she next sees Jon she is so overwhelmed and happy that she forgets to be shy and kisses him boldly and deeply without thinking, and only then goes shy.
+
+**To raise OOC at chapter end:** (1) exch. 0091, Mother Rook 'hears it in the leaves' that the trees made her for the long night — a near-reveal of a GM-only truth through an invented channel (she has a touch of the old sight?); rule adopt or soften. (2) exch. 0091, Lay on Hands: she said she lacked enough to cure two more children's fevers; her pool is 25 (5 per disease) — either she poured most into the baby's starved body, or it under-used her ability.
+
+Exhaustion: 1 (day 61).
 
 ## Pending Player Decision
 

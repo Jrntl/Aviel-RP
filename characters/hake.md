@@ -27,3 +27,4 @@ One-eyed, grey-bearded ranger of Benjen's escort; first to hand her his knife an
 | Suspects | She knew the hollow before seeing it | Ch. 004, exch. 0083 | 2 |
 | Knows | Heard her cracking-ice speech; covered his ears | Ch. 004, exch. 0084–0085 | 2 |
 | Knows | She took bundles of torches and two skins of lamp oil out of her bag (day 59) | Ch. 004, exch. 0083 | 2 |
+| Knows | Night 59: she woke screaming from a dream, wept long, laughed at Othor's broth ('It needs onion'), ate, slept; day 61: wildlings; she spoke the Old Tongue with Mother Rook; Benjen fed them; she healed a baby's fever with her light | Ch. 005, exch. 0090–0091 | 2 |

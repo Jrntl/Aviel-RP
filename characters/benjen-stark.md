@@ -53,6 +53,7 @@ Wry, direct.
 | Suspects | She has some foreknowledge ('this time'); he does not think she can tell him | Ch. 004, exch. 0085 | 2 |
 | Knows | (adopted) Her letter's 'three for every mile… I counted', from Mormont's supper (day 54) | Ch. 003, exch. 0064 | 1 |
 | Knows | The dwarf knew of her tongues ('The little lord said I wasn't to') | Ch. 004, exch. 0085 | 2 |
+| Knows | Night 59: she woke screaming from a dream, wept long, laughed at Othor's broth ('It needs onion'), ate, slept; day 61: wildlings; she spoke the Old Tongue with Mother Rook; Benjen fed them; she healed a baby's fever with her light | Ch. 005, exch. 0090–0091 | 2 |
 
 ## Relationship to the PC
 

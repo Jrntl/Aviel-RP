@@ -18,3 +18,4 @@ Youngest ranger in Benjen's party, seventeen, from Oldtown; whistles beautifully
 | Knows | She held his hand every night before he was cold; did not eat or sleep; watched them all; on the third night he heard her crying: 'I can't say… I want to. I can't'; he held her hand till dawn | Ch. 004, exch. 0082 | 2 |
 | Knows | Waited with the garrons below the ridge; saw the fire and the light on the ridge | Ch. 004, exch. 0084 | 2 |
 | Knows | Day 55 she warmed him before he shivered ('like sitting by an oven'); 'Lark. Not here. Please' stopped his whistling; she hardly ate, never slept; Benjen's order to ride for the Wall if anything came up the slope | Ch. 004, exch. 0082–0083 | 2 |
+| Knows | Night 59: she woke screaming from a dream, wept long, laughed at Othor's broth ('It needs onion'), ate, slept; day 61: wildlings; she spoke the Old Tongue with Mother Rook; Benjen fed them; she healed a baby's fever with her light | Ch. 005, exch. 0090–0091 | 2 |

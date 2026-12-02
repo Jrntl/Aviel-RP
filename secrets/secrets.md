@@ -162,6 +162,7 @@
 | A woman at Castle Black: a beauty with hair like dawn and gold eyes, brought by Benjen Stark | Castle Black, day 53 | Brothers, ravens, Mole's Town | Castle Black and Mole's Town by nightfall | 'The Maiden come down out of the glass'; Thorne: 'a whore' | Shadow Tower and Eastwatch within days by rangers and ravens |
 | Her letter to the King asking for men ('A thousand if you can') | Castle Black, day 54 | Tyrion, by hand | Castle Black | Her own words | King's Landing in about a moon and a half by road |
 | The girl at Castle Black (Dunne's version) | Day 55 | Dunne, riding east | Castle Black | Bitter | Eastwatch within a week |
+| A morning-haired woman who speaks the true tongue rides with crows; the crows fed free folk and burned the cold's dead | A frozen valley, day 61 | Gerta's band, west | Gerta's band | Mother Rook's telling: 'made out of the morning, for the long night' | The Frostfangs (Mance Rayder's gathering) within a moon |
 
 ## Revealed Secrets [persists]
 
