@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0112, 2026-12-02T18:23:59Z
+- **Last checkpoint:** Exchange 0113, 2026-12-02T18:35:46Z
 - **Gaps:** none
 
 ---
@@ -1045,6 +1045,137 @@ Then he put it inside his shirt, against his chest, where nobody would see it. A
 <!-- /exchange 0112 -->
 
 <!-- session resumed at 2026-12-02T18:23:03Z | marker-id: resume:7883f186-e053-4aae-95b2-a9c5df76914f | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0113
+<!-- exchange: 113 | id: 016b67b0-d3a1-43b7-9877-1c30d657eceb | kind: transcribed | label: jsonl-match | sha256: 323f63ff9b80a3fc7508dd4fc44dea3e342ed6b5aee225012589afd4b9bf632c | time: 2026-12-02T18:24:45Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**JON**
+
+She came down the stair after supper with her candle, the way she always did now. But she didn't sit down at once. She stood on the bottom step looking down at him, with the candle making a small gold room round the two of them in the dark, and said, "I healed Rast's hands."
+
+Jon looked up at her.
+
+He had been sitting on the step since the bell with his sword across his knees and Ghost on his feet, thinking about the Wall stair, and Ser Alliser's boots on the landing, and the ash haft of the pick in his hands. He had been thinking about it so hard that it took him a moment to understand the words.
+
+"Rast," he said.
+
+"At the forge. He works the bellows for Donal Noye now. His hands were all split open, from the ice. Worse than yours." She sat down beside him, carefully, and put the candle on the step between them. "He said it was because of me. The twelve days. I didn't know what he meant." She looked at him. "Do you know what he meant?"
+
+Jon sat very still.
+
+He knew. He had known since the second night at Castle Black, when he heard the talk in the barracks and went and sat at the foot of this stair with Ghost until dawn. He knew Rast had made a wager about what was at the top of it, and with whom, and how soon; and that the Old Bear had found out and sent him up the Wall for it. He had never told her. He had not been able to think of words for it that would not put something ugly into her face that had never been there before.
+
+"He made a wager," he said at last. "About you. About this stair. The Old Bear heard of it and put him on the ice."
+
+She was quiet for a while. He watched her work it out. He saw the moment she understood what kind of wager, because she went pink in the candlelight, and then pale, and then she looked down at her hands.
+
+"Oh," she said.
+
+"Aviel—"
+
+"He said it was because of me," she said slowly. "But it was because of him. Because of the wager." She turned her hands over in her lap. "I didn't know. I said I was sorry, and I didn't even know." She was quiet. "I'd still have mended his hands."
+
+"I know you would," said Jon. It came out rougher than he meant. "That's what frightens me."
+
+She looked up at him, startled.
+
+He had not meant to say it. Now it was out, sitting on the cold step between them with the candle. He looked at the dark yard so he would not have to look at her.
+
+"Thorne came up the stair today," he said. "To look at my work. He told me what they're saying in the barracks. About you." He made himself say it plainly. "That the Others let the ranging go because you're theirs. That's why you're warm, and why you knew where the dead were. They're asking what you promised them."
+
+He felt her go still beside him.
+
+"Morrec asked me that," she said, very low. "In the yard. Yesterday."
+
+"I heard."
+
+"And I said nothing. Because it didn't ask me for anything. That's true." She drew a breath. "Jon, I have to tell you something. Grenn said I could tell you, and the maester, and Uncle Benjen. Nobody else."
+
+And she told him.
+
+She told him the way she told everything, in order, step by step, the way a cook gives out a receipt. The thing she had said in the yard, *a cup of water*, that wasn't true. The bread she had made after, thinking. Sergeant Brask in the crypts: *it's never their fault. Put them down gentle and hate the one who did it.* How she had tried to hate the one who did it, and couldn't, because it had talked to her like a person and said it would remember she was sorry. Her oath. Everyone born innocent. Peace first, always, before anything else. *It doesn't say only people who are warm.*
+
+"So if it had asked me to promise it something fair," she said, "I think I would have. I'd have tried." She was looking at the candle. "Grenn says I mustn't say so. Not here. He says the men need the Others to be the thing at the end of the world, or it isn't worth being cold. He says Morrec wasn't asking what I said. He was asking whose I am."
+
+Jon did not say anything for a long time.
+
+He thought about the solar, and Uncle Benjen's flat grey voice. *She stood on the ridge and talked to it in its own tongue. And it answered her back.* He thought about Thorne on the landing. *I'd want to know what she promised them, Lord Snow.* He thought about the wights, the twenty of them, sitting round a fire pit with snow on their shoulders, and about the haunted forest at night from the top of the Wall, black and silent, going away north for ever.
+
+He thought that a sworn brother of the Night's Watch was the shield that guards the realms of men. That was the oath. He had said it to himself ten thousand times. He did not remember anything in it about peace.
+
+And he thought about her on the ridge, with the light coming out of her back, burning the dead so that Uncle Benjen's men would not have to die, and then turning to the thing at the edge of the trees, and talking to it. Properly. Because Cook said you always answer people properly.
+
+"You're not theirs," he said.
+
+She looked up.
+
+"You're not theirs," said Jon. "I don't care what Thorne says, or Morrec, or any of them. I know you. You'd make peace with a wolf that had bitten you, and then you'd feed it." He heard his own voice shake and could not stop it. "That's not being theirs. That's being you."
+
+She looked at him for a long moment in the candlelight. Her eyes had gone wet.
+
+"I'm not anybody's," she said. And then, very small, so small he barely heard it, and going scarlet as she said it: "Except maybe—"
+
+She stopped. She looked down at her hands. He watched the red go all the way up into her kerchief.
+
+He did not breathe.
+
+A lantern was coming across the yard.
+
+They both saw it at once. It came bobbing out of the dark from the direction of the Lord Commander's tower, swinging, and under it a tall shape in black, walking fast. Ghost's head came up off her feet. Jon's hand went to his sword hilt before he knew it. Then the lantern came close enough, and he saw the long Stark face under the hood, and let go.
+
+"Uncle Benjen."
+
+His uncle stopped in front of the step. He was out of breath, Jon saw. He had been walking very fast. He had a paper in his other hand, a small square of parchment, curled the way raven letters curl from being rolled tight round a bird's leg.
+
+"Raven," said Uncle Benjen. "From Winterfell. Came in at dusk. Jeor's just had it read to him and given it me to bring." He held the lantern higher, so its light fell on both their faces. His own face was doing something Jon had never seen it do. "It's Robb's. In Luwin's hand. It's an answer to Jeor's letter. But that's not—" He stopped. "Here. I'll read it. You should both hear."
+
+He unrolled the paper and held it in the lantern light, and read, in his flat ranger's voice that was not quite steady.
+
+"*To Lord Commander Mormont, from Robb Stark, at Winterfell. We have had your letter and send it on to my lord father in King's Landing. Winterfell will send the Wall what men and grain it can spare before the snows. My uncle is alive, and his rangers, and that is the best news this house has had in a moon.*" Uncle Benjen paused. "*Save one.*"
+
+He looked up at them over the paper. Then he looked down again.
+
+"*My brother Bran woke four mornings past,*" he read. "*He knows us. He is himself. He remembers nothing of his fall. His legs are dead, and Maester Luwin says they will stay so. But he is awake, and he eats, and he talks, and Summer has not left his bed.*"
+
+Jon heard a sound beside him. He did not look. He could not. He was staring at his uncle's hand on the paper.
+
+"*He asks for Jon,*" Uncle Benjen read. "*Tell Jon. And he asks for the lady with the light. He says he dreamed he was falling for a long time and there was a light under him, rose and gold, so he wasn't afraid. He says to tell her thank you. He made me promise to write it, so I have.*" Uncle Benjen lowered the paper. "*Robb Stark.*"
+
+Nobody said anything.
+
+Then Aviel made a sound like something breaking. She put both hands over her face, there on the step, and bent forward over her knees, and wept.
+
+Jon got his arm round her. He did not decide to. He held on. She was shaking against him, hard, all of her, the way she had shaken on the bench the night she came back from the haunted forest, and the heat was coming off her like a hearth, and he could feel her crying all the way through him. He found that his own face was wet. He didn't care. He sat on the bottom step of the maester's stair with her in his arm and his little brother's words going round and round in his head. *He knows us. He is himself.* And he thought he had never in his life been so glad of anything.
+
+Uncle Benjen stood in front of them with the lantern and the letter and didn't say anything. He just stood there, and let them.
+
+It was a long time before she lifted her head.
+
+When she did, her face was blotched and wet in the lantern light, and her eyes were enormous. But she was not looking at Jon. She was not looking at Uncle Benjen. She was looking at nothing. At something a long way off, inside herself. Jon knew that look. He had seen it on the landing of the Wall stair, the day she brought him soup.
+
+"His legs," she said.
+
+"Luwin says they'll stay so," said Uncle Benjen quietly. "Girl. You did all anyone could. More. He's alive. He's *awake*."
+
+"I know." She wiped her face with the heel of her hand. "I know. I couldn't. At Winterfell. I didn't have enough. My light could only mend what was hurt, not what was—" She stopped. Her hand had gone to her chest, flat, over her heart. "But I've got a new door now. Since the ridge. The one I opened for the maester. It's not for mending. It's for taking away what's wrong. And it took away the maester's dark, after sixty-five years." She turned and looked at Jon, and he saw something come up into her face, slowly, the way light comes up in a window. "Jon. What if it could—"
+
+She did not finish. She did not need to. He saw it in her face, all of it, as clearly as if she had said it.
+
+*Winterfell.*
+
+Thirteen days' ride. Back down the kingsroad. Away from the Wall.
+
+Away from him.
+
+<!-- /exchange 0113 -->
+
+<!-- session resumed at 2026-12-02T18:35:40Z | marker-id: resume:813f50ce-da0b-4854-b5a6-5c5be7b3792a | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
