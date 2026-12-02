@@ -127,3 +127,19 @@
 **Threads opened:** Aemon's sight, and keeping it from the south; the Watch's reverence ("the Maiden"); Mormont's ravens to Winterfell and the King; Gerta's band carrying her tale west; Jon's vows ("Before another year is out"); Grenn and the stair.
 
 **Threads advanced or closed:** Benjen's ranging (closed: all home); her promise to Jon to come back (kept); her oath to Mormont to obey Benjen (kept); Aemon's eyes (closed: he sees; Bran's spine stays beyond her new light); Healer lessons (resume after two nights in a bed); Thorne and the maester's stair (advanced).
+
+## Chapter 006 — A Lamp in the Window
+
+- **In-world date / campaign days:** 298 AC, 10th moon 4th–28th days (days 64–88), loop 2
+- **Locations:** Castle Black (the kitchens, the common hall, the maester's tower, its stair and storeroom, the Wall stair, the forge, the practice yard, the yard by the armoury, the Lord Commander's solar)
+- **Characters:** Aviel; Jon Snow and Ghost; Grenn, Pyp, Halder; Samwell Tarly; Maester Aemon; Clydas; Lord Commander Mormont; Benjen Stark; Othor, Lark, Hake, Jafer, Mallador, Garth; Three-Finger Hobb; Donal Noye; Rast; Ser Alliser Thorne; Morrec; Sefton; by letter Robb and Bran Stark, Lord Eddard, King Robert
+- **Transcript:** [chapter-006.md](../chapters/chapter-006.md)
+- **Transcript status:** complete (exchanges 0107–0124)
+
+**Summary:** She woke from a day's sleep, did the barley for Hobb and sat among the ranging men at supper. That night Grenn took Jon's turn at the foot of her stair, and she sat with him till the candle died; turn and turn about, the two of them became her nights. On the Wall stair she asked Jon whether she would have to go away when he swore; he did not know. She asked the Old Bear instead: she may stay as long as she wants and he is Lord Commander, and she is to teach his rangers how to fight the dead. At the first lesson she told fifty men to burn their own dead, and Morrec asked what she had promised the Others; Benjen answered for her, and Thorne smiled in the armoury door. She told Grenn, and then Jon, that she does not hate the Others: her oath of peace reaches them too. Grenn begged her to say it to no one else. She healed Rast's split hands at the forge. Robb's raven brought word that Bran had woken, his legs dead, asking for "the lady with the light"; she tried her new light on Sefton's twenty-year-dead arm, found nothing to take away, and knew it could not mend Bran's back; she wrote to him instead. In three weeks of snow Samwell Tarly came to the Wall, and she gave him a honey cake and set him to read to Aemon; Thorne baited Jon before the yard, and Jon held. Then ravens came from King's Landing: two hundred men for the Wall, and the King's offer of a Red Keep kitchen and a hundred more men if she came south ("The queen says you should come"), with Lord Eddard's warning that she must choose freely. She chose to stay, and asked for the hundred anyway, for honey cakes. That night Sam told her and Grenn of a man leaving the maester's storeroom with something in his sleeve; the sweetsleep jar was a third full. She thought the poor man could not sleep. Grenn will tell Noye at first light.
+
+**Key decisions by the PC:** befriended Grenn and Sam; asked Mormont whether she must leave; taught the rangers; told only Grenn and Jon that she would make peace with the Others; healed Rast; did not go to Winterfell; refused the King's summons.
+
+**Threads opened:** the King's offer and the two hundred men; Sam; Morrec and the sweetsleep; Rast; the rangers' lessons; Thorne and Jon in the yard.
+
+**Threads advanced or closed:** Bran (closed: awake; his back beyond her); the maester's stair (advanced); Jon's vows (she stays).

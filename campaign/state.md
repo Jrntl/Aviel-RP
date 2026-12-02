@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
-**Last chapter played:** Chapter 006 (closing); Chapter 005 *You Brought Us Home* closed
+**Last chapter played:** Chapter 006 *A Lamp in the Window* (closed 2026-12-02)
 **Last checkpoint:** Exchange 0127, 2026-12-02T21:29:32Z
 **Last saved exchange:** 127
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 29th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 28th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 89
+- **Campaign day:** 88
 - **Time of day:** night (chapter end)
 
 ## Current Location
@@ -39,39 +39,21 @@
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Gone up to bed after walking Sam to the barracks (night 89); unhurt; exhaustion 0 | Means to tell Aemon in the morning that someone took sweetsleep |
+| Aviel | Gone up to bed after walking Sam to the barracks (night 88); unhurt; exhaustion 0 | Means to tell Aemon in the morning that someone took sweetsleep |
 | Grenn | On the step (his night) | Will tell Noye at first light |
 | Sam | Awake on his pallet in the barracks | Morrec's threat |
 
 ## Current Situation
 
-**Loop 2**, chapter 006 closing at night 89, Castle Black. Three weeks have passed since the return (lessons, bread, the step, Sam). The King offered her a Red Keep kitchen and a hundred more men; she stays and asked for the hundred anyway. Sam saw Morrec leave the maester's unlocked storeroom with something in his sleeve; the sweetsleep jar is a third full; she believes Morrec cannot sleep. Grenn will tell Noye at first light. **Anchor-05 is due on her waking, day 90** (run `anchor anchor-05` at the start of chapter 007, after `save`). Only she remembers loop 1.
+**Loop 2**, chapter 006 closed at night 88, Castle Black. Three weeks have passed since the return (lessons, bread, the step, Sam). The King offered her a Red Keep kitchen and a hundred more men; she stays and asked for the hundred anyway. Sam saw Morrec leave the maester's unlocked storeroom with something in his sleeve; the sweetsleep jar is a third full; she believes Morrec cannot sleep. Grenn will tell Noye at first light. **Anchor-05 is due on her waking, day 89** (run `anchor anchor-05` at the start of chapter 007, after `save`). Only she remembers loop 1.
 
 **Chapter 005 slips and rulings:** all resolved at chapter end (2026-12-02) and logged in chapter 005 End-of-Chapter Notes (C1–C35, A1–A9, R1–R3) and `world/canon.md`.
 
-**To raise at chapter 006 end:** (a) exch. 0109, Mormont 'four days ago' (the kiss) — two days; (b) exch. 0109, 'the hall at noon two days ago, with men standing off the benches as she came in' — that was supper day 64, the day before; (c) exch. 0109, 'nine—ten days ago, the night she swore' — eleven (night 54).
+**Chapter 006 slips and rulings:** all resolved at chapter end (2026-12-02): chapter 006 End-of-Chapter Notes C1–C35, A1–A8, R1–R7, and `world/canon.md`.
 
-**Player note (OOC with exch. 0111), standing:** Aviel does not hate the Others; she hates the undead. Her Oath of Redemption applies to the Others as sentient, intelligent beings; she might even have promised one something fair if it had come up. Raise at chapter end: (d) exch. 0110, her 'Why would I promise it anything?… I wouldn't promise it a cup of water' contradicts this; propose a correction (e.g. 'It didn't ask me for anything. If it had asked for something fair, I might have.') and its knock-on to Morrec's reply.
+**Her answer (day 88):** she stays; Mormont writes the King for her (thanks; send the hundred anyway; honey cakes every Midwinter; perhaps in spring). Anchor-05 is due the next morning on waking.
 
-(e) exch. 0111, 'in the morning nobody else remembered' (her loop-1 death) — it was night (cf. ch. 005 C23). Inventions for the dossier at chapter end: she swore her oath alone on the cliffs above the harbour at home, the night the light first answered her; Brask: 'it's never their fault… Put them down gentle and hate the one who did it'; her promise to Grenn (exch. 0111): not to say in the yard that she would make peace with the Others, only to 'people who have cloths'.
-
-(f) exch. 0112, Jon 'eleven years old' when he came at Theon — Theon came as ward when Jon was about twelve; (g) exch. 0112, 'seven hundred feet of air at his left shoulder' / 'Seven hundred feet' — Jon was about a third of the way up (two hundred-odd feet). Lay on Hands: a few points spent on Rast's hands (day 67).
-
-(h) exch. 0116, Jon: 'Bran's eleven' — Bran is fourteen (player flagged; correct). Precedent established in play (exch. 0116, under ruling R1): her new door found nothing to take away in Sefton's arm, a severed nerve twenty years old; she now knows it cannot mend Bran's back. Her letter to Bran (day 68, with Aemon) to go by raven.
-
-**Player rulings (OOC exch. 0117–0118):** she stays a full paladin (no multiclass; no story boon or open question for regrowth). Pacing feedback: 'the story is starting to drag a little' — move faster: fewer quiet beats per turn, time skips to the next major development.
-
-(i) exch. 0119, 'the queen sent me a cake once… With her own hands' — wrong: she delivered cakes to the queen; Cersei sent her nothing (player flagged, exch. 0120; correct). (j) exch. 0119, Tyrion at Mormont's table 'two moons gone' — day 54, about five weeks.
-
-**Player steering (OOC exch. 0121):** Thorne's intent is heavier than words, within the reach of Mormont's law; next narration includes Sam's POV and his interactions with her.
-
-**Player steering (OOC exch. 0122):** they would like Thorne's plot to be able to end in one of her deaths (dice still decide; no scripting); after she overcomes it she would not want to stay at the Wall, but she is stubborn and would miss Jon too much: conflicting feelings.
-
-(k) exch. 0123, Tyrion 'across a fire on the road north: my sister is not kind' — check it is on-page (Tyrion warned of Cersei at Mormont's supper, day 54); else adopt as off-page. (l) exch. 0123, Sam saw Morrec 'the day Sam arrived… while the girl stood on a mounting block' — that lesson was day 66, before Sam came; Sam saw him only in the yard and the hall.
-
-**Her answer (day 89):** she stays; Mormont writes the King for her (thanks; send the hundred anyway; honey cakes every Midwinter; perhaps in spring). Anchor-05 is due the next morning on waking.
-
-**Was pending (day 89), now answered:** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
+**Was pending (day 88), now answered:** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
@@ -81,7 +63,7 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-Chapter 007 opens on the morning of day 90 at Castle Black, on her waking (anchor-05). Grenn goes to Noye; she means to tell Aemon about the sweetsleep; Thorne learns she refused the King.
+Chapter 007 opens on the morning of day 89 at Castle Black, on her waking (anchor-05: run `anchor anchor-05` after `save`, before narrating). Grenn goes to Noye; she means to tell Aemon about the sweetsleep; Thorne learns she refused the King.
 
 ## Thread Register
 
