@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0119, 2026-12-02T20:01:17Z
+- **Last checkpoint:** Exchange 0120, 2026-12-02T20:08:07Z
 - **Gaps:** none
 
 ---
@@ -1634,6 +1634,34 @@ She looked at him for a long moment, without saying anything at all.
 <!-- /exchange 0119 -->
 
 <!-- session resumed at 2026-12-02T20:01:01Z | marker-id: resume:ecfc096d-b71b-4c32-a1b3-85fdad071a88 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0120
+<!-- exchange: 120 | id: a2e2af8f-9b41-4204-8a54-92d40dc86569 | kind: ooc | label: captured | sha256: aa004742cad707d5f32026736f289f8aadec17dbd0f99e195c654266c140cec1 | time: 2026-12-02T20:02:04Z -->
+
+**Player:**
+
+> ((She delivered cakes to the queen, Cwrsei didn't send anything to Aviel))
+
+**GM:**
+
+((OOC: You're right, that was my mistake. She brought cakes *to* the queen. Cersei sent her nothing, and the day after the feast she offered her a place as the queen's cook in the Red Keep, which Aviel turned down. I've logged it for chapter end as **correct**. Her line will read:
+
+> *"But the queen was nice to me once. Before. When I took her the cakes. She asked me to be her cook, too."*
+
+This version also fits her mistaken belief that the queen was kind to her. And it makes Robert's offer of a Red Keep kitchen the second such offer she's had.
+
+I also caught another slip of mine in the same turn: Mormont says Tyrion sat at his table "two moons gone". That was day 54, about five weeks ago. It's logged with the other.
+
+**Everything from the skip is now in the records:**
+- Sam's arrival.
+- Thorne's challenge in the yard, and Jon's answer.
+- The three letters from King's Landing.
+- Her weeks of bread, lessons and nights on the step.
+- Off-screen: Cersei is the one pushing Robert to summon her south.
+
+The scene is paused in Mormont's solar, on the King's offer. She has just turned to look at Jon. Say **Continue**, or tell me which way she leans.))
+
+<!-- /exchange 0120 -->
 
 ---
 
