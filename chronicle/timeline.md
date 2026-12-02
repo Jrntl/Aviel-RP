@@ -25,3 +25,8 @@
 | 298 AC, 9th moon, 25th day (again) | 55 | **Loop 2:** woke in the tunnel under the Wall at dawn | The Wall | 004 | Return by Death |
 | 298 AC, 9th moon, 29th day | 59 | **Loop 2:** twenty dead burned from the ridge; an Other spoke with her; the ranging turned for the Wall | The hollow | 004 | Present |
 
+| 298 AC, 9th moon, 29th day (night) | 59 | **Loop 2:** on the ride home she sleeps fourteen hours, wakes screaming from the hollow, weeps, then eats ('It needs onion') | Haunted forest | 005 | Present |
+| 298 AC, 10th moon, 1st day | 61 | A starving wildling band in a frozen valley: she speaks the Old Tongue with their crone, Mother Rook; Benjen feeds them; she gives them the food from her bag and heals a baby's fever; the band goes west | Beyond the Wall | 005 | Present |
+| 298 AC, 10th moon, 3rd day | 63 | The ranging returns to Castle Black, all eight alive; she kisses Jon in the yard before the Watch; Benjen reports to Mormont; Mormont orders ravens to Winterfell and to the King's own hand, signed by the ridge rangers and her | Castle Black | 005 | Present |
+| 298 AC, 10th moon, 3rd–4th day (night) | 63–64 | Her light restores Maester Aemon's sight after sixty-five years; at his asking Mormont keeps it out of every letter | Castle Black | 005 | Present |
+| 298 AC, 10th moon, 4th day | 64 | Dawn: Aemon sees the sunrise from the top of the Wall; Mormont's ravens fly at first light | Castle Black | 005 | Present (the ravens: Mormont, 'First light') |

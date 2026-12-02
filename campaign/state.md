@@ -2,11 +2,11 @@
 
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
-**Campaign status:** IN PLAY — chapter 001
-**Last updated:** 2026-11-30
-**Last chapter played:** Chapter 004 *This Time* (closed)
-**Last checkpoint:** Exchange 0087, 2026-12-01T21:31:27Z
-**Last saved exchange:** 87
+**Campaign status:** IN PLAY — chapter 005
+**Last updated:** 2026-12-01
+**Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
+**Last checkpoint:** Exchange 0106, 2026-12-02T15:01:41Z
+**Last saved exchange:** 106
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,44 +24,36 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 9th moon, 29th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 4th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 59
-- **Time of day:** late afternoon
+- **Campaign day:** 64
+- **Time of day:** afternoon (chapter end)
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** beyond the Wall, the ridge above the hollow
-- **Immediate surroundings:** smoke from the burned hollow; the ranging about to ride for the Wall
+- **Place:** Castle Black
+- **Immediate surroundings:** Maester Aemon's round room at the top of the maester's tower, below the rookery
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Collapsed on the ridge, unhurt; exhaustion 3 (four sleepless nights) | wings gone; gear whole |
-| Benjen, Hake, Othor, Jafer, Mallador | On the ridge above the burned hollow | |
-| Lark, Garth | Below with the garrons | |
+| Aviel | Asleep in her room below Aemon's since dawn (sent to bed: 'one night in a bed… I said two'); unhurt; exhaustion 0 | One 2nd-level slot spent (night 63) |
 
 ## Current Situation
 
-**Loop 2.** She has woken at dawn on day 55, riding through the tunnel under the Wall with Benjen's ranging (Benjen, Hake, Othor, Jafer Flowers, Mallador, Garth, Lark), moments after Jon kissed her at the tunnel gate and made her swear to come back. The world is as it was then; only she remembers loop 1 (her death in the hollow on day 59). Loop 2, day 59 afternoon: fire from the ridge (rolls exch. 0084: second oil skin fell short, 5 in the oil; initiative party 1 vs wights -1; Benjen's torch lit the oil; every climbing wight set ablaze by thrown torches; all 20 burned by round 6; no one hurt; she used Radiant Soul and divine favor). An Other stepped out of the trees across the hollow and spoke to her in its own tongue: 'You. Warm one. What are you?' She understood it and answered in its tongue; it told them to go back south, said the cold will come and not stop at the Wall, and that it would remember she spoke with its voice and was sorry for the boy; it went back into the trees. Benjen ordered the ranging back to the Wall that night.
+**Loop 2**, chapter 005 closed at day 64, afternoon, Castle Black. The ranging is home, all eight alive. The yard kiss; Benjen's report; Mormont's ravens (signed by her) flew at first light. Her light restored Aemon's sight (night 63–64); at his asking Mormont keeps it out of every letter. At dawn she took Aemon up the Wall to see the sunrise and held Jon's hand; Jon is back chipping ice off the Wall stair (until about day 70). She is asleep. Unknown to her: the barracks talk, Thorne's new question ('what she promised them'), Grenn's report to Noye (Rast to Noye's bellows from day 66; Grenn to share Jon's watch at the stair). Healer lessons resume after two nights in a bed (about day 66). Only she remembers loop 1.
+
+**Chapter 005 slips and rulings:** all resolved at chapter end (2026-12-02) and logged in chapter 005 End-of-Chapter Notes (C1–C35, A1–A9, R1–R3) and `world/canon.md`.
+
+**Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
+
+Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard. Spell slots: one 2nd-level spent (*lesser restoration*, night 63); Lay on Hands and the rest as after the long rest of night 62, less what she spent since (none on-page at the Wall).
 
 ## Pending Player Decision
 
-Chapter 004 closed on the ridge (loop 2, day 59). Chapter 005 opens on the ride back to the Wall.
-
-
-Days 45–50 (exch. 0057): Hake gave her his knife; Benjen learned her crypt-craft; Tyrion taught her the Westerosi alphabet; Jon showed her the Ice Dragon and held her on the middle watch. Day 52: first sight of the Wall; that night Hesperiel could not reach her. Day 53: arrival at Castle Black — she pushed back her hood, the whole castle froze; 'Hello. I'm sorry. I'm the new cook'; Thorne: 'a whore'; Mormont: 'What in the seven hells have you brought me?' In the solar Aemon met her, spoke High Valyrian; she answered in purer Valyrian; Aemon ruled she stays in his tower. Mormont's decree in the yard: any man who lays a hand on her hangs; Dunne flogged, to Eastwatch. Thorne whispered something to Jon. Night 53: Aemon's eyes beyond her healing; Jon at the tower's foot (Thorne's taunt: 'his own whore'); he will come every night. Day 54 noon: her first meal in the common hall; Healer training with Aemon counts from day 54. She wrote the King a letter asking for men (Tyrion will carry it). 
-**Pending for chapter end (player agreed, exch. 0061):** precedent — Lay on Hands, cure wounds and Healing Hands cannot cure Aemon's age-failed eyes (worn out, not sick or wounded); whether lesser restoration (paladin 5) can end such blindness is an open question, ruled when she has it; Aemon's own wish matters. Milestone: level 4 at the arrival at the Wall — player chose +2 Charisma (16→18): spell save DC 14, spell attack +6, Charisma save +6, Persuasion +6, Performance +6; HP 32. Proposed house rule (player asked): she may earn the Healer feat by sustained training with Maester Aemon (Xanathar's training: 10 workweeks of lessons, her Int penalty does not lengthen it), tracked from day 54; needs a healer's kit (Aemon's).
-
-The sellsword was bound with her rope and taken to the cells under the First Keep; Ned knelt and thanked her; Ned and Catelyn went down to question him; she stays with Bran. The sellsword (Sarro of Myr) confessed that a grey-silk maid with a crimson lion paid him. At dawn of day 36, as Ned brought him to Robert, the queen's maid Senelle was found hanged. Robert ruled publicly that the maid acted alone; Ned beheaded Sarro by the godswood gate while Aviel sat with him and sang (Sarro warned her: 'Watch the lion'). On the kitchen step she told Jon she is coming north with him to the Wall; they kissed. That afternoon she told the king; he let her go. That night Hesperiel came late and thin, afraid the north is 'theirs, the ones in the trees'. Departure: day 40, the court south, Benjen, Jon and she north. Days 37–40 skip: event roll 70% (busy, several days, +10 active plans), d100 19 — Benjen refused (day 37); Ned persuaded him (she rides under his orders, hair covered, Mormont decides). Day 39: Catelyn gave her a fur-lined grey hooded cloak: 'Look after him.' Day 40: Jon gave Arya Needle; Aviel told Arya to practise 'wrong, every morning'; the court rode south, Benjen's company (rangers, Tyrion, Jon, Ghost, Aviel on a grey mare) north. Her sword and shield were returned to her from the armoury at departure (player, OOC exch. 0047); she rides with her mail.
-
-**Voice recalibrated (exch. 0047–0050):** retcons C2–C8 in chapter 002 and a binding voice note in her dossier: naive, literal, cheerful, shy (shyest with Jon). She now trusts the queen and half-believes Sarro's warning.
-
-**Fight rolls (exch. 0040):** initiative Aviel 19, Sarro 14+3=17, Catelyn 2. Aviel cast *sleep* (1st slot; pinch of scouring sand from her apron pocket as the component): 5d8 = 29 vs his 27 hp — he fell asleep.
-
-**Her resources before the fight (ch. 002, exch. 0039 ruling):** long rest the night of day 34; Lay on Hands 10 of 15 left (5 spent on Bran, day 35); 3 spell slots; Healing Hands, Radiant Soul, Divine Sense 4, Channel Divinity all unused. No armour (AC 10), no sword, no shield (all in the armoury); a small eating knife possible in her apron. Prepared: bless, cure wounds, shield of faith, detect magic; oath: sanctuary, sleep.
+Chapter 006 opens at Castle Black on day 64 or after, as the player chooses (she wakes; the first night Grenn takes Jon's place at the foot of the stair; Rast comes down day 66; Healer lessons resume).
 
 ## Thread Register
 
@@ -69,25 +61,37 @@ The sellsword was bound with her rope and taken to the cells under the First Kee
 
 | Thread | Opened in | Status (active / dormant) | Key characters | Last touched | Notes |
 |--------|-----------|---------------------------|----------------|--------------|-------|
-| How she came to Westeros; her death in Faerûn | 001 | active | Aviel, Hesperiel | 001 | Fragments: a cellar, a child going up the stairs, a light |
-| Hesperiel's warnings | 001 | active | Hesperiel | 001 | Be careful with kindness; don't tell what she is or of him |
-| The deserter's tale: white walkers; the boy lord got up | 001 | active | Jon, Ned | 001 | She believes it; told Jon of fire and light |
-| Her sword in the armoury | 001 | active | Ned, Ser Rodrik | 001 | Returned when Ned is satisfied |
-| Arya's sword lessons | 001 | active | Arya, Ned | 002 | Ned: 'Not now… ask me again when they've gone' |
-| The direwolf pups | 001 | active | Stark children, Jon | 002 | She carried Rickon's pup home |
-| The king's coming (she knows: the Hand is dead, the king arrives within the month) | 002 | active | Ned, Gage | 002 | Kitchens preparing the feast |
-| Lady Catelyn's wariness | 001 | active | Catelyn | 001 | |
-| Theon's offer refused | 002 | active | Theon | 002 | He left angry |
-| Jon's carving; Hesperiel's jealousy | 002 | active | Jon, Hesperiel | 002 | |
-| The queen's offer refused | 002 | active | Cersei | 002 | |
-| Ned south as Hand; Jon to the Wall? | 002 | active | Ned, Jon, Benjen | 002 | 'You don't have to go' |
-| Bran's climb (her promised secret) | 002 | active | Bran | 002 | |
+| Her death in Faerûn | 001 | active | Aviel | 003 | Fragments: the cellar, a child on the stairs, a light; a man's face she knew (Dunne's, ch. 003) |
+| Return by Death: she died and woke in the tunnel; the roots stop her telling | 004 | active | Aviel, Jon | 005 | She does not know if she will wake again |
+| Hesperiel's silence since the Wall; his warnings | 001 | active | Hesperiel | 003 | Absent at and beyond the Wall |
+| The Other who spoke to her ('the cold will come') | 004 | active | an Other | 005 | It will remember her; she speaks its tongue and knows it now |
+| The rangers saw her wings and heard her speak like cracking ice; 'Nobody went this time' | 004 | active | Benjen and his rangers, Mormont, Aemon, Jon | 005 | |
+| Jon and the vows | 002 | active | Jon, Benjen, Aemon | 005 | Benjen: 'Can you say them with her watching?'; the yard kiss; Aemon: 'Before another year is out… you'll kneel in the grove and say them' — 'Yes, Maester'; her promise to Lady Catelyn not to make it harder |
+| Her letter to the King asking for men (with Tyrion, going south) | 003 | active | Tyrion, Robert | 003 | |
+| Thorne's enmity; the barracks and the maester's stair | 003 | active | Thorne, Rast | 003 | |
+| Healer training with Aemon | 003 | active | Aemon | 005 | Ten workweeks from day 54; paused days 55–63; resumes after two nights in a bed (about day 66) |
+| Bran asleep at Winterfell, dreaming | 002 | active | Bran, Catelyn | 002 | |
+| The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
+| Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |
+| Theon's grudge | 002 | dormant | Theon | 002 | |
+| Aemon sees again; Mormont keeps it out of every letter (the queen, the archmaesters, the High Septon, every lord would want her) | 005 | active | Aemon, Mormont | 005 | She heard Aemon's reasons |
+| Mormont's letters of the dead and an Other, to Winterfell and the King's own hand, with her name under his | 005 | active | Mormont, Robert, Robb | 005 | Flew at first light day 64 |
+| Gerta's band and Mother Rook (the true tongue), gone west | 005 | dormant | Gerta, Mother Rook | 005 | |
+| Grenn, Othor, Lark and the ranging men: friendships (player steering, exch. 0101) | 005 | active | Grenn, Othor, Lark, Hake, Jafer, Mallador, Garth | 005 | |
+| The King's standing offer ('send a raven to me') | 002 | active | Robert | 003 | |
 
 ## Resolved Threads
 
 | Thread | Opened in | Resolved in | Outcome |
 |--------|-----------|-------------|---------|
 | The deserter's justice | 001 | 001 | Gared beheaded; she sat with him |
+| Her sword in the armoury | 001 | 002 | Returned at Winterfell on day 40 |
+| The king's coming | 002 | 002 | The court came and went |
+| Bran's climb (her promised secret) | 002 | 002 | He fell; she healed his body |
+| Ned south as Hand; Jon to the Wall | 002 | 003 | Both done |
+| The search for Waymar Royce | 003 | 004 | Found and burned (loop 2) |
+| Her oath to Mormont (obey Benjen) and her promise to Jon to come back | 003 | 005 | Both kept: all eight home, day 63 |
+| Aemon's eyes: can *lesser restoration* reach them? | 002 | 005 | Yes: he sees, dimly at a distance (ruling a). Bran's severed spine stays beyond it (she does not yet know) |
 
 ## Wider Realm (as commonly known)
 

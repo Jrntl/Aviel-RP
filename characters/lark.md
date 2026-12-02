@@ -2,12 +2,19 @@
 
 - **Canon or original:** Original
 - **Status:** Alive
-- **Current location:** riding north with Benjen's ranging (day 55)
+- **Current location:** Castle Black (back from the ranging, day 63)
 - **First appeared:** Chapter 004
+- **Last appeared:** Chapter 005
+- **Campaign facts:** used to whistle on the bridges over the Honeywine in summer (ch. 005, exch. 0094)
 
 ## Personality
 
 Youngest ranger in Benjen's party, seventeen, from Oldtown; whistles beautifully; on the Wall a year and a half for stealing a septon's goose (original)
+
+## Motivations
+
+- **Current agenda:** In love with her, and glad she is happy; whistles at Castle Black.
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 
@@ -18,3 +25,8 @@ Youngest ranger in Benjen's party, seventeen, from Oldtown; whistles beautifully
 | Knows | She held his hand every night before he was cold; did not eat or sleep; watched them all; on the third night he heard her crying: 'I can't say… I want to. I can't'; he held her hand till dawn | Ch. 004, exch. 0082 | 2 |
 | Knows | Waited with the garrons below the ridge; saw the fire and the light on the ridge | Ch. 004, exch. 0084 | 2 |
 | Knows | Day 55 she warmed him before he shivered ('like sitting by an oven'); 'Lark. Not here. Please' stopped his whistling; she hardly ate, never slept; Benjen's order to ride for the Wall if anything came up the slope | Ch. 004, exch. 0082–0083 | 2 |
+| Knows | Night 59: she woke screaming from a dream, wept long, laughed at Othor's broth ('It needs onion'), ate, slept; day 61: wildlings; she spoke the Old Tongue with Mother Rook; Benjen fed them; she healed a baby's fever with her light | Ch. 005, exch. 0088, 0091 | 2 |
+| Knows | Day 61, a frozen-stream valley: Hake sighted a starving free-folk band, a dozen or more ('four that can fight'). Their spearwife Gerta said they were going west over the mountains to 'a king in the Frostfangs… calling the free folk… Anywhere but east', and that 'a cold that walks' had taken their village, 'three days from here'. Benjen answered: 'We saw it. We burned it.' The band's old woman spoke the Old Tongue to the girl, and she answered in it; no ranger understood a word. The crone wept, then said in Common: 'Gerta… Put up your spears… That one speaks the true tongue. As my mother did. As the singers did… Whatever she is, she is not a crow.' Benjen had half the spare oats and beef unpacked (by Hake), sheathed his sword, and told Gerta: '…it doesn't care who wears black… Go to your king in the Frostfangs… And tell him what you saw. Tell him a crow told you to.' The girl gave them honey, bread, dried apples, cheese and a side of bacon out of her bag | Ch. 005, exch. 0088, 0091 | 2 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed | Ch. 005, exch. 0092 | 2 |
+| Knows | In love with her since the first night; knew she was somebody else's below the ridge, holding the garrons, watching the light on the lip, and in the valley, when she spoke the old tongue to the crone and fed the free folk out of her 'magic bag'; saw whose she is in the yard. She had told him 'not here' beyond the Wall; at Castle Black he whistled the whole tune in the yard and nobody stopped him | Ch. 005, exch. 0094 (as corrected, C16) | 2 |
+| Knows (heard by noon) | By noon, day 64 (hall talk; 'not a man in Castle Black who had not heard it'): the maester can see again; the girl put her hands on his eyes in the night and light came out of them. At dawn he went up the Wall in the cage in her arms and stood at the edge looking at the sunrise; Wigg (on the winch) says 'she had her arms round him the whole way, and her cloak round the both of them'. 'Clydas says he can read. Near to. If you hold the page up… Clydas says he cried' (the hall also had it that Clydas 'saw the light under the door': rumour; he was in the rookery). At noon Aemon came into the common hall on Clydas's arm and looked at every man's face, and the whole hall stood | Ch. 005, exch. 0100 (hall talk as corrected, C12) | 2 |

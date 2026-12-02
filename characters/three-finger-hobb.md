@@ -5,6 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
+- **Campaign facts:** has made the bread at Castle Black for twenty years (Aemon, ch. 005, exch. 0100)
 
 ## Appearance
 
@@ -21,3 +22,6 @@ Three fingers on one hand; his mutton (canon)
 | Knows | Day 53, midmorning: the girl rode into Castle Black with Benjen's rangers, Jon Snow, a white wolf and Tyrion Lannister; pushed back her hood to look at the Wall; hair, gold eyes, beauty; blushed scarlet and said 'Hello. I'm sorry. I'm the new cook.' Thorne called her a whore; Jon and Ghost stared him down; Mormont: 'Benjen. What in the seven hells have you brought me?' | Ch. 003, exch. 0058 | 1 |
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed | Ch. 005, exch. 0092 | 2 |
+| Knows (likely, if he was in the hall and not his kitchen; the whole hall listened) | Supper, day 63: Othor told the ranging at the far end of the third table, with Jafer Flowers filling in: Royce's sword in a hundred pieces; twenty dead round a cold fire; the oil and the torches; 'She stood on the ridge with wings of light out of her back. Like the sun. I saw it'; the pale thing at the edge of the trees and its voice like ice breaking; 'she answered it… In its own tongue. Same sound. And it let us go' | Ch. 005, exch. 0100 | 2 |
+| Knows (heard by noon) | By noon, day 64 (hall talk; 'not a man in Castle Black who had not heard it'): the maester can see again; the girl put her hands on his eyes in the night and light came out of them. At dawn he went up the Wall in the cage in her arms and stood at the edge looking at the sunrise; Wigg (on the winch) says 'she had her arms round him the whole way, and her cloak round the both of them'. 'Clydas says he can read. Near to. If you hold the page up… Clydas says he cried' (the hall also had it that Clydas 'saw the light under the door': rumour; he was in the rookery). At noon Aemon came into the common hall on Clydas's arm and looked at every man's face, and the whole hall stood | Ch. 005, exch. 0100 (hall talk as corrected, C12) | 2 |

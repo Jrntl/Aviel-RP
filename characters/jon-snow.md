@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black (recruit)
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 003
+- **Last appeared:** Chapter 005
 
 ## Appearance
 
@@ -26,8 +26,8 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** Training under Thorne; friends with Grenn and the recruits; waiting for her to come back from beyond the Wall; the vows in a year.
-- **Agenda last updated:** Ch 001 end, day 4
+- **Current agenda:** Training under Thorne; chipping ice off the Wall stair until about day 70 (caught on the Wall at night looking for the ranging); keeps watch at the foot of the maester's stair at night (now alternating with Grenn, by Noye's design); in love with her before the whole Watch; the vows 'before another year is out' (Aemon) — he answered 'Yes, Maester', but they no longer sound the same to him.
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Loyalties and Allegiances
 
@@ -91,6 +91,14 @@ House Stark; Robb above all.
 | Knows | Arrival day 53: the castle froze at her; Thorne: 'Benjen Stark brings us a whore'; he and Ghost stared Thorne down | Ch. 003, exch. 0058 | 1 |
 | Knows | Thorne's barracks rule ('a fortnight chipping ice'); Thorne's threat in full: 'The Old Bear's given the bastard his own whore… Don't fret; I'll see you earn her' | Ch. 003, exch. 0063 | 1 |
 | Knows | She swore to Mormont to obey Benjen | Ch. 003, exch. 0067 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |
+| Knows | Days 55–63 (loop 2): went up the Wall each night looking for the ranging; Thorne caught him the second night: a fortnight chipping ice off the stair. Day 63, three hundred feet up the switchback stair, he heard the horn ('Rangers returning'); he could see nothing north from there, but a man at the head of the stair shouted down '—eight! All eight—and the girl—grey cloak—'. He dropped the pick (it went away down the ice) and ran down the stair, falling twice (blood on his knee, a bruise down his ribs); counted the rangers in the yard | Ch. 005, exch. 0092 (as corrected, C13) | 2 |
+| Knows | Mormont's solar, day 63 evening (Mormont, Aemon, Benjen, Clydas, Hake at the door, Jon by the wall at Benjen's word, and her): Benjen's report — Royce's shattered sword; straight barefoot tracks; twenty dead in the hollow, Royce among them; she knew where and told them to burn from above; none reached the ridge; her wings of light; an Other at the trees; she answered in its tongue; her account of its words (the dead are the land's; 'we did not forget'; the cold will come and not stop at the Wall; it will remember her and that she was sorry for the boy). She told them of the boy: 'Rickon's age. With bare feet. He came up the slope at me… Mallador burned him.' Mormont ordered ravens to Winterfell (for Lord Eddard) and to the King's own hand, with the First Ranger's mark and every man's who rode with him (all six rangers), and asked for her name under his ('If you'll give it'; 'You sent him a letter asking for men… maybe he'll believe the girl who made his honey cakes') | Ch. 005, exch. 0093 | 2 |
+| Knows | At the tower bench that night: she never told him of the wings ('someone told me not to'); asked how she knew, she said 'I can't say… It hurts when I try'; 'I was so frightened I wouldn't see you again'; she fell asleep on his shoulder | Ch. 005, exch. 0093 | 2 |
+| Knows | Night of day 63: sat hours with her asleep on his shoulder (the vows 'did not sound the same'); Clydas came for her; she woke ('only my mouth is awake'); 'May I carry you?' — 'Yes, please' (Hake: 'I'll swear to it before the Old Bear'); carried her up the maester's stair; 'Looking for us?'; she kissed his cheek at Aemon's door, 'Goodnight, Jon'; he sits at the foot of the stair with Ghost | Ch. 005, exch. 0096 | 2 |
+| Knows | Night of day 63–64: heard the ravens start and Aemon laughing; Clydas: 'He can *see*, boy. Go. Fetch the Old Bear'; woke Mormont; stood in Aemon's doorway while Aemon and Mormont spoke (no word of the sight in the letters: the queen, the archmaesters, the High Septon, the lords); Aemon looked at him by the fire and bade him sit 'where I can see you' | Ch. 005, exch. 0099 | 2 |
+| Knows | Night 63–64 by Aemon's fire; Aemon: 'Before another year is out… you'll kneel in the grove and say them' — 'Yes, Maester'. Dawn day 64: rang for the cage; rode up with Aemon and her; at the top she took his hand and warmed it; he held it through the sunrise; then took up the fresh pick waiting by the rail, frosted over, and went down the Wall stair to his punishment | Ch. 005, exch. 0100 (as corrected, C7) | 2 |
+| Knows | Rast is on the ice for wagering on the maester's stair and comes down 'in three days' (day 66) — likely channel: Rast works the Wall stair too (A5; not on-page). Jon knows which barracks men laughed loudest about the maester's stair | Ch. 005, exch. 0096 | 2 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

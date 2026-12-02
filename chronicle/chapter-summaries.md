@@ -111,3 +111,19 @@
 
 **Threads closed:** the search for Waymar Royce (found and burned).
 
+
+## Chapter 005 — You Brought Us Home
+
+- **In-world date / campaign days:** 298 AC, 9th moon 29th day – 10th moon 4th day (days 59–64), loop 2
+- **Locations:** the haunted forest (the ride home); a frozen-stream valley beyond the Wall; the tunnel; Castle Black (the yard, Mormont's solar, the maester's tower and stair, the barracks, the common hall, the forge, the top of the Wall)
+- **Characters:** Aviel; Benjen Stark; rangers Hake, Othor, Jafer Flowers, Mallador, Garth, Lark; Gerta, Mother Rook, Lida, Wat and their band; Jon Snow and Ghost; Lord Commander Mormont; Maester Aemon; Clydas; Ser Alliser Thorne; Donal Noye; Dywen; Grenn, Pyp, Toad, Halder; Wigg
+- **Transcript:** [chapter-005.md](../chapters/chapter-005.md)
+- **Transcript status:** complete (exchanges 0088–0102)
+
+**Summary:** The ranging rode home. On the first night she slept fourteen hours, woke screaming from the hollow and wept; then she laughed at Othor's broth ("It needs onion") and ate. Garth, who had called her a witch, stopped. On day 61 a starving wildling band met them in a frozen valley: she spoke the Old Tongue with their crone, Mother Rook, Benjen sheathed his sword and fed them, and she gave them the food from her bag and healed a baby's fever with her light; the band went west with her tale. On day 63, eight days after they left, all eight came back through the tunnel. She ran across the yard and kissed Jon in front of the whole Watch, then hid scarlet in his doublet, and Jon laughed, and the yard laughed with him. In Mormont's solar Benjen told the dead, her wings and the Other; Mormont ordered ravens to Winterfell and to the King's own hand, signed by the ridge rangers and by her. On the tower bench she told Jon she cannot say how she knew ("It hurts when I try") and fell asleep on his shoulder; that night, with her leave, he carried her up the maester's stair. In Aemon's room she fed him (he had stopped eating) and, with his consent, laid her new light on his clouded eyes: after sixty-five years blind he sees again, dimly at a distance. He looked at Mormont and at Jon, and asked Mormont to keep his healing out of every letter south; Mormont agreed. At dawn she held him in the winch cage up the Wall, and he saw the sun come down the ice; she held Jon's hand. At noon Aemon walked the common hall looking at faces, and men began to call her the Maiden. Off her sight: in the barracks voices turned the laughter sour ("Rast's down off the ice in three days"); Thorne began to ask what she had promised the Others; Grenn told Donal Noye, who will put Rast on his bellows and set Grenn to share Jon's watch at the stair.
+
+**Key decisions by the PC:** kissed Jon before the Watch; signed Mormont's letter to the King; fed the wildling band and healed the baby; offered her new light to Aemon; took him up the Wall at dawn.
+
+**Threads opened:** Aemon's sight, and keeping it from the south; the Watch's reverence ("the Maiden"); Mormont's ravens to Winterfell and the King; Gerta's band carrying her tale west; Jon's vows ("Before another year is out"); Grenn and the stair.
+
+**Threads advanced or closed:** Benjen's ranging (closed: all home); her promise to Jon to come back (kept); her oath to Mormont to obey Benjen (kept); Aemon's eyes (closed: he sees; Bran's spine stays beyond her new light); Healer lessons (resume after two nights in a bed); Thorne and the maester's stair (advanced).

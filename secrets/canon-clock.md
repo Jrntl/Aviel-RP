@@ -35,6 +35,8 @@
 | Tyrion leaves Castle Black for the south, carrying Mormont's plea for men (AGOT Tyrion III) | Some days after arrival | Tyrion's whim satisfied | Tyrion, Mormont, Aemon | On track; may carry her letter to the king | Ch 003, day 54 | |
 
 | Robert's death on the hunt (AGOT Eddard XIII) | ~ moons after the court reaches King's Landing | Cersei's boar-and-wine plot; Lancel | Robert, Cersei | On track; her letter may arrive before; Robert's fondness for her is a thread | Ch 003, day 55 | |
+| Samwell Tarly arrives at Castle Black; Thorne torments him; Jon and the recruits protect him (AGOT Jon IV) | Some weeks after Tyrion leaves | Randyll Tarly's ultimatum; Sam's journey north with a Watch escort | Sam, Thorne, Jon, Grenn, Pyp, Rast | On track (about days 70–90); she is a new factor (Hobb's kitchens; the Maiden; Thorne's pivot) | Ch 005, day 64 | |
+| Jon takes his vows in the weirwood grove; raised to the stewards (AGOT Jon V–VI) | After his training, within the year | Jon's will; Mormont's and Aemon's design (steward to the Lord Commander); no call home | Jon, Mormont, Aemon, Sam | **At risk**: the yard kiss and her presence; Aemon expects 'before another year is out' and has not decided what he will say to him; the GM's estimate ~70% that he swears (OOC exch. 0095) | Ch 005, day 64 | |
 
 ## Emergent Events
 
@@ -42,7 +44,8 @@
 
 | Event | Cause (divergence) | Key actors | Expected timing | Status |
 |-------|--------------------|------------|-----------------|--------|
-|       |                    |            |                 |        |
+| Mormont's letter of the dead and an Other reaches the King, signed by Benjen, six rangers and her | Loop 2: the ranging lived and saw; she signed | Robert, Pycelle, Cersei, the small council | Arrives King's Landing about day 66, held for the King until the court arrives; read on his return | Pending: Robert may laugh, or send men for love of her; Cersei sees her name again |
+| Maester Aemon sees again; rumour of a maid who gives sight to the blind | Her *lesser restoration* (night 63–64) | The Watch; later the Citadel, the Faith, lords | Castle Black day 64; south only as rumour, slowly (kept out of letters) | In motion |
 
 ## Re-evaluation Log
 
@@ -52,3 +55,4 @@
 | Ch 002 end / day 40 | Chapter end | Court, Bran, catspaw, departure | Bran's fall occurred; his body mended by Aviel; he sleeps (crow's dream). Catspaw replaced by Cersei's hireling Sarro (failed, day 35); Senelle killed. Robert's public ruling: maid acted alone. Departure day 40 as canon, with Aviel north. Next: Bran wakes in his own time; Catelyn may still ride south (Lysa's letter + an attempt on Bran) — re-evaluate; Jon at Castle Black; Tyrion at the Wall then south (Catelyn's arrest of Tyrion now lacks the dagger — re-evaluate) |
 | Ch 003 end / day 55 | Chapter end | Benjen's ranging; Catelyn south; Tyrion's arrest; Robert's death | Benjen's ranging altered (Aviel with him). Catelyn stays at Winterfell → Tyrion's arrest prevented in canon form; Tyrion reaches King's Landing with the letter (re-evaluate the Lannister–Stark war's trigger: Ned and Jaime still clash only if Ned investigates and Catelyn acts — now weaker). Robert's death: preconditions (Cersei, Lancel, the boar) hold |
 | Ch 004 end / day 59 (loop 2) | Chapter end | Benjen; Othor and Jafer's wights; the Wall's warning | Benjen lives; Othor and Jafer live (no wights at Castle Black from them: the attack on Mormont in canon form is prevented). Mormont will have six rangers' and the First Ranger's witness of the dead and an Other: re-evaluate the Watch's letters south and the Great Ranging |
+| Ch 005 end / day 64 (loop 2) | Chapter end | Robert's death; Sam's arrival; Jon's vows; Mormont's letter | Robert's death: preconditions hold (on track). Sam: on track. Jon's vows: at risk (her presence; the kiss). Emergent: Mormont's letter to the King (her name on it) and Aemon's restored sight |

@@ -623,7 +623,7 @@ She did not see it come down.
 ### Scene 1 — Aftermath of loop 1
 
 #### Exchange 0077
-<!-- exchange: 77 | id: 2d0d0e57-4d68-468e-9102-fa41c28c604d | kind: transcribed | label: needs-review | sha256: f1284ca09fb76319402bfc2092f9e210f5353da36c31e7bd1eea962f7ebfbc68 | time: 2026-12-01T18:53:11Z -->
+<!-- exchange: 77 | id: 2d0d0e57-4d68-468e-9102-fa41c28c604d | kind: transcribed | label: player-reviewed | sha256: f1284ca09fb76319402bfc2092f9e210f5353da36c31e7bd1eea962f7ebfbc68 | time: 2026-12-01T18:53:11Z -->
 
 > **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
 > - Part 2 below was written after a Stop hook blocked the end of the turn. It is recorded exactly, but may be technical text rather than narration; the player decides.
@@ -791,7 +791,7 @@ Then I commit, revoke the grant, re-run the integrity check, and save. Reply **"
 <!-- session resumed at 2026-12-01T19:07:43Z | marker-id: resume:8de9c309-da52-4b16-b97d-428aed0649cd | machine restarted (boot id changed); the capture hook kept recording -->
 
 #### Exchange 0078
-<!-- exchange: 78 | id: 9ba9a104-696f-42f6-b728-ce5098fd6704 | kind: transcribed | label: needs-review | sha256: b191ea726fff6249d573a9a98f8b8ec2636489e3b287ab5f6e561f9022567762 | time: 2026-12-01T19:09:58Z -->
+<!-- exchange: 78 | id: 9ba9a104-696f-42f6-b728-ce5098fd6704 | kind: transcribed | label: player-reviewed | sha256: b191ea726fff6249d573a9a98f8b8ec2636489e3b287ab5f6e561f9022567762 | time: 2026-12-01T19:09:58Z -->
 
 > **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
 > - The app showed 1 more text block(s) in this turn (113 characters), written before a tool call or between parts. They are not in this transcript and have not been copied or reconstructed. Only the text below matched the session transcript.
@@ -1034,7 +1034,7 @@ So: shall I write that northern section, or **wake her**?))
 ### Loop 2 — waking again: through-the-wall
 
 #### Exchange 0081
-<!-- exchange: 81 | id: 7cd1d671-973e-4a9f-959d-c26d60e71d8e | kind: transcribed | label: needs-review | sha256: cc5d2b942e2b00dc02ee3b8cbf503275aaa1d99c0185797ca863f0eaa0315153 | time: 2026-12-01T19:31:14Z -->
+<!-- exchange: 81 | id: 7cd1d671-973e-4a9f-959d-c26d60e71d8e | kind: transcribed | label: player-reviewed | sha256: cc5d2b942e2b00dc02ee3b8cbf503275aaa1d99c0185797ca863f0eaa0315153 | time: 2026-12-01T19:31:14Z -->
 
 > **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
 > - The app showed 1 more text block(s) in this turn (142 characters), written before a tool call or between parts. They are not in this transcript and have not been copied or reconstructed. Only the text below matched the session transcript.
@@ -2006,3 +2006,10 @@ Reply with rulings 1–5 plus "rest as suggested".))
 - R3: Far-sense of the dead (looser wording): rough direction, a rough sense of many and of nearer or further; no number, no distance; only for a great mass.
 - R4: Four sleepless nights (Xanathar's, rolled openly): pass, fail, fail, fail — exhaustion 3 at the end of day 59.
 - R5: Milestone: level 5 (first death and return; a canon event changed). Prepared spells: six by the rule (Cha 4 + half level 2), not seven as the GM misstated: *bless*, *cure wounds*, *shield of faith*, *divine favor*, *protection from evil and good*, *lesser restoration*; *detect magic* set aside (swappable after any long rest).
+
+### Player Reviews
+
+> Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
+- Exchange 0077 (2026-12-01T21:43:11Z): Narration captured in full; the uncaptured text was the OOC report of the engine stop, not narration (player, 2026-12-01)
+- Exchange 0078 (2026-12-01T21:43:13Z): Uncaptured text was a one-line progress note before the tool calls, not narration (player, 2026-12-01)
+- Exchange 0081 (2026-12-01T21:43:15Z): Uncaptured text was a one-line progress note before the tool calls, not narration (player, 2026-12-01)

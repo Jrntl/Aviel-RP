@@ -5,6 +5,8 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
+- **Last appeared:** Chapter 005
+- **Campaign facts:** at the Wall fifteen years, and has known Maester Aemon as long; came north after the sack of King's Landing, when he knelt to the usurper. A knight of the Seven before he was a crow; still says a prayer to the Warrior from habit (ch. 005, exch. 0094, 0100, as corrected C9)
 
 ## Appearance
 
@@ -12,7 +14,8 @@ Lean, hard, sour (canon)
 
 ## Motivations
 
-- **Current agenda:** per book canon.
+- **Current agenda:** Break Jon Snow; turn the Watch against her: the resentment play failed with Aemon's sight, so now the question 'what did she promise the Others?' through his two talkers; Rast down from the Wall day 66.
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 
@@ -23,3 +26,11 @@ Lean, hard, sour (canon)
 | Knows | Spoke low into Jon Snow's ear after the flogging (threat: 'The Old Bear's given the bastard his own whore… I'll see you earn her') | Ch. 003, exch. 0059 | 1 |
 | Knows | Paired Jon with Grenn to humiliate him (day 54) | Ch. 003, exch. 0063 | 1 |
 | Knows | Ordered recruits to the barracks after the bell ('a fortnight chipping ice' for any abroad) | Ch. 003, exch. 0063 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed | Ch. 005, exch. 0092 | 2 |
+| Knows | Caught Jon on the Wall at night (day 56): a fortnight chipping ice | Ch. 005, exch. 0092 | 2 |
+| Knows | Day 63, from the armoury door, not laughing: Rast, sent up the Wall to chip ice for wagering on the maester's stair, is due down in three days (day 66; the sentence ran twelve days, A5) | Ch. 005, exch. 0094 (as corrected, A5) | 2 |
+| Knows | Night 63: he sent his two best talkers to the door end of the barracks, and they did what he sent them for. On the morning of day 64 he saw it take hold in the way men looked at Jon going up the Wall stair with his pick | Ch. 005, exch. 0100 | 2 |
+| Knows | Supper day 63, the common hall: Othor and Jafer Flowers told the ranging — Royce's shattered sword; twenty dead round a cold fire; oil and torches; 'She stood on the ridge with wings of light out of her back'; the pale thing at the trees and the voice like ice; 'she answered it. In its own tongue… And it let us go' | Ch. 005, exch. 0100 | 2 |
+| Knows | Day 64 by noon, hall talk: the maester went up the Wall in the cage at dawn held in her arms and looked at the sun (Wigg on the winch); 'Clydas says he can read. Near to'; she laid hands on his eyes in the night. Saw men make holy signs and call her 'the Maiden'. Aemon came into the hall at noon, looked at every face; to him: 'Ser Alliser' | Ch. 005, exch. 0100 | 2 |
+| Knows | Noon, day 64: he stood with the hall for Aemon without deciding to, and his hand was not steady on his cup after. One of his talkers then kept his eyes on his bowl; the other looked up at the high table like a man who wants to go to a sept. Around the hall: a builder with a face like a boiled ham made the sign of the seven-pointed star with his spoon; a dour Northern ranger who keeps the old gods, whom Thorne has known ten years, put his hand to the weirwood bark at his throat; a Reach boy of Yoren's said 'the Maiden'. He judged that 'in one night the wood had turned to stone' round his nail | Ch. 005, exch. 0100 | 2 |
+| Knows | Noon, day 64, he told his two talkers: 'Pretty trick. The eyes'; 'I've been on this Wall fifteen years… [never] heard of the Others letting a living man walk away… And this time they let eight. Because a girl asked them. In their own tongue… I'd want to know what she *promised* them' | Ch. 005, exch. 0100 (as corrected, C9, C30) | 2 |

@@ -4,8 +4,10 @@
 - **Canon or original:** Canon
 - **Age:** book canon (~30s)
 - **Status:** Alive
-- **Current location:** beyond the Wall, ranging (from day 55)
+- **Current location:** Castle Black (back from the ranging, day 63)
 - **First appeared:** Chapter 002
+- **Last appeared:** Chapter 005
+- **Campaign facts:** has ranged beyond the Wall and fought wildlings for fourteen years; has ranged with Hake for twelve (ch. 005, exch. 0088, 0091). Was at Winterfell when Ned came home from the war with the infant Jon (campaign extrapolation, ch. 005 A8; the books are silent)
 
 ## Appearance
 
@@ -21,8 +23,8 @@ Wry, direct.
 
 ## Motivations
 
-- **Current agenda:** Bring the ranging home (about day 63); report to Mormont the dead, the Other, and her; what an Other means to the Watch.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** Rest his rangers; press Mormont on what an Other at the Wall means (more men, the Great Ranging's question); keep his eye on Jon and on her; he cannot see the end of this one ('He'll swear the oath… And then what?').
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 
@@ -53,6 +55,15 @@ Wry, direct.
 | Suspects | She has some foreknowledge ('this time'); he does not think she can tell him | Ch. 004, exch. 0085 | 2 |
 | Knows | (adopted) Her letter's 'three for every mile… I counted', from Mormont's supper (day 54) | Ch. 003, exch. 0064 | 1 |
 | Knows | The dwarf knew of her tongues ('The little lord said I wasn't to') | Ch. 004, exch. 0085 | 2 |
+| Knows | Night 59: she woke screaming from a dream, wept long, laughed at Othor's broth ('It needs onion'), ate, slept; day 61: wildlings; she spoke the Old Tongue with Mother Rook; Benjen fed them; she healed a baby's fever with her light | Ch. 005, exch. 0088, 0091 | 2 |
+| Knows | Day 63, late afternoon: his ranging came back early, all eight alive; from his garron by the tunnel gate he watched her run across the yard and kiss Jon boldly in front of everyone, then go scarlet and hide her face in his doublet; Jon laughed as Benjen had never seen him laugh; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed. He got down, put his hand on her shoulder and said something only she heard; then told her quietly (Jon and Grenn close by): 'The Lord Commander will want to hear it… All of it. Now… You too, Jon'; 'You did it… You brought us home. All of us. Every one.' She nodded and took Jon's hand without looking | Ch. 005, exch. 0092, 0094 | 2 |
+| Knows | Mormont's solar, day 63 evening (Mormont, Aemon, Clydas, Hake at the door, Jon by the wall at Benjen's word, and her): he gave the report — Royce's shattered sword; straight barefoot tracks; twenty dead in the hollow, Royce among them; she knew where and told them to burn from above; none reached the ridge; her wings of light; an Other at the trees; she answered in its tongue; her account of its words (the dead are the land's; 'we did not forget'; the cold will come and not stop at the Wall; it will remember her and that she was sorry for the boy). She told them of the boy: 'Rickon's age. With bare feet. He came up the slope at me… Mallador burned him.' Mormont ordered ravens to Winterfell (for Lord Eddard) and to the King's own hand, with the First Ranger's mark and every man's who rode with him (all six rangers), and asked for her name under his ('If you'll give it'; 'You sent him a letter asking for men… maybe he'll believe the girl who made his honey cakes') | Ch. 005, exch. 0093 | 2 |
+| Knows | Day 61, the wildling valley. Gerta: going west to 'a king in the Frostfangs… calling the free folk'; 'a cold that walks' took their village, 'three days from here'. He answered 'We saw it. We burned it.' He did not understand the crone's Old Tongue. In Common the crone told Gerta to put up her spears: 'That one speaks the true tongue… she is not a crow.' He gave half the spare oats and beef, sheathed his sword before armed wildlings for the first time, and told Gerta: '…it doesn't care who wears black… Go to your king in the Frostfangs… tell him what you saw. Tell him a crow told you to.' The girl gave them honey, bread, dried apples, cheese and a side of bacon out of her bag | Ch. 005, exch. 0088, 0091 | 2 |
+| Knows | She told him in Common (calling him 'Ben') that the crone said they had not eaten in two days and that the baby had a fever and would not take the breast: 'Can we give them some food? Please. We're only two days from the Wall… I'll give them mine' | Ch. 005, exch. 0091 (as corrected, C20) | 2 |
+| Believes (possibly false) | The twenty dead in the hollow were Gerta's people: 'men and women and children, free folk all but one of them [Royce], who had had a village once, three days east of here'; so he told Gerta 'we've seen what's in your village. And we burned it.' His own inference (the band's tracks ran west, away from the north-east); whether the hollow was Gerta's village is not settled | Ch. 005, exch. 0088, 0091 (as corrected, C33) | 2 |
+| Suspects | The whole road home he turned over 'This time' together with the tunnel ('Benjen, I—', stopped 'as though a hand had closed on her throat') and her foreknowledge of where the dead were, how many, and how to burn them. He does not understand it and does not think he wants to | Ch. 005, exch. 0094 | 2 |
+| Knows | (campaign extrapolation, A8) He has known Jon since he was a babe in Ned's arms, coming home up the kingsroad at the end of the war 'with no name and no mother'; remembers Catelyn Tully, come north from Riverrun, finding him already in the nursery | Before the campaign (recalled ch. 005, exch. 0094, as corrected, C17) | 1 |
+| Knows (heard by noon) | By noon, day 64 (hall talk; 'not a man in Castle Black who had not heard it'): the maester can see again; the girl put her hands on his eyes in the night and light came out of them. At dawn he went up the Wall in the cage in her arms and stood at the edge looking at the sunrise; Wigg (on the winch) says 'she had her arms round him the whole way, and her cloak round the both of them'. 'Clydas says he can read. Near to. If you hold the page up… Clydas says he cried' (the hall also had it that Clydas 'saw the light under the door': rumour; he was in the rookery). At noon Aemon came into the common hall on Clydas's arm and looked at every man's face, and the whole hall stood | Ch. 005, exch. 0100 (hall talk as corrected, C12) | 2 |
 
 ## Relationship to the PC
 

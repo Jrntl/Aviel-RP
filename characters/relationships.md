@@ -6,7 +6,7 @@
 
 | Character | Relationship | Attitude toward the PC | Trust | Last changed | Notes |
 |-----------|--------------|-------------------------|-------|--------------|-------|
-| Jon Snow | In love; the kiss at the tunnel gate; she swore to come back | In love, afraid for her | High | Ch 003 | He comes each night to her tower |
+| Jon Snow | In love, openly: she kissed him in the yard before the Watch (day 63); she came back as she swore | In love; laughed for the first time; the vows no longer sound the same | High | Ch 005 | Watches the stair nightly; carried her up with her leave; held hands at sunrise |
 | Robb Stark | Found her | Dutiful concern, uneasy | — | Ch 001 | Takes her to Winterfell |
 | Theon Greyjoy | Rejected suitor | Humiliated, vengeful | None | Ch 002 | Salt-wife offer refused |
 | Jory Cassel | Found her; her keeper at the holdfast | Wary, grudging respect | — | Ch 001 | |
@@ -16,11 +16,13 @@
 | Sansa Stark | Saw her sing | Envious fascination | — | Ch 001 | |
 | Bran Stark | Healed by her (asleep) | Trusting (told her his secret) | High | Ch 002 | Asleep |
 | Gage | Her kitchen master | Protective | High | Ch 002 | Cleaver for a royal steward |
-| Benjen Stark | Ranging together | Trusts her lore | Growing | Ch 003 | |
-| Maester Aemon | Her host and teacher | Protective, moved | High | Ch 003 | Old tongue; her warmth |
-| Jeor Mormont | Lord Commander | Gruff protector | Some | Ch 003 | The hanging law |
-| Alliser Thorne | Master-at-arms | Contempt | None | Ch 003 | 'a whore' |
-| Grenn, Pyp and the recruits | Friends | Warm, protective | Some | Ch 003 | |
+| Benjen Stark | Ranging together | 'You brought us home. All of us' | High | Ch 005 | Wonders at 'this time' |
+| Maester Aemon | Her host and teacher | Devoted: she gave him back his sight | High | Ch 005 | Keeps it out of every letter; thinks of Egg |
+| Jeor Mormont | Lord Commander | Gruff protector; her name under his on letters to the King | High | Ch 005 | Agreed to keep Aemon's sight out of letters |
+| Alliser Thorne | Master-at-arms | Contempt; now sows 'what did she promise the Others?' | None | Ch 005 | Uses the barracks against her and Jon |
+| Grenn, Pyp and the recruits | Friends | Warm, protective; Grenn defended her in the barracks | Some | Ch 005 | Steering (exch. 0101): a real friendship with Grenn, talking at the foot of the stair |
+| Othor, Lark, Hake, Jafer, Mallador, Garth | The ranging | Fond, protective (Lark in love; Garth no longer says 'witch') | High | Ch 005 | Steering (exch. 0101): she likes Othor a lot, and Lark, and seeks them all out |
+| Gerta, Mother Rook (free folk) | Fed and healed them | Grateful, awed ('made out of the morning') | — | Ch 005 | Gone west |
 | Cutjack Dunne | Assailant | Grudge | — | Ch 003 | Sent to Eastwatch |
 | Cersei Lannister | Enemy (unknown to her) | Wants her dead | — | Ch 002 | She thinks the queen kind |
 | Tyrion Lannister | Keeps her secret | Protective, fascinated | Some | Ch 002 | Rides north with her |
@@ -37,12 +39,18 @@
 | Robb | Jon | Brothers; Robb troubled that Jon kept her waking to himself | Ch 001 |
 | Theon | Jon | Mockery; open enmity since the yard bout over her (day 15) | Ch 002 |
 | Thorne | Jon | Enmity; Thorne's threat | Ch 003 |
-| Grenn | Jon | Reconciled; handshake at the gate | Ch 003 |
+| Grenn | Jon | Reconciled; handshake at the gate; now shares his watch at the stair (Noye's design) | Ch 005 |
+| Grenn | Donal Noye | Told him of the barracks talk; takes his orders | Ch 005 |
+| Donal Noye | Thorne | Suspects him behind the talk | Ch 005 |
+| Aemon | Mormont | Agreed: no word of Aemon's sight in any letter | Ch 005 |
 
 ## Relationship Change Log
 
 | Chapter | Characters | Change | Cause |
 |---------|------------|--------|-------|
+| 005 | Jon ↔ Aviel | Open love before the Watch | The yard kiss on her return (day 63) |
+| 005 | Aemon → Aviel | Moved to devoted | His sight restored (night 63–64) |
+| 005 | Garth → Aviel | 'Witch' to respect | The ridge; the nightmare; Mallador's word |
 | 002 | Jon ↔ Aviel | Drawn to love; first kiss | She chose to go north with him (day 36) |
 | 002 | Robert → Aviel | Hunger to rueful respect | Her refusal and pity; Lyanna |
 | 001 | Jon → Aviel | Stranger to drawn | The night by the fire; 'For Snow' |

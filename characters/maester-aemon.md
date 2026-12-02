@@ -6,14 +6,17 @@
 - **Status:** Alive
 - **Current location:** Castle Black, the maester's tower below the rookery
 - **First appeared:** Chapter 003
+- **Last appeared:** Chapter 005
+- **Campaign facts:** at the Wall sixty-five years. He came at five-and-thirty with his eyes already going, and saw the Wall once, from the kingsroad, riding north ('a long grey line on the edge of a grey sky… smaller than the songs'); blind from then until night 63. Since blindness he has had what could be read of the vault books read to him. From his chair to his window is eleven steps. Until day 64 he had not come into the common hall at noon in years; he eats in his rooms off a tray (ch. 005, exch. 0094, 0096, 0099, 0100, as corrected C31)
 
 ## Appearance
 
-Blind, ancient, frail; chain of many metals (book canon).
+Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 of the campaign; now sees with old eyes, dim at a distance (exch. 0099). Ink on the second finger.
 
 ## Motivations
 
-- **Current agenda:** shelter the girl in his tower; learn what she is; keep her tongues secret.
+- **Current agenda:** Shelter her; resume her Healer lessons after two nights in a bed; keep her tongues and his own healing out of every letter south; see what he can while he can; decide what to say to Jon before the vows (he thinks of Egg).
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 
@@ -25,6 +28,19 @@ Blind, ancient, frail; chain of many metals (book canon).
 | Knows | Her letter to the King (night of day 54, in Aemon's room, Tyrion guiding): 'I am staying… the Wall needs men very badly… three for every mile. I counted… the dead may be getting up… Please send lots of men. A thousand if you can… I hope your knee is better'; Tyrion carries it south | Ch. 003, exch. 0064 | 1 |
 | Knows | She told him: Baldur's Gate, the Sword Coast, Faerûn; 'had died, and then she was under the tree'; nobody taught her the old tongue; first spoke it 'with the little lord' | Ch. 003, exch. 0061 | 1 |
 | Knows | At Mormont's supper (day 54): Tyrion's case against sending her south (Cersei; the hanged maid); the letter plan. Told Mormont off-page of her Freehold tongue | Ch. 003, exch. 0064 | 1 |
+| Knows | What others said of her before the ranging: the brothers call her 'the Maiden come down out of the glass'; Jeor: 'she's too beautiful by half, Aemon, it'll make trouble'; Benjen: 'you'll not have seen anything like her, Maester' | Ch. 005, exch. 0099 (recalled; days 53–54) | 1\* |
+| Knows | Day 63, late afternoon, from his chair (he was not in the yard): the horn; eight horses by sound; the yard's long silence; Clydas at the window: 'Oh. Oh, Maester. She's— he's— oh, gods'; then Jon Snow laughing (he knew the voice, though he had never heard him laugh) and the whole yard roaring. He did not see the kiss and did not ask Clydas. He had stopped eating in her absence; asked Clydas to bring her up 'when she has a moment', with mulled wine ('the good one') and bread ('I find I'm hungry') | Ch. 005, exch. 0094 (as corrected, C35) | 2 |
+| Believes | He felt her come back the moment the tunnel gate opened, 'through the shutters, through the stone, across the whole width of the yard… Warm. Spring sun through a window': his own impression, not a power of hers at range (adopted, A6) | Ch. 005, exch. 0094 | 2 |
+| Knows | Mormont's solar, day 63 evening (Mormont, Aemon, Benjen, Clydas, Hake at the door, Jon by the wall at Benjen's word, and her): Benjen's report — Royce's shattered sword; straight barefoot tracks; twenty dead in the hollow, Royce among them; she knew where and told them to burn from above; none reached the ridge; her wings of light; an Other at the trees; she answered in its tongue; her account of its words (the dead are the land's; 'we did not forget'; the cold will come and not stop at the Wall; it will remember her and that she was sorry for the boy). She told them of the boy: 'Rickon's age. With bare feet. He came up the slope at me… Mallador burned him.' Mormont ordered ravens to Winterfell (for Lord Eddard) and to the King's own hand, with the First Ranger's mark and every man's who rode with him (all six rangers), and asked for her name under his ('If you'll give it'; 'You sent him a letter asking for men… maybe he'll believe the girl who made his honey cakes') | Ch. 005, exch. 0093 | 2 |
+| Knows | Night of day 63 in his room: she fed him wine sops ('you have to *eat*'); Clydas told her he had hardly eaten; asked of the wings: 'Someone told me not to… I can't say who' (as corrected, OOC exch. 0098); she understands the Other as plainly as him ('the words are just words'; 'It sounded— Old. Very old.'); her knees knocked; he told her the vaults under the castle, some books older than the Citadel, hold no account of anyone who spoke with them (he has had what could be read of them read to him for sixty-five years, C31); lessons resume after two nights in a bed; her light has 'a new door… for taking things away… poisons, sicknesses, ears… eyes'; he consented ('I should like very much to see your face. Just once. Before I die'); she would promise only to cry no more than half an hour if it failed; he laughed | Ch. 005, exch. 0096 | 2 |
+| Knows | Her light has grown before: 'It's happened before. Back home, and once at Winterfell.' The new door came 'On the ridge. Or after the ridge' | Ch. 005, exch. 0096 | 2 |
+| Knows | Clydas told him she slept on a bench against Ned Stark's son, in the cold, with a ranger snoring at her feet | Ch. 005, exch. 0096 | 2 |
+| Knows | Night of day 63–64: her *lesser restoration* lifted the clouding from his eyes; he sees with a hundred-year-old man's eyes (near things, faces, firelight clear; dim at a distance). First sights: her face ('Yes, child. I can see you'); his own old hands (ink still on the second finger); the coloured books; from the window the Wall as a faint grey ghost, and the Ice Dragon's blue eye ('That's Jon's… it points north'). 'It worked. So it doesn't count' (her half-hour promise) | Ch. 005, exch. 0099 | 2 |
+| Knows | Seen at last, night 63–64: her hands are red at the knuckles, with a thin white scar across one of them; he had held them both nights before she went north and never known it. Jon's face by firelight: a bruise on the cheekbone, blood through the knee of his breeches | Ch. 005, exch. 0099 (as corrected, C19, C24) | 2 |
+| Knows | Saw Mormont for the first time ('I'd thought you'd be taller'; 'you look exactly like a bear') and Jon (a Stark face; saw how Jon looks at her, as Egg once looked down a hall at 'the Blackwood girl he would marry', when Aemon was 'a young maester, newly chained'; C4); asked Mormont to put no word of his sight in any letter — the queen (Tyrion's warning), the archmaesters, the High Septon, every lord with a blind mother or crippled son; 'She'd say yes to all of them'. Mormont agreed. Asked Jon and her to sit by the fire 'where I can see you' | Ch. 005, exch. 0099 | 2 |
+| Knows | Dawn day 64: went up the Wall in the winch cage held in her arms (her warmth kept the cold off him); saw the sunrise along the Wall as light and colour (far things dim); told Jon in the night, thinking her asleep: 'Before another year is out, I think, you'll kneel in the grove and say them, Jon Snow' (Jon: 'Yes, Maester'); sent her to bed ('one night in a bed… I said two'). Noon: went into the common hall on Clydas's arm and looked at the men's faces; to Thorne only 'Ser Alliser' | Ch. 005, exch. 0100 | 2 |
+
+*Loop 1\*: learned on days 53–54, before the loop-2 anchor (dawn, day 55); first on-page in ch. 005.*
 
 ## Relationship to the PC
 
@@ -35,3 +51,4 @@ Blind, ancient, frail; chain of many metals (book canon).
 | Chapter | Event or change | Cause |
 |---|---|---|
 | 003 | Ruled she stays, in his tower; Clydas to the rookery | Her warmth; the old tongue |
+| 005 | **Sees again** (dimly at a distance), after sixty-five years blind; asked Mormont to keep it out of every letter | Her *lesser restoration*, night of day 63–64 (exch. 0099) |

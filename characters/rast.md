@@ -4,11 +4,21 @@
 - **Affiliation:** recruit, Thorne's favourite, Riverlands thief
 - **Status:** Alive
 - **First appeared:** Chapter 003
+- **Last appeared:** Chapter 005
+- **Campaign facts:** his ice sentence for wagering on the maester's stair ran twelve days, day 54 to day 66 (Mormont's 'fortnight' was loose); he works on the Wall stair, like Jon (ch. 005 A5)
+
+## Motivations
+
+- **Current agenda:** On the Wall chipping ice until day 66; Thorne's man for the stair; Noye means to put him on the bellows.
+- **Agenda last updated:** Ch 005 end, day 64
 
 ## Knowledge
 
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |---|---|---|---|
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
-| Knows | Sent to chip ice on the Wall a fortnight for wagering on the maester's stair | Ch. 003, exch. 0064 | 1 |
+| Knows | Sent to chip ice on the Wall 'a fortnight' for wagering on the maester's stair (the sentence ran twelve days: he comes down day 66, ch. 005 A5) | Ch. 003, exch. 0064 | 1 |
 | Knows | Arrival; Mormont's decree; her smile at the pot made his sneer fall 'like a mask' | Ch. 003, exch. 0058–0062 | 1 |
+| Knows | Day 63, late afternoon (he came down the Wall stair at the horn, like Jon): Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; nobody else laughed, 'Not even Rast', until Dywen: 'Reckon that's one oath he'll have trouble with'; then the yard laughed | Ch. 005, exch. 0092 (A5) | 2 |
+
+- **Does not know:** that the door-end talkers in the barracks used his name ('Rast's down off the ice in three days… he'll have a few more [things to say about that stair] now'); that Noye means to ask the Old Bear for him at the bellows

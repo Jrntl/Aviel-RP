@@ -101,7 +101,7 @@
 | **Spell save DC / spell attack** | 15 / +7 |
 | **Proficiencies** | all armour, shields, simple and martial weapons; cook's utensils, harp |
 | **Senses** | darkvision 60 ft |
-| **Resistances** | necrotic and radiant damage; **immune to cold** (see Celestial warmth) |
+| **Resistances** | necrotic and radiant damage; **immune to cold and to fire** (see Proof against ice and fire) |
 
 ### Documented Abilities
 
@@ -122,7 +122,7 @@
 | **Channel Divinity: Emissary of Peace** | Once per short rest (shared), as a bonus action: +5 to Persuasion for 10 minutes. | Redemption 3 |
 | **Channel Divinity: Rebuke the Violent** | Once per short rest (shared), as a reaction when an attacker within 30 ft damages someone other than her: the attacker makes a Wisdom save or takes radiant damage equal to the damage it dealt (half on a success). | Redemption 3 |
 | **Sentinel Shield** (magic item) | While she holds it: advantage on initiative rolls and on Wisdom (Perception) checks. No attunement. | DMG; player, Session Zero |
-| **Celestial warmth** (player, 2026-12-01) | **Full cold immunity:** cold weather, exposure, icy water and cold damage of any kind (including magical or supernatural cold) cannot harm her. Her whole body runs very warm, and by physical contact (an embrace, lying close, a hand) she can warm others, keeping off the cold's harm while the contact lasts. It is not healing. A blade still cuts: only the cold in a blow is nothing to her. | Player; ch. 003 |
+| **Proof against ice and fire** (player, 2026-12-01; extends Celestial warmth) | **Full cold immunity and full heat and fire immunity**, given her when she was brought into this world (not before: hence the old stockpot burn on her wrist from Baldur's Gate). Cold weather, exposure, icy water and cold damage of any kind (including magical or supernatural cold) cannot harm her; heat, flame and fire damage of any kind (ordinary fire, wildfire, dragonfire, magical flame) cannot burn her skin or hair. Her whole body runs very warm, and by physical contact (an embrace, lying close, a hand) she can warm others, keeping off the cold's harm while the contact lasts; it is not healing. **Limits:** blades, blows, falls, drowning, smoke in the lungs and poison still harm her, and her clothes and gear can still burn or freeze. She knows only that she does not feel the cold; she has not yet learned that fire cannot burn her. | Player; ch. 003, 005 |
 | **Hearth and Song** (background feature) | Any kitchen or common room will take her in for work, and people tend to talk to her while she cooks or sings. | Custom background; Session Zero |
 
 ### The gift of tongues (player addition, 2026-11-30)
@@ -168,12 +168,15 @@ Hers alone, sworn to no god or order. Tenets:
 | 004 | An Other's touch | An Other's cold touch cannot harm her (celestial warmth) | Exch. 0077 (loop 1, her own perception) |
 | 002 (ruling, 2026-12-01) | Using the gift of tongues | She speaks a tongue only when addressed in it or with cause, not at will, until she grows comfortable with the gift and learns to use it at will | Player ruling R2 |
 | 002 | *sleep* without a focus | A pinch of scouring sand from her apron served as the component; cast with an old word in her own tongue | Exch. 0040 |
+| 005 (ruling a, 2026-12-02) | *Lesser restoration* on Maester Aemon's age-clouded eyes | **It works:** it lifts what covers or blocks a sense (clouding, sickness, poison); Aemon sees with a hundred-year-old man's eyes (near things, faces, firelight; dim at a distance). It cannot regrow what is gone: Bran's severed spine stays beyond it. She first opened this 'new door' in her light for Aemon | Player ruling (exch. 0098) |
+| 005 (adopted, 2026-12-02) | The cold before Westeros | She has always run warmer than anyone ('born with a coal in my belly') and was never cold in her life; the full immunity to cold and fire came when she was brought into this world | Ruling 14 |
+| 005 (adopted A2, 2026-12-02) | Lay on Hands on a starving, fevered baby (day 61) | She cured the baby's fever. Her pool (5 points a disease) could have cured the two other feverish children too, but she was too exhausted that day (level 1; she swayed) to go on: 'I haven't got enough' meant her strength, not her pool. Adopted from an under-use; it sets no precedent that exhaustion limits Lay on Hands | Ruling A2 |
+| 005 (adopted A6, 2026-12-02) | Her warmth felt at a distance | Some people say they feel her warmth from across a yard or at twenty paces; that is their own impression. Her warming works only by contact | Ruling A6 |
 | 002 | Spending all her power | A faint gilt shine shows on her face and her eyes go dull until she rests (cosmetic) | Ruling R3 |
 
 ### Open Questions
 
 - Her parentage, the source of her aasimar blood (open, to develop in play).
-- Whether *lesser restoration* (at paladin level 5) could mend a lasting injury such as a broken spine, or Maester Aemon's age-failed eyes (ruled when she gains it; Aemon's own wish matters).
 
 ## Skills and Training
 
@@ -188,7 +191,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Swordplay | Paladin training | Learned from watching the Flaming Fist drill at dawn; very talented physically |
 
 | Westerosi letters | Learning (from Tyrion, ch. 003) | Knows the alphabet; can sign her name; spelling weak |
-| Healer feat | In training with Maester Aemon | Ten workweeks from day 54; paused beyond the Wall |
+| Healer feat | In training with Maester Aemon | Ten workweeks from day 54 (one day done); paused beyond the Wall (days 55–63); resumes after two nights in a bed (about day 66) |
 
 ## Milestones
 
@@ -199,8 +202,8 @@ Hers alone, sworn to no god or order. Tenets:
 
 ## Condition
 
-- **Health / injuries:** unhurt (loop 2, day 59). Her body reset at her return point; the death of loop 1 left no mark.
-- **Exhaustion / hunger / other:** **exhaustion 3** at the end of day 59 (four nights without sleep, loop 2; Con saves: pass, fail, fail, fail): disadvantage on ability checks, attack rolls and saving throws; speed halved. Each long rest with food and drink removes one level. Barely eating since day 55.
+- **Health / injuries:** unhurt (day 64). Her body reset at her return point; the death of loop 1 left no mark.
+- **Exhaustion / hunger / other:** **exhaustion 0** (long rests nights 59–62; sleepless night 63–64, Con save 15 vs DC 10, pass). Eating again since night 59. One 2nd-level slot spent (*lesser restoration*, night 63–64), back at her next long rest. Asleep since dawn day 64.
 - **Lasting effects:** the memory of dying in the hollow (loop 1), and of the roots closing on her heart.
 
 ## Possessions
@@ -215,7 +218,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Longsword | Mundane, well made. Returned to her with her shield and mail when she left Winterfell (day 40) |
 | **Bag of holding** | Uncommon magic item. Holds the items below |
 | Spare clothes | In her pink and gold |
-| Provisions | About a week's rations |
+| Provisions | A few days' rations left: on day 61 she gave a starving wildling band a pot of honey, two loaves of dark bread, a bag of dried apples, a wheel of hard cheese and a side of smoked bacon |
 | Harp | Small travelling harp |
 | Cook's utensils | |
 | Trinkets | Small keepsakes from Baldur's Gate (details left to the GM, recorded when shown) |
@@ -225,7 +228,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Grey cloak | Lady Catelyn's, close-woven grey wool lined with grey squirrel, deep hood; too long, hem pinned up |
 | Faded blue kerchief | Covers her hair |
 | Sun moulds | Little cake moulds shaped like suns, in the bag |
-| Food (shown) | Seeded dark bread, hard cheese, dried meat, dried apples, a pot of honey, spice (cinnamon-like); a small black iron pot |
+| Food (shown) | Spice (cinnamon-like), some dried meat; a small black iron pot (the honey, bread, apples, cheese and bacon went to the wildlings, day 61) |
 | Maps | Of Faerûn; no use in Westeros, and she gets lost easily anyway |
 | Potions of healing | 3 (2d4 + 2 each) |
 | Rope | 50 ft, hempen; used to bind Sarro (day 35), likely kept by the guards (not recovered) |
@@ -254,6 +257,8 @@ Hers alone, sworn to no god or order. Tenets:
 - **Loop 1 (erased world, ch. 004; what she perceived before dying):** the haunted forest is silent; Waymar Royce's sword lay shattered by cold in a ridge clearing four days north-west of the Wall; a day north-east, twenty dead sat round a cold fire pit in a wildling village in a hollow and rose together at dusk, fast and strong; her light put them down for good, and fire works; Hake and Mallador died; she poured all her Lay on Hands into Othor; then a tall pale being came with light footsteps, the dead stood still, and its touch on her cheek was cool, not cold: 'Warm. She is warm. And she does not burn… What are you?' She understood it. Dying, she felt the cellar again: the second time.
 - **Return by Death (ch. 004):** she died and woke in the tunnel under the Wall at dawn on the day she rode out, Jon's kiss still warm. The world repeats word for word unless she changes it. When she tried to tell Benjen ('Benjen, I died. We all—') the world went grey and still, white roots wet with red came up and closed round her heart, whispering like leaves: 'Not that. Not to them. Not ever.' Saying she had a bad feeling was safe; drawing the hollow was safe.
 - **Loop 2 (ch. 004):** they burned all twenty from the ridge; nobody died. An Other spoke to her across the hollow and she answered in its tongue, knowing now that she does: the dead 'are the land's'; the warm creep north every summer; a wall was built and the reason forgotten, 'we did not forget'; no warm thing has spoken their voice 'since the singers in the trees'; 'Go back… the cold will come… it will not stop at your wall… I will remember that you spoke with our voice, and that you were sorry for the boy.'
+- **The ride home and the free folk (chapter 005):** after the ridge she slept, dreamed of the hollow and woke screaming; the rangers sat with her. On day 61 a starving band of free folk (Gerta, their spearwife; Mother Rook, their crone; Lida and her baby; the boy Wat) met them in a frozen valley. Mother Rook spoke the **true tongue** (the Old Tongue), which 'nobody speaks… not for a hundred years', and called her 'daughter of the morning'; she said of the cold, 'They made you, I think, daughter. Out of the morning, for the long night. I hear it in the leaves' — and that she was old and half blind and a fool. Aviel does not know who 'they' are. Benjen fed them; she gave them her food and healed the baby, and was too tired to heal two other feverish children ('Boil the water before they drink it'). The band went west.
+- **Castle Black (chapter 005):** all eight came home on day 63. Benjen told Mormont and Aemon everything (the dead, her wings, the Other). Mormont wrote the King's own hand and Winterfell, and she signed under his name (her first letters written for real: AVIEL). She told Jon she cannot say how she knew ('It hurts when I try'). Aemon had stopped eating while she was gone. Her new light lifted the clouding from Aemon's eyes: he sees again, near things clearly, far things dim, after sixty-five years blind (since he was five-and-thirty). She heard him ask Mormont to keep it out of every letter: the queen (Tyrion's warning), the archmaesters, the High Septon and every lord with a blind mother or crippled son would want her, and she would say yes to all of them; Mormont agreed. The vaults under Castle Black hold no account of anyone who ever spoke with the Others (Aemon). She overheard Aemon tell Jon, 'Before another year is out, I think, you'll kneel in the grove and say them', and Jon say 'Yes, Maester'. Jon was set a fortnight chipping ice off the Wall stair for going up at night to look for the ranging. The top of the Wall at sunrise: the Ice Dragon's blue eye is 'Jon's' star.
 - **Her death and her arrival:** what she remembers of her death in Faerûn, and of anything after it, surfaces in fragments in play. Surfaced so far (ch. 003): Cutjack Dunne's face coming up out of the stream was the face of a man she knew by name and had fed for two winters, in the cellar; she cannot remember the rest. Earlier: the pain, then cold; the smell of wet stone and rot in a cellar; a child's voice going up the stairs; a light; falling through endless white branches with red leaves and carved eyes, held by something warm.
 - **Return by Death:** she does not know of it until her first death.
 
@@ -264,8 +269,11 @@ Hers alone, sworn to no god or order. Tenets:
 | Winterfell's guardsmen | Warming | She cooked for them and sang on the road |
 | Lord Eddard Stark | Deep gratitude | Saved his son twice and his wife |
 | Lady Catelyn Stark | Trust, gratitude | She saved Bran and Catelyn herself; the cloak: 'Look after him' |
-| Castle Black | A sensation ('the Maiden') | Her arrival and her stew |
-| Lord Commander Mormont, Maester Aemon | Protective | |
+| Castle Black | Reverence ('the Maiden'); some unease (wings, the Other's tongue) | The ranging home whole; Aemon's eyes; her stew |
+| Lord Commander Mormont | Protective; trusts her witness | Signed her name under his to the King |
+| Maester Aemon | Devoted | She gave him back his sight |
+| Benjen Stark and his rangers | 'You brought us home. All of us' | The ridge; nobody died |
+| Gerta's band (free folk) | Grateful, awed ('daughter of the morning') | Food, the baby, the true tongue |
 | Ser Alliser Thorne | Contempt | |
 | The recruits and Benjen's rangers | Warm, protective | |
 | Cutjack Dunne | Grudge | She threw him in a stream; he was flogged for her |
@@ -287,6 +295,9 @@ Hers alone, sworn to no god or order. Tenets:
 - **To Benjen Stark:** to ride under his orders, hood up, and abide the Lord Commander's ruling at Castle Black.
 - **To Lord Commander Mormont:** "I swear it. On my oath": to obey Benjen exactly beyond the Wall, even if he says leave him and ride for the Wall.
 - **To Jon:** "I'll come back. I promise. I swear it… On my oath… And then I'll sit on the step… Until you go." Also: to keep Hake's knife on her belt and not go to the stream alone. Jon's promise to her: to come every night.
+- **Kept (chapter 005):** her oath to Mormont to obey Benjen, and her promise to Jon to come back (day 63).
+- **To Maester Aemon:** "you won't feel the cold at all, I promise" (kept, dawn day 64); "I'll try to cry less than an hour… Maybe half" if her light failed (moot: it worked).
+- **Mormont's letter to the King:** her name signed under the Lord Commander's, witnessing the dead and an Other (day 63).
 - **Her letter to the King:** "I AM STAYING"; asked for a thousand men for the Wall.
 - **The king's offer:** a raven to him, not the queen, if she changes her mind.
 - **Guest under Lord Eddard's roof:** his word that no one in Winterfell lays a hand on her.
@@ -295,6 +306,7 @@ Hers alone, sworn to no god or order. Tenets:
 
 | Chapter | Change |
 |---------|--------|
+| 005 | Came home; forgot to be shy and kissed Jon before the whole Watch, then was shyer than ever; could not tell him how she knew; gave Aemon back his sight; first wondered whether she is making Jon's vows harder (her promise to Lady Catelyn) |
 | 004 | First death and return; first attempt to tell, stopped by the roots; changed the outcome by asking instead of telling; spoke with an Other; nobody went 'this time' |
 | 003 | Grabbed on the road and did not understand why; reached the Wall; chose to leave Jon to protect him; her first oath to the Watch; the kiss at the gate |
 | 002 | Spent everything to save Bran; spared and sat with the man sent to kill her (Peace); refused the queen and the king; first love; chose the Wall |
