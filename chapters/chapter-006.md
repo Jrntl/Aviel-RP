@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0110, 2026-12-02T17:45:52Z
+- **Last checkpoint:** Exchange 0111, 2026-12-02T18:07:06Z
 - **Gaps:** none
 
 ---
@@ -721,6 +721,157 @@ Benjen stood in the cold yard with fifty men round him and the girl at his elbow
 <!-- /exchange 0110 -->
 
 <!-- session resumed at 2026-12-02T17:45:07Z | marker-id: resume:41009890-336c-4b5b-96d1-c6c52d0d4888 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0111
+<!-- exchange: 111 | id: ad16afe2-8feb-431f-808e-a2a8527bf4bd | kind: transcribed | label: jsonl-match | sha256: 81dd4f14492ccffcd366e234900817244a15f3ee7660025008e181cdbd9ff6d9 | time: 2026-12-02T17:46:55Z -->
+
+**Player:**
+
+> As a note: Aviel wouldn't hate The Others. She might have even promised something if it came up. She hates the undead. But her paladin oath would also apply to The Others, who are sentient and intelligent beings.
+>
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+Uncle Benjen walked her back across the yard afterward. He didn't say anything until they were nearly at the maester's tower. Then he stopped by the bench at the foot of it and looked down at her. She thought he looked tired, the way he had looked on the ride home, grey under the eyes.
+
+"If a man asks you that again," he said, "don't answer him. Send him to me."
+
+"But he asked *me*," said Aviel, puzzled. "It would be rude not to answer."
+
+"It wasn't a question, girl." He said it gently. "Not really. Some men ask a thing to learn the answer. Some ask it so everyone else will hear it asked."
+
+She thought about that. She thought about the sallow man leaning on the armoury wall with his arms folded, and his mild voice, and the way the murmur had gone round the yard like wind through barley.
+
+"Was he angry with me?" she asked.
+
+"No," said Uncle Benjen. "I don't think he was angry at all." He looked across the yard toward the armoury, and his long face went still. "That's what I didn't like."
+
+He left her at the door. She went up the stair, minding the fourth step, and did not go into her own room. She went up to the maester's instead, and he was asleep in his chair by the fire with a book open on his knee and his face very close to it, as if he had fallen asleep reading. She took the book off his knee gently and put a blanket over him. Then she went down to the kitchens, because when she did not know what she felt she made bread, and tomorrow's dough needed setting anyway.
+
+Hobb had gone. The kitchen was empty and warm and smelled of the day's fires. She took off her cloak and rolled up her sleeves and got out the big trough and the flour and the starter in its crock, and began.
+
+*What did you promise them?*
+
+She thought about it while she worked the dough. The heels of her hands pushed it away and her fingers folded it back, over and over, the way Cook had taught her when she was six and could barely reach the table. Push and fold. Push and fold.
+
+She had told the truth. She hadn't promised the pale one anything. It hadn't asked her for anything. That was all true.
+
+But she had said something else too, in the yard, in front of everyone. *I wouldn't promise it a cup of water.* She had said it because she was thinking of the little boy on the slope with no shoes, and it had come out of her hot and fast before she looked at it. Now she looked at it, here, in the quiet with her hands in the dough, and found she didn't like it at all.
+
+It wasn't true.
+
+She didn't hate the pale one. She had thought she must, on the ride home, lying awake beside Lark with the stars going round. She had tried to. She had made herself remember the boy, and the twenty faces round the cold fire pit, and the way the dead had got up all at once when the oil hit them, like puppets yanked by one hand. She *did* hate that. She hated it with her whole body, the way Sergeant Brask had taught her to. The dead getting up was wrong. It was the wrongest thing in the world. Brask said that the first night he took her down into the crypts under the Lower City, with the torches spitting and something shuffling in the dark ahead of them: *it's not their fault, girl. It's never their fault. Somebody did this to them. Put them down gentle and hate the one who did it.*
+
+But when she tried to hate the one who did it, she kept hearing its voice.
+
+Like ice breaking on a lake in spring. *We did not forget.* It had stood at the edge of the trees with its armour moving like water and talked to her, properly, the way one person talks to another. It had told her why: the warm things come north every summer, a little further, and they don't belong there, and they built a wall and forgot why. It had asked who taught her its voice. It had said it would remember her. It had said it would remember that she was sorry for the boy.
+
+A thing that remembered when you were sorry wasn't a thing. It was a person.
+
+And there was the other one. She didn't want to think about that one. She did anyway, with her hands in the dough. The pale face bending over her in the hollow, in the dark, in the morning nobody else remembered, when the cold was coming up into her from the ground and she couldn't feel her hands. It had knelt down beside her in the snow. It had asked her what she was. Not angrily. Wondering. As though it really wanted to know.
+
+She stopped kneading. She stood with her floury hands flat on the dough and looked at the fire.
+
+*Everyone is born innocent.* That was the second thing she had sworn, alone, on the cliffs above the harbour at home, the night the light first answered her. *Evil comes from what happens to you. It can be healed by example.* She had never once thought to ask whether that meant only people with warm hands.
+
+*Peace. Violence is the last thing.* She had stood on the ridge and burned twenty dead, and she would do it again tomorrow, because they were dead and should be lying down. But the pale one hadn't been dead. It had been alive, in its own cold way, and it had talked, and in the end it had let them go.
+
+*If it had asked me for something,* she thought slowly, *something fair, I think I'd have said yes.*
+
+She was not sure what something fair would look like, from a thing like that. But she knew that if it had asked, she would have listened. She would have tried. That was what her oath was *for.*
+
+She started kneading again, harder.
+
+She did not know whether that was a thing you were allowed to think at Castle Black. She had a feeling, a small cold feeling at the back of her neck, that it might not be.
+
+---
+
+**GRENN**
+
+"And then there was the Septon," said Grenn.
+
+"The Septon?"
+
+"The big boar. Pa called him the Septon. On account of he was fat, and he never did any work, and every sow on the farm went to him for comfort." Grenn felt his ears go hot even as he said it. He'd only ever told that one to Pyp. "Pa said it. Not me."
+
+Aviel made a sound into her knees that was half a laugh and half a choke, and Grenn found himself grinning in the dark like a fool.
+
+It was his night on the step again. She had come down after supper as she'd said she would, with her candle and two cups this time, one for him and one for her, and sat down beside him as if she had been doing it all her life. She had asked about the pigs at once, straight off, before she'd even got her cloak round her knees. And he had told her. All of them. Big Bess, who ate a whole cart wheel once, near enough; and Brindle, who could open the gate latch with her nose; and the little runt Grenn had raised in a basket by the fire the winter he was nine, and called Ser Pig, and cried over when Pa butchered him in the spring. She had listened to every one as if pigs were the most important thing in the world. When he got to Ser Pig, she had put her hand on his arm and left it there.
+
+He'd never talked so much in his life. Not in one go. His mouth was tired.
+
+The candle had burned down by half. The yard was dark and empty. Across it, the barracks door was shut tonight. He had looked at it twice already. Nobody had come out.
+
+"Grenn," she said.
+
+He knew that voice, a little, now. It was the voice she'd used last night when she asked about his father. The voice that meant she was going to ask a real thing.
+
+"What do the men say?" she said. "About me. In the barracks."
+
+Grenn held very still.
+
+*Tell me,* Noye had said. *Not Snow. Not your mummer friend. Me.* He had not said anything about her. Grenn didn't think it had crossed the smith's mind that she would ask.
+
+"Some of them like you," he said slowly. "Lots of them. Most." He tried to find the true shape of it. "Some of them don't like you being here. Not many. A few. At the door end."
+
+"Like the man today. Morrec."
+
+"Like him."
+
+She was quiet for a while. She turned her cup round in her hands.
+
+"Uncle Benjen said he wasn't angry," she said. "He said that was what he didn't like."
+
+Grenn didn't say anything. He didn't know Morrec well. He didn't know any of the door-end men well. But he thought Ser Benjen was right, and the thought made him uneasy in a way he couldn't put words to.
+
+"I said a thing today," said Aviel. "In the yard. That wasn't true."
+
+He looked at her. She was looking straight ahead at the dark, with her chin on her knees.
+
+"I said I wouldn't promise it a cup of water. The pale one." She drew a breath. "I said it because I was thinking about the little boy. But it isn't true. I've been thinking all evening, making the bread. And it isn't."
+
+"Aviel—"
+
+"I don't hate them," she said. "The pale ones. I thought I should. I tried. I hate what they do to the dead. That's wrong, it's the wrongest thing, Sergeant Brask said so and he was right. But the one on the ridge talked to me. Properly. Like a person. It said it would remember I was sorry." She turned and looked at him, and her face in the candlelight was perfectly serious and perfectly troubled. "So it is a person, Grenn. In its way. And my oath, the one I swore, it says everyone can be— that you should try to make peace first. Always. Before anything else. It doesn't say *only people who are warm.*" She swallowed. "So if it had asked me to promise it something fair, I think I would have. I think I'd have tried."
+
+Grenn sat on the cold step with the cup going cold in his hands, and felt the whole of the dark yard round them, and the shut barracks door across it, and the twenty men sleeping behind it, and the few at the door end who might not be.
+
+"Don't," he said.
+
+She blinked at him.
+
+"Don't say that," said Grenn. His voice came out rough. He made it quieter. "Not to anyone. Not here. Not to Pyp, not in the hall, not in the yard. Not to the rangers, even." He thought. "Tell Jon if you have to. Tell the maester. Tell Ser Benjen. Nobody else."
+
+"But it's true," said Aviel.
+
+"I know." He did not know how to say it. He was not good at saying things. He tried anyway, slowly, the way you try a frozen latch. "There's lots of true things you can't say here. Not at the Wall. The men up here, a lot of them, all they've got is that the Others are out there, and they're the ones standing in the way. That's the only thing makes it worth it, some of them. Being cold all their lives." He swallowed. "If you go round saying the Others are people, and you'd have promised them things… there's men who'd hear that as—" He stopped. He did not want to say the word. It was the word Garth had used, once, before the ridge.
+
+She said it for him, quietly. "A witch."
+
+"Or worse. Something of theirs." Grenn looked at the barracks door. "That's what Morrec was asking. Not what you said to it. Whose you are."
+
+She did not say anything for a long time.
+
+The candle fluttered in a draught from the yard and steadied. Somewhere on top of the Wall a brother walking his round stopped, and started again.
+
+"Cook used to say," said Aviel at last, very low, "that the truth is like a hot pan. You don't stop carrying it just because it's hot. You just pick up a cloth."
+
+Grenn looked at her.
+
+"So I won't say it in the yard," she said. "I promise. I'll only say it to people who have cloths." She looked at him sideways, and in the candlelight he saw, astonished, that she was smiling a little, though her eyes were wet. "You've got one. You didn't drop it."
+
+Grenn sat on the bottom step of the maester's stair, in the cold, with his sword across his knees, and could not think of one thing to say. So he didn't say anything. He just moved his cup to his other hand, and after a moment she put her head on his shoulder, the way he'd seen her put it on Jon's, and they sat like that and watched the dark.
+
+He thought, before the candle went out, that he would have to tell Noye about the door. That it had stayed shut tonight, and he did not know whether that was better or worse.
+
+He did not think he would tell Noye about the rest.
+
+<!-- /exchange 0111 -->
+
+<!-- session resumed at 2026-12-02T18:06:32Z | marker-id: resume:f70f1a6c-7683-4aea-b17d-e60633bff834 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

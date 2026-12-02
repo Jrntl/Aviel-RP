@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0110, 2026-12-02T17:45:52Z
-**Last saved exchange:** 110
+**Last checkpoint:** Exchange 0111, 2026-12-02T18:07:06Z
+**Last saved exchange:** 111
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 6th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 7th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 66
-- **Time of day:** afternoon
+- **Campaign day:** 67
+- **Time of day:** morning
 
 ## Current Location
 
@@ -50,6 +50,8 @@
 **To raise at chapter 006 end:** (a) exch. 0109, Mormont 'four days ago' (the kiss) — two days; (b) exch. 0109, 'the hall at noon two days ago, with men standing off the benches as she came in' — that was supper day 64, the day before; (c) exch. 0109, 'nine—ten days ago, the night she swore' — eleven (night 54).
 
 **Player note (OOC with exch. 0111), standing:** Aviel does not hate the Others; she hates the undead. Her Oath of Redemption applies to the Others as sentient, intelligent beings; she might even have promised one something fair if it had come up. Raise at chapter end: (d) exch. 0110, her 'Why would I promise it anything?… I wouldn't promise it a cup of water' contradicts this; propose a correction (e.g. 'It didn't ask me for anything. If it had asked for something fair, I might have.') and its knock-on to Morrec's reply.
+
+(e) exch. 0111, 'in the morning nobody else remembered' (her loop-1 death) — it was night (cf. ch. 005 C23). Inventions for the dossier at chapter end: she swore her oath alone on the cliffs above the harbour at home, the night the light first answered her; Brask: 'it's never their fault… Put them down gentle and hate the one who did it'; her promise to Grenn (exch. 0111): not to say in the yard that she would make peace with the Others, only to 'people who have cloths'.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
