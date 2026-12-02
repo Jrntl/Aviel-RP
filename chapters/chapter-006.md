@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0113, 2026-12-02T18:35:46Z
+- **Last checkpoint:** Exchange 0114, 2026-12-02T18:37:52Z
 - **Gaps:** none
 
 ---
@@ -1176,6 +1176,28 @@ Away from him.
 <!-- /exchange 0113 -->
 
 <!-- session resumed at 2026-12-02T18:35:40Z | marker-id: resume:813f50ce-da0b-4854-b5a6-5c5be7b3792a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0114
+<!-- exchange: 114 | id: d2513963-9c46-45c6-b1f6-0bc504a3e5a7 | kind: ooc | label: captured | sha256: 5b16a89057f217abd90d3c34611433075647b82a03a62b4584c3a67bb9e0c328 | time: 2026-12-02T18:36:38Z -->
+
+**Player:**
+
+> ((Tyrion would have been here when news reach that Bran woke and cannot walk. Is Tyrion still at the wall or did he leave already?))
+
+**GM:**
+
+((OOC: **He has already left.** The records only said Tyrion would go south "a few days" after the ranging rode out. Nothing on the page shows him at the Wall after that: he wasn't in the yard or the solar on day 63. I've now fixed the date: **he left on day 58**, with Yoren as in the books. He carries her letter to the King and Mormont's plea for men.
+
+**What that means:**
+- **The news missed him.** He left before the ranging came home, so he knows nothing of the burned dead, the Other, or Aemon's sight. Her letter in his saddlebag still only says "the dead may be getting up".
+- **He's on the kingsroad now**, roughly two-thirds of the way to Winterfell. He should get there **about day 71**.
+- **He'll find Bran awake.** So the book scene, where Tyrion stops at Winterfell and gives Bran the design for a saddle he can ride, can still happen. It will be a surprise to him, and the Wall won't hear about it until much later.
+
+**One record fix along the way:** Yoren's record had him seeing the kiss on day 63. He'd already gone south with Tyrion, so I removed that.
+
+Say **Continue** when you're ready. The scene is paused on the step, at the moment she realises the new door might reach Bran.))
+
+<!-- /exchange 0114 -->
 
 ---
 
