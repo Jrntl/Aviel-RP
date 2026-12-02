@@ -47,6 +47,7 @@ House Stark (and per book canon).
 | Knows | Saw her and Jon on the step, not touching | Ch. 002, exch. 0026 | 1 |
 | Knows | Climbed the broken tower (day 33); saw the queen and Ser Jaime coupling; Jaime asked 'How old are you, boy?' ('Fourteen') and pushed him | Ch. 002, exch. 0027 | 1 |
 | Knows (dream) | Falling; the crow: 'Fly… Or die'; a rose-gold light slowed his fall; her voice: 'Hold on with both hands. You promised'; something said 'Ah… There you are' | Ch. 002, exch. 0030 | 1 |
+| Knows | Woke day 65 at Winterfell; legs dead; remembers nothing of the fall; dreamed of a rose-gold light under him; asks for Jon and 'the lady with the light' | Off-screen, day 65 (told in Robb's letter, ch. 006, exch. 0113) | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

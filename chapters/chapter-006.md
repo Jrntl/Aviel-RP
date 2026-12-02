@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0111, 2026-12-02T18:07:06Z
+- **Last checkpoint:** Exchange 0112, 2026-12-02T18:23:59Z
 - **Gaps:** none
 
 ---
@@ -872,6 +872,179 @@ He did not think he would tell Noye about the rest.
 <!-- /exchange 0111 -->
 
 <!-- session resumed at 2026-12-02T18:06:32Z | marker-id: resume:f70f1a6c-7683-4aea-b17d-e60633bff834 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0112
+<!-- exchange: 112 | id: 581430b1-e2d5-494b-acba-5656abaefbfb | kind: transcribed | label: captured | sha256: 390558f071f211a0f54cc24d85c9558f358dc78a87aa202af9a241df9c7d4457 | time: 2026-12-02T18:08:12Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**JON**
+
+He heard Ser Alliser coming up the stair a long way off.
+
+You could hear anyone coming on the Wall stair. The timbers took a man's weight and passed it up, landing to landing, so that a step on the bottom flight came to you as a faint creak under your knees two hundred feet above. Jon had learned the different weights of them in eight days of chipping. Clydas, light and slow. Hobb's boy with the water, quick and uneven. The brothers coming down off their watch at noon, heavy, tired, three or four together.
+
+This was one man, coming up alone, not hurrying. Lean and sure-footed. He did not stop on the landings to breathe.
+
+Jon did not look round. He knelt on the frozen step with his pick and went on chipping, *chock, chock*, and watched the grey ice crack away from the black wood under the blade, and waited.
+
+"Lord Snow."
+
+"Ser."
+
+Ser Alliser stood on the landing above him, where Aviel had stood two days ago with her soup. Jon could see his boots out of the corner of his eye, black and well kept, and the hem of his black cloak moving in the wind.
+
+"Inspecting your work," said Ser Alliser. "Three days left. I'd not want the Lord Commander to say I let you idle." He was silent a moment. Jon heard him shift his weight, heard the wood creak. "You've missed a patch. There. By the rail."
+
+Jon looked. There was no patch. He moved along the step and chipped at the place by the rail anyway, *chock*, and a little powder of clean frost came away and blew off over the edge.
+
+"Better," said Ser Alliser.
+
+He did not go. Jon had known he would not. He knelt on the step with the pick in both hands and the wind in his face and seven hundred feet of air at his left shoulder, and waited for it.
+
+"You'll have heard," said Ser Alliser, "what they're saying in the barracks."
+
+*Chock.*
+
+"About your little cook," said Ser Alliser. "And the Others." His voice was dry and mild, conversational, the voice of a man remarking on the weather. "Eight thousand years they've never let a living man walk away from them. And then they let eight. They let Benjen Stark ride home with all his men and his little cook. Because she asked them nicely, in their own tongue." The boots shifted on the landing. "I don't say it, mind. I'd never say it. A knight doesn't. But the men are asking what she said to them, Lord Snow. And some of them are starting to think they know."
+
+Jon stopped chipping.
+
+He did not mean to stop. His hands simply stopped, with the pick raised, and stayed there. He was looking at the grey ice on the step in front of him. He could see every crack in it.
+
+"Some of them," said Ser Alliser softly, "are saying she's theirs. That's why the cold lets her be. That's why she's warm when nothing should be. That's why they let her go, and why she knew where the dead would be before anyone had seen them." A pause. "That's why she's here. At the Wall. In the maester's tower, with her door at the top of a stair, and a bastard who's not even sworn sleeping at the bottom of it every other night." Another pause. "I'd want to know what she promised them, Lord Snow. If I were you. I'd want to know very much."
+
+The pick was in both of Jon's hands. He could feel the ash haft against his palms, worn smooth by every man who had ever been sent up here to chip ice. It was heavy. It was a good tool. One swing of it would put a man's skull in like an eggshell.
+
+Ser Alliser was standing on the landing above him with his back to the rail. Jon did not have to look to know it. He could hear the wind singing in the rail behind the man. Seven hundred feet. A man could slip on this stair. Men did. Every winter, Uncle Benjen said, the Wall took one or two off the stair.
+
+He thought of Father.
+
+Not of anything Father had said. Of Father's face, in the yard at Winterfell, the day Jon had come at Theon with his practice sword after Theon called him a bastard one time too many, and Ser Rodrik had pulled him off. Father had not shouted. Father had looked at him across the yard. Only looked. And Jon, eleven years old and shaking, had understood without a word being said that he was not ever, ever going to be the kind of man who did that again.
+
+*A man who can't master his anger can't master anything.* He had heard Father say it once, to Robb. Never to him. He had kept it anyway.
+
+He lowered the pick.
+
+He set it down on the step, carefully, so it would not slide, and he turned on his knees and looked up at Ser Alliser Thorne on the landing above him. He made himself look up slowly. He made his face be still. He thought it was still. He could not feel it.
+
+"Is that all, ser?" said Jon.
+
+Ser Alliser looked down at him. For a moment, just a moment, something moved in the lean hard face: surprise, or disappointment, or both. Then it was gone, and he smiled the thin smile.
+
+"Three days, Lord Snow," he said. "Then you're back in my yard. I'll look forward to it."
+
+He turned and went down the stair. Not hurrying. Jon knelt on the frozen step and listened to his weight go down through the timbers, landing by landing, until it was gone.
+
+Then he put both hands flat on the ice and held on, and waited for them to stop shaking.
+
+It took a long time.
+
+---
+
+**AVIEL**
+
+The forge was the warmest place she had found in Castle Black, warmer even than the kitchens, and it smelled like the smithy on the Wide at home, where the chandler had sold her the rope: coal and hot iron and the sour green smell of the quenching trough.
+
+She had a basket of the morning's bread on her hip, three loaves left over from the hall. She brought bread to anyone who worked through the dinner bell and missed it. She had done it the first two days at Castle Black, before the ranging: to the brothers on the gate, and the stable, and the old man in the rookery with Clydas. She had decided this morning, kneading, that she would start again. Push and fold. Tend the seed every day.
+
+Donal Noye was at his anvil, with a bar of something glowing in his tongs. He looked up when her shadow fell across the door and stopped hammering, which she understood was a great compliment from Donal Noye.
+
+"Girl," he said.
+
+"I brought bread," said Aviel. "You weren't in the hall."
+
+"No." He looked at the basket. Then he looked past her, over her shoulder, at the yard, the way men at Castle Black always seemed to look past her now, to see who was watching. Then he put down his tongs. "Come in, then. Out of the cold."
+
+She came in. And saw the boy at the bellows.
+
+He was a young man, really, older than her, but he stood like a boy: thin and long-armed and hunched, with lank brown hair falling in his eyes, pumping the great leather bellows by the hearth. Up, and down, and up, and the fire roared white each time. His face was burned raw across the cheekbones, peeling, the way faces went in the wind on top of the Wall. He did not look up at her. He was very carefully not looking up at her. She could see the effort of it in the back of his neck.
+
+She knew him. It took her a moment. Then she remembered: the second day, in the hall, the first time she served. A boy at the end of the third table with a sneer on his face like something nailed there, and she had smiled at him because Cook said you smiled at the sour ones twice as hard, and the sneer had fallen right off. Like a pot lid sliding off a pot. She had been so pleased. She had thought about it all afternoon.
+
+She had not seen him since. She had not thought about it.
+
+"Hello," she said. "You were at the third table. The first day."
+
+The bellows went up. Came down.
+
+"Rast," said Donal Noye, behind her. His voice was flat. "His name's Rast."
+
+"Hello, Rast," said Aviel.
+
+He did not answer. He did not stop pumping. But she saw his jaw go tight.
+
+She saw his hands, too. They were on the bellows handles, and they were terrible. The knuckles were split open across the back of both hands, deep red cracks with black in them where the cold had burned the skin and the work had opened it, over and over, and some of them were weeping. There was dried blood on the bellows handles. She knew those hands. She had seen them on the fishermen at home in the winter, and on Jon, two days ago, on the landing of the Wall stair, though Jon's were not so bad.
+
+"You were on the Wall," she said. "Chipping ice. Like Jon."
+
+The bellows stopped.
+
+He looked up at her then, for the first time, through the lank hair. His eyes were brown and narrow and red-rimmed from the smoke, and there was something in them she did not understand at all. Something hard, and something frightened, both at once, the way a dog looks when it has been kicked by the last three people who held out a hand.
+
+"Twelve days," he said. His voice was hoarse. "Because of you."
+
+Aviel stood there with her basket. She did not know what he meant. She looked at Donal Noye, and Noye's face was like a shut door, and he had moved, she saw, very quietly, so that he was standing between the anvil and the boy, with his hammer still in his one hand.
+
+"I'm sorry," she said to Rast. She did not know what for. She meant it anyway. "I didn't know."
+
+He stared at her.
+
+"Your hands," she said. "They're so bad. They'll go bad, like that, at the bellows, with the coal dust. They'll fester. May I?"
+
+He did not say yes. He did not say no. He only stared at her, with his cracked bleeding hands still on the bellows handles. So she put her basket down on the end of the anvil, and came round the hearth, and before he could pull away, before Noye could move, she put her two hands gently over his.
+
+He flinched so hard the bellows wheezed. But he did not pull his hands away. She thought later that perhaps he could not; perhaps he did not know how.
+
+The light came. Only a little. She did not need much. It came out of her palms, soft and rose and gold, into the backs of his hands, and she felt the cracks close under it like mouths closing, felt the angry heat go out of them, felt the new skin come up pink and whole under her fingers. It took the space of three breaths. Then she took her hands away.
+
+His hands were whole. Pink and raw-looking still, like a baby's, but whole. Not a crack in them.
+
+Rast looked down at them.
+
+He did not say anything. He turned them over, slowly, and looked at the palms, and turned them back. His face did not do anything at all. Then he looked up at her, and his face still did not do anything; and she thought, looking at it, that it was the face of a person who has been carrying something heavy for a very long time and has just had it taken away and doesn't know where to put his arms.
+
+"There," said Aviel. She picked up her basket. She took out a loaf, the biggest, and put it on the bench beside him. "That's for you. You missed dinner too." She smiled at him. "I'll bring more tomorrow."
+
+She gave the other loaf to Donal Noye, who took it without a word, still holding his hammer. Then she went out of the forge into the cold.
+
+---
+
+**RAST**
+
+He did not touch the bread until the smith had gone back to his anvil.
+
+He pumped the bellows. Up, and down. The fire went white and red and white. He did not look at his hands on the handles. He could feel them, though. They did not hurt. For twelve days on the ice and two days at the bellows they had hurt every moment, a deep raw grinding hurt like a dog chewing on them, so constant he had stopped noticing it, the way you stop hearing the wind. Now it was gone, and the gap where it had been was so loud he could not hear anything else.
+
+*Ask yourself what she promised them, Rast.*
+
+He thought about Ser Alliser's men on the stair. About Morrec in the yard yesterday, with his mild voice, asking what everybody was thinking. About the light coming out of her hands into his. Rose and gold. Warm. It had been warm all the way up his arms, to his elbows, like putting his hands in a basin of hot water after a day on the ice.
+
+That was what witches did, wasn't it. Made things whole that shouldn't be. Made you warm when nothing should.
+
+He pumped the bellows.
+
+He did not know what she had promised the Others. He did not know anything about her at all. He knew she had smiled at him the first day in the hall, and his face had fallen off. He knew she had kissed the bastard in the yard in front of everyone. He knew he had wagered three stags with Morrec on the maester's stair, and that the Old Bear had found out and put him on the ice for it, and he had been angry every hour of every day of it, and it had been easy to be angry at her, because she was the reason. He had held on to that. It had kept him warm, almost, up there.
+
+*I'm sorry,* she'd said. *I didn't know.*
+
+She hadn't. He'd seen her face. She hadn't known a thing about the stair or the wager or the ice. She'd stood in the forge with her basket on her hip and looked at him with those gold eyes, puzzled, the way a child looks when a dog it was patting growls at it.
+
+He pumped the bellows. Up, and down.
+
+At the anvil, the smith worked his bar and didn't look at him, the way a man doesn't look at a horse he's just put a new saddle on, to let it settle.
+
+After a long time, Rast let go of the bellows with one hand, and reached out, and picked up the loaf she had left on the bench. It was still a little warm in the middle. He held it in his new pink hand, and looked at it.
+
+Then he put it inside his shirt, against his chest, where nobody would see it. And went on pumping.
+
+<!-- /exchange 0112 -->
+
+<!-- session resumed at 2026-12-02T18:23:03Z | marker-id: resume:7883f186-e053-4aae-95b2-a9c5df76914f | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
