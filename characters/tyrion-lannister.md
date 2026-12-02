@@ -4,7 +4,7 @@
 - **Canon or original:** Canon
 - **Age:** about 24–25 (book canon)
 - **Status:** Alive
-- **Current location:** Castle Black, leaving south within days with her letter
+- **Current location:** the kingsroad south with Yoren (left Castle Black day 58, with her letter and Mormont's plea); reaches Winterfell about day 71
 - **First appeared:** Chapter 002
 
 ## Appearance
