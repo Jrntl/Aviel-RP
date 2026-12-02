@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0094, 2026-12-02T01:21:55Z
+- **Last checkpoint:** Exchange 0095, 2026-12-02T01:29:11Z
 - **Gaps:** none
 
 ---
@@ -895,6 +895,49 @@ He thought of what he would say to the boy, when the time came; for the time wou
 <!-- /exchange 0094 -->
 
 <!-- session resumed at 2026-12-02T01:21:36Z | marker-id: resume:cd0eef2f-5d0e-4d69-9b5a-7c9c70279d9c | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0095
+<!-- exchange: 95 | id: d2a04e2d-1422-46f8-b1af-440dd2761667 | kind: ooc | label: captured | sha256: dc54c750e1cbed346c21da6590e32bef532b6163ea4c5301ab2c5c8440fc4a38 | time: 2026-12-02T01:22:08Z -->
+
+**Player:**
+
+> ((How likely is it for Jon to take the black as things stand right now? Give me a probability percentage))
+
+**GM:**
+
+((OOC: My honest read, as things stand right now: **about 70%** that Jon takes the black.
+
+That's not fixed. It's his choice, made in play by who he is and what happens to him. The dice never decide anyone's heart. But here's the reasoning behind the number:
+
+**Pushing him toward the vows (strong):**
+- **He's wanted it since he was nine.** It's the one thing he's built his life on, and he's already a recruit at Castle Black.
+- **He has nowhere else to go.** Ned has gone south as Hand, Robb rules Winterfell, and Catelyn wanted him gone. A bastard's choices outside the Watch are few.
+- **He's Ned Stark's son.** He keeps his word and his course, and he's never broken a promise.
+- **The dead are real now.** He heard Benjen's report in the solar. The Wall matters more to him tonight than it ever has, and she told him "three for every mile isn't enough".
+- **The people around him expect it:** Benjen, Mormont, Aemon. And Thorne would love to see him fail.
+
+**Pulling him away (growing):**
+- **Her.** He laughed in the yard for the first time in his life. He told her on the kitchen step, "I'd rather it was hard". Benjen asked him whether he could say the words with her watching, and he answered "I don't know". That doubt is real.
+- **Mormont's law, and how the men will take it.** A bastard not yet sworn has what no brother may touch. That will cost him in the barracks.
+
+**What would move the number:**
+- **Down,** if:
+  - she asked him not to (she promised Catelyn she wouldn't make it harder, so she won't do it lightly);
+  - news from the south called him home (Ned in danger, Robb's war);
+  - she had to leave the Wall (the King's interest, the queen);
+  - Thorne drove him to something unforgivable.
+- **Up,** if:
+  - the dead come to the Wall and he sees what holding it means;
+  - Benjen or Aemon speaks to him at the right moment;
+  - she herself says the Wall needs him.
+
+**Worth remembering:** in the books Jon swore the vows, then loved Ygritte and broke them in deed. The oath doesn't end a story like this; it makes it harder, and more dangerous.))
+
+<!-- /exchange 0095 -->
+
+<!-- context compaction (manual) at 2026-12-02T01:26:36Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-02T01:26:36Z | later exchanges were captured by hook, not copied from context -->
+
+<!-- session resumed at 2026-12-02T01:29:06Z | marker-id: resume:1df2cd46-cfc8-4b50-9c0d-f852e3e03c91 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
