@@ -23,7 +23,7 @@
 
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |---|---|---|---|
-| Knows | Dawn day 64, on the winch: the maester came up in the cage in the girl's arms, stood at the edge and looked at the sunrise; the wind did not seem to touch either of them; told it in the hall by noon | Ch. 005, exch. 0100 | 2 |
+| Knows | Dawn day 64, on the winch: the maester came up in the cage in the girl's arms, stood at the edge and looked at the sunrise; she held him the whole way, her cloak round them both; told it in the hall by noon (corrected, exch. 0102) | Ch. 005, exch. 0100 | 2 |
 
 ## History in Campaign
 

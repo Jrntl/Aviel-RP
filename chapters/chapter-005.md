@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0100, 2026-12-02T13:55:51Z
+- **Last checkpoint:** Exchange 0101, 2026-12-02T14:07:44Z
 - **Gaps:** none
 
 ---
@@ -1949,6 +1949,45 @@ Also logged for chapter end: a slip of mine in the last turn. Mormont remembered
 <!-- /exchange 0100 -->
 
 <!-- session resumed at 2026-12-02T13:55:07Z | marker-id: resume:5ec693d6-65ed-4036-8a26-76085cc0d40b | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0101
+<!-- exchange: 101 | id: 00149ad1-5e68-422f-bd6f-887e761a62b4 | kind: ooc | label: captured | sha256: 3b3964d7a025c0e18ccc7bf733866710a712260bcdc8eb5210b3411a18c11eb3 | time: 2026-12-02T13:57:19Z -->
+
+**Player:**
+
+> ((In the future when Aviel sees Grenn, she will cultivate a friendship with him to. She will be puzzled as to why he is there. Where Jon is. She will sit and talk. And they will keep talking as days go by. Also Othor and the others she went on the ranging with. Othor she will like a lot and the young guy and the others as well
+>
+> There are some inconsistencies (you mention some at the end with an OOC) and on Grenn's POV some knowledge leak happens as a narration from Donal Noye is written))
+
+**GM:**
+
+((OOC: Noted, and recorded as standing steering:
+
+- **Grenn:** the first night she finds him at the foot of her stair instead of Jon, she'll be puzzled. Where is Jon, and why is Grenn here? She'll sit down and talk with him, and they'll keep talking night after night. A real friendship.
+- **The ranging men:** she'll seek out Othor (she likes him a lot), Lark, and Jafer, Mallador, Garth and Hake too.
+
+**The slips in the last turn.** You're right about Grenn's section: after "Grenn went." it slid into Donal Noye's head, and Noye "knew" Thorne was behind the talk. He has no way to know that. I reread the whole turn and found more. Here are my proposed fixes:
+
+1. **Noye's ending, the POV slip and the leak:** cut everything after "Grenn went." Noye's plan stands because he says it aloud to Grenn: he'll ask for Rast at his bellows, and Grenn takes turns with Jon on the stair. If we need Noye's own view later, he gets his own section.
+2. **"the little lord's voice had said once, in a dream":** the same mix-up as before. Change it to *"Hesperiel had told her once, in a dream, a long time ago."* He's the one who said this world is beyond her gods' reach.
+3. **The promise to Lady Stark:** she made it in the bakehouse, not the solar, and she wouldn't think "day sixteen". Change it to *"In Winterfell, in the bakehouse."*
+4. **Jon's pick:** he dropped it yesterday when the horn blew, and it went down the ice. Change it to *"where a fresh pick and a bucket of sand stood waiting by the rail, frosted over."*
+5. **"Five days out and three back":** change it to *"Eight days, there and back."*
+6. **Thorne's "twelve years" (twice):** he came to the Wall after the Sack, so change it to **fifteen**.
+7. **Noye's "ten days ago":** the flogging was day 53, so change it to **eleven**.
+8. **"She had never been cold in her life":** her immunity began when she arrived in this world. Change it to *"She had not been cold once since she woke under the tree."*
+9. **Typo:** "arms like a bull's neck; arm" becomes *"an arm like a bull's neck."*
+
+Earlier flags, still waiting for your ruling at chapter end:
+- Mother Rook's near-reveal.
+- The Lay on Hands shortfall.
+- Mormont's "I forgive you" memory of Dunne.
+- "Nine days" should be ten.
+- Egg and Betha Blackwood (Betha was of a great house).
+
+Say **correct all**, or pick out any to adopt or change. I'll log them in the End-of-Chapter Notes and `world/canon.md` when the chapter ends.))
+
+<!-- /exchange 0101 -->
 
 ---
 

@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 (in progress); Chapter 004 *This Time* closed
-**Last checkpoint:** Exchange 0100, 2026-12-02T13:55:51Z
-**Last saved exchange:** 100
+**Last checkpoint:** Exchange 0101, 2026-12-02T14:07:44Z
+**Last saved exchange:** 101
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -59,7 +59,17 @@
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
-**Slips flagged by the player and GM in exch. 0100 (OOC exch. 0101), pending ruling:** (7) POV and knowledge leak: under GRENN, after 'Grenn went.', the narration enters Donal Noye's thoughts, including that Thorne is behind the talk ('men like Alliser Thorne, who never said the thing themselves…'); Noye has no channel for that. (8) 'Beyond the reach of any god, the little lord's voice had said once, in a dream' — it was Hesperiel (exch. 0002), not Tyrion. (9) 'She had promised Lady Stark… on day sixteen, in the solar' — it was in the bakehouse (ch. 002), and she would not count 'day sixteen'. (10) Jon's pick 'where he must have dropped them eight days ago' — he dropped it yesterday when the horn blew, and it went clattering down the ice (exch. 0093). (11) 'Eight days. Five days out and three back' — about four and a half out, four back. (12) Thorne 'twelve years' at the Wall — he came after the Sack (283 AC), about fifteen. (13) Noye's thirty strokes 'ten days ago' — day 53, eleven days before day 64. (14) 'She had never been cold in her life' — the immunity came when she arrived in this world; she has not been cold since she woke under the tree. (15) Typo: 'with arms like a bull's neck; arm' — 'with an arm like a bull's neck'.
+**Slips in exch. 0100, RULED (OOC exch. 0101–0102)** — log in chapter 005 End-of-Chapter Notes and `world/canon.md` at chapter end; the reading copy applies them:
+- (7) **Adopt, reshaped:** the passage after 'Grenn went.' becomes its own short **DONAL NOYE** section (heading added in the reading copy). Noye's thought that Thorne is the kind who 'never said the thing themselves… let other men say it for them' stands as Noye's own **suspicion** (from Thorne's 'whore' in the yard on day 53 and his baiting of Jon), not knowledge.
+- (8) **Correct:** 'the little lord's voice had said once, in a dream' → 'Hesperiel had told her once, in a dream, a long time ago.'
+- (9) **Correct:** 'In Winterfell, on day sixteen, in the solar' → 'In Winterfell, in the bakehouse.'
+- (10) **Correct:** 'where he must have dropped them eight days ago' → 'where a fresh pick and a bucket of sand stood waiting by the rail, frosted over.'
+- (11) **Correct:** 'Eight days. Five days out and three back.' → 'Eight days, there and back.'
+- (12) **Correct:** Thorne's 'twelve years' (twice) → fifteen.
+- (13) **Correct:** Noye's 'ten days ago' → eleven.
+- (14) **Adopt:** 'She had never been cold in her life' is true: she has always run warmer than anyone ('Cook said I was born with a coal in my belly'); the full immunity came when she arrived in this world. For the dossier at chapter end.
+- (15) **Correct:** 'with arms like a bull's neck; arm' → 'with an arm like a bull's neck'.
+- (16) **Correct (player):** the wind touches her and Aemon; only its cold does not reach her, and her contact keeps it off him — and onlookers would not know that. Fixes: her promise 'you won't feel the wind at all' → 'you won't feel the cold at all'; 'It did not touch her. It never did.' → 'The cold in it did not touch her. It never did.'; 'until… the maester began to shiver even through her arms' → 'until… the maester's old legs began to shake with standing'; hall talk 'Wigg says she had her arms round him and the wind didn't touch either one of them' → 'Wigg says she had her arms round him the whole way, and her cloak round the both of them.'
 
 **Ruling (exch. 0098), for the dossier at chapter end:** *lesser restoration* on Aemon's age-clouded eyes **works (a)**: the clouding lifts and he sees with a hundred-year-old man's eyes — near things, faces, firelight; dim at a distance. Precedent: it lifts what *covers or blocks* a sense (clouding, sickness, poison) but cannot regrow what is *gone*; Bran's severed spine stays beyond it.
 
