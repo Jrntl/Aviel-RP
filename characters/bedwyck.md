@@ -19,3 +19,4 @@ Ranger called Giant because he is small (canon)
 | Knows | Stayed at Castle Black (not on Benjen's ranging, per C2) | Ch. 003 | 1 |
 | Knows | The company's laugh at her first sight of the Wall ('It must have taken him a very long time'); arrival at Castle Black | Ch. 003, exch. 0058 | 1 |
 | Knows | Gave her blackberries; mouthed the letters at Tyrion's lessons | Ch. 003, exch. 0057 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |

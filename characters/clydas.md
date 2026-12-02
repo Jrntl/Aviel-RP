@@ -11,3 +11,4 @@
 |---|---|---|---|
 | Knows | Gives up the room below Aemon's to her; sleeps in the rookery | Ch. 003, exch. 0059 | 1 |
 | Knows | She climbed to the rookery to apologise for taking his room | Ch. 003, exch. 0061 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |

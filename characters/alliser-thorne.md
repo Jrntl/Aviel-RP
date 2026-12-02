@@ -23,3 +23,5 @@ Lean, hard, sour (canon)
 | Knows | Spoke low into Jon Snow's ear after the flogging (threat: 'The Old Bear's given the bastard his own whore… I'll see you earn her') | Ch. 003, exch. 0059 | 1 |
 | Knows | Paired Jon with Grenn to humiliate him (day 54) | Ch. 003, exch. 0063 | 1 |
 | Knows | Ordered recruits to the barracks after the bell ('a fortnight chipping ice' for any abroad) | Ch. 003, exch. 0063 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |
+| Knows | Caught Jon on the Wall at night (day 56): a fortnight chipping ice | Ch. 005, exch. 0092 | 2 |

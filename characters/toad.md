@@ -22,3 +22,4 @@ Ugly, short (canon)
 | Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
 | Knows | At the tunnel gate for Jon (day 55) | Ch. 003, exch. 0067 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |

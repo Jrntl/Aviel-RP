@@ -23,3 +23,4 @@
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
 | Knows | At the tunnel gate for Jon (day 55) | Ch. 003, exch. 0067 | 1 |
 | Knows | Hobb asked him with a cleaver if he was waiting for the kitchen to bake; helped pull Jon off Grenn | Ch. 003, exch. 0062–0063 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |

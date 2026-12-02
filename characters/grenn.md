@@ -24,3 +24,4 @@ Big, slow, loyal (canon)
 | Knows | She said 'You're Grenn, aren't you? You walked into the door' | Ch. 003, exch. 0062 | 1 |
 | Knows | Beaten black to the elbows by Jon in practice (day 54 morning); saw Jon's face looking at her in the hall; heard the barracks talk; thinks he may have been wrong about Jon | Ch. 003, exch. 0063 | 1 |
 | Knows | Told Jon at dawn day 55 she was going; at the gate: 'She'll come back… She swore'; shook Jon's hand (with Pyp, Halder, Toad) | Ch. 003, exch. 0067 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |

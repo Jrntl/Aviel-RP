@@ -25,6 +25,7 @@ Blind, ancient, frail; chain of many metals (book canon).
 | Knows | Her letter to the King (night of day 54, in Aemon's room, Tyrion guiding): 'I am staying… the Wall needs men very badly… three for every mile. I counted… the dead may be getting up… Please send lots of men. A thousand if you can… I hope your knee is better'; Tyrion carries it south | Ch. 003, exch. 0064 | 1 |
 | Knows | She told him: Baldur's Gate, the Sword Coast, Faerûn; 'had died, and then she was under the tree'; nobody taught her the old tongue; first spoke it 'with the little lord' | Ch. 003, exch. 0061 | 1 |
 | Knows | At Mormont's supper (day 54): Tyrion's case against sending her south (Cersei; the hanged maid); the letter plan. Told Mormont off-page of her Freehold tongue | Ch. 003, exch. 0064 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |
 
 ## Relationship to the PC
 

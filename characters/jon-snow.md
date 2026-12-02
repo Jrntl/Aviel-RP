@@ -91,6 +91,8 @@ House Stark; Robb above all.
 | Knows | Arrival day 53: the castle froze at her; Thorne: 'Benjen Stark brings us a whore'; he and Ghost stared Thorne down | Ch. 003, exch. 0058 | 1 |
 | Knows | Thorne's barracks rule ('a fortnight chipping ice'); Thorne's threat in full: 'The Old Bear's given the bastard his own whore… Don't fret; I'll see you earn her' | Ch. 003, exch. 0063 | 1 |
 | Knows | She swore to Mormont to obey Benjen | Ch. 003, exch. 0067 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |
+| Knows | Days 55–63 (loop 2): went up the Wall each night; Thorne caught him the second night: a fortnight chipping ice off the stair; on the stair when the horn blew; counted eight riders; ran down the stair | Ch. 005, exch. 0092 | 2 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

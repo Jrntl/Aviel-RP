@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0091, 2026-12-02T00:25:06Z
+- **Last checkpoint:** Exchange 0092, 2026-12-02T00:45:13Z
 - **Gaps:** none
 
 ---
@@ -444,6 +444,147 @@ But they sounded, the old woman thought, like a promise.
 <!-- /exchange 0091 -->
 
 <!-- session resumed at 2026-12-02T00:24:17Z | marker-id: resume:43bac564-8fce-438d-8b51-1ed5f1467561 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0092
+<!-- exchange: 92 | id: 03aa2185-6b82-4ac0-bec9-6e93779061cd | kind: transcribed | label: jsonl-match | sha256: b10e9df4111a2f66969658c9b7c073d02dd8bf2ca5becc4a34bfd86b287b765d | time: 2026-12-02T00:26:19Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Time-skip roll for the rest of the ride to the Wall: beyond the Wall with danger about, a full day and more, 60%. d100 = **91**. The road home is quiet. She sleeps both nights, and the last of her exhaustion is gone by the time they reach the Wall.))
+
+---
+
+**JON**
+
+Ser Alliser caught him on the Wall the second night, as Jon had known he would, and gave him a fortnight chipping ice off the stair; and so it was that on the eighth day after she rode out, at the end of the afternoon, Jon Snow was three hundred feet up the face of the Wall on the switchback stair with an iron pick in his hands and frost in his eyebrows, hacking at a lip of old blue ice where the steps had rotted, when the horn blew.
+
+One long note. From the top. *Rangers returning.*
+
+He stopped with the pick raised.
+
+Eight days. The Old Bear had given them a moon. Nobody came back from a ranging in eight days, not unless something had gone wrong; not unless they were carrying something back, or carrying somebody, or running. Jon stood on the stair with the wind off the ice cutting at his face and the pick forgotten in his hands, and every worst thing he had made himself not think about for eight nights came up at once out of the dark place where he had put it, like water through a cracked floor.
+
+Then he looked north.
+
+He was high enough to see over the top of the gate tower, out past the tunnel mouth and the cleared ground beyond it to the edge of the haunted forest, a half mile off, grey and silent under the grey sky. And there, coming out of the trees onto the cleared ground in a long dark line, there were horses.
+
+He counted them. He did not decide to. His eyes did it for him, the way they counted the brothers at table, the recruits in the yard. One. Two. Three. Garrons, shaggy, small, black-cloaked riders hunched on their backs. Four. Five. Six. Seven.
+
+Eight.
+
+The eighth was smaller than the others. A small figure on a garron, in the middle of the line, in a long grey cloak with the hood up. Grey. Not black.
+
+Jon dropped the pick.
+
+He heard it go, clattering, end over end, down the face of the Wall below him, a long way, ringing off the ice; he did not care. He was already running. Down. Three hundred feet of switchback stair, iron and timber and old ice, slick with frost; he took it at a dead run, turn after turn, his boots skidding on the treads, his hand on the rail, the rail burning cold through his glove, the wind roaring in his ears, the yard coming up at him round and round in a grey blur. He fell twice. He did not remember falling; afterward there was blood on his knee and a long bruise down his ribs and he could not have said where he had got either. He reached the bottom. He ran across the yard.
+
+The gate of the tunnel was opening. He heard the iron bars grind back, and the hooves, ringing, doubled and tripled off the ice inside; and the brothers were coming out of the buildings all round the yard, from the hall and the barracks and the armoury and the Lord Commander's Tower, the way they had come out on the day she arrived, to see. He did not see them. He did not see anything.
+
+The rangers came out of the tunnel into the yard. Uncle Benjen first, grey-faced, with soot on his cheeks. Hake with his one eye. Othor. Jafer Flowers. Mallador. Garth, and young Lark. Seven. All of them. Alive.
+
+And her.
+
+She came out of the dark of the tunnel on her garron, small and straight in her grey cloak, and stopped just past the gate, and pushed back her hood, and looked round the yard. He saw her face. It was white. She looked at the gate behind her, at the dark of the tunnel, and something went across her face that he did not understand, a flinch, a shudder, as though the tunnel were a place that had hurt her once. She looked tired. She looked thinner. There were shadows under her eyes.
+
+Then she looked across the yard, and saw him.
+
+---
+
+**AVIEL**
+
+She had been afraid of the tunnel.
+
+She had not known she would be, until they were in it. Riding south, back through the long blue ringing dark under the ice, with Benjen's torch going ahead and the walls so smooth and so deep; and then, round a turn, the place. She did not know how she knew it was the place. It looked like every other part of the tunnel. But her garron's hooves rang on the frozen stone just there, and her whole body knew it before she did. *Here.* Here was where she had opened her eyes, in the dark, with Jon's kiss still warm on her mouth and her ribs whole and the snow and the hollow and the blue eyes all still on her like a burn. Here was where she had stopped her horse and said *Benjen, I died,* and the world had gone grey and still and the white roots had come up out of this very stone and closed round her heart.
+
+She did not stop. She made herself not stop. She rode over it, and past it, with her hands so tight on the reins her knuckles hurt, and did not breathe until it was behind her.
+
+And then there was the gate, and the grey light, and the yard.
+
+She pushed back her hood. She did not decide to; she only wanted, very badly, to see the sky. And she looked round at Castle Black: at the grey stone buildings scattered at the foot of the ice, half roofless, with weeds in the yard; at the brothers coming out of the doors to stare; at the Lord Commander's Tower, and the old maester's tower beyond it, where her round room was. She had not thought she would see any of it again. She had died, and then she had woken, and she had not known, the whole way north and the whole way back, if she would see it again.
+
+Then she saw him.
+
+He was standing in the middle of the yard. He had stopped running. He had been running, she could see it; his chest was heaving and there was frost in his eyebrows and blood on one knee of his breeches and his face was white, whiter than hers, and he was standing quite still in the middle of the yard with his hands at his sides, looking at her.
+
+Jon.
+
+She did not get down off the garron. She did not remember getting down off the garron. She was simply on the ground, and running, across the frozen mud of the yard, with her cloak flying out behind her and her hair coming loose out of its braid; and she did not see the brothers, or the Lord Commander on his steps, or Benjen, or anyone. There was nobody in the yard. There was nobody in the world. There was only Jon, in the middle of the yard, with his white face, and she was running at him as fast as she had ever run in her life, faster than she had run in the crypts, faster than she had run across Winterfell's yard to the foot of the broken tower; and he opened his arms, and she ran into them so hard she knocked him back a step.
+
+She did not stop to think. She did not stop to be shy. There was no shy left in her. It had all been burned out of her somewhere between the snow in the hollow and the white roots in the tunnel and four nights lying awake counting the men round the fire. There was nothing in her at all but him, his arms round her and his heart going under her cheek and his breath on her hair and the smell of him, leather and snow and woodsmoke and Jon; and she had died, and he did not know, and nobody would ever know, and she was here.
+
+She took his face in both her hands. And pulled it down to hers. And kissed him.
+
+Not the way she had kissed him on the kitchen step at Winterfell, frozen and startled and melting. Not the way he had kissed her at the tunnel gate, eight days ago and a whole life ago, while she sat stunned on her garron. She kissed him the way you drink when you have walked for days through a desert. Hard. Deep. Her mouth open against his and her fingers in his hair, pulling him down to her, closer, closer, as though she could pull him inside her and keep him there where nothing could ever get at him; and she felt him gasp against her mouth, and freeze, and then his arms came round her tight, so tight her feet came off the ground, and he was kissing her back. She tasted salt. She did not know whose. She heard a sound, low and broken, and did not know if it was his or hers; she pressed closer, and closer, up on her toes, then off them, with his hand spread wide across her back and the other in her hair, and her own hands holding his face as though it might vanish if she let go; and she did not stop, she could not stop, she kissed him until there was no breath left in either of them, and then a little longer.
+
+When she stopped, at last, it was only because she had to breathe.
+
+She pulled back. An inch. No more. She opened her eyes. His face was right there, a finger's breadth from hers, flushed and stunned and wet, with his eyes dark grey and enormous, and his mouth a little open, and his hair, where her fingers had been, standing up on end.
+
+She looked at him.
+
+And then, all at once, she remembered where they were.
+
+She heard it first. The yard. The silence. She had not heard the silence before; she had not heard anything. She heard it now. A whole yard of men not making a sound. She turned her head, a very little, and saw them. All of them. A hundred brothers of the Night's Watch, two hundred, standing in the doorways and on the steps and along the walls and in the middle of the yard, every one of them perfectly still, every one of them staring at her. At her and Jon. At her hands, still holding Jon's face. At Jon's arms, still round her, and her feet, she realised, still off the ground.
+
+The Lord Commander was on the steps of his tower, with his raven on his shoulder and his mouth open. Benjen was still on his garron by the tunnel gate, with an expression she had never seen on him before. Hake had his hand over his one eye. Lark was grinning so hard his face looked as though it might split.
+
+Aviel felt the colour start at her collar.
+
+It came up slowly, the first moment, like water coming up in a well. And then not slowly at all. All at once, in a single burning rush, up her throat and her cheeks and her ears and her forehead, until her whole face was on fire and she could feel it, she could *feel* it, glowing, like a lamp, like her eyes when she was frightened; and she made a sound. A small one. Somewhere between a squeak and a whimper. And let go of Jon's face, both hands at once, as though it had burned her.
+
+"Oh," she said. "Oh. Oh, no. Oh, I didn't— I didn't mean— everyone was— I didn't *look*—"
+
+And she buried her face in his doublet.
+
+---
+
+**GRENN**
+
+Grenn would tell it in the common hall for the rest of his life, and nobody who had not been there would ever believe him, and everybody who had been there would nod.
+
+He told it the way it was. That the horn had blown, and they had all come out of the hall to see, the way they always did. That the rangers had come out of the tunnel, all eight, Ser Benjen at the front looking like a man who had been to the seven hells and come back by the long road. That the girl had come out on her horse in the middle of them, with her face as white as the Wall. That Snow had come down the Wall stair like a man falling off it, which Grenn had seen with his own eyes and would swear to, three hundred feet of stair in less time than it took to say it, and had stood in the middle of the yard with blood on his knee, like a man who'd forgotten how to move.
+
+And that the girl had got off her horse and run at him.
+
+Not walked. *Run.* Across the whole yard, with her hair coming down, and hit him so hard he went back a step; and then she'd taken his face in her two hands, in front of every man of the Night's Watch at Castle Black, in front of the Lord Commander himself, and kissed him.
+
+Grenn had kissed a girl once, at the harvest fair at home, behind the cider press. He had thought, until that afternoon, that he knew what kissing was. He had been wrong. He stood in the doorway of the common hall with his mouth hanging open and watched the girl kiss Jon Snow until Snow's feet were the only feet on the ground, and hers were not, and he thought, slowly, the way he thought everything, that he had never in his life seen anyone want anything as much as she wanted that.
+
+And then she'd stopped. And looked round. And seen them all.
+
+And gone *red.*
+
+Grenn had seen her go red before. In the hall, at the pot, when she looked up the benches and saw Snow, and dropped her loaf. That had been red. This was something else. It started at the collar of her grey cloak and went up her face like fire up a dry wall, all of it, all at once, until she was red to the roots of her hair and her ears were glowing and Grenn swore, afterward, that he had seen it from forty paces. And she had let go of Snow's face like it was a hot pot, and said *oh, oh, no, I didn't look,* in a voice like a strangled kitten, and stuck her face straight into the front of Snow's doublet and stayed there.
+
+And Snow had started to laugh.
+
+That was the part nobody believed, after. Jon Snow, the Lord of Winterfell's bastard, the grimmest, longest-faced, broodiest boy who had ever come to the Wall, who had not laughed once in all the days since she rode north, who had gone up the Wall every night to stand in the wind and stare at the dark until Ser Alliser caught him; standing in the middle of the yard at Castle Black with that girl's burning face buried in his chest and her hands knotted in his doublet and her feet still dangling off the ground, laughing. Helplessly. With his head thrown back. Like a man who has been holding his breath for eight days and has just let it out all at once.
+
+Nobody else laughed. Not a single man in the yard. Not even Rast.
+
+Then old Dywen, by the armoury door, clicked his wooden teeth, and said, loud enough for half the yard to hear: "Well. Reckon that's one oath he'll have trouble with."
+
+And then everybody laughed.
+
+Even the Lord Commander, on the steps of his tower, with his raven bobbing on his shoulder. Even Ser Benjen, still on his garron by the gate, who put his face in his hand and shook. The whole yard of Castle Black, two hundred men of the Night's Watch, roaring, in the grey cold afternoon at the foot of the Wall; and in the middle of it, Jon Snow laughing too, holding on to the girl, who kept her face in his doublet and would not come out, not for anything, not until Ser Benjen had got down off his horse and come across the yard and put his hand on her shoulder and said, very gently, something nobody else heard.
+
+Then she came out. Red as a beet still. And looked up at Ser Benjen. And Grenn, who was close enough by then, because he had been edging nearer the whole time without meaning to, heard what Ser Benjen said next.
+
+"The Lord Commander will want to hear it," Ser Benjen said quietly. "All of it. Now." He looked at Snow. "You too, Jon. He'll want you there."
+
+And then he looked at the girl, and his long grey face did something Grenn had never seen a ranger's face do in all his days on the Wall.
+
+"You did it," Ser Benjen said. Very low. "You brought us home. All of us. Every one."
+
+The girl looked up at him. Her face was still red, and her eyes were wet, and they were burning, gold, the way they went. She did not say anything. She only nodded. And then she reached out and found Snow's hand, without looking, the way you reach for a rail on a stair, and held on to it.
+
+<!-- /exchange 0092 -->
+
+<!-- session resumed at 2026-12-02T00:44:50Z | marker-id: resume:2155f54e-26a1-419e-a4c9-eea86b63ba29 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
