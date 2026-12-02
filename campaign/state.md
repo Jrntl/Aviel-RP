@@ -5,7 +5,7 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0106, 2026-12-02T15:01:41Z
+**Last checkpoint:** Exchange 0106, 2026-12-02T15:54:05Z
 **Last saved exchange:** 106
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
