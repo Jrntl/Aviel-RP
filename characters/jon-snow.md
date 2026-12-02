@@ -93,6 +93,8 @@ House Stark; Robb above all.
 | Knows | She swore to Mormont to obey Benjen | Ch. 003, exch. 0067 | 1 |
 | Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |
 | Knows | Days 55–63 (loop 2): went up the Wall each night; Thorne caught him the second night: a fortnight chipping ice off the stair; on the stair when the horn blew; counted eight riders; ran down the stair | Ch. 005, exch. 0092 | 2 |
+| Knows | Mormont's solar, day 63 evening: Benjen's report — Royce's shattered sword; straight barefoot tracks; twenty dead in the hollow, Royce among them; she knew where and told them to burn from above; none reached the ridge; her wings of light; an Other at the trees; she answered in its tongue; her account of its words (the dead are the land's; 'we did not forget'; the cold will come and not stop at the Wall; it will remember her and that she was sorry for the boy). Mormont ordered ravens to Winterfell (for Lord Eddard) and to the King's own hand, signed by Benjen, the ridge rangers and her | Ch. 005, exch. 0093 | 2 |
+| Knows | At the tower bench that night: she never told him of the wings ('someone told me not to'); asked how she knew, she said 'I can't say… It hurts when I try'; 'I was so frightened I wouldn't see you again'; she fell asleep on his shoulder | Ch. 005, exch. 0093 | 2 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

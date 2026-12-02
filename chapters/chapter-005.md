@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0092, 2026-12-02T00:45:13Z
+- **Last checkpoint:** Exchange 0093, 2026-12-02T01:02:55Z
 - **Gaps:** none
 
 ---
@@ -585,6 +585,181 @@ The girl looked up at him. Her face was still red, and her eyes were wet, and th
 <!-- /exchange 0092 -->
 
 <!-- session resumed at 2026-12-02T00:44:50Z | marker-id: resume:2155f54e-26a1-419e-a4c9-eea86b63ba29 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0093
+<!-- exchange: 93 | id: ee0e9e5a-7594-45e9-8414-b77b224898d8 | kind: transcribed | label: jsonl-match | sha256: c50138ca8f2cb373c8fbcaf09f59cd4f386da5662a2dc02bde383b1f1322aa06 | time: 2026-12-02T00:46:31Z -->
+
+**Player:**
+
+> Jon's pov to the kiss and after. Continue from there
+
+**GM:**
+
+**JON**
+
+He had thought, running down the Wall, that he knew what he would do when he reached her.
+
+He would stop. He had decided that, somewhere around the second turn of the stair, with his boots skidding on the frost and his heart trying to climb out of his mouth. He would stop, a little way off, and look at her, and see that she was whole; and then he would say something. *You came back.* Something like that. Something a man would say. He would not do anything foolish. Not in front of the whole of Castle Black. Not in front of the Old Bear. Not in front of Thorne. He had sworn that to himself every night for eight nights on the top of the Wall in the wind: that when she came back, if she came back, he would not make a fool of himself or of her. He would stand there and say *you came back* and let her be shy, the way she always was, and go red, and look at the ground, and he would walk beside her to the maester's tower, not too near.
+
+He stopped. He did that much.
+
+And then she saw him, and got down off her garron, and ran.
+
+He had never seen her run. Not like that. Not with her whole body, all of it, flung forward across the frozen mud of the yard like a stone out of a sling, with her hood falling back and her hair tearing loose out of its braid behind her in a great burning banner, rose and gold, the only colour in the grey yard under the grey Wall. Her face was white. Her eyes were lit, bright as lamps, so bright he could see the glow of them on her cheeks from thirty paces off. She was not looking at the ground. She was not looking at anything but him.
+
+He did not decide to open his arms. They were simply open.
+
+She hit him so hard he went back a step. Small as she was, she hit him like a charging calf, all of her at once, and her arms went round him and her face went into his chest and he felt her, felt the whole warm shaking weight of her against him, and the heat coming off her through her cloak and his doublet like a hearth, and her heart going, fast, so fast, against his ribs. *She's here. She's whole. She's here.* He got his arms round her. He held on.
+
+And then she took his face in her two hands, and pulled it down, and kissed him.
+
+He had kissed her three times. On the kitchen step at Winterfell, when she could not say the thing and her eyes said it for her and he could not bear it. At the foot of the maester's tower, on the forehead, light as a spark. At the tunnel gate, eight days ago, when he had pulled her down out of the saddle and kissed her as though it were the last time, because he had been very afraid it was. Every time he had kissed her. She had frozen, and melted, and gone soft and stunned and scarlet against him, and let him.
+
+This was not that.
+
+She kissed him the way she had run at him. With all of it. Her mouth open against his, hard, hungry, her fingers in his hair, pulling him down to her, and down, closer, as though she meant to climb inside him and stay there; and he had not known, he had never known, that she could kiss like that. That anyone could. He felt it go through him like the shock of cold water, all the way down, so that for a moment he could not move, could not breathe, could only stand there in the middle of the yard with her hands on his face and her mouth on his and his whole body gone to fire. And then he could move, and he did. He got his arm round her waist and pulled her up against him, off her feet, he felt her feet leave the ground and did not care, and kissed her back with eight days in it. Eight nights on top of the Wall in the wind. The dropped pick, clattering down the ice. The not knowing. Her mouth was soft and fierce and tasted of salt, and he did not know if it was her tears or his, and she made a sound against his lips, low and broken, that he felt all the way to his heels, and pressed closer, and he thought, quite clearly, *I don't care. I don't care who sees. I don't care about anything,* and held her tighter.
+
+When she pulled back, he could not breathe.
+
+He opened his eyes. Her face was right there. Flushed, now, the white gone out of it; her lips swollen; her eyes enormous and dazed and burning gold, looking at him as though she had never seen him before and had been looking for him all her life. Her hands were still on his face. He could feel them shaking.
+
+He watched her remember where they were.
+
+He saw it happen. He would remember it, afterward, for the rest of his life; he did not know that yet, but it was true. He saw her eyes come back into themselves, slowly, and move. Past him. To the yard. To the silence. To the two hundred men of the Night's Watch standing in every doorway and on every step and along every wall of Castle Black, perfectly still, staring at the two of them. He saw her see the Old Bear on the steps of his tower with his mouth open. He saw her see Uncle Benjen by the gate.
+
+He saw the colour come.
+
+It started at her collar. He was watching for it, almost; he had seen it come a hundred times. But never like this. It came up out of the grey wool of Lady Stark's cloak like the tide coming in over a sand flat, slowly, slowly, and then all at once, in a single rushing wave, up her throat and over her jaw and across her cheeks and into her ears and up into her hairline, until there was not one inch of her face that was not scarlet. Her eyes went huge. Her mouth opened. She made a sound, a very small one, like a kitten someone had stepped on.
+
+And she let go of his face. Both hands at once. As though it were a hot pot.
+
+"Oh," she said. "Oh. Oh, no. Oh, I didn't— I didn't mean— everyone was— I didn't *look*—"
+
+And she put her face into his doublet, and did not come out.
+
+Jon stood there, in the middle of the yard at Castle Black, with her hiding in his chest and her small fists knotted in the front of his doublet and her feet still not touching the ground, and felt something rise up through him from somewhere very deep, from underneath eight days of cold and dread and the clatter of a dropped pick on the ice, and come out of his mouth before he could stop it.
+
+He laughed.
+
+He could not help it. He could not have helped it if the Old Bear had ordered him to stop on pain of hanging. It came up out of him like water out of a broken dam, helpless and enormous, so that he had to put his head back, and still it kept coming; and she made another small strangled sound against his chest, and pressed her face harder into his doublet, and he laughed harder. He had not laughed in eight days. He was not sure he had laughed like this in his life. He held her, off the ground, against him, and laughed, in front of the whole Night's Watch, until his eyes ran.
+
+And somebody by the armoury door said something about oaths. And the whole yard laughed with him.
+
+---
+
+The Old Bear's solar was warm, for once. Somebody had built the fire up high; Clydas, probably. It did not seem to warm the Old Bear, who sat behind his table with his raven on his shoulder and his big bearded face gone the colour of old cheese, and did not touch the wine in front of him.
+
+Jon stood by the wall. He had been told to come; he did not know why. Uncle Benjen had said *the Lord Commander will want you there,* and so he was there, by the wall, with his back to the cold stones and his hands at his sides, and his knee bleeding slowly into his breeches where he had fallen on the stair. Maester Aemon sat in the chair by the fire, small and bent, with his milky eyes turned toward the room and his hands folded on his staff. Hake stood by the door.
+
+And she sat on a stool by the table, in front of the Old Bear, with her hood down and her hands folded in her lap and her face still faintly pink at the edges, like a sunset going out; and every so often, while Uncle Benjen talked, she looked round at Jon, quickly, as though to make sure he was still there; and then went pinker, and looked back at her hands.
+
+Uncle Benjen told it all.
+
+He told it standing, by the window, in a flat grey voice, the way rangers gave their reports; Jon had heard him give a dozen of them in Father's solar at Winterfell, and it was the same voice, and it was not. The clearing on the ridge, four days north-west. Royce's sword in a hundred pieces in the snow under a soldier pine, shattered, not broken, *shattered*, like glass, so cold it burned through a glove. The tracks in the glade, straight as a string, barefoot in the snow. The hollow below a ridge a day north-east. Twenty dead, sitting round a cold fire pit with snow on their shoulders. Men and women and children. And Waymar Royce among them, in his blacks.
+
+Jon felt his hands close at his sides.
+
+"She knew they'd be there," said Uncle Benjen. Quietly. He was not looking at her. "Before we found them. She told me, in the clearing. *A lot of them. A day.* And she told me how to take them. Look first, from high ground. In the light. Never go down among them. Burn them from above." He paused. "So we did. Oil and torches, from the ridge, upwind. They got up when the oil struck. All of them, at once, like men lifted on strings. And they came up the slope at us." He was silent a moment. "None of them reached the top. Not one. We burned every one of them on the slope. Royce last." He looked at the Old Bear. "Not a man of us was touched."
+
+The Old Bear said nothing. His raven shifted its feet.
+
+"And she stood on the ridge," said Uncle Benjen, "while we did it." He stopped. Jon saw him stop. He saw his uncle's long Stark face, Father's face, do something it did not want to do, and he saw him make it go on. "She has wings, my lord. Of light. Out of her back. I saw them. Every man of us saw them. She stood on the ridge with wings of light out of her back like the sun coming up, and the dead looked at her, and they flinched."
+
+Jon looked at her.
+
+She was looking at her hands. Her face had gone from pink to white. Her fingers were knotted together in her lap so tight the knuckles showed.
+
+*Wings.* He thought of the glow in her eyes when she was frightened. The warmth of her, like a hearth, that nothing should be able to have. The rose-gold light pouring out of her palms into Bran's broken body in the weed-grown yard at the foot of the broken tower. *I have a light. In me.* She had never told him about wings. She had never told him anything. She had sat on the kitchen step and the bench at the foot of the tower every evening and told him about Cook and the Fist and the fever winter and Pip and the Duke's Midsummer feast, and she had never once told him that she had wings.
+
+He did not know what he felt. He felt it anyway.
+
+"And then," said Uncle Benjen, "an Other came."
+
+The room went very still.
+
+Uncle Benjen told that part slowly. As though he were picking his way across thin ice. The pale thing at the edge of the trees, on the far side of the burning hollow. Taller than any man. Pale as the moon. Armour that moved like water. Eyes like blue stars. A voice like ice cracking on a lake in the spring, that made the rangers' ears ache and Hake cover his. And the girl on the ridge, with her wings, answering it.
+
+"In its own tongue," said Uncle Benjen. "I heard her. We all did. The same sound. Out of her mouth. Like ice." He looked at her, then, at last. "And it answered her back."
+
+Maester Aemon, in his chair by the fire, made a small sound. Very small. Like a breath let out. Jon saw the old man's hands tighten on his staff.
+
+"What did it say?" said the Old Bear. Hoarse.
+
+Uncle Benjen looked at the girl.
+
+She looked up from her hands. At the Old Bear. Not at the floor, the way she usually looked at the Old Bear, red and stammering. Straight at him. Her face was very white and very tired, and her eyes were gold and steady.
+
+"It said the dead are the land's," she said. Quietly. "That the cold takes them and gives them back. It said that every summer the warm things come north with their fires and their steel, a little further, and they don't belong there, and they built a wall to keep the cold out and forgot why. It said *we did not forget.*" She swallowed. "It asked who taught me to speak with its voice. It said nobody had, not since the singers in the trees, since before the wall. And it told us to go back. South. It said it had not come against us. It said the cold would come. Not today. Not this summer. But it would come. And it wouldn't stop at your wall. And it wouldn't ask what we were." She was quiet a moment. "And then it said it would remember that I spoke with its voice. And that I was sorry for the boy."
+
+"What boy?" said the Old Bear.
+
+She looked down at her hands again.
+
+"There was a little boy," she said. "Among the dead. Rickon's age. With bare feet. He came up the slope at me." Her voice had gone very small. "Mallador burned him."
+
+Nobody said anything for a long time.
+
+Jon stood by the wall with his back against the cold stone and looked at her, sitting on the stool by the Old Bear's table, small and white and folded in on herself, with her hands knotted in her lap; and he thought of the Ice Dragon, pointing north. He thought of her lying back against his chest on the middle watch on the road to the Wall, under more stars than either of them had ever seen. *I don't know how to do any of this.* He thought of her at the tunnel gate, eight days ago, saying *I can only look after you by finding them first. Before they come here.*
+
+*She found them,* he thought. *She found them, and she burned them, and she stood on a ridge with wings of light and talked to the thing that made them. And came back. And kissed me in the yard in front of two hundred men because she was so glad to see me she forgot to be shy.*
+
+He did not know what he felt. He did not have a word for it. He thought there might not be one.
+
+The Old Bear got up. He went to the window, slowly, like an old man, and stood there with his back to the room and his raven on his shoulder, looking out at the Wall, at the great blue-white face of it going up and up into the dusk. He stood there a long time.
+
+"Clydas," he said at last, without turning. "Paper. Ink. Two ravens. One to Winterfell, for Lord Eddard, wherever he is now, they'll send it on. One to King's Landing. To the King's own hand. Not the council. The King." He turned round. His face was grey and hard and very old. "And I'll want the First Ranger's mark on both, and every man's who was on that ridge. Their names. And hers." He looked at the girl. "If you'll give it."
+
+She looked up at him. Puzzled.
+
+"My name?"
+
+"Your name," said the Old Bear. "On the letter. Under mine. The King asked you for a raven. You sent him one asking for men. Now I'll send him one telling him why." He was silent a moment. "And if he won't believe the Lord Commander of the Night's Watch, or the First Ranger, or six of my best men, maybe he'll believe the girl who made his honey cakes."
+
+---
+
+He found her at the foot of the maester's tower, after, in the dark. She was sitting on the bench by the door where Hake and Bedwyck had sat watch before, with Lady Stark's grey cloak pulled round her and her knees drawn up, and Ghost lying across her feet; the wolf had gone to her the moment they came out of the Old Bear's tower, and would not leave her. Hake was on the bench too, at the far end, with his hood up, pretending to be asleep.
+
+Jon sat down beside her. Not too near. Then nearer.
+
+She did not say anything for a while. Neither did he. The Wall was a great pale shape in the dark above them, faintly blue, with the stars coming out over the top of it.
+
+"You never told me," he said at last. Quietly. "About the wings."
+
+"No," she said. "I'm sorry. I didn't know how. And someone told me not to." She thought about it. "It's not a thing you say. *Hello, I'm Aviel, I'm a cook, I have wings.* People would think I was mad."
+
+He did not laugh. He wanted to. He did not.
+
+"Uncle Benjen says you knew," he said. "Where they were. Before you got there. That you knew the hollow, and the cleft in the rocks, before Hake had even seen it."
+
+She was very quiet.
+
+"Aviel," he said. "How did you know?"
+
+She did not answer for a long time. He watched her. She had her hand at her chest, he saw, flat, over her heart, the way she had held it in the Old Bear's solar; and her face, in the faint blue light off the Wall, was white, and very still, and very frightened. Not of him. Of something else. Something he could not see.
+
+"I can't say," she whispered. "I'm sorry, Jon. I want to. I want to so much. I can't." She turned and looked at him. Her eyes were wet. "Please don't ask me. Please. It hurts when I try."
+
+He looked at her a long moment.
+
+Then he did not ask. He put his arm round her instead, round Lady Stark's grey cloak, and drew her in against his side, and she came. All of her. She put her head on his shoulder and her hand in his and let out a long, shaking breath, as though she had been holding it for eight days, and he felt her go loose against him, all at once, like a child falling asleep.
+
+"You came back," he said into her hair. It was what he had meant to say in the yard. "You swore. And you came back."
+
+"I always keep my promises," she mumbled into his shoulder. "Everyone says so."
+
+"I know."
+
+She was quiet a moment. Then, very small, so small he barely heard it:
+
+"I was so frightened I wouldn't see you again."
+
+He held her tighter. He did not say anything. There was nothing to say. He sat on the bench at the foot of the maester's tower with her warm against his side and her hand in his and the Wall going up into the stars above them, and Ghost on their feet, and Hake snoring very loudly at the end of the bench; and after a while he felt her breathing change, go slow and deep and even, and knew she was asleep.
+
+He did not move. He sat there with her until the stars had turned halfway round the sky, and the Ice Dragon's blue eye had come up over the top of the Wall, pointing north.
+
+<!-- /exchange 0093 -->
+
+<!-- session resumed at 2026-12-02T01:02:36Z | marker-id: resume:3a09b963-cd69-4bcb-ac62-881103726332 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

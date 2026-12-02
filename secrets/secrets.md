@@ -163,6 +163,7 @@
 | Her letter to the King asking for men ('A thousand if you can') | Castle Black, day 54 | Tyrion, by hand | Castle Black | Her own words | King's Landing in about a moon and a half by road |
 | The girl at Castle Black (Dunne's version) | Day 55 | Dunne, riding east | Castle Black | Bitter | Eastwatch within a week |
 | A morning-haired woman who speaks the true tongue rides with crows; the crows fed free folk and burned the cold's dead | A frozen valley, day 61 | Gerta's band, west | Gerta's band | Mother Rook's telling: 'made out of the morning, for the long night' | The Frostfangs (Mance Rayder's gathering) within a moon |
+| The dead walk beyond the Wall; twenty burned; an Other spoke (Mormont's letter, signed by Benjen, the ridge rangers and Aviel) | Castle Black, day 63 | Ravens: to Winterfell (Maester Luwin, for Lord Eddard) and to King's Landing (the King's own hand) | Castle Black | Plain witness | Winterfell in days; King's Landing within a fortnight; the small council and the queen will see it |
 
 ## Revealed Secrets [persists]
 
