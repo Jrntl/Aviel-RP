@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0108, 2026-12-02T17:06:29Z
+- **Last checkpoint:** Exchange 0109, 2026-12-02T17:22:30Z
 - **Gaps:** none
 
 ---
@@ -387,6 +387,159 @@ She was waiting for it. She did not look away. Her gold eyes were steady and wid
 <!-- /exchange 0108 -->
 
 <!-- session resumed at 2026-12-02T17:05:57Z | marker-id: resume:8e691312-ad6b-420f-8886-1002e423cf92 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0109
+<!-- exchange: 109 | id: 5638b7a1-7c3b-4836-bdc1-4b10c8d23798 | kind: transcribed | label: captured | sha256: 727c56c28b1f3e6a6c9e0aa13a501c1d96c207faa24a30c0322b332a8ae19091 | time: 2026-12-02T17:07:29Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+She had thought, climbing the stair with the soup, that whatever he said she would be brave about it.
+
+She was not very brave. She sat on the landing with the spoon in her lap and the cold soup between them and the whole of Castle Black spread out small and grey below, and felt *I don't know* go into her and sit down, heavy, the way a stone sits in the bottom of a bucket. Her eyes stung. She looked hard at the practice yard so they wouldn't.
+
+But he had said it honestly. She knew what Jon's face did when he was lying, because she had seen it at Winterfell when he told Robb he didn't mind. It didn't look like this. This was the face of somebody who had looked for an answer as hard as he could and found an empty shelf.
+
+"That's all right," she said. Her voice came out a little thin. She made it stronger. "I don't know either. So we're the same."
+
+He let out a breath. She felt it, more than heard it.
+
+She leaned her head against his shoulder. She did it carefully, the way you put a cup down on a table that might not be level, ready to take it back. He didn't move. Then he did: he put his arm round her, over her cloak, and pulled her in against his side, and they sat like that on the landing of the Wall stair with the wind going past and the cold soup forgotten, and didn't say anything at all for a long time.
+
+*When you don't know a thing,* Cook used to say, *ask somebody who does. And if nobody does, make the soup anyway.*
+
+Aviel looked down at the Lord Commander's tower, a grey stump at the edge of the yard with smoke coming out of its chimney.
+
+She had made the soup.
+
+---
+
+**MORMONT**
+
+The girl came to his solar in the middle of the afternoon, when the light was already going, and the man on his door let her in without asking. Jeor would have to speak to him about that. Later.
+
+He had been at his table with a pile of Clydas's accounts and a cup of wine he had not drunk, thinking about Donal Noye. The smith had come to him that morning, which he never did, standing in the door of the solar with his one arm and his leather apron, and asked for Rast. *I want him on my bellows, my lord. From when he comes down off the ice. A moon. I've arrowheads to make before the snows.* Jeor had looked at him, because the Watch had a hundred men who could work a bellows and Noye knew it. And Noye had looked back, steady, and said, *There's talk at the door end of the barracks, my lord. About the girl, and Snow, and that stair. I'd sooner have Rast where I can see him.* He had not said whose talk. Jeor had not asked. He had said yes.
+
+And now here was the girl herself, standing in front of his table in her grey cloak and her blue kerchief, with her hands folded in front of her and her face scrubbed pink with the cold, exactly as she had stood there nine—ten days ago, the night she swore on her oath to obey Benjen.
+
+His raven looked at her from its perch, and said, "*Corn.*"
+
+"I'm sorry," said the girl to the raven. "I haven't got any." She looked at Jeor. "I'm sorry, my lord. I don't mean to trouble you. I only have a question, and Cook always said if you don't know a thing you should ask somebody who does, and I think you're the one who does."
+
+"Ask, then," said Jeor.
+
+She took a breath. He watched her take it. She was going pink again, he saw; slowly, from the collar up.
+
+"When Jon says his words," she said. "In the grove. Will I have to go away?"
+
+Jeor Mormont sat back in his chair.
+
+He had known, of course, that someone would have to think about it. He had stood on his steps four days ago and watched her kiss the boy in his yard, and he had thought it then: *a year from now, or less.* And then the rangers had come into his solar with the dead and the Other and her wings, and then Aemon had looked at him across a room for the first time in sixty-five years, and he had put it away to think about later. It had not occurred to him that she would come and ask him straight out, standing in front of his table like a scullery maid asking whether she might have Midwinter off.
+
+It should have, he thought. It was exactly what she would do.
+
+"Sit," he said.
+
+She sat on the stool. The same stool she had sat on with Benjen telling of the dead. She put her hands in her lap.
+
+Jeor looked at her for a long time.
+
+He thought of the hall at noon two days ago, with men standing off the benches as she came in with her bread. He thought of Aemon's face turned toward the window, and Aemon's voice: *She'd say yes to all of them.* He thought of the letter on its way to Robert Baratheon with her name at the bottom of it in wobbling capitals. He thought of what Benjen had said in this room, flatly, the way Benjen said everything: *She knew where they'd be, Jeor. And how many. And how to burn them. I don't know how. But every man of mine is alive.*
+
+And he thought of the boy's oath. And Lynesse. And Jorah.
+
+"No," he said.
+
+She looked up.
+
+"No, you'll not have to go away," said Jeor Mormont. "Not for that. You're under my roof and under my law, and you'll stay under it as long as you want to and as long as I'm Lord Commander. That boy's oath is his own. It's not yours, and I'll not have it put on you." He leaned forward over the table. "But hear me, girl. When he's said his words, he's said them. I'll hold him to them like any other man. And so will two hundred brothers who stood in that yard and watched you kiss him. You understand me?"
+
+She looked at him with her gold eyes very wide. "Yes, my lord."
+
+"Do you?"
+
+She thought about it. He watched her think, gravely, the way she did, as if he had asked her the weight of a sack of flour.
+
+"I think so," she said. "You mean I can stay. But he can't— I mustn't make him break it." She swallowed. "I don't want him to break it. Jon doesn't break things. Not promises. It's the thing about him." She was quiet a moment. "It would be like breaking him."
+
+Jeor looked at her. He found he had nothing to say to that. So he said the other thing, the thing he had been turning over in his mind since Benjen's report, since before Aemon's eyes, and had not yet said to anyone.
+
+"And while you're under my roof," he said, "you'll do something for me."
+
+"Of course," said the girl at once. "What?"
+
+"You'll teach my rangers." He tapped the table with one thick finger. "What you told Benjen in the clearing. Look by day, from high ground. Burn them before they rise. Never go down among them. Benjen says you knew it like a woman knows her own kitchen. Where did you learn it?"
+
+"From the Flaming Fist," she said. "In my city. Sergeant Brask. When the dead got up in the old crypts under the Lower City, he took me down with them. Three times." She frowned. "He shouted a lot."
+
+"Then you'll shout a lot," said Jeor, "at my rangers. Every man who goes beyond the Wall. Everything this Brask taught you, and everything you saw in that hollow. Benjen will stand beside you so they listen." He sat back. "Eight thousand years the Watch has stood here against those things, and not a man of us alive knows how to fight one. You do. That's a reason to keep you under my roof that I can give to any man who asks. Including the King."
+
+The girl sat on his stool with her hands in her lap and her face lit up like a hearth, slowly, from inside.
+
+"Oh," she said. "Oh, yes. Yes, my lord. I'd like that very much." Then her face changed. "But I'll still do the bread?"
+
+The raven on its perch put its head on one side.
+
+"You'll still do the bread," said the Lord Commander of the Night's Watch.
+
+---
+
+**JON**
+
+She came down the stair after supper, as he had known she would, with a candle and a cup.
+
+He was on the bottom step with his sword across his knees and Ghost lying across his feet, and he had been waiting since the bell. He had told himself he was not. He was. He heard her feet on the stair above, and the fourth step, which she minded, and then the candlelight came round the curve of the wall, and there she was.
+
+She sat down beside him without asking. She gave him the cup. Mulled wine, hot, with something sweet in it. Ghost got up, turned round once, and lay down across her feet instead of his.
+
+"Traitor," Jon told him.
+
+"He likes me better," said Aviel placidly. "I'm warmer."
+
+Then she told him about the Old Bear.
+
+She told it all, in order, the way she told everything: the man on the door, and the raven asking for corn, and the stool, and what the Old Bear had said. *You'll stay under my roof as long as you want to and as long as I'm Lord Commander.* And the other thing. *When he's said his words, he's said them.* She said that part very carefully, looking at her hands. Then she told him about the rangers, and Sergeant Brask, and how she was to shout at Othor and Lark and Hake and all of them about the dead, with Uncle Benjen standing beside her so they'd listen. And about the bread.
+
+Jon sat on the step and listened, and felt two things at once so strongly that he could not tell where one ended and the other began.
+
+*She can stay.* That was the first. It went through him like the wine, all the way down.
+
+And the second, underneath it, cold and quiet as the stone under him: *She can stay. And I'll have to watch her every day of my life, and never once.*
+
+He drank the wine. He did not say anything about the second thing. She knew. He could see in the candlelight that she knew; it was in the careful way she had said *when he's said his words, he's said them*, and in the way she was not looking at him now. She was looking at the yard, where the moon was coming up over the top of the Wall.
+
+"Sing something," he said.
+
+She looked round, surprised.
+
+"You sang on the road," he said. "And at Winterfell, before the king came. In the kitchens. I used to stand in the yard and listen." He had never told her that. "Sing something."
+
+She looked at him a moment longer. Then she looked down at her hands, and he saw her go pink in the candlelight. And then, very softly, so softly at first he could barely hear it, she began to sing.
+
+It was not in any tongue he knew. That was the first thing. The words were round and quick and strange, like water running over stones, and he understood none of them, and it didn't matter. The tune was simple, a slow rising thing that came back on itself and rose again, the kind of tune that sounds as if you have always known it. Her voice was not big. It was clear and low and sure, like a bell rung a long way off, and it went out into the dark yard and filled it up and kept going.
+
+She sang with her eyes shut and her hands in her lap and Ghost's head on her feet. He watched her face.
+
+Across the yard, the barracks door opened. Nobody came out. It simply stood open, a dark square with the red of the brazier inside it, and stayed that way. A shutter opened in the armoury. Another, higher up, in the Lord Commander's tower. Somewhere on top of the Wall, seven hundred feet up, a brother walking his round stopped walking. Jon could hear the crunch of the gravel stop.
+
+She sang the whole song through to the end. Then she opened her eyes and saw the open door, and the open shutters, and went scarlet to the hair.
+
+"What does it mean?" said Jon. His voice was not quite steady.
+
+"It's a harbour song," she said, very small. "From home. The fishermen's wives sing it. It's about a lamp in a window. You leave it burning all night, so the boats can see the way in." She looked at her hands. "Cook said it's not really about the lamp. It's about the woman who stays up to keep it lit."
+
+Jon did not say anything for a long time.
+
+Across the yard, slowly, someone closed the barracks door.
+
+<!-- /exchange 0109 -->
+
+<!-- session resumed at 2026-12-02T17:21:46Z | marker-id: resume:93918e9f-36b4-495e-8033-daa4b12ff10f | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

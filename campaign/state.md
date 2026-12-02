@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0108, 2026-12-02T17:06:29Z
-**Last saved exchange:** 108
+**Last checkpoint:** Exchange 0109, 2026-12-02T17:22:30Z
+**Last saved exchange:** 109
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -27,7 +27,7 @@
 - **Moon / day:** 10th moon, 5th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
 - **Campaign day:** 65
-- **Time of day:** morning
+- **Time of day:** night
 
 ## Current Location
 
@@ -46,6 +46,10 @@
 **Loop 2**, chapter 005 closed at day 64, afternoon, Castle Black. The ranging is home, all eight alive. The yard kiss; Benjen's report; Mormont's ravens (signed by her) flew at first light. Her light restored Aemon's sight (night 63–64); at his asking Mormont keeps it out of every letter. At dawn she took Aemon up the Wall to see the sunrise and held Jon's hand; Jon is back chipping ice off the Wall stair (until about day 70). She is asleep. Unknown to her: the barracks talk, Thorne's new question ('what she promised them'), Grenn's report to Noye (Rast to Noye's bellows from day 66; Grenn to share Jon's watch at the stair). Healer lessons resume after two nights in a bed (about day 66). Only she remembers loop 1.
 
 **Chapter 005 slips and rulings:** all resolved at chapter end (2026-12-02) and logged in chapter 005 End-of-Chapter Notes (C1–C35, A1–A9, R1–R3) and `world/canon.md`.
+
+**To raise at chapter 006 end:** (a) exch. 0109, Mormont 'four days ago' (the kiss) — two days; (b) exch. 0109, 'the hall at noon two days ago, with men standing off the benches as she came in' — that was supper day 64, the day before; (c) exch. 0109, 'nine—ten days ago, the night she swore' — eleven (night 54).
+
+**New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
