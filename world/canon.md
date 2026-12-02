@@ -90,6 +90,13 @@
 | The Ice Dragon's eye points north (Old Nan's telling) | Ch. 003 | A1 |
 | Her letter to the King asking for men, carried by Tyrion | Ch. 003 | |
 | Faerûn details from her life: Sergeant Brask of the Flaming Fist; Cook; old Garret; the songs "Wait for Me at the Gate" and "Little Lantern"; the Outer City crypts | Ch. 001 | `player/character.md` |
+| Maester Aemon has served at the Wall sixty-five years, blind from five-and-thirty until night 63–64 of the campaign; he saw the Wall once, from the kingsroad, riding north; eleven steps from his chair to his window | Ch. 005 (0096, 0099; C31) | |
+| Clydas has been Aemon's steward about twenty years; Hobb has made the bread at Castle Black twenty years; Thorne has been at the Wall fifteen years; Benjen has fought wildlings fourteen years | Ch. 005 (0094, 0099, 0100; C9) | |
+| Castle Black: a winch cage up the Wall's face, worked by a crew of three at the top (Wigg among them), rung for from below; a wooden switchback stair on the face, with a rail; the maester's stair, narrow and turning, its fourth step loose; a bench by the maester's tower door; vaults of old books under the castle; the recruits' barracks, about twenty men, a draughty door end | Ch. 005 (0092–0100; C29) | `locations/castle-black.md` |
+| Mormont's letters of day 63 (sealed, in Clydas's hand; the marks of the six rangers, Benjen's name and AVIEL in capitals) flew at first light day 64 to Winterfell and to the King's own hand; nothing of Aemon's sight in them, at Aemon's asking | Ch. 005 (0093, 0099; C22, C27) | |
+| Mother Rook: half blind twenty winters; the last of her clan to speak the true tongue (nobody else for a hundred years). Gerta's band: the cold came on them nine days before day 61; Lida's baby is a girl; they went west | Ch. 005 (0091) | |
+| The brothers call her "the Maiden come down out of the glass", "the Maiden" | Ch. 003, 005 | |
+| Jon serves a fortnight chipping ice off the Wall stair from day 56 (about to day 70); Rast's sentence ends day 66 | Ch. 005 (0092; A5) | |
 
 ## Divergences from Book Canon
 
@@ -104,6 +111,8 @@
 | Catelyn's ride south and Tyrion's arrest | Catelyn rides to King's Landing with the dagger and seizes Tyrion at the Crossroads Inn | Prevented: no dagger, no new attempt on Bran; she stays at Winterfell | Earned in play | 003 |
 | Benjen's ranging (loop 2) | Benjen vanishes beyond the Wall; Othor and Jafer return as wights and attack Mormont | All return alive; Waymar Royce and nineteen dead burned in the hollow; an Other parleyed with her (loop 2). Loop 1 went as canon, and was erased | Earned in play | 004 |
 | Radiant energy and wights | Fire (and dragonglass, Valyrian steel) are the known ways to destroy wights; there is no radiant power in Westeros | Radiant energy, which comes only from outside Westeros (the PC), is especially effective against wights, which count as undead; the Others are not undead and take radiant damage only as ordinary damage. Westerosi lore is unchanged: nobody in Westeros knows this | Player decision (OOC), 2026-11-30 | 001 |
+| Maester Aemon's sight | Blind until his death (AFFC) | Sees again, dimly at a distance, from night 63–64 (298 AC) | Her *lesser restoration* (ruling R1, ch. 005) | 005 |
+| The Watch's word to the King | Mormont writes for men; no witness of the dead until the wights at Castle Black | Mormont's letter of day 63 bears first-hand witness of twenty dead burned and an Other's parley, signed by Benjen, six rangers and Aviel | Benjen's ranging lived (loop 2) | 005 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
 
@@ -126,6 +135,15 @@
 | "Somebody set the fire… to make the guards go" stands as Flaming Fist sense (diversions in the crypts). | ch. 002 | — | 2026-12-01 | Adopted | A12 |
 | earlier poise (holding the queen's and the king's eyes; "I should be the one to answer") stands; the voice note governs from here. | ch. 002 | — | 2026-12-01 | Adopted | A13: |
 | Grey wool skirt | 0005 | Spare clothes 'in her pink and gold' | 2026-11-30 | Adopted | She also owns a grey skirt |
+| Mother Rook's "They made you, I think, daughter. Out of the morning, for the long night. I hear it in the leaves" stands as an old half-blind woman's hunch from a faint touch of the old sight; she knows nothing for certain, and Aviel does not know who "they" are. | ch. 005 (0091) | — | 2026-12-02 | Adopted | A1 |
+| Lay on Hands needs only 5 points to cure a disease, so her pool could have cured the two other children; she stopped because she was too exhausted (level 1 that day; the swaying is exhaustion, not a cost of the ability). "I haven't got enough" means her strength, not her pool. The ability was under-used; this sets no precedent that exhaustion limits it. | ch. 005 (0091; slips 2 and 41) | — | 2026-12-02 | Adopted | A2 |
+| The passage after "Grenn went." is its own short **DONAL NOYE** section; his thought that Thorne is the kind who lets other men say things is his own suspicion, not knowledge. | ch. 005 (0100; slip 7) | — | 2026-12-02 | Adopted | A3 |
+| "She had never been cold in her life" is true: she always ran warmer than anyone ("a coal in my belly"); the full immunity came on her arrival in this world. | ch. 005 (0100; slip 14) | — | 2026-12-02 | Adopted | A4 |
+| Rast comes down from the ice on day 66: his sentence ran twelve days (Mormont's "fortnight", day 54, was loose). He was in the yard on day 63, having come down the Wall stair at the horn like Jon. Thorne's "had been on the Wall a fortnight chipping ice" reads **"had been sent up the Wall to chip ice"**. | ch. 005 (0092, 0094, 0096, 0100; slip 24) | — | 2026-12-02 | Adopted | A5 |
+| NPCs feeling her warmth at a distance (Aemon across the yard; Mother Rook at twenty paces) is their own impression, not a power at range. | ch. 005 (0091, 0094; slip 42) | — | 2026-12-02 | Adopted | A6 |
+| the side of smoked bacon came from her bag and went to the wildlings with the honey, bread, apples and cheese. | ch. 005 (0091; slip 43) | — | 2026-12-02 | Adopted | A7 |
+| Benjen at Winterfell when Ned came home from the war is campaign extrapolation (the books are silent). | ch. 005 (0094; slip 44) | — | 2026-12-02 | Adopted | A8 |
+| "Daughter of the morning" stands: Mother Rook means her colouring. | ch. 005 (0091; slip 45) | — | 2026-12-02 | Adopted | A9 |
 
 ## Retcons
 
@@ -180,6 +198,41 @@
 | 2026-12-01 | 004 | C7: Strike her sensing the Other's loneliness under its anger (voice note: she cannot read faces); she hears only how its voice sounds. | Chapter-end check |
 | 2026-12-01 | 004 | C8: Typo: "They want you round you" reads **"They want to get round you."** | Chapter-end check |
 | 2026-12-01 | 004 | C9: "The full roll log is saved in the campaign state" — the log is kept in the GM's scratch scripts, summarised in the header; the campaign state holds the summary. | Chapter-end check |
+| 2026-12-02 | 005 | C1 (0096): In Aemon's room the lines from "The little lord said." through Aemon's "No… It's not the same." are struck. They read: *"I'm sorry," she said. "I wasn't supposed to let anyone see. Someone told me not to." She turned the cup round in her hands. "I can't say who. I'm sorry." / "Then don't," said the maester.* The scene resumes at "He was quiet a long while." ("The little lord" is Tyrion, who never knew of the wings.) | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C2 (0099): Mormont's memory of her telling Dunne "I forgive you" in the yard (and Dunne "cutting her purse") is struck: she was kept in the tower. It reads: *He thought of her in the hall the second day, with a loaf and a smile for every man of them, Rast and the worst of them too.* | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C3 (0094 ×2, 0096, 0099): Mormont's law was made **ten** days before day 63, not nine. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C4 (0094, 0099): Aemon on Egg: strike "against their father and the whole of the court", "a girl from the Riverlands with no name worth the having", "given up a betrothal and half a kingdom's goodwill"; Aemon was then "a young maester, newly chained" (not "at the Citadel… chain half forged"); in 0099 Egg looks down the hall at "the Blackwood girl he would marry". | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C5 (0100): "the little lord's voice had said once, in a dream" reads **"Hesperiel had told her once, in a dream, a long time ago."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C6 (0100): "In Winterfell, on day sixteen, in the solar" reads **"In Winterfell, in the bakehouse."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C7 (0100): Jon's pick: "where he must have dropped them eight days ago" reads **"where a fresh pick and a bucket of sand stood waiting by the rail, frosted over."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C8 (0100): "Eight days. Five days out and three back." reads **"Eight days, there and back."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C9 (0100): Thorne's "twelve years" (twice) reads **fifteen**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C10 (0100): Noye's thirty strokes "ten days ago" reads **eleven**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C11 (0100): Typo: "with arms like a bull's neck; arm" reads **"with an arm like a bull's neck"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C12 (0100, player): The wind reaches her and Aemon; only its cold does not. Her promise reads **"you won't feel the cold at all, I promise"**; "It did not touch her. It never did." reads **"The cold in it did not touch her. It never did."**; "the maester began to shiver even through her arms" reads **"the maester's old legs began to shake with standing"**; the hall talk reads **"Wigg says she had her arms round him the whole way, and her cloak round the both of them."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C13 (0092): Jon cannot see north from the Wall's south stair. He does not look north and count; he hears the horn and a man at the top shouting down **"—eight! All eight—and the girl—grey cloak—"**. The count in the yard stands. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C14 (0094): Mormont's "the old sword with the wolf—no, the bear on the pommel" reads **"the old sword with the bear on the pommel"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C15 (0093): Jon's memory of "the rose-gold light pouring out of her palms into Bran's broken body in the weed-grown yard" and "*I have a light. In me.*" reads **"the light half Winterfell swore had poured out of her into Bran's broken body"** and ***Not his back. I didn't have enough.*** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C16 (0094): Lark: "Ser Benjen had told him *not here*" reads **"She had told him *not here*"**; "He had known it on the ridge, when she counted them" reads **"He had known it below the ridge, holding the garrons, watching the light on the lip"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C17 (0094): Benjen's "Catelyn Tully's face going white as milk at the gate of Winterfell" reads **"Catelyn Tully, come north from Riverrun, finding him already in the nursery"** (cf. ch. 001 C7). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C18 (0096): Her line "And as if it had been waiting a long time for someone to say something back." is struck (cf. ch. 004 C7); she says only that it sounded old, very old. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C19 (0094, 0096, 0099): Time at Castle Black: "walked his yard for a moon" → **"for ten days"**; "known Clydas for a moon" → **"since he came"**; "perhaps twice in a moon" → **"perhaps twice since he came"**; "every night for a week" (twice) → **"both nights"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C20 (0091): "We're only five days from the Wall. Less." reads **"two days"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C21 (0093): Mormont's "You sent him one asking for men" reads **"You sent him a letter asking for men"** (by Tyrion's hand). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C22 (0099): "One north and east to Winterfell. One south…" reads **"One south to Winterfell. One further south still, to King's Landing…"** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C23 (0100): "in another hollow, in another morning… white faces bending over her" reads **"in that same hollow, on another night… and a white face bending over her"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C24 (0099): "a white old burn scar across the back of one" reads **"a thin white scar across one of them"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C25 (0100): "like the toy castle Pip's father had carved for him the Midwinter before the fever" reads **"like the little wooden castle the sisters set out on the orphanage windowsill every Midwinter, the one Pip had loved"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C26 (0096): "in the kitchens at the Fist… old Garrick the gatekeeper" reads **"in the tavern kitchen at home… old Garret"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C27 (0093): Mormont's "every man's who was on that ridge" reads **"every man's who rode with him"** (six rangers signed). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C28 (0096): Grenn "on the woodpile steps with a split log" reads **"in the doorway of the common hall"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C29 (0096): "forty men" (twice) reads **"twenty men"**; "a dozen men down that end" reads **"half a dozen"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C30 (0100): Thorne's "And yesterday they let eight" reads **"And this time they let eight"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C31 (0094, 0096): Aemon's "fifty years" reads **"sixty-five years"**; "I have spent fifty years reading what I could" reads **"I have spent sixty-five years having read to me what I could"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C32 (0099): "*rubrum,*" is struck (Latin; an anachronism). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C33 (0091): "seven men behind him" and "seven rangers" read **six**; "free folk all of them" reads **"free folk all but one of them"** (Waymar Royce). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C34 (0096): Jon's "A girl who couldn't read the letters of it yet" reads **"A girl who could only just write the letters of it"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 005 | C35 (0094): Aemon "had stopped eating again" reads **"had stopped eating"** (the earlier time was in the erased loop). | Chapter-end check; player ruled correct |
 
 ## Unresolved Canon Questions
 
