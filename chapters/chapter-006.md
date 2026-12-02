@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0107, 2026-12-02T16:42:31Z
+- **Last checkpoint:** Exchange 0108, 2026-12-02T17:06:29Z
 - **Gaps:** none
 
 ---
@@ -236,6 +236,157 @@ Grenn sat on the bottom step in the moonlight with a lady's grey cloak round his
 <!-- /exchange 0107 -->
 
 <!-- session resumed at 2026-12-02T16:41:46Z | marker-id: resume:0dabac84-e1d1-474f-964e-0b734cccf908 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0108
+<!-- exchange: 108 | id: c55bf55a-99ad-4676-b919-ac6215352e05 | kind: transcribed | label: captured | sha256: 92b034aecade08ddfc1243f5db64f6211e51165ef7957320a76babe1ab24a374 | time: 2026-12-02T16:43:44Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**JON**
+
+He woke because the barracks door opened and let the cold in.
+
+For a long moment he did not know where he was or what day it was. He knew only that he had been asleep for a very long time, longer than he had ever slept in his life, so deep that waking felt like climbing up out of a well. His mouth tasted of mutton. Somebody had pulled his boots off and put his blanket over him. He did not remember either. The last thing he remembered was the hall at noon, and his bowl, and the bench tilting.
+
+Grey light was coming through the shutters. Dawn. Round him forty—no, twenty; there were only ever twenty of them, it only felt like more when they all snored at once—twenty men were asleep in their blankets on the straw. Pyp, two pallets down, was snoring like a saw.
+
+Grenn was coming in at the door.
+
+He came in quietly, for Grenn, which meant he only knocked into one pallet and only said *sorry* twice. He was stiff, walking like an old man, and blowing on his hands. He had his sword in one hand. Round his shoulders, over his black, he had a cloak.
+
+It was grey. Close-woven grey wool, lined with grey squirrel, with a deep hood. It was too short for Grenn by a hand's breadth all round. Jon had last seen it two nights ago, round her, on the bench at the foot of the maester's tower, when she fell asleep on his shoulder. Before that, he had seen it on Lady Stark.
+
+Something went through him, quick and hot, like a coal dropped down his collar. It surprised him so much that he lay quite still under his blanket and let it burn. Then it was gone, and what it left behind was only shame.
+
+"Grenn," he said.
+
+Grenn jumped. Then he saw who it was, and came and crouched down by Jon's pallet, heavily, with his knees cracking, and his big face broke open into a grin so wide that Jon could not stay ashamed in front of it.
+
+"She came down," said Grenn in a whisper that could have been heard in the kitchens. "Last night. With wine. For you. You weren't there, so she gave it me." He touched the grey cloak at his shoulders, carefully, with one finger, as though it might bruise. "She lent me this. I've to give it back this morning. She made me promise."
+
+"I know whose it is," said Jon.
+
+"She sat with me," said Grenn. "Till the candle went out. On the step." He shook his head slowly, as if he still did not believe it. "Talked about her city, mostly. There's a gate with a giant's face on it. And a cook as big as a door who throws ladles at lords. And a dog that stole a whole ham." He paused. "She says Pyp ought to have honey in his milk. For the snoring."
+
+Jon looked at him. At Grenn, who had been the slowest and surliest and most hated of all the recruits the day Jon came, who had come at him in the practice yard to break his head because Thorne told him to; crouching by his pallet now in the dawn with his face lit up like a boy's on his name day, wearing Lady Stark's cloak.
+
+"She told me something," said Grenn. He said it very low, so low Jon had to lean in. "About me walking into the door. Eleven times. She said the ones who walk into the door are the ones who are looking at something better than the door."
+
+Jon laughed. He could not help it. It came out of him short and quiet, so as not to wake Pyp, and Grenn grinned back, red to the ears.
+
+"I'll take it back for you," Jon said. "The cloak. I'll see her—"
+
+"No," said Grenn at once. He put his hand flat on the cloak. "I promised. I'll take it."
+
+And Jon, looking at him, understood that Grenn would have fought him for that, if he'd had to; and was more glad of it than he could have said.
+
+---
+
+**AVIEL**
+
+The Wall stair was not like the maester's stair.
+
+The maester's stair was stone, and inside a tower, and went round and round so that you never saw how high you were. The Wall stair was wood, great baulks of black timber pegged into the face of the ice, and it went back and forth across the face of the Wall like a needle sewing, up and up, with nothing on the outside but a rail and the air. It creaked. It swayed a little when the wind gusted. Every landing was slick with frost where the sun hadn't reached yet, and between the landings there were places where the ice had grown out over the steps in long smooth tongues, grey and glassy, and somebody had chipped them away with a pick and thrown sand on the bare wood.
+
+Somebody. She knew who.
+
+She had a pot of soup in a cloth bag over her shoulder, wrapped in an old blanket to keep it hot, and a loaf in her other bag, the magic one, and two spoons. Hobb had given her the soup with a face like a man watching his own daughter go off with a sellsword, and said *Ser Alliser don't hold with it, mind. Punishment's punishment.* And she had said *Is Jon not allowed to eat?* and Hobb had opened and shut his mouth, and then said *Go on. Go on, then. I never saw you.*
+
+So she went on. And up. She was not frightened of heights. She had climbed the Basilisk Gate tower at fifteen on a dare. But she did hold the rail very tightly with her free hand, because the wind kept trying to take her kerchief.
+
+She found him about a third of the way up, where the stair turned on a landing.
+
+He was on his knees on the steps below the landing, with his back to her, swinging the pick. Each blow went *chock* into the grey ice on the steps and sent chips flying out over the rail into the air, where the wind took them, glittering. He had his cloak off and thrown over the rail, and his sleeves pushed up, and steam was going up off him in the cold. He was swinging hard. Harder than he needed to, she thought. As though the ice had done something to him.
+
+She stood on the landing above him and watched for a moment. She didn't mean to. It was only that he hadn't seen her yet, and she so rarely got to look at him when he didn't know she was looking. At the long back of him under the black wool, and his hair sticking to his neck with sweat, and the way he set his feet on the slippery step before each blow, carefully, like a man on a ship.
+
+Then the wind gusted, and flapped the blanket round the soup, and he looked round.
+
+He did not drop the pick. She saw him nearly drop it. He caught it, and stood up too fast, and his boot slid on the ice he'd just been chipping, and he grabbed the rail. And then he stood there on the step below her, with the pick in one hand and the rail in the other and his chest going up and down, looking up at her. She was above him for once, by two steps, so that their faces were nearly level.
+
+"Hello," said Aviel. She held up the bag. "I brought soup."
+
+---
+
+**JON**
+
+They sat on the landing with their backs against the ice and their legs out in front of them, and ate soup out of the pot with two spoons, turn and turn about.
+
+It was barley and mutton and something he couldn't name, something warm and sweet-sharp, like a spice from the Free Cities. It was the best thing he had ever eaten. He was nearly sure of that. He did not know whether it was the soup, or the cold, or two days on the stair, or her beside him with her shoulder against his and the warmth coming off her down his whole side, so that for the first time in two days the Wall at his back did not seem to be breathing cold into his spine.
+
+She ate like a cook, he thought. Quickly and neatly, and watching the whole time to see whether he liked it. When he went back for a third spoonful she gave a little satisfied nod, as if he'd answered a question.
+
+Below them, far below, Castle Black lay spread out in the thin noon light like a toy left out in the yard. Smoke going up from the kitchens. Somebody leading horses. The practice yard, and in it a cluster of small black shapes, and one of them, he thought, was Thorne. Jon looked at it for a while and then decided not to.
+
+"Grenn brought me your cloak back," she said. "This morning. Before the bread. He was all blue. I don't think he slept at all."
+
+"He didn't," said Jon. "He said so."
+
+"I told him he had to sleep this afternoon." She frowned. "He said he couldn't. He said Ser Alliser would have him in the yard." She looked at the black shapes in the practice yard far below. "Ser Alliser isn't very kind, is he."
+
+"No," said Jon.
+
+She was quiet a moment. Then she said, "Grenn's nice," with great decision, as if she had been thinking about it and come to the end.
+
+"He is," said Jon. It surprised him a little how much he meant it.
+
+"He told me about his father. And why he came here. It wasn't fair." She dug her spoon into the pot. "And I'm to go down again the night after tonight and he'll tell me about the pigs."
+
+"The pigs."
+
+"His father has pigs. Grenn knows all their names." She looked sidelong at him, quickly, and away. "Tonight's you. On the step. He said. Turn and turn about."
+
+"Yes," said Jon.
+
+The wind came along the face of the Wall and whined in the rail. Out over the rail, chips of ice he had knocked loose earlier went spinning away into the air and fell and fell and were gone. She was holding the spoon in her lap and looking at it.
+
+"Jon," she said.
+
+He knew that voice. It was the voice she had used on the kitchen step at Winterfell, a long time ago now, the night she had asked him *Do I make it harder for you?* He had heard it perhaps three times since. It meant she had been thinking about something for a long time and had decided she must say it, even though she didn't want to.
+
+"I heard the maester," she said. "The night before last. When I was against his knees by the fire, and you thought I was asleep. I wasn't. I'm sorry. I didn't mean to listen." She turned the spoon over. "He said before another year is out you'll kneel in the grove and say the words. And you said *yes, Maester.*"
+
+Jon did not say anything.
+
+"I promised Lady Stark," she said. Very low. "In the bakehouse. I told you. I promised I wouldn't make it harder for you. And then I went and kissed you in the yard in front of everyone." She swallowed. "In front of *everyone*, Jon. The Old Bear. And the man with the wooden teeth said that about the oath. And they all laughed."
+
+"I know. I was there."
+
+"So I did," she said. "Make it harder. I broke my promise. I didn't mean to, I didn't think, I just—" She stopped. Her face had gone pink, all the way up into her kerchief. "And now I don't know what I'm supposed to do. Because I can't un-kiss you."
+
+He laughed. He hadn't meant to. It came out of him helpless and short, and she looked round at him, startled, and then went pinker.
+
+"I don't *want* to un-kiss you," she said, with dignity. "I only meant I can't."
+
+"I know what you meant."
+
+He looked at her. At the side of her face, and her lashes, and her small red cook's hands knotted round the spoon. He thought about what he had told her on the kitchen step, with the light going out over the walls of Winterfell: *Everything about you makes it harder. I'd rather it was hard.* He had meant it then. He thought he had meant it with his whole heart. He had been a boy on a step who had never been beyond the Wall, never seen the dead walk, never watched her ride out of the tunnel gate into the haunted forest and spent eight nights not knowing whether she would come back.
+
+"You didn't break anything," he said. "Lady Stark made you promise a thing that wasn't yours to keep. It's my oath. Not hers. Not yours." He was surprised how steady his voice was. "If it's hard, it's mine to carry. You don't have to carry it for me."
+
+She looked at him for a long moment.
+
+"But when you say them," she said. "The words. In the grove." She drew a breath. "Will I have to go away?"
+
+Jon opened his mouth.
+
+He had thought about many things on the top of the Wall at night, in the wind, those eight nights. He had thought about the oath, and the grove, and her standing in the snow listening. He had never once thought about this. That after the words were said, she would still be here. In Hobb's kitchens with flour to her elbows. On the bench at the foot of the maester's tower. In the yard, every day, giving every man a loaf and a smile. Under the same roof as a sworn brother of the Night's Watch, every day of his life, for the rest of his life; and him not allowed to touch her.
+
+Or not here at all.
+
+He sat on the landing of the Wall stair with the pick across his knees and the soup going cold between them, and looked at her, and found that he did not have an answer. Not one.
+
+She was waiting for it. She did not look away. Her gold eyes were steady and wide and very frightened, the way they had been in the Old Bear's solar when Uncle Benjen told the others about her wings.
+
+"I don't know," said Jon Snow.
+
+<!-- /exchange 0108 -->
+
+<!-- session resumed at 2026-12-02T17:05:57Z | marker-id: resume:8e691312-ad6b-420f-8886-1002e423cf92 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
