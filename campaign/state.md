@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 006 *A Lamp in the Window* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0127, 2026-12-02T21:29:32Z
-**Last saved exchange:** 127
+**Last checkpoint:** Exchange 0128, 2026-12-02T21:48:58Z
+**Last saved exchange:** 128
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.

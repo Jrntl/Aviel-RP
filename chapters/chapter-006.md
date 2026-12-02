@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0127, 2026-12-02T21:29:32Z
+- **Last checkpoint:** Exchange 0128, 2026-12-02T21:48:58Z
 - **Gaps:** none
 
 ---
@@ -2257,6 +2257,39 @@ He stood there a long time. Then he went to his pallet and lay down in his blank
 <!-- /exchange 0127 -->
 
 <!-- session resumed at 2026-12-02T21:29:25Z | marker-id: resume:c8394c4f-c1e5-4c6b-96a1-849e23af0cf0 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0128
+<!-- exchange: 128 | id: 07cf26c2-1d1f-4d9e-bffe-160cc803b04e | kind: transcribed | label: jsonl-match | sha256: 453f9baff48668047d08fdfaf302fb28da6356df9fabf63dc609f752c8d040a6 | time: 2026-12-02T21:34:11Z -->
+
+**Player:**
+
+> Approve all as recommended, approve title and dossier
+
+**GM:**
+
+((OOC: All your rulings are in.
+
+**Applied:**
+- **The chapter 006 End-of-Chapter Notes:** the title *A Lamp in the Window*, the rolls, corrections C1–C35, adopted A1–A8 and rulings R1–R7.
+- **`world/canon.md`:** the retcons, adopted errors, new facts and two new divergences: the King sends two hundred men, and Sam reads to Aemon early.
+- **The dossier:**
+  - her stance on the Others;
+  - the new precedents: her new light can't mend what is cut, and she stays a full paladin;
+  - Healer training about half done, and Sam teaching her letters;
+  - Hake's whetstone and Robb's letter;
+  - the chapter's knowledge, including her new wariness of the queen and her belief that Morrec can't sleep;
+  - her new promises;
+  - her reputation;
+  - the oath on the harbour cliffs, and the lamp song.
+
+**Updated in the records:**
+- The date fixes: the ravens and her answer are on **day 88**, so chapter 007 opens on the morning of **day 89**.
+- The chapter summary.
+- My OOC disclosure, recorded as known to you only.
+
+**Still running:** the merge of the knowledge rows into the character records. When it finishes, I'll check it and close the chapter.))
+
+<!-- /exchange 0128 -->
 
 ---
 
