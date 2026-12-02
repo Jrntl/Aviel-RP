@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0099, 2026-12-02T11:17:27Z
+- **Last checkpoint:** Exchange 0100, 2026-12-02T13:55:51Z
 - **Gaps:** none
 
 ---
@@ -1664,6 +1664,291 @@ It would be in the barracks by noon, Jeor had said. Let it be.
 <!-- /exchange 0099 -->
 
 <!-- session resumed at 2026-12-02T11:16:26Z | marker-id: resume:5553cf3a-3cb0-4ae7-8958-70f6e10c770d | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0100
+<!-- exchange: 100 | id: c4fbe88d-8934-41af-a445-4bbd246db42d | kind: transcribed | label: jsonl-match | sha256: 46530a2da5e609895b0fa911b76ea3d849f19878c42a9f2f07af0010da4998a5 | time: 2026-12-02T11:21:41Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**AVIEL**
+
+"I want to see the sun come up," said Maester Aemon.
+
+The window had gone grey. They had sat by the fire the rest of the night, the three of them. The maester sat in his chair with his furs round him, Jon on the stool, and Aviel on the rug between them with her back against the maester's knees. The maester had not wanted to sleep. He had wanted to *look*. He had made her hold things up for him, one after another, in the firelight. A candle, to see the flame move. A quill. A raven's feather Clydas brought down from the rookery, black that went green and purple when she turned it. A heel of bread. Her own hand, with the fingers spread. He had looked at each thing for a long time, the way she looked at a new spice in the market, and named it in High Valyrian under his breath, as though he were introducing himself to it.
+
+When she held up Jon's hand, Jon had gone red to the ears and said nothing at all, and the maester had looked at it a long time too, and said nothing either.
+
+Now the grey was in the window, and the maester was looking at it.
+
+"From the top," he said. "I want to see it from the top."
+
+"Maester," said Clydas from the door. He had come down at the first grey, as he always did, with the morning's water. He stood there holding the ewer with his long face gone longer. "Maester, it's seven hundred feet. And the wind at this hour—"
+
+"Then it's seven hundred feet," said the maester. "I have lived at the bottom of it for sixty-five years, Clydas, and I have never seen it but once, from the kingsroad, and that was a long time ago and I wasn't paying attention." He put his hands on the arms of his chair. "I'm a hundred years old. I don't intend to wait for a warmer morning."
+
+Aviel was already on her feet. "I'll keep you warm," she said. "I'm always warm. I'll hold on to you the whole way up, and you won't feel the wind at all, I promise."
+
+She said it without thinking. Then she heard herself say *promise*, and thought about it, and decided it was all right. It was a promise she knew she could keep. She had never been cold in her life.
+
+Jon went ahead to ring for the cage.
+
+She had seen it from the yard, the iron cage that went up the face of the Wall on its great chain. It was a box of black bars big enough for ten men or a load of firewood, and it went up and down all day with men and barrels and sacks of grain, creaking and swaying, while somewhere far above a winch groaned like a living thing. She had never been in it. Lord Benjen's rangers had gone through the tunnel, not over the top.
+
+It swung when they stepped in. The maester's hand closed hard on her arm. Then the chain went tight above them with a sound like a ship's cable, and the floor pressed up under her feet, and the yard began to go down.
+
+She held on to him. She had told him she would. She stood in front of him with her back to the bars and her arms round him under his furs and Lady Stark's grey cloak pulled round both of them, and his white head against her shoulder, because he had shrunk so with age that he was hardly taller than she was. She felt him shiver at first. Then she felt him stop. The warmth went out of her and into him all down the front of her, the way it always went into people when she held them, and she felt him let out a long breath against her neck and go a little loose, like dough when it stops resisting the rolling pin.
+
+"Oh," he murmured. "That *is* better."
+
+Jon stood on the other side of the cage with one hand on the bars. He was looking out. Then he was looking at her. Then out again.
+
+The yard went down and down. The roofs of the towers went small, slate and timber and the black stumps of the ones that had fallen in, and then smaller, like the toy castle Pip's father had carved for him the Midwinter before the fever. Smoke was going up from Hobb's kitchen chimney in a thin straight line, and she thought, with a guilty little jump, that Hobb would be wondering where she was. Beyond the castle the kingsroad went south, grey, between grey fields, and Mole's Town was a scatter of roofs in the dawn, and beyond that there was nothing but land going away and away into a white mist.
+
+And all the way up, a hand's breadth from her shoulder, the Wall slid past.
+
+She had never been so close to it. It was not white, close to. It was every colour of cold there was. Blue in the deep places, a blue so dark it was nearly black, and grey, and green like old bottle glass, and a dirty yellow-white where the wind had scoured it. It was scored and pitted and seamed, with stones and bits of old wood and once, horribly, what she thought might be a bird frozen into it, its wings out, deep under the surface. Water ran down it in places in little shining threads where yesterday's sun had touched it. It breathed cold at them. She could feel the maester feel it, and she held him tighter, and he stopped feeling it.
+
+The cage rocked to a stop.
+
+It was a long time before anybody said anything. The men at the winch, three of them, big men in black with their cloaks frosted, stood and stared at the maester with their mouths open. One of them made the sign of the seven-pointed star. Jon got the cage door open. She brought the maester out onto the top of the Wall, one slow step at a time, with her arm round him, and they went to the edge.
+
+The wind hit them like a door slamming.
+
+It did not touch her. It never did. She felt it pull at her hair and her cloak and snap Lady Stark's grey wool round her legs, and that was all. She stood with the maester in her arms and her cloak round them both and let it howl.
+
+It was wider than she had thought, the top of the Wall. Wide as a road, wider, strewn with gravel for the boots, with a wooden wall of sharpened stakes along the north side and a walk behind it. And it went on. East and west, as far as she could see, until it went into the grey and was gone. A road made of ice, at the top of the world.
+
+North, the forest.
+
+She looked once. She had known she would have to. It lay below them in the half light, black-green and frost-grey and endless, a sea of trees going away north to the edge of everything with mist lying in its hollows like milk in a bowl. She had been in there. Eight days. Five days out and three back. Somewhere out there, beyond the ridges, there was a hollow with a cleft in the rocks and a goat pen and twenty black patches on a slope where the snow had melted and frozen again.
+
+And somewhere out there, in another hollow, in another morning that nobody but her remembered, there was a girl lying in the snow with the cold coming up into her from the ground, and white faces bending over her.
+
+She put her hand flat over her heart.
+
+She did not try to say it. She did not try to think it at anybody. She only stood with her hand on her chest and felt it there, the thing that nobody knew but her, like a stone in a shoe. It had been there all the way home. In the yard, when she ran at Jon, she had forgotten it. For a whole afternoon and a whole night she had forgotten it. Now here it was again.
+
+She took her hand away and turned her back on the north, and looked east.
+
+The sky there had gone pale. The rim of it, very far away, where the Wall ran off into the distance, was the colour of the inside of a shell. As she watched, it warmed. Pink came up into it, the soft pink of a rose's inside petals, and then gold behind the pink, and then a line of light, very thin and very bright, along the very top of the Wall where it met the sky. A line of fire laid along the ice.
+
+Then the sun came up.
+
+It came up out of the east along the top of the Wall, and the light came pouring down the length of the ice toward them like water down a gutter. And the Wall caught it. All of it, for a hundred miles, all at once. The whole great road of ice they stood on turned pink and rose and gold, blazing, shining, so bright her eyes ran. Every crack and seam in it lit up like the lead in a temple window. The wind blew glittering ice-dust off the top of it in long trailing veils, and the veils caught fire too.
+
+Pink and gold. Everywhere she looked. Her colours. The colours of her light, and her hair, and her wings.
+
+She heard the maester make a sound.
+
+She looked at him. He had his face turned east, into the blaze, with his eyes wide open and running and the light on them, full on them, gold. She did not think he could see very much of it. Not the cracks, or the veils of ice. He had told her in the night that far things were soft and dim to him, like a painting left out in the rain. But he could see the light. She could see him seeing it. It was on his face like a hand.
+
+He did not say anything. He stood in her arms on the top of the Wall at the edge of the world with the sun on his face and tears running down into his beard, for a long time. She did not say anything either. She held him, and was warm for him, and was so happy that it hurt somewhere under her ribs, and she did not know where to put it.
+
+Then she felt Jon beside her.
+
+He had come up on her other side, at the edge, with his cloak snapping. He did not touch her. He stood close enough that she could feel him there, the way she could feel the sun, and looked east at the light coming down the Wall, and his face was all gold in it. Long and grave and solemn, the way it always was, with the bruise on his cheekbone gone purple and his dark hair blowing. But his eyes were not solemn. He was looking at the light the way the maester was. As though he had not known it could do that.
+
+*He'll swear the words up here,* she thought. *Or near here. In a grove. In a year. The maester said so, last night, when he thought I was asleep against his knees. He said it to Jon.* She had not been asleep. She had heard the maester say, very quietly, *Before another year is out, I think, you'll kneel in the grove and say them, Jon Snow,* and she had heard Jon not answer for a long time, and then say, *Yes, Maester,* in a voice like a door closing.
+
+*No wife. No lands. No children.*
+
+She had promised Lady Stark. In Winterfell, on day sixteen, in the solar, with Lady Stark's cold blue eyes on her: *I won't make it harder for him.* She had meant it. She always meant it.
+
+And yesterday she had run across the yard in front of two hundred men of the Night's Watch and kissed him so hard his feet nearly left the ground, and hers did, and the whole Wall had laughed.
+
+*That probably made it harder,* she thought. Then, more honestly: *That definitely made it harder.*
+
+She did not know what to do about it. She did not know anything about vows, really, except that you kept them; and she did not know anything about this at all, the thing that hurt under her ribs when she looked at him. Cook would have known. Cook knew everything about everything. Cook would have put her hands on her great hips and looked at Aviel over the bread trough and said something rude and wise and exactly right, and Aviel would have gone red and known what to do.
+
+Cook was a whole world away. Beyond the reach of any god, the little lord's voice had said once, in a dream, a long time ago.
+
+She found that her hand had got into Jon's. She did not remember putting it there. His fingers were frozen. She held on and made them warm.
+
+He did not look at her. He looked at the sunrise. But his hand closed round hers, hard, and stayed.
+
+They stood there, the three of them, until the sun was all the way up and the pink had gone out of the ice and left it white, and blue, and ordinary, and the maester began to shiver even through her arms.
+
+"Bed," said Maester Aemon then, hoarsely. "Both of you. No. *You*, child. Bed. That's one night in a bed, beginning now. I said two, and I meant two."
+
+"It's morning," Aviel objected. "Hobb will want me for the bread."
+
+"Hobb has made the bread at Castle Black for twenty years without you," said the maester, "and he can make it badly for one more day. Jon Snow, you'll be wanted on your stair."
+
+"Yes, Maester," said Jon.
+
+He let go of her hand. He went to the head of the long wooden stair that zigzagged down the face of the Wall, where a pick and a bucket of sand stood waiting by the rail, frosted over, where he must have dropped them eight days ago. He picked up the pick. He looked back at her once, over his shoulder. Then he went down.
+
+She was very tired, she found, all of a sudden. She had been awake all night on top of half a night on a bench, and her eyes felt full of sand, and her legs were going heavy the way they did at the end of a feast day. But it was a good tired. The kind you could sleep off. She got the maester back into the cage, and held him all the way down, and was warm, and yawned so hugely into his furs that he laughed at her.
+
+---
+
+**THORNE**
+
+By noon there was not a man in Castle Black who had not heard it.
+
+Ser Alliser Thorne sat at the end of a bench in the common hall with a bowl of Hobb's mutton going cold in front of him, and listened. He could not have avoided it if he had tried. The hall roared with it. It came up from every table, it went back and forth over the benches, it was in the mouth of every man who came in from the yard stamping the cold off his boots. Men who had not spoken twenty words together in a year leaned across the boards to each other with their eyes shining.
+
+*He went up the Wall. At dawn. In the cage. The old man.*
+
+*Wigg was on the winch. Said he came out of the cage and stood at the edge and looked. Looked. At the sun.*
+
+*She held him all the way up. Wigg says she had her arms round him and the wind didn't touch either one of them.*
+
+*Clydas says he can read. Near to. If you hold the page up. Clydas says he cried.*
+
+*The girl did it. Put her hands on his eyes in the night and the light came out of them. Clydas saw the light under the door.*
+
+And under it all, still, the other thing. Last night's story, the rangers' story, which had gone round the hall at supper while the Lord Commander had Benjen Stark shut up in his solar. Othor had told it at the far end of the third table, with Jafer Flowers putting in the parts he left out, and the whole hall gone quiet to listen. Royce's sword in a hundred pieces in the snow. Twenty dead sitting round a cold fire. The oil and the torches. *She stood on the ridge with wings of light out of her back. Like the sun. I saw it.* And the pale thing at the edge of the trees, and the voice like ice breaking.
+
+*And she answered it,* Othor had said. Thorne had been three tables away, and he had heard every word. *In its own tongue. Same sound. And it let us go.*
+
+Thorne broke bread and did not eat it.
+
+He was not a superstitious man. He had been a knight of the Seven before he was a crow, and he still said a prayer to the Warrior now and again, from habit, the way a man touches a sword hilt. He did not much believe in anything he could not cut. But he could see the men's faces. He had been watching men's faces all his life, on battlefields and in practice yards and across tables like this one, and he knew what he was seeing on these.
+
+Last night in the barracks they had been ripe. He had made sure of it. He had sent his two best talkers down to the door end of the long room, and they had done what he sent them for. A bastard not yet sworn, with the most beautiful woman north of the Neck on his arm in front of the whole Watch. A girl who gave out her leave to one man and her bread to the rest. It had gone in like a nail. He had seen it go in, this morning, in the yard, in the way men looked at the bastard going up the Wall stair with his pick.
+
+And then the maester had gone up the Wall in a cage at dawn and come down *seeing*.
+
+Thorne watched a man at the next table, a builder with a face like a boiled ham, make the sign of the seven-pointed star with his spoon. He watched a ranger he had known for ten years, a hard, dour, foul-mouthed Northman who kept the old gods, put his hand to a twist of weirwood bark he wore at his throat, and leave it there. He heard a boy from the Reach, one of Yoren's, say *the Maiden* in a voice he had last heard men use in a sept.
+
+You did not lay hands on the Maiden. You did not lie in your blankets in the dark and resent a man for kissing her. You knelt.
+
+The nail had gone in. And in one night the wood had turned to stone round it.
+
+The hall went quiet.
+
+Thorne looked up. The door at the end of the hall had opened, and a gust of cold had come in. And in the door, on Clydas's arm, very slowly, came Maester Aemon.
+
+He had not been in the common hall at noon in years. Thorne could not remember the last time. He did not come into the yard in the cold any more, not with his legs; he ate in his rooms, off a tray, and the Watch came to him. But he came in now, step by slow step, small and bent and ancient in his grey robes with his chain of many metals glinting, and every man in the hall got to his feet. Benches scraped. Somebody knocked over a cup. Two hundred men of the Night's Watch stood up off their benches in silence for a hundred-year-old man, and Thorne found that he was standing too, and did not remember deciding it.
+
+He had stood for that blood before. Long ago, in a different hall, in red and black, when he was young and the world was right. Before the usurper. Before the Trident and the sack and the choice that was not a choice.
+
+The maester came up the hall between the tables.
+
+He did not go straight to the high table, where the Old Bear had risen with his raven on his shoulder. He went slowly, so slowly, with Clydas at his elbow. As he went, he *looked*. He looked at the men. One after another, as he passed them, up close, the way a man looks at the faces of a crowd for someone he has lost. His eyes were pale and wet and red-rimmed. They were clear. They moved. They stopped on each face for a moment, and took it, and moved on. The men he looked at went still. Some of them dropped their eyes. The builder with the boiled-ham face went red as a girl.
+
+He stopped in front of Thorne.
+
+Thorne had known Maester Aemon for twelve years. He had stood in front of him a hundred times to report a recruit's broken arm or a man's cough or a dead horse, and the old man had turned his blind face toward Thorne's voice and listened, and Thorne had looked at the milky eyes and felt nothing. A blind old man. The last dregs of a great house, tucked away at the end of the world.
+
+The eyes were not milky now. They looked at him. Up and down. Slowly. At his face, his hands, the set of his mouth. They looked at him the way Thorne had looked at a thousand green boys in his practice yard, to see where the weakness was.
+
+"Ser Alliser," said Maester Aemon.
+
+That was all. He looked at Thorne a moment longer. Then he moved on, up the hall, on Clydas's arm, to the next face.
+
+Thorne sat down. He found that his hand was not quite steady on his cup, and that made him angrier than anything that had happened that day. He drank, and put the cup down, and watched the maester reach the high table, and the Old Bear come round it to take his arm, and the whole hall sit down again with a sound like surf.
+
+The talk came back. Louder. Thorne sat in it and thought.
+
+He thought about the ranger at the far end of the third table last night, with his voice dropping as he told it. *It let us go.*
+
+He thought about that a long time.
+
+The two men on the bench across from him were the ones he had sent to the door end of the barracks last night. They had not said a word since the maester came in. One of them had his eyes on his bowl. The other was looking up the hall at the high table with an expression Thorne did not like at all, the expression of a man who has just seen something that makes him want to go to a sept.
+
+Thorne leaned forward over the board. He did not raise his voice. He never needed to.
+
+"Pretty trick," he said. "The eyes."
+
+They both looked at him.
+
+"Strange, though," said Ser Alliser Thorne, and broke a piece off his bread, and dipped it in the cold mutton. "I've been on this Wall twelve years. And I've heard every ranger's tale there is, and so have you. And in all of them, back to the Night's King and before, I never heard of the Others letting a living man walk away." He ate the bread. "And yesterday they let eight. Because a girl asked them. In their own tongue."
+
+He chewed, and swallowed, and wiped his fingers.
+
+"I'd want to know what she said to them," he said. "That's all. If it were me. I'd want to know what she *promised* them."
+
+He got up and left them there with it, and did not look back.
+
+---
+
+**GRENN**
+
+Grenn went to the forge in the middle of the afternoon, when the practice yard was done and Ser Alliser had gone off to wherever Ser Alliser went. He had been thinking about it all day. He had thought about it all through the morning in the practice yard, and taken a blow on the helm he should have seen coming because of it, and a cut across the knuckles. He had thought about it all through noon in the hall, standing up with everyone else when the maester came in, and watching the old man go along the benches looking at men's faces. He had thought, for one terrible heartbeat, that the maester was looking for whoever had talked in the barracks, and would know them on sight.
+
+He had decided, somewhere in the afternoon, without quite knowing how. Not Jon. Someone.
+
+Donal Noye was at his anvil. The forge was the only warm place in Castle Black besides the kitchens, and it smelled of coal and hot iron and the sour tang of the quenching trough. Noye was working a bar of something with his hammer, red to yellow to red again, holding it in the tongs he gripped against the anvil with the stump of his other arm. He was a big man, barrel-chested and black-bearded, with arms like a bull's neck; arm. He did not look up when Grenn came in. He did not stop.
+
+Grenn stood by the door and waited. It took him a while to find where to start.
+
+"Somebody talked," he said at last. "In the barracks. Last night."
+
+The hammer came down. Came up. Came down.
+
+"Men talk in barracks," said Noye. "It's what barracks are for."
+
+"About her," said Grenn. "The cook. The— Aviel." He made himself say her name. It felt strange in his mouth, as if it were too good for it. "And Jon. And the stair."
+
+The hammer stopped.
+
+Noye looked at him then, across the anvil, through the heat coming up off the iron. He had small, hard, black eyes in a broad face, and they did not miss much.
+
+"Come here," he said. "Sit. Tell it."
+
+Grenn told it. He told it badly; he always told things badly. He went back and forth, and lost his place, and had to start a part again. Pyp doing her voice. Everyone laughing. Then the voice from the door end, flat. *Funny, is it.* The bastard not sworn. The Old Bear laughing. *Like a bitch in heat.* The other voice. *Sleeps up that tower. Guarding her.* And then, at the very end, almost lazy: *Rast's down off the ice in three days. Rast had a few things to say about that stair before.*
+
+He did not tell what he had said himself. He was ashamed of it. It had come out so slow and so stupid. *She gave everyone bread.*
+
+Noye listened to all of it without a word. He put the bar back in the coals while Grenn talked, and worked the bellows with his foot, slowly, and watched the fire.
+
+"Door end," he said, when Grenn had finished.
+
+"Yes."
+
+"You see who?"
+
+"No. Dark. I didn't know the voices." Grenn thought. "Older men. Not recruits. I don't think."
+
+Noye nodded slowly. He did not say any names. Grenn had the feeling that he did not need to.
+
+"You tell Snow?"
+
+"No." Grenn looked at his cut knuckles. "He'd go down there. Down the door end. With his fists. And then they'd hang him, or Ser Alliser would have him—" He stopped. "I didn't tell him."
+
+"Good," said Noye. "That's right. Don't." He was quiet a while, working the bellows, watching the coals. "That's the first thing you've done since you came to this castle that showed me you had a head on your neck, boy. Not just a neck."
+
+Grenn did not know whether to be pleased. He decided to be.
+
+Noye pulled the bar out of the fire and looked at it and put it back.
+
+"Here's what you'll do," he said. "You'll keep your ears open and your mouth shut. You hear more, you come to me. Not Snow. Not your mummer friend with the ears; he's a good lad, but he couldn't keep a thing to himself if you sewed his mouth up. Me." He worked the bellows. "And Snow sits at the bottom of that stair every night, with his wolf. I've seen him. And he'll be chipping ice on the Wall stair every day for a week yet, and a man can't do both forever. He'll fall asleep on that step one of these nights, and not know he's done it. So you'll take turns with him. You and him. Every other night. You tell him it was your idea. You tell him you can't sleep for Pyp's snoring, I don't care what. But you'll do it."
+
+Grenn thought about it. He thought about sitting on that cold bottom step in the dark with his back to the wall, and the whole long stair going up behind him to her door, and the maester's door above that. He found he did not mind the thought at all.
+
+"Yes," he said.
+
+"Good." Noye took the bar out again, and laid it on the anvil, and the hammer came up. "And when Rast comes down off the ice the day after tomorrow," he said, "he'll come down to me. I'll ask the Old Bear for him myself. I need a man on my bellows, and I've a moon's worth of arrowheads to make before the snows. He'll work that bellows from first light to supper, where I can see him every hour of the day." The hammer came down. "Go on. Get out. You're letting the heat out of my door."
+
+Grenn went.
+
+Donal Noye stood alone at his anvil with the bar going from yellow to red to dull grey under his hammer, and did not look at it.
+
+He had seen the maester's face in the hall at noon, coming up the benches on Clydas's arm, looking at men. He had seen it this morning too, from his forge door at dawn, when the cage came creaking down out of the sunrise with the old man in it, in the girl's arms, and the girl yawning like a cat. He had seen the Old Bear on his steps yesterday, laughing until his raven fell off. He had seen the bastard laugh. He had stood in the yard ten days ago with the whip in his one hand and laid thirty strokes on a man's back for her, because the Old Bear told him to, and because he would have done it anyway.
+
+He had been at the Wall a long time. He had been a smith before that, in a great lord's castle, and a soldier before that, and he had known men like Rast all his life. Men like the voices at the door end of the barracks. And men like Alliser Thorne, who never said the thing themselves, only stood back and let other men say it for them, and smiled.
+
+*Rast's down off the ice in three days.*
+
+Two, now.
+
+He put the bar back in the fire, and worked the bellows with his foot, and thought about what a man could do, at the end of the world, with one arm and two days.
+
+---
+
+((OOC: Dice, shown openly. **Sleeplessness, dawn day 64:** she went 24 hours without a long rest (half a night on the bench, then awake by the fire). Con save, DC 10: **d20 14 + 1 = 15, pass.** No exhaustion; she's tired and goes to bed at sunrise.
+
+Also logged for chapter end: a slip of mine in the last turn. Mormont remembered her in the yard telling Dunne "I forgive you", and Dunne "trying to cut her purse". She was kept in the tower during the flogging, and Dunne had grabbed her by the hair. Two other slips are logged with it: Mormont's law was ten days before, not nine, and Aemon's memory of Egg's love match needs a canon check (Betha Blackwood was of a great house).))
+
+<!-- /exchange 0100 -->
+
+<!-- session resumed at 2026-12-02T13:55:07Z | marker-id: resume:5ec693d6-65ed-4036-8a26-76085cc0d40b | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
