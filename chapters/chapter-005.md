@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0096, 2026-12-02T04:01:08Z
+- **Last checkpoint:** Exchange 0097, 2026-12-02T04:08:20Z
 - **Gaps:** none
 
 ---
@@ -1331,6 +1331,41 @@ Whatever you choose becomes a binding precedent. Two smaller notes for chapter e
 <!-- /exchange 0096 -->
 
 <!-- session resumed at 2026-12-02T04:00:52Z | marker-id: resume:71577edf-f48a-4010-a270-cbf7764523d2 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0097
+<!-- exchange: 97 | id: f5f730f2-382d-4cf2-9841-90c3a5b79e23 | kind: ooc | label: captured | sha256: 49b8fa3230958e332dca1922280afb717b59d77e86da8e97e357f528b74a055c | time: 2026-12-02T04:02:04Z -->
+
+**Player:**
+
+> ((The little lord is not the one who told her about the wings. Tyrion does NOT know about the wings))
+
+**GM:**
+
+((OOC: You're right, and that's my slip. "The little lord" is Tyrion. He told her to hide her **tongues** (night of day 31), and he has never known about the wings. The warning about **what she is** came from Hesperiel: "don't tell them what she is, or about him" in her first dream, and later "They'd take you apart". I mixed the two up. That also made the "he looks after me… I haven't seen him since we came to the Wall" lines wrong as written.
+
+I've logged it as a continuity error you've ruled **correct**. The transcript stays as it is; the fix goes into the chapter's End-of-Chapter Notes and `world/canon.md` at chapter end. Tyrion's record is unchanged: he knows about the tongues and nothing about the wings.
+
+**Replacement wording for Aemon's room.** I recommend **(b)**:
+
+- **(b)** She says only what she told Jon on the bench, and nothing about who:
+  > "I'm sorry," she said. "I wasn't supposed to let anyone see. Someone told me not to." She turned the cup round in her hands. "I can't say who. I'm sorry."
+  >
+  > "Then don't," said the maester.
+
+  Her lines about being burned or caged ("Nobody's tried to burn me yet…") and his reply go too. The scene picks up at *"He was quiet a long while."* Aemon learns only what Jon knows: someone told her to keep the wings hidden, and she won't say who. This keeps her promise to Hesperiel to be careful.
+
+- **(a)** She tells him a little more, without a name, using Hesperiel's own recorded words:
+  > "Someone who looks after me. Sort of. He used to. He said the world here is cruel. He said not to tell anyone what I am. He said they'd take me apart."
+
+  Aemon would then know there is an unnamed "he" who guards her.
+
+**Still open:** the *lesser restoration* ruling on Aemon's eyes, from the end of the last turn. Choose (a) it works, (b) it half works, (c) it fails, or (d) roll for it. I recommended (a).))
+
+**GM — part 2, continuation after a Stop hook (player review required; may be technical text, not narration):**
+
+((OOC: The state file update is committed and pushed. Waiting on two choices from you: which replacement wording, (a) or (b), and the *lesser restoration* ruling on Aemon's eyes, (a), (b), (c) or (d).))
+
+<!-- /exchange 0097 -->
 
 ---
 

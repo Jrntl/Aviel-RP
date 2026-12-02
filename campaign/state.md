@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 (in progress); Chapter 004 *This Time* closed
-**Last checkpoint:** Exchange 0096, 2026-12-02T04:01:08Z
-**Last saved exchange:** 96
+**Last checkpoint:** Exchange 0097, 2026-12-02T04:08:20Z
+**Last saved exchange:** 97
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -26,34 +26,38 @@
 - **Year (AC):** 298
 - **Moon / day:** 10th moon, 3rd day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 63
-- **Time of day:** late afternoon
+- **Campaign day:** 63 (past midnight, into day 64)
+- **Time of day:** past midnight
 
 ## Current Location
 
 - **Region:** the North
 - **Place:** Castle Black
-- **Immediate surroundings:** the yard; the Lord Commander's Tower
+- **Immediate surroundings:** Maester Aemon's round room at the top of the maester's tower, below the rookery
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Collapsed on the ridge, unhurt; exhaustion 3 (four sleepless nights) | wings gone; gear whole |
-| Benjen, Hake, Othor, Jafer, Mallador | On the ridge above the burned hollow | |
-| Lark, Garth | Below with the garrons | |
+| Aviel | Kneeling by Aemon's chair, her hands over his eyes, *lesser restoration* going in; exhaustion 0 | 2nd-level slot spent |
+| Maester Aemon | In his chair by the fire; consented; laughed for the first time on-page | Thin; had stopped eating; ate two sops |
+| Clydas | In the rookery above | Saw her hold a cup straight off the coals bare-handed |
+| Jon, Ghost | At the foot of the maester's stair, sword across his knees | Carried her up with her leave ('Yes, please'); she kissed his cheek at the door |
+| Hake | On the bench outside the tower door | Witness to her leave |
 
 ## Current Situation
 
-**Loop 2**, day 59, late afternoon. On the ridge above the burned wildling village beyond the Wall. All twenty dead (Waymar Royce among them) burned on the slope with no losses; an Other spoke to her across the hollow, she answered in its tongue, and it let them go ('Go back… the cold will come… I will remember that you spoke with our voice'). Benjen has ordered the ranging back to the Wall at once. She has exhaustion 3 (four sleepless nights) and collapsed into Othor's arms. Only she remembers loop 1 (her death in this hollow).
+**Loop 2**, night of day 63 (past midnight), Castle Black. The ranging came home early, all eight alive; the reunion kiss in the yard; Benjen's report in Mormont's solar (wings, the Other, its words); Mormont is sending ravens to Winterfell and to the King's own hand, signed by Benjen, the ridge rangers and her. She fell asleep on Jon's shoulder on the tower bench; Jon carried her up the stair with her leave. In the barracks, unnamed voices stirred resentment ('Rast's down off the ice in three days'); Grenn heard and has not decided whom to tell. In Aemon's room she fed him sops, told him the Other's speech is 'just words', and offered her new light (*lesser restoration*) for his eyes; he consented ('I should like very much to see your face. Just once'); she promised to cry no more than half an hour if it fails. **Ruled (a): it works** — not yet narrated. Only she remembers loop 1.
 
 **Player steering for the reunion with Jon (exch. 0089):** when she next sees Jon she is so overwhelmed and happy that she forgets to be shy and kisses him boldly and deeply without thinking, and only then goes shy.
 
 **To raise OOC at chapter end:** (1) exch. 0091, Mother Rook 'hears it in the leaves' that the trees made her for the long night — a near-reveal of a GM-only truth through an invented channel (she has a touch of the old sight?); rule adopt or soften. (2) exch. 0091, Lay on Hands: she said she lacked enough to cure two more children's fevers; her pool is 25 (5 per disease) — either she poured most into the baby's starved body, or it under-used her ability.
 
-**Continuity error, player ruled CORRECT (OOC after exch. 0096):** in Aemon's room she said the wings were forbidden by 'the little lord' (Aemon: 'The little lord.'), then described a guardian who 'looks after me… I haven't seen him since we came to the Wall' and warned of 'a cage, or burn me'. 'The little lord' is Tyrion; he never knew of the wings and gave no such warning. The warning about what she is came from Hesperiel (exch. 0002: 'don't tell them what she is or about him'; exch. 0022: 'They'd take you apart'). Replacement wording proposed to the player, awaiting confirmation; do not build on the struck lines. Log in chapter 005 End-of-Chapter Notes and `world/canon.md` at chapter end. Also pending: the *lesser restoration* ruling on Aemon's eyes (exch. 0096).
+**Continuity error (3), ruled CORRECT with replacement (b) (OOC, exch. 0097–0098):** in Aemon's room (exch. 0096) she said the wings were forbidden by 'the little lord' (Tyrion), and described a guardian who 'looks after me… I haven't seen him since we came to the Wall' who warned of 'a cage, or burn me'. Tyrion never knew of the wings. Replacement, agreed: *"I'm sorry," she said. "I wasn't supposed to let anyone see. Someone told me not to." She turned the cup round in her hands. "I can't say who. I'm sorry." / "Then don't," said the maester.* — the lines from 'The little lord.' through Aemon's 'No… It's not the same.' are struck; the scene resumes at 'He was quiet a long while.' Aemon learns only what Jon knows (someone told her to hide them; she won't say who). Log in chapter 005 End-of-Chapter Notes and `world/canon.md` at chapter end; the reading copy applies it.
 
-Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard.
+**Ruling (exch. 0098), for the dossier at chapter end:** *lesser restoration* on Aemon's age-clouded eyes **works (a)**: the clouding lifts and he sees with a hundred-year-old man's eyes — near things, faces, firelight; dim at a distance. Precedent: it lifts what *covers or blocks* a sense (clouding, sickness, poison) but cannot regrow what is *gone*; Bran's severed spine stays beyond it.
+
+Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard. Spell slots: one 2nd-level spent (*lesser restoration*, night 63); Lay on Hands and the rest as after the long rest of night 62, less what she spent since (none on-page at the Wall).
 
 ## Pending Player Decision
 
@@ -75,7 +79,7 @@ Chapter 005 opens on the ride back to the Wall (about five days). Skip roll (exc
 | Her letter to the King asking for men (with Tyrion, going south) | 003 | active | Tyrion, Robert | 003 | |
 | Thorne's enmity; the barracks and the maester's stair | 003 | active | Thorne, Rast | 003 | |
 | Healer training with Aemon (paused beyond the Wall) | 003 | active | Aemon | 003 | Ten workweeks from day 54 |
-| Aemon's eyes and Bran's spine: can *lesser restoration* reach them? | 002 | active | Aemon, Bran | 004 | She now has the spell |
+| Aemon's eyes and Bran's spine: can *lesser restoration* reach them? | 002 | active | Aemon, Bran | 005 | Ruled (exch. 0098): it lifts Aemon's clouding (he sees, dimly); it cannot regrow Bran's severed spine. Aemon's healing is cast, its effect not yet narrated |
 | Bran asleep at Winterfell, dreaming | 002 | active | Bran, Catelyn | 002 | |
 | The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
 | Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |

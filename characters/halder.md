@@ -24,3 +24,4 @@
 | Knows | At the tunnel gate for Jon (day 55) | Ch. 003, exch. 0067 | 1 |
 | Knows | Hobb asked him with a cleaver if he was waiting for the kitchen to bake; helped pull Jon off Grenn | Ch. 003, exch. 0062–0063 | 1 |
 | Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |
+| Knows | Night of day 63 in the barracks: Pyp did her voice ('I didn't *look*') and the Old Bear's raven; two unnamed voices from the door end sneered ('like a bitch in heat'; the bastard 'guarding' her; 'Rast's down off the ice in three days'); Grenn: 'She's not like that… She knew my name' | Ch. 005, exch. 0096 | 2 |
