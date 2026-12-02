@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0122, 2026-12-02T20:11:33Z
+- **Last checkpoint:** Exchange 0123, 2026-12-02T20:40:03Z
 - **Gaps:** none
 
 ---
@@ -1707,6 +1707,203 @@ I've recorded your note about what comes after, whether that comes through a dea
 Say **Continue** and the next turn opens with Sam.))
 
 <!-- /exchange 0122 -->
+
+#### Exchange 0123
+<!-- exchange: 123 | id: 4fd2d5f5-abc5-4d81-b62f-d071ecf7b229 | kind: transcribed | label: jsonl-match | sha256: d6ea32f3b708d9f60f29c3dabb0f4650ccd6553940b7d71f1bd3bd976aa8b2d2 | time: 2026-12-02T20:12:46Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**SAM**
+
+Samwell Tarly had been at Castle Black for one day when the most beautiful woman he had ever seen sat down beside him and gave him a cake.
+
+He had been crying. He was always crying, it seemed to him; he had cried all the way up the kingsroad on the back of the salt-beef wagon, and he had cried that morning in the practice yard with his face in the mud and Halder's practice sword coming down on his back, and he had been sitting at the end of the bench in the hall that evening, with his supper going cold and the tears running down into his chins, trying to do it quietly so no one would look. He was very good at crying quietly. He had had a great deal of practice at Horn Hill.
+
+Somebody sat down beside him. He felt the bench give. He felt, too, a warmth, a strange one, like sitting down next to a fire he had not known was lit. He did not look up. He thought it was someone come to mock him; it usually was.
+
+A honey cake appeared on his trencher.
+
+It was shaped like a sun. Round, with little rays all round the edge, golden brown, glistening. It smelled of honey and some spice he did not know, and it was still warm.
+
+"I'm Aviel," said a voice. "I'm the cook. One of them. Hobb's the real one." It was a small soft voice, a little shy. "You didn't eat your stew. Is it horrible? It's quite horrible today. I wasn't let do the onions."
+
+Sam looked up.
+
+He had read about beautiful women. He had read a great deal about them; there was not much else to do at Horn Hill, if you were Samwell, but read. He had read of Jonquil, and of the Queen of Love and Beauty at a hundred tourneys, and of the Valyrian princesses with their silver hair and their violet eyes, and of the Rhoynish queen Nymeria, who was said to have been so lovely that men forgot to fight. He had always thought the singers made it up.
+
+The singers had not made it up. They had simply never seen her, and so they had got it wrong.
+
+She had hair like the sky in the east before dawn, rose and gold, braided down her back under a faded blue kerchief. Her face was small and pale and shaped like a heart, and her eyes were gold. Not hazel. Not amber. Gold, like a coin in a fountain. She was looking at him with her head a little on one side, the way you look at a hurt bird you have found in a garden and are trying to decide how to pick up. And she had flour on her nose.
+
+Sam stared at her. Then, because he could not think what else to do, and because he was Samwell Tarly, he burst into tears again.
+
+She did not go away. That was the thing he would think about, after. Everyone went away when he cried. His father did. His brother Dickon did, laughing. The master-at-arms at Horn Hill did, in disgust. She didn't. She sat beside him on the bench and waited, and after a while she put her hand on his arm, very lightly, and left it there. It was warm. It was so warm that he felt it all the way up into his shoulder, through his sleeve, like the sun on a stone wall.
+
+"It's all right," she said. "I cry all the time too. Cook said I'd cry over a turnip."
+
+He laughed. It came out of him wet and stupid, in the middle of the crying, and she smiled at him.
+
+"Eat the cake," she said. "Please. It's the last one. I made them for the maester, but he'd want you to have it."
+
+He ate the cake. It was the best thing he had ever eaten in his life. He told her so, with his mouth full, and she went pink and said *it needs more cinnamon,* and then she asked him where he was from. So he told her. Horn Hill. His father. The choice he had been given. He had not meant to tell her that part; he had never told anyone. It simply came out of him, the way everything seemed to come out of people when she was listening.
+
+She did not say *craven*. She did not say *poor thing*, either, which would have been worse. She sat and thought about it in silence for a long moment, with her small hands folded on the board.
+
+"That wasn't fair," she said at last, quietly.
+
+Sam did not know what to say to that. Nobody had ever said it before.
+
+"Can you read?" she asked.
+
+He blinked at her. "Yes. I— yes. Anything. I can read anything. High Valyrian, and some Ghiscari, and—"
+
+Her whole face lit up.
+
+---
+
+So it was that on his fourth day at Castle Black, Samwell Tarly climbed a narrow stone stair behind the cook, with his heart going like a rabbit's, and was brought into a round room crammed to the ceiling with books, and introduced to the oldest man he had ever seen.
+
+He had heard of Maester Aemon. Everyone at Horn Hill had heard of Maester Aemon: the blind Targaryen at the end of the world, the old dragon in his tower, a hundred years old and wiser than the Citadel. Sam had read his name in the margins of three different books. He had expected to be terrified of him. He was. But the old man was not blind.
+
+That was the first thing Sam noticed, and it was so astonishing that it drove out every other thought. The maester's eyes were old and pale and red-rimmed, but they were clear, and they *moved*. They looked at Sam. Up and down. Slowly, the way a man reads a page. They took in his chins, and his belly, and his blotched face, and the soft white hands he never knew what to do with. And then they came back to his face and stayed there.
+
+"Samwell Tarly," said Maester Aemon. "Of Horn Hill. The child tells me you can read anything."
+
+"Y-yes, Maester," said Sam. His voice went high. "Your eyes. I— forgive me. I'd heard— everyone says you were blind—"
+
+"I was," said Maester Aemon. "For sixty-five years." He looked past Sam, at the girl, who was standing by the door with her hands behind her back and her face doing its very best to look as though she had nothing to do with anything. "I find I am not, now."
+
+Sam looked at her. Then back at the maester. The old man's face was quite still. But there was something in his clear old eyes, looking at the girl, that Sam had only ever seen once before in his life: in his mother's face, the day Sam's little sister was born.
+
+"I read slowly, now," said the maester. "Near to. With the page held up to my nose, like an old woman threading a needle. And she reads worse than I do." The girl made a small offended noise. "So you will come up here, Samwell Tarly, every evening after the supper bell. And you will read to me. And when I'm tired, you will teach her her letters properly, so that she stops spelling *saddle* three different ways."
+
+Sam stared at him.
+
+"If you'd like to," said the maester mildly.
+
+Sam found he could not speak at all. He nodded instead, so hard that his chins wobbled. And the girl by the door clapped her hands together once, softly, and laughed.
+
+---
+
+It was on his thirteenth day at the Wall, in the afternoon, that Sam saw the man on the stair.
+
+He would not have been on the stair at all, by rights, at that hour. But Ser Alliser had broken his practice sword over Sam's shoulder that morning, and Halder had trodden on his hand, and the maester had sent word down to the yard by Clydas that Recruit Tarly was to come up and have the hand seen to. Ser Alliser had said *go on, then, Ser Piggy, run to the old dragon, he'll kiss it better*, and the whole yard had laughed. But he had gone. And the maester had bound the hand himself, peering at it an inch from his nose, and given him a cup of something hot and bitter, and sent him down again.
+
+He was coming down the stair. Slowly, because of the hand, and the bitter cup, which had made his head feel light. Round and round. Past the girl's door, which was shut; she was in the kitchens at this hour. Down the last turns towards the bottom, where the stair came out by the door of the little storeroom.
+
+He knew about the storeroom. The maester had shown him on his second evening, holding the candle up to the shelves so close it nearly singed his eyebrows: the jars and pots and twists of paper where the medicines were kept. Milk of the poppy. Willow bark. Nightshade. Sweetsleep. *You will learn all of these, in time,* the maester had said. *Most of them can cure a man. All of them can kill one.*
+
+The storeroom door was open. Just a crack.
+
+Sam stopped on the stair, two turns above it, in the shadow where the stair curled round.
+
+A man came out of the storeroom. Sallow and narrow, with a broken nose. Sam knew him. He was one of the builders, one of the older men from the far end of the barracks. Sam did not know his name. He had seen him in the yard watching the practice with his arms folded, and in the hall at the door end, and once, the day Sam arrived, leaning against the armoury wall while the girl stood on a mounting block and told the rangers how to burn the dead.
+
+The man pulled the storeroom door shut behind him, quietly, carefully. He had his right hand tucked inside his sleeve, the way a man carries something small he does not want seen.
+
+Then he looked up the stair. And saw Sam.
+
+For a long moment neither of them moved.
+
+Sam felt the blood go out of his face. He felt his knees go to water, the way they always did, and his bandaged hand start to shake. The man stood at the bottom of the stair with his hand in his sleeve and looked up at him. Not angrily. Not frightened. Mildly. The way you look at a fly on a windowsill.
+
+"Ser Piggy," said the man softly. He smiled. "Maester's errand, is it?"
+
+Sam could not answer. His throat had closed.
+
+"Me too," said the man. He took a step up the stair. Then another. He came up until he was on the step just below Sam's, so close Sam could smell him: sweat, and woodsmoke, and something sour. He was not a big man. He did not need to be. "Maester's errand. That's all this was. You saw a man on a maester's errand." He tilted his head. "You understand me, Piggy? You're a clever boy. Everyone says. Reads books."
+
+Sam nodded. He did not decide to. His head did it.
+
+"Good lad." The man reached out with his free hand and patted Sam's cheek, twice, lightly, the way you pat a dog. "Fat lads fall down stairs, you know. Easy. Happens all the time. Terrible thing."
+
+He turned and went down the stair and out into the yard, not hurrying, with his hand still tucked in his sleeve. Sam heard the door at the bottom bang in the wind.
+
+Sam sat down on the stair.
+
+He sat there a long time, in the shadow, shaking. His hand hurt where Halder had trodden on it. His cheek burned where the man had patted it. He thought of the jars on the storeroom shelves, and the maester's dry old voice: *all of them can kill one.*
+
+He thought of the girl, who had sat down beside him with a honey cake when he was crying and had not gone away.
+
+He thought: *I should tell someone.*
+
+And then he thought of the stair under him, and how many steps there were, and how a fat lad might fall down them in the dark. He was a craven. He had said so himself, in the yard, on his first morning, in front of everyone. It was the one true thing anyone knew about him.
+
+He did not tell anyone. Not that day.
+
+---
+
+**AVIEL**
+
+She turned round and looked at Jon.
+
+He did not say anything. She had known he wouldn't. He stood behind her in the Lord Commander's solar with his hands at his sides and his face shut tight, like a door with the bar down. She knew that face. It was the face he had worn on the landing of the Wall stair when she asked him whether she would have to go away. It was the face of somebody holding something very heavy so that nobody would see how heavy it was.
+
+*She must choose freely,* Lord Eddard had written. *Tell her I said so.*
+
+He had said *go*, for Bran. He would say *go* now, if she asked him. She knew that as certainly as she knew how to knead dough. He would say it and mean it and it would cost him everything he had, and he would never let her see.
+
+So she didn't ask him.
+
+She turned back to the Lord Commander. She looked at the letter on the table, the golden seal broken in half. A kitchen in the Red Keep. Silk. A hundred men. *The queen says you should come.*
+
+She thought about the queen. The queen in her solar at Winterfell, the day after the feast, beautiful as a carved thing in green silk, asking her to come to King's Landing and be her cook, a hundred golden dragons a year. Aviel had said no then, because she had promised someone she would stay until he went. The queen had smiled. It had been a nice smile. Aviel had thought so at the time. She had told Cook, in her head, that night: *the queen was nice to me.*
+
+And then Sarro had come into Bran's room with his knife, and lain on the floor with her *sleep* on him, and said *watch the lion* before they took his head. And Tyrion had looked at her across a fire on the road north and said, *my sister is not kind. Whatever she seemed.* And now Lord Eddard, who never said anything he did not mean, had written *there are those here who remember her name.*
+
+She did not know which was true. But she knew that three people she trusted had all said the same thing, and one person she didn't know had said the other.
+
+Cook always said: when three people tell you the soup's burnt, it's burnt, whatever it tastes like to you.
+
+And there were the rangers, with their lessons. And the maester, with his new eyes and his mosses and his High Valyrian. And Sam, who couldn't eat when he was frightened, and who read to the maester every evening now in a voice that went high on the long words. And Grenn, on his step. And Othor's place on the bench. And she had promised Lady Stark, at Winterfell, with the grey cloak going round her shoulders: *I will look after him. I promise.*
+
+And Jon. Standing behind her with his face like a barred door.
+
+"My lord," she said to the Lord Commander. "Will you write back to the King? For me? I'll sign it. I can do my name now." She took a breath. "Please tell him thank you. For the men, and the kitchen, and the silk. And tell him I'm glad about his knee. Tell him I'm staying. The Wall needs me more than his kitchen does. His cooks are very good. I met them."
+
+The Lord Commander looked at her from under his great grey brows. Behind her, she heard Jon make a sound. A very small one, like a man letting go of a weight he had been holding a long time.
+
+"And tell him," said Aviel, "please, to send the other hundred men anyway. Because the Wall needs them whether I'm in his kitchen or not. And tell him if he does, I'll make him honey cakes every Midwinter for the rest of his life, and send them south by rider. With extra cinnamon." She paused. "And tell him I might come in the spring. When there are enough men on the Wall. To see the kitchen."
+
+There was a silence in the solar.
+
+Then, by the fire, Maester Aemon began to laugh. His dry, cracked, astonished laugh, very quietly, with his clear old eyes on her face. And Uncle Benjen, by the door, put his hand over his mouth. And the Lord Commander of the Night's Watch sat behind his table and stared at her for a long moment, and then put his big face in his big hands, and his shoulders began to shake.
+
+"*Corn,*" said the raven, outraged.
+
+"I'll write it, girl," said the Old Bear at last, from behind his hands. His voice was not steady. "Gods help me. I'll write every word of it."
+
+She turned round to look at Jon.
+
+He was not looking at the Old Bear, or the maester, or the raven. He was looking at her. His face had come open. All at once, the way the ice on the Wall had caught the sun that morning at the top of it, the whole of it at once. He did not say anything. He did not need to.
+
+She went pink. All the way. And looked at the floor.
+
+---
+
+That night it was Grenn's turn on the step. But when Aviel came down after supper with her candle and her two cups, Grenn was not alone on the step.
+
+Sam was sitting beside him, very small for so large a person, with his bandaged hand in his lap and his round face white in the candlelight. He looked up at her as she came down the stair. He looked, she thought, like someone who had been sitting there a long time, trying to make himself say something, and had not yet managed it.
+
+"Sam," she said, surprised. "What happened to your hand?"
+
+Sam opened his mouth. He shut it. He looked at Grenn. Grenn, slow and puzzled, looked back at him.
+
+"Aviel," said Sam. His voice had gone very high. "I— there's something— I saw—"
+
+He stopped. He swallowed. His eyes went past her, up the dark stair, and down to the bottom of it, where the storeroom door was shut, and across the yard to the barracks.
+
+She sat down on the step below him, so that her face was lower than his, the way you sit down by a frightened child. She put her cup in his good hand and closed his fingers round it.
+
+"It's all right," she said. "Take your time. I'm not going anywhere."
+
+<!-- /exchange 0123 -->
+
+<!-- session resumed at 2026-12-02T20:38:56Z | marker-id: resume:344d5a70-f96c-4749-a300-c8a928bda68a | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

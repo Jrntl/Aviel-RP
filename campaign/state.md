@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0122, 2026-12-02T20:11:33Z
-**Last saved exchange:** 122
+**Last checkpoint:** Exchange 0123, 2026-12-02T20:40:03Z
+**Last saved exchange:** 123
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -65,7 +65,11 @@
 
 **Player steering (OOC exch. 0122):** they would like Thorne's plot to be able to end in one of her deaths (dice still decide; no scripting); after she overcomes it she would not want to stay at the Wall, but she is stubborn and would miss Jon too much: conflicting feelings.
 
-**Pending decision (day 89):** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
+(k) exch. 0123, Tyrion 'across a fire on the road north: my sister is not kind' — check it is on-page (Tyrion warned of Cersei at Mormont's supper, day 54); else adopt as off-page. (l) exch. 0123, Sam saw Morrec 'the day Sam arrived… while the girl stood on a mounting block' — that lesson was day 66, before Sam came; Sam saw him only in the yard and the hall.
+
+**Her answer (day 89):** she stays; Mormont writes the King for her (thanks; send the hundred anyway; honey cakes every Midwinter; perhaps in spring). Anchor-05 is due the next morning on waking.
+
+**Was pending (day 89), now answered:** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
