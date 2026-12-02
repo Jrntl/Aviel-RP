@@ -2262,11 +2262,73 @@ He stood there a long time. Then he went to his pallet and lay down in his blank
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Chapter title:** *A Lamp in the Window* (agreed by the player 2026-12-02).
+- **Where play stopped:** loop 2, night of day 88 (298 AC, 10th moon, 28th day), Castle Black: after the King's offer (she stays), Sam told her and Grenn of a man leaving the maester's storeroom; the sweetsleep jar is a third full; she thinks he cannot sleep. Chapter 007 opens on her waking, day 89.
+- **Rolls:** time skip days 68–88 (0119): d100 31 vs 90% (a week or more, busy place, +10% for active plans) → event (Thorne's move); Jon keeping his temper: d20 16 + 2 = 18 vs DC 15, holds.
+- **Dates (maintenance, item 5):** records follow the text: Jon's chipping ended day 69; Thorne's yard day 81; Grenn told her day 82; Morrec's theft day 87; the ravens and her answer day 88.
+- **Files updated:** state, summaries, timeline, characters (backfill), relationships, locations/castle-black.md, secrets, canon clock, world/canon.md, player/character.md.
 
 ### Corrections and Retcons
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+- **C1** (0109, slip a, agreed 2026-12-02): Mormont's "four days ago" (the kiss) reads **"two days ago"**.
+- **C2** (0109, slip b, agreed 2026-12-02): "the hall at noon two days ago, with men standing off the benches as she came in" reads **"the hall at supper the day before, with men standing off the benches as she came in"**.
+- **C3** (0109, slip c, agreed 2026-12-02): "nine—ten days ago, the night she swore" reads **"eleven days ago, the night she swore"**.
+- **C4** (0111, slips e and 9, agreed 2026-12-02): "in the morning nobody else remembered, when the cold was coming up into her from the ground and she couldn't feel her hands" reads **"on the night nobody else remembered, when her blood was going out of her into the snow and her fingers would not reach the little wolf at her belt"** (she is proof against cold).
+- **C5** (0112, slip f, agreed 2026-12-02): Jon "eleven years old" reads **"twelve years old"**.
+- **C6** (0112, slip g, agreed 2026-12-02): "seven hundred feet of air at his left shoulder" and "Seven hundred feet." read **two hundred feet**.
+- **C7** (0116, slip h, agreed 2026-12-02): "Bran's eleven" reads **"Bran's fourteen"**.
+- **C8** (0119, slip i, agreed 2026-12-02): "But the queen sent me a cake once. Before. With her own hands." reads **"But the queen was nice to me once. Before. When I took her the cakes. She asked me to be her cook, too."**
+- **C9** (0119, slips j and 10c, agreed 2026-12-02): Mormont's memory "two moons gone… my sister hanged a maid, my lord. For far less than this girl has done" reads **"not six weeks gone… saying in that dry voice, my sister would have her dead inside a moon"**.
+- **C10** (0123, slip l, agreed 2026-12-02): Strike "and once, the day Sam arrived, leaning against the armoury wall while the girl stood on a mounting block and told the rangers how to burn the dead" (that lesson was before Sam came).
+- **C11** (0119, item 1, agreed 2026-12-02): The King and the Hand answer Mormont's letter with her name on it, not her own (still with Tyrion). Ned: **"The King has read your letter, and the girl's name on it."** Robert: **"The Lord Commander's letter came, with your name at the bottom of it. Ned read it out to the whole council…"**; **"You'll have your men. Two hundred. Ned will see to it. The Old Bear wants a thousand; he always does. Two hundred is what a king can send…"** ("My knee is better" stands.)
+- **C12** (0113, item 3, agreed 2026-12-02): Robb's "My brother Bran woke four mornings past" reads **"My brother Bran woke this morning"**.
+- **C13** (0109, 0111, item 4, agreed 2026-12-02): Brask's crypts: **"in the old crypts under the Outer City, he took me down with them. Twice."** and **"the crypts under the Outer City"**.
+- **C14** (0119, item 5, agreed 2026-12-02): "Grenn told her, two nights later, on his own night" reads **"Grenn told her the next night, on his own night"**.
+- **C15** (0109, item 6a, agreed 2026-12-02): "She knew what Jon's face did when he was lying… found an empty shelf." reads **"But he had said it. Jon didn't say things he didn't mean; he never had. So it was true. He didn't know."**
+- **C16** (0112, item 6b, agreed 2026-12-02): Strike "Something hard, and something frightened… held out a hand." and "She thought later that perhaps he could not; perhaps he did not know how." "she thought, looking at it, that it was the face of a person who has been carrying something heavy… where to put his arms" reads **"she did not know what it meant. She hoped it meant they didn't hurt any more."**
+- **C17** (0116, item 6c, agreed 2026-12-02): Strike "That's why it was hard to hear." "But I'm glad you said go. Because then it's not something I did to you. It's something we did." reads **"But I'm glad you said go." She went pink to the ears and looked at the parchment, not at him.**
+- **C18** (0123, item 6d, agreed 2026-12-02): "She knew that face… how heavy it was." reads **"She had seen that face on the landing of the Wall stair, when she asked whether she would have to go away. She had not known what it meant then, either."**; "He would say go now… So she didn't ask him." reads **"If she asked him, he might say go again, and mean it. She did not want to hear him say it. So she didn't ask him."**
+- **C19** (0110, item 7, agreed 2026-12-02): "I think maybe nobody had talked to it in a long time. Properly. Like a person… And it didn't know what to do about that." reads **"It said nobody had spoken its voice since the singers in the trees. And I did, because Cook said you always answer people properly. Maybe that's why."** (cf. ch. 004 C7, ch. 005 C18).
+- **C20** (0124, items 10a and k, agreed 2026-12-02): Jon's memory of "what the dwarf had said at the Old Bear's supper… my sister hanged a maid, my lord" reads **"what the dwarf had said by the fire on the road north, with his cup in his small hand: my sister is not kind"**.
+- **C21** (0124, item 10b, agreed 2026-12-02): "the way she said it needs onion" reads **"the way she said I brought soup"**.
+- **C22** (0107, item 11, agreed 2026-12-02): "She braided her hair properly… tight and neat the way Cook liked it, so nothing could fall in the soup, and tied the faded blue kerchief over it" reads **"She braided her hair as well as it would braid, which was not well, and tied the faded blue kerchief tight over it the way Cook liked, so nothing could fall in the soup"**; Grenn's "her hair braided tight under a blue kerchief" reads **"her hair in a braid already coming loose under a blue kerchief"**.
+- **C23** (0107, item 12, agreed 2026-12-02): "She looked at the maester's door on her way past and heard him snoring" reads **"She went up the last turn of the stair to the maester's door first, and heard him snoring"**.
+- **C24** (0110, item 13, agreed 2026-12-02): Rast's "four days ago. Halfway up" reads **"three days ago. Two hundred feet up"**.
+- **C25** (0116, item 14, agreed 2026-12-02): Bran's secret reads **"Bran telling her his secret on the kitchen step, the night before the hunt, with a honey cake in his fist: I'm going to climb. The broken tower. You can see the whole wolfswood from the top."**
+- **C26** (0112, item 15, agreed 2026-12-02): "in eight days of chipping" reads **"in eleven days of chipping"**.
+- **C27** (0111, item 16, agreed 2026-12-02): Grenn's "the voice she'd used last night" reads **"the voice she'd used two nights ago, his first night on the step"**.
+- **C28** (0119, item 17, agreed 2026-12-02): "That's another three for every mile." reads **"That's another one for every mile."**
+- **C29** (0113, item 18, agreed 2026-12-02): "since the second night at Castle Black" reads **"since the first night at Castle Black"**.
+- **C30** (0110, item 19, agreed 2026-12-02): "saying conium, conium, conium" reads **"saying the High Valyrian word for it under her breath, three times"**.
+- **C31** (0119, item 20, agreed 2026-12-02): "the black cells under the Lord Commander's tower" reads **"the ice cells"**.
+- **C32** (0123, 0124, item 21, agreed 2026-12-02): "from the far end of the barracks" reads **"from the door end of the barracks"**; "toward the far end. The door end." reads **"along the dark pallets nearest him, by the door. The door end."**
+- **C33** (0109, 0111, item 22a, agreed 2026-12-02): "Somewhere on top of the Wall… Jon could hear the crunch of the gravel stop." reads **"High on the Wall, the lantern of a brother walking his round stopped moving."**; strike 0111's "Somewhere on top of the Wall a brother walking his round stopped, and started again."
+- **C34** (0109, item 22b, agreed 2026-12-02): "where the moon was coming up over the top of the Wall" reads **"where the moonlight lay on the frozen mud"**.
+- **C35** (0108, 0112, 0119, 0123, 0124, item 25, agreed 2026-12-02): "three people she trusted" reads **"three people"**; "I will look after him. I promise." reads **"Look after him," Lady Stark had said; and she had said, "I will, my lady. I promise."**; "The twelve mosses" reads **"The twelve herbs"**; "the smithy on the Wide at home, where the chandler had sold her the rope" reads **"the smithy on the Wide at home, by the chandler's where she bought her rope"**; "Grenn brought me your cloak back" reads **"Grenn brought the cloak back"**; Jon sat "until the bell rang for supper" reads **"until the bell rang for dinner"**.
+
+**Adopted:**
+
+- A1 (0110, slip d): her "Why would I promise it anything?… I wouldn't promise it a cup of water" was an untrue outburst in the yard, thinking of the barefoot boy; she took it back to Grenn (0111) and Jon (0113). She does not hate the Others.
+- A2 (0119, 0123, 0124, slip k): Tyrion told her and Jon by a fire on the road north (days 40–53, off-page): "my sister is not kind".
+- A3 (0119, item 23): Mormont showed her his wall map of the Wall's castles on her first night (day 53, off-page) and named the empty ones (Greyguard, Stonedoor).
+- A4 (0116, item 24): she told Benjen the morning after Bran's fall (day 34, off-page) that she mended what she could and the rest was not there to mend.
+- A5 (0123, backfill): Morrec can read: a forger sent from Oldtown; so he found the sweetsleep among Clydas's labels.
+- A6 (0124, item 26): Ned's letter to Jon rests on a raven Benjen sent south about day 78.
+- A7 (0119, item 25): her letter to Bran was begun on day 68 and copied fair and sent on day 70.
+- A8 (0109, backfill): Mormont likely heard her sing (his shutter opened).
+
+**Rulings:**
+
+- R1 (0116): her new door found nothing to take away in Sefton's twenty-year-dead arm (a cut nerve): *lesser restoration* cannot mend what is cut through; so not Bran's back (under R1 of ch. 005).
+- R2 (OOC 0117–0118): she stays a full paladin: no multiclass, no story boon for regrowth.
+- R3 (OOC 0111, player): she does not hate the Others; she hates the undead; her Oath of Redemption reaches the Others as sentient beings; she might have promised one something fair.
+- R4 (OOC 0118, player): pacing: more events per turn, time skips to major developments.
+- R5 (OOC 0122, player): Thorne's plot may end in one of her deaths, by the dice; after it she would not want to stay at the Wall but would miss Jon too much.
+- R6 (GM disclosure): OOC 0118, 0120 and 0122 told the player GM-only details (the free folk's news; Cersei behind the summons; the method of Thorne's plan). Recorded as player knowledge only, not the PC's; the plan is not changed to defeat it.
+- R7: Milestone: none this chapter.
+
+### Player Reviews
+
+> Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
