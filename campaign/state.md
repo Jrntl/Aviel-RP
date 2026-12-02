@@ -61,6 +61,8 @@
 
 (i) exch. 0119, 'the queen sent me a cake once… With her own hands' — wrong: she delivered cakes to the queen; Cersei sent her nothing (player flagged, exch. 0120; correct). (j) exch. 0119, Tyrion at Mormont's table 'two moons gone' — day 54, about five weeks.
 
+**Player steering (OOC exch. 0121):** Thorne's intent is heavier than words, within the reach of Mormont's law; next narration includes Sam's POV and his interactions with her.
+
 **Pending decision (day 89):** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
