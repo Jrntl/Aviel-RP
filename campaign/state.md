@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
-**Last checkpoint:** Exchange 0128, 2026-12-02T21:48:58Z
-**Last saved exchange:** 128
+**Last checkpoint:** Exchange 0129, 2026-12-02T23:15:17Z
+**Last saved exchange:** 129
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -27,7 +27,7 @@
 - **Moon / day:** 10th moon, 29th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
 - **Campaign day:** 89
-- **Time of day:** first light
+- **Time of day:** noon
 
 ## Current Location
 
@@ -56,6 +56,8 @@
 **Was pending (day 88), now answered:** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
+
+**To raise at chapter 007 end:** (a) exch. 0129, Mormont 'commanded the Night's Watch for twelve years' — canon check (Mormont's election, about 289 AC?). (b) exch. 0129, Noye 'the day at Storm's End when he looked down at his own arm' — canon check (where Noye lost his arm). (c) Othell Yarwyck (canon First Builder) named; needs a file.
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 

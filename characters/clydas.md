@@ -28,6 +28,7 @@
 | Knows | Day 87: carried the maester's word to the practice yard that Recruit Tarly was to come up and have his hand seen to | Ch. 006, exch. 0123 | 2 |
 | Knows | Day 88: brought up the three ravens from King's Landing (two under the Hand's direwolf seal, one under the King's crowned stag) | Ch. 006, exch. 0119 | 2 |
 | Knows | Day 88: Mormont sent him to fetch her, Jon, Benjen and the maester, with orders to bring her up 'before you tell her anything'; he put Jon by the door. (Whether he stayed for the reading is not on-page) | Ch. 006, exch. 0119, 0124 | 2 |
+| Knows | Day 89 morning, Mormont's solar (Aemon, Clydas, Noye, Sam, Grenn, Benjen, Hake, Bedwyck, and she): Sam's and her account of Morrec and the storeroom; Aemon: two-thirds of the jar would 'stop the hearts of twenty men'; Morrec denied ('a load of kindling… the door standing open… the lad was fuddled… I said mind the stair'); an hour's search of his things found nothing; Mormont sent Morrec to sleep in the builders' hall under Othell and barred him from the maester's stair ('If you're seen on it, I'll take it as an answer'); the storeroom is locked, Clydas keeps the key; Hake and Bedwyck guard the tower door nights again, as well as the boys on the stair. She asked 'Who was it for?' and nobody answered | Ch. 007, exch. 0129 | 2 |
 
 - **Does not know:** the sweetsleep theft (day 87) from the storeroom whose jars he labels
 

@@ -27,6 +27,7 @@
 | Knows | Days 53–54: he wagered three stags with Morrec on the maester's stair, and the Old Bear put him on the ice for it (the stake and Morrec first named here) | Ch. 006, exch. 0112 (recalled) | 1\* |
 | Suspects | Day 67, after she healed his hands: 'That was what witches did, wasn't it. Made things whole that shouldn't be. Made you warm when nothing should', though he saw she knew nothing of the wager | Ch. 006, exch. 0112 | 2 |
 | Knows | Days 68–88: she brought bread to the forge every noon; he says nothing; the loaf is always gone; he watches the door at noon | Ch. 006, exch. 0119 | 2 |
+| Knows | Day 89 first light, from the loft: heard Grenn and Sam tell Noye of Morrec, the storeroom and the sweetsleep; Noye: 'don't say a word to anyone… Not to Morrec. Not to Ser Alliser. Or I'll know' | Ch. 007, exch. 0129 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 
