@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0097, 2026-12-02T04:08:20Z
+- **Last checkpoint:** Exchange 0098, 2026-12-02T04:10:30Z
 - **Gaps:** none
 
 ---
@@ -1366,6 +1366,27 @@ I've logged it as a continuity error you've ruled **correct**. The transcript st
 ((OOC: The state file update is committed and pushed. Waiting on two choices from you: which replacement wording, (a) or (b), and the *lesser restoration* ruling on Aemon's eyes, (a), (b), (c) or (d).))
 
 <!-- /exchange 0097 -->
+
+#### Exchange 0098
+<!-- exchange: 98 | id: 3f682405-a4c0-48ef-80b5-5b70b21cd29e | kind: ooc | label: captured | sha256: 3daade04a7d4ea054336c0d468231366deb0da233a1aca1bb39bcb21051a9f29 | time: 2026-12-02T04:08:30Z -->
+
+**Player:**
+
+> ((B for the fix and A for the eyes))
+
+**GM:**
+
+((OOC: Both rulings are recorded and pushed.
+
+**The wings fix, (b):** in Aemon's room she now says only *"I wasn't supposed to let anyone see. Someone told me not to… I can't say who. I'm sorry."* Aemon answers *"Then don't,"* and the scene picks up at "He was quiet a long while." The lines about "the little lord" and the guardian are struck. Aemon knows only what Jon knows: someone told her to hide the wings, and she won't say who. At chapter end this goes into the End-of-Chapter Notes and `world/canon.md`, and the reading copy will use the corrected text.
+
+**The eyes, (a):** *lesser restoration* lifts the clouding. Aemon will see with a hundred-year-old man's eyes: faces and firelight up close, dim at a distance. This is now the precedent: it can lift what covers or blocks a sense (clouding, sickness, poison), but it can't regrow what is gone, so Bran's severed spine stays beyond it. I'll propose the dossier entry at chapter end.
+
+**Also recorded:** what everyone learned that night (Aemon, Clydas, Jon, Hake, and Grenn and the barracks), and the barracks talk under Thorne's plot.
+
+Say **Continue** and I'll write the moment he opens his eyes.))
+
+<!-- /exchange 0098 -->
 
 ---
 
