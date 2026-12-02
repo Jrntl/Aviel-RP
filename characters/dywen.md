@@ -4,6 +4,7 @@
 - **Affiliation:** Night's Watch, Benjen Stark's escort north
 - **Status:** Alive
 - **First appeared:** Chapter 003
+- **Last appeared:** Chapter 005
 
 ## Personality
 
@@ -18,4 +19,6 @@ Old forester of the Watch, wooden teeth that click; tales of the haunted forest 
 | Knows | Day 54 noon: she served beside Hobb, a loaf and a smile for every man; stew with dumplings; the hall ate in silence; she reddened and dropped a loaf when Jon looked at her | Ch. 003, exch. 0062 | 1 |
 | Knows | The company's laugh at her first sight of the Wall ('It must have taken him a very long time'); arrival at Castle Black | Ch. 003, exch. 0058 | 1 |
 | Knows | Set her 'no further from the fire than I can spit' | Ch. 003, exch. 0057 | 1 |
-| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed; Benjen: 'You brought us home. All of us' | Ch. 005, exch. 0092 | 2 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed | Ch. 005, exch. 0092 | 2 |
+| Knows (likely; the whole hall listened) | Supper, day 63: Othor told the ranging at the far end of the third table, with Jafer Flowers filling in: Royce's sword in a hundred pieces; twenty dead round a cold fire; the oil and the torches; 'She stood on the ridge with wings of light out of her back. Like the sun. I saw it'; the pale thing at the edge of the trees and its voice like ice breaking; 'she answered it… In its own tongue. Same sound. And it let us go' | Ch. 005, exch. 0100 | 2 |
+| Knows (heard by noon) | By noon, day 64 (hall talk; 'not a man in Castle Black who had not heard it'): the maester can see again; the girl put her hands on his eyes in the night and light came out of them. At dawn he went up the Wall in the cage in her arms and stood at the edge looking at the sunrise; Wigg (on the winch) says 'she had her arms round him the whole way, and her cloak round the both of them'. 'Clydas says he can read. Near to. If you hold the page up… Clydas says he cried' (the hall also had it that Clydas 'saw the light under the door': rumour; he was in the rookery). At noon Aemon came into the common hall on Clydas's arm and looked at every man's face, and the whole hall stood | Ch. 005, exch. 0100 (hall talk as corrected, C12) | 2 |

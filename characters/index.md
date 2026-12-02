@@ -63,7 +63,7 @@
 | Halder | halder.md | Night's Watch | Alive | 003 | 005 | Canon |
 | Maester Aemon | maester-aemon.md | Night's Watch | Alive | 003 | 005 | Canon |
 | Clydas | clydas.md | Night's Watch | Alive | 003 | 005 | Canon |
-| Rast | rast.md | Night's Watch | Alive | 003 | 003 | Canon |
+| Rast | rast.md | Night's Watch | Alive | 003 | 005 | Canon |
 | Chett | chett.md | Night's Watch | Alive (struck, C2) | — | — | Canon |
 | Othor | othor.md | Night's Watch | Alive | 003 | 005 | Canon |
 | Jafer Flowers | jafer-flowers.md | Night's Watch | Alive | 003 | 005 | Canon |
