@@ -1,0 +1,32 @@
+# Wigg
+
+- **Full name / titles:** Wigg
+- **House / affiliation:** Night's Watch (works the winch at the top of the Wall)
+- **Canon or original:** Original
+- **Age:**
+- **Status:** Alive
+- **Current location:** Castle Black
+- **First appeared:** Chapter 005
+- **Last appeared:** Chapter 005
+
+## Appearance
+
+## Personality
+
+## Voice and Mannerisms
+
+## Motivations
+
+- **Current agenda:** the winch.
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|---|---|---|---|
+| Knows | Dawn day 64, on the winch: the maester came up in the cage in the girl's arms, stood at the edge and looked at the sunrise; the wind did not seem to touch either of them; told it in the hall by noon | Ch. 005, exch. 0100 | 2 |
+
+## History in Campaign
+
+| Chapter | Event or change | Cause |
+|---|---|---|
+| 005 | Named in hall talk (Thorne's section) | exch. 0100 |

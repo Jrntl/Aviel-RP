@@ -26,8 +26,8 @@
 - **Year (AC):** 298
 - **Moon / day:** 10th moon, 3rd day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 63 (past midnight, into day 64)
-- **Time of day:** past midnight
+- **Campaign day:** 64
+- **Time of day:** afternoon
 
 ## Current Location
 
@@ -56,6 +56,10 @@
 **Continuity error (3), ruled CORRECT with replacement (b) (OOC, exch. 0097–0098):** in Aemon's room (exch. 0096) she said the wings were forbidden by 'the little lord' (Tyrion), and described a guardian who 'looks after me… I haven't seen him since we came to the Wall' who warned of 'a cage, or burn me'. Tyrion never knew of the wings. Replacement, agreed: *"I'm sorry," she said. "I wasn't supposed to let anyone see. Someone told me not to." She turned the cup round in her hands. "I can't say who. I'm sorry." / "Then don't," said the maester.* — the lines from 'The little lord.' through Aemon's 'No… It's not the same.' are struck; the scene resumes at 'He was quiet a long while.' Aemon learns only what Jon knows (someone told her to hide them; she won't say who). Log in chapter 005 End-of-Chapter Notes and `world/canon.md` at chapter end; the reading copy applies it.
 
 **Further slips to raise at chapter end:** (4) exch. 0099, Mormont remembers her in the yard telling Dunne 'I forgive you', and Dunne trying 'to cut her purse' — she was not in the yard (Mormont kept her in the tower, ch. 003 exch. 0059), and Dunne grabbed her by the hair and dragged her toward the trees. (5) exch. 0094 and 0099, Mormont's law 'nine days ago' — it was day 53, ten days before day 63. (6) exch. 0094 and 0099, Aemon on Egg: Betha Blackwood was of a great Riverlands house ('no name worth the having' is wrong); 'a gangling boy with a shaved head' and Aemon's 'chain half forged' at the time of the match are doubtful canon.
+
+**Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
+
+**Slips flagged by the player and GM in exch. 0100 (OOC exch. 0101), pending ruling:** (7) POV and knowledge leak: under GRENN, after 'Grenn went.', the narration enters Donal Noye's thoughts, including that Thorne is behind the talk ('men like Alliser Thorne, who never said the thing themselves…'); Noye has no channel for that. (8) 'Beyond the reach of any god, the little lord's voice had said once, in a dream' — it was Hesperiel (exch. 0002), not Tyrion. (9) 'She had promised Lady Stark… on day sixteen, in the solar' — it was in the bakehouse (ch. 002), and she would not count 'day sixteen'. (10) Jon's pick 'where he must have dropped them eight days ago' — he dropped it yesterday when the horn blew, and it went clattering down the ice (exch. 0093). (11) 'Eight days. Five days out and three back' — about four and a half out, four back. (12) Thorne 'twelve years' at the Wall — he came after the Sack (283 AC), about fifteen. (13) Noye's thirty strokes 'ten days ago' — day 53, eleven days before day 64. (14) 'She had never been cold in her life' — the immunity came when she arrived in this world; she has not been cold since she woke under the tree. (15) Typo: 'with arms like a bull's neck; arm' — 'with an arm like a bull's neck'.
 
 **Ruling (exch. 0098), for the dossier at chapter end:** *lesser restoration* on Aemon's age-clouded eyes **works (a)**: the clouding lifts and he sees with a hundred-year-old man's eyes — near things, faces, firelight; dim at a distance. Precedent: it lifts what *covers or blocks* a sense (clouding, sickness, poison) but cannot regrow what is *gone*; Bran's severed spine stays beyond it.
 
