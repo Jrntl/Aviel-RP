@@ -24,16 +24,16 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 8th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 29th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 68
-- **Time of day:** afternoon
+- **Campaign day:** 89
+- **Time of day:** morning
 
 ## Current Location
 
 - **Region:** the North
 - **Place:** Castle Black
-- **Immediate surroundings:** Maester Aemon's round room at the top of the maester's tower, below the rookery
+- **Immediate surroundings:** the Lord Commander's solar
 
 ## Present in Scene
 
@@ -58,6 +58,10 @@
 (h) exch. 0116, Jon: 'Bran's eleven' — Bran is fourteen (player flagged; correct). Precedent established in play (exch. 0116, under ruling R1): her new door found nothing to take away in Sefton's arm, a severed nerve twenty years old; she now knows it cannot mend Bran's back. Her letter to Bran (day 68, with Aemon) to go by raven.
 
 **Player rulings (OOC exch. 0117–0118):** she stays a full paladin (no multiclass; no story boon or open question for regrowth). Pacing feedback: 'the story is starting to drag a little' — move faster: fewer quiet beats per turn, time skips to the next major development.
+
+(i) exch. 0119, 'the queen sent me a cake once… With her own hands' — wrong: she delivered cakes to the queen; Cersei sent her nothing (player flagged, exch. 0120; correct). (j) exch. 0119, Tyrion at Mormont's table 'two moons gone' — day 54, about five weeks.
+
+**Pending decision (day 89):** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 

@@ -24,5 +24,6 @@
 | Knows | Night of day 63–64: Aemon can see (he looked at Clydas for the first time in twenty years: 'balder than he'd pictured'); ran down to have Jon fetch Mormont | Ch. 005, exch. 0099 | 2 |
 | Knows | Dawn day 64: protested the Wall ('it's seven hundred feet'); noon: brought Aemon into the common hall on his arm | Ch. 005, exch. 0100 | 2 |
 | Knows | Day 66 noon: found Aemon and her on their knees over a row of plants (he smiled) | Ch. 006, exch. 0110 | 2 |
+| Knows | Day 89: brought up the three ravens from King's Landing (two under the Hand's direwolf seal, one under the King's crowned stag) | Ch. 006, exch. 0119 | 2 |
 
 - **Note:** the day-64 hall talk credits him with 'he can read… he cried' and with seeing 'the light under the door' (exch. 0100). He was up in the rookery when she laid her hands on Aemon's eyes (0096), so the light under the door is hall rumour, not his knowledge; whether the rest came from him is not on-page (Mormont calls him 'a clam', 0099).
