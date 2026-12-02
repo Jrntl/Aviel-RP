@@ -73,6 +73,7 @@
 | 2 | The morning after the welcome feast (day 32) | Set (anchor-02) |
 | 3 | The morning after Bran's fall (day 34) | Set (anchor-03) |
 | 4 | The ranging party passes through the Wall at dawn, day 55 (after Jon's kiss at the tunnel gate) | Set at the turning point (anchor-04) |
+| 5 | The morning after she gives the King her answer (Castle Black, about day 90), on waking | **Planned** (set in advance, 2026-12-02, exch. 0122); run `anchor anchor-05` when play reaches it |
 
 - An anchor moves only forward, and only at turning points the GM sets here before they are reached.
 

@@ -63,6 +63,8 @@
 
 **Player steering (OOC exch. 0121):** Thorne's intent is heavier than words, within the reach of Mormont's law; next narration includes Sam's POV and his interactions with her.
 
+**Player steering (OOC exch. 0122):** they would like Thorne's plot to be able to end in one of her deaths (dice still decide; no scripting); after she overcomes it she would not want to stay at the Wall, but she is stubborn and would miss Jon too much: conflicting feelings.
+
 **Pending decision (day 89):** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
