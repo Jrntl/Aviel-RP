@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 005
+- **Last appeared:** Chapter 006
 - **Campaign facts:** a smith in a great lord's castle and a soldier before the Wall. Laid the thirty strokes on Dunne (day 53, eleven days before day 64). Has 'a moon's worth of arrowheads to make before the snows' and wants a man on his bellows (ch. 005, exch. 0100, as corrected C10)
 
 ## Appearance
@@ -14,8 +14,8 @@ One-armed, broad (canon)
 
 ## Motivations
 
-- **Current agenda:** Rast at his bellows until about day 96; Grenn's reports; will hear of Morrec and the sweetsleep at first light day 90.
-- **Agenda last updated:** Ch 006 end, day 89
+- **Current agenda:** Rast at his bellows until about day 96; Grenn's reports; will hear of Morrec and the sweetsleep at first light day 89.
+- **Agenda last updated:** Ch 006 end, day 88
 
 ## Knowledge
 
@@ -30,4 +30,8 @@ One-armed, broad (canon)
 | Suspects | Thorne stands behind the barracks talk: the kind who 'never said the thing themselves, only stood back and let other men say it for them, and smiled' — his own judgement (Thorne's 'whore' in the yard day 53; his baiting of Jon), no proof. Thinks of what a man can do with one arm and two days before Rast comes down | Ch. 005, exch. 0100 (Noye section, adopted exch. 0102) | 2 |
 | Knows | Jon sits at the foot of the maester's stair every night with his wolf (he has seen it himself), and has a week yet chipping ice on the Wall stair. Grenn did not tell Jon about the barracks talk | Ch. 005, exch. 0100 | 2 |
 | Knows | Day 65 morning: asked Mormont for Rast at his bellows for a moon, citing talk at the door end about the girl, Snow and the stair (named no one); granted | Ch. 006, exch. 0109 | 2 |
+| Knows | Day 66 morning: took Rast from the foot of the Wall stair to his bellows for a moon, sleeping in the forge loft, 'Lord Commander's orders' ('Ser Alliser can take it up with the Lord Commander'); men by the woodpile and at the practice-yard rail saw it | Ch. 006, exch. 0110 | 2 |
 | Knows | Day 67 noon: she brought bread to the forge; Rast: 'Twelve days. Because of you'; she: 'I'm sorry. I didn't know'; she healed Rast's split knuckles with her light in three breaths and left him a loaf ('I'll bring more tomorrow'); Noye stood between with his hammer; Rast hid the loaf in his shirt | Ch. 006, exch. 0112 | 2 |
+| Knows (likely; his forge) | Days 68–88: she brings bread to the forge every noon; Rast never speaks, and the loaf is always gone | Ch. 006, exch. 0119 | 2 |
+
+- **Does not know:** Morrec and the sweetsleep (Grenn means to tell him at first light, day 89)

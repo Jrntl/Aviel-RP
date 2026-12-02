@@ -21,7 +21,7 @@
 | Jeor Mormont | Lord Commander | Gruff protector; her name under his on letters to the King | High | Ch 005 | Agreed to keep Aemon's sight out of letters |
 | Alliser Thorne | Master-at-arms | Contempt; now sows 'what did she promise the Others?' | None | Ch 005 | Uses the barracks against her and Jon |
 | Grenn, Pyp and the recruits | Friends | Warm, protective; Grenn defended her in the barracks | Some | Ch 005 | Steering (exch. 0101): a real friendship with Grenn, talking at the foot of the stair |
-| Samwell Tarly | Friend; she set him to read to Aemon | Adoring, grateful; afraid for her | High | Ch 006 | Told her of Morrec and the storeroom (night 89) |
+| Samwell Tarly | Friend; she set him to read to Aemon | Adoring, grateful; afraid for her | High | Ch 006 | Told her of Morrec and the storeroom (night 88) |
 | Rast | She healed his hands; bread every noon | Unsettled; silent | — | Ch 006 | Wagered on her stair (ch. 003) |
 | Morrec | Asked what she promised the Others | Hostile (Thorne's man) | None | Ch 006 | Took the sweetsleep; threatened Sam |
 | Othor, Lark, Hake, Jafer, Mallador, Garth | The ranging | Fond, protective (Lark in love; Garth no longer says 'witch') | High | Ch 005 | Steering (exch. 0101): she likes Othor a lot, and Lark, and seeks them all out |
@@ -44,7 +44,7 @@
 | Thorne | Jon | Enmity; Thorne's threat | Ch 003 |
 | Grenn | Jon | Reconciled; handshake at the gate; now shares his watch at the stair (Noye's design) | Ch 005 |
 | Grenn | Donal Noye | Told him of the barracks talk; takes his orders | Ch 005 |
-| Thorne | Jon | Settled enmity: Jon checked him before the yard (day 82) | Ch 006 |
+| Thorne | Jon | Settled enmity: Jon checked him before the yard (day 81) | Ch 006 |
 | Morrec | Sam | Threatened him on the maester's stair | Ch 006 |
 | Sam | Grenn, Jon, Pyp | Protected by them in the yard | Ch 006 |
 | Donal Noye | Thorne | Suspects him behind the talk | Ch 005 |

@@ -44,6 +44,9 @@ Wry, self-mocking, quick.
 | Knows | Her letter to the King (night of day 54, in Aemon's room, Tyrion guiding): 'I am staying… the Wall needs men very badly… three for every mile. I counted… the dead may be getting up… Please send lots of men. A thousand if you can… I hope your knee is better'; Tyrion carries it south | Ch. 003, exch. 0064 | 1 |
 | Knows | Arrival at Castle Black (day 53); at Mormont's supper argued she must not go south (Cersei); promised to put her letter 'in the King's own hand' | Ch. 003, exch. 0058, 0064 | 1 |
 | Knows | (C-adopt) she told him her age on the road | Ch. 003, off-page | 1 |
+| Knows | Days 40–53, by a fire on the road north (off-page; adopted, ch. 006 A2): told her and Jon 'my sister is not kind' (her memory adds 'Whatever she seemed') | Ch. 006, exch. 0123, 0124 (recalled; as corrected, C20) | 1\* |
+
+*Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page (adopted off-page) in ch. 006.*
 
 ## Relationship to the PC
 

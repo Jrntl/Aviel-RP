@@ -18,8 +18,8 @@ Book Sam: frightened, bookish, kind, self-confessed craven.
 
 ## Motivations
 
-- **Current agenda:** Survive Thorne's yard; read to Aemon each evening and teach her letters; terrified of Morrec, but he told her and Grenn on night 89.
-- **Agenda last updated:** Ch 006 end, day 89
+- **Current agenda:** Survive Thorne's yard; read to Aemon each evening and teach her letters; terrified of Morrec, but he told her and Grenn on night 88.
+- **Agenda last updated:** Ch 006 end, day 88
 
 ## Knowledge
 
@@ -27,6 +27,8 @@ Book Sam: frightened, bookish, kind, self-confessed craven.
 |---|---|---|---|
 | Knows | Arrived about day 75 behind a supply wagon; told the yard he was a craven; Thorne calls him Ser Piggy; Jon, Grenn and Pyp stood between him and Halder | Ch. 006, exch. 0119 | 2 |
 | Knows | His first evening: she sat with him in the hall, gave him a honey cake, told him her name, stayed until he ate it | Ch. 006, exch. 0119 | 2 |
-| Knows | Day 82: saw Thorne bait Jon about her and Jon's answer | Ch. 006, exch. 0119 | 2 |
-| Knows | First evening (about day 75): her honey cake shaped like a sun; 'I cry all the time too'; told her of Horn Hill and his father's choice; she: 'That wasn't fair'; 'Can you read?' Day ~78: she brought him to Aemon, who can see ('For sixty-five years… I find I am not, now'); he is to read to Aemon every evening after supper and teach her her letters. The storeroom at the stair's foot holds the maester's medicines (milk of the poppy, willow bark, nightshade, sweetsleep: 'All of them can kill one') | Ch. 006, exch. 0123 | 2 |
-| Knows | Day ~88 afternoon (hand bound by Aemon after Thorne and Halder): saw a sallow, broken-nosed builder from the door end (Morrec, name unknown to him) come out of the storeroom with something hidden in his right sleeve; the man: 'Maester's errand… You saw a man on a maester's errand… Fat lads fall down stairs, you know'; patted his cheek. He told no one that day. Night 89 he sat on the step with Grenn, trying to tell her | Ch. 006, exch. 0123 | 2 |
+| Knows | Day 81: saw Thorne bait Jon about her and Jon's answer | Ch. 006, exch. 0119 | 2 |
+| Knows | First evening (about day 75): her honey cake shaped like a sun; 'I cry all the time too'; told her of Horn Hill and his father's choice; she: 'That wasn't fair'; 'Can you read?' Day 78 (his fourth day): she brought him to Aemon, who can see ('For sixty-five years… I find I am not, now'); he is to read to Aemon every evening after supper and teach her her letters. The storeroom at the stair's foot holds the maester's medicines (milk of the poppy, willow bark, nightshade, sweetsleep: 'All of them can kill one') | Ch. 006, exch. 0123 | 2 |
+| Knows | Day 87 afternoon, his thirteenth day at the Wall (hand bound by Aemon after Thorne broke his practice sword over Sam's shoulder and Halder trod on the hand): saw a sallow, broken-nosed builder from the door end (Morrec, name unknown to him) come out of the storeroom with something hidden in his right sleeve; the man: 'Maester's errand… You saw a man on a maester's errand… Fat lads fall down stairs, you know'; patted his cheek. He told no one that day. Night 88 he sat on the step with Grenn, trying to tell her | Ch. 006, exch. 0123 | 2 |
+| Knows | Before the storeroom he had seen the broken-nosed man watching the practice from the yard with his arms folded, and at the door end of the hall (not at her lesson, which was before he came) | Ch. 006, exch. 0123 (as corrected, C10) | 2 |
+| Knows | Night 88 on the step: told her and Grenn everything; Grenn named the man ('Morrec'). In the storeroom she found the Sweetsleep jar a third full (full 'on the first morning'; a pinch helps a man with a bad heart sleep, three stop his heart). She said 'Oh, poor man. He must not be able to sleep' and will tell the maester so he can talk to him 'Kindly'. Grenn understood: 'I'll tell Noye. First light. Before the bread.' She: 'Nobody's going to push you down any stairs. I won't let them. I'll walk you back to the barracks myself. Every night, if you want', and walked him back holding his good hand. From the barracks doorway he looked along the dark pallets by the door (the door end) and could not tell which was Morrec's | Ch. 006, exch. 0124 (as corrected, C32) | 2 |

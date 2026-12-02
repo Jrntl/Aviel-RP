@@ -51,6 +51,8 @@ House Stark.
 | Knows | From Jon: Theon went to her bakehouse at night with the salt-wife offer; he spoke to Theon; told Catelyn | Ch. 002, exch. 0017, day 15 | 1 |
 | Knows | Day 27: two royal outriders in gold and black arrived; the king is four days off | Ch. 002, exch. 0018 | 1 |
 | Knows | Day 32: the Handship; he rules Winterfell. Night 33 in Bran's room: saw her by the hearth, Arya hugging her | Ch. 002, exch. 0026, 0035 | 1 |
+| Knows | About day 65: Mormont's raven (for Lord Eddard): the dead walk beyond the Wall; twenty burned; an Other spoke; Benjen and his rangers are alive; signed by Benjen, the ranging men and the girl (nothing of Aemon's sight). He sent it on to his father in King's Landing and answered that Winterfell will send what men and grain it can spare before the snows | Ch. 006, exch. 0113 (his letter) | 2 |
+| Knows | Bran woke on the morning of day 65 and Robb wrote the same day ('My brother Bran woke this morning'): he knows them, is himself, remembers nothing of the fall; his legs are dead and Luwin says they will stay so; Summer has not left his bed. Bran asks for Jon and for 'the lady with the light' (a light under him as he fell, rose and gold, 'so he wasn't afraid') and made Robb promise to write his thanks | Ch. 006, exch. 0113 (as corrected, C12) | 2 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 

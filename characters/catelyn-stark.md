@@ -62,6 +62,7 @@ House Stark (and per book canon).
 | Knows | The kiss on the kitchen step (castle gossip, day 36) | Ch. 002, exch. 0046 | 1 |
 | Knows | She tried healing Bran daily at sunset ('He's nearer. Maybe'); day 39: Jon 'said he'd rather it was hard… I don't think I'm clever enough to know' | Ch. 002, exch. 0046 | 1 |
 | Knows | Gave her the grey squirrel-lined cloak: 'Look after him… He's never had anyone'; she: 'I will, my lady. I promise' | Ch. 002, exch. 0046 | 1 |
+| Knows | Bran woke on the morning of day 65, his legs dead; Mormont's letter of the dead beyond the Wall reached Winterfell about then (secrets, Off-Screen Developments, days 64–66) | Ch. 006, exch. 0113 (as corrected, C12) | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

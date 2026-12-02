@@ -4,8 +4,8 @@
 - **Canon or original:** Canon
 - **Status:** Alive
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 005
-- **Campaign facts:** Maester Aemon's steward for about twenty years ('the first time in twenty years', ch. 005, exch. 0099; Aemon's 'lying to me about the dusting for twenty years' was said to her, not in Clydas's hearing). Mormont calls him 'a clam'
+- **Last appeared:** Chapter 006
+- **Campaign facts:** Maester Aemon's steward for about twenty years ('the first time in twenty years', ch. 005, exch. 0099; Aemon's 'lying to me about the dusting for twenty years' was said to her, not in Clydas's hearing). Mormont calls him 'a clam'. Labels the jars, pots and twists in the maester's storeroom in his small neat hand (ch. 006, exch. 0124)
 
 ## Motivations
 
@@ -24,6 +24,11 @@
 | Knows | Night of day 63–64: Aemon can see (he looked at Clydas for the first time in twenty years: 'balder than he'd pictured'); ran down to have Jon fetch Mormont | Ch. 005, exch. 0099 | 2 |
 | Knows | Dawn day 64: protested the Wall ('it's seven hundred feet'); noon: brought Aemon into the common hall on his arm | Ch. 005, exch. 0100 | 2 |
 | Knows | Day 66 noon: found Aemon and her on their knees over a row of plants (he smiled) | Ch. 006, exch. 0110 | 2 |
-| Knows | Day 89: brought up the three ravens from King's Landing (two under the Hand's direwolf seal, one under the King's crowned stag) | Ch. 006, exch. 0119 | 2 |
+| Knows | Day 68: at the maester's word, asked Sefton to come up so she could try her light on his dead arm, 'like the maester's eyes' | Ch. 006, exch. 0116 | 2 |
+| Knows | Day 87: carried the maester's word to the practice yard that Recruit Tarly was to come up and have his hand seen to | Ch. 006, exch. 0123 | 2 |
+| Knows | Day 88: brought up the three ravens from King's Landing (two under the Hand's direwolf seal, one under the King's crowned stag) | Ch. 006, exch. 0119 | 2 |
+| Knows | Day 88: Mormont sent him to fetch her, Jon, Benjen and the maester, with orders to bring her up 'before you tell her anything'; he put Jon by the door. (Whether he stayed for the reading is not on-page) | Ch. 006, exch. 0119, 0124 | 2 |
+
+- **Does not know:** the sweetsleep theft (day 87) from the storeroom whose jars he labels
 
 - **Note:** the day-64 hall talk credits him with 'he can read… he cried' and with seeing 'the light under the door' (exch. 0100). He was up in the rookery when she laid her hands on Aemon's eyes (0096), so the light under the door is hall rumour, not his knowledge; whether the rest came from him is not on-page (Mormont calls him 'a clam', 0099).
