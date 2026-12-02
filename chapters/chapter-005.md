@@ -2023,11 +2023,69 @@ Say **Continue** when you're ready.))
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Chapter title:** *You Brought Us Home* (agreed by the player 2026-12-02).
+- **Where play stopped:** loop 2, day 64 (298 AC, 10th moon, 4th day), afternoon, Castle Black; she is asleep in her room below Aemon's after taking him up the Wall at sunrise.
+- **Rolls:** ride home (0088): d100 66 vs 80% → event; d4 2 → a wildling band (day 61). Rest of the ride (0092): d100 91 vs 60% → none. Sleeplessness, dawn day 64 (0100): Con save d20 14 + 1 = 15 vs DC 10, pass.
+- **Files updated:** state, chapter summaries, timeline, characters (backfill: about 67 rows added, 11 fixed), relationships, locations/castle-black.md, secrets (plots, off-screen, news in transit), canon clock, world/canon.md, player/character.md.
 
 ### Corrections and Retcons
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+- **C1** (0096, agreed 2026-12-02): In Aemon's room the lines from "The little lord said." through Aemon's "No… It's not the same." are struck. They read: *"I'm sorry," she said. "I wasn't supposed to let anyone see. Someone told me not to." She turned the cup round in her hands. "I can't say who. I'm sorry." / "Then don't," said the maester.* The scene resumes at "He was quiet a long while." ("The little lord" is Tyrion, who never knew of the wings.)
+- **C2** (0099): Mormont's memory of her telling Dunne "I forgive you" in the yard (and Dunne "cutting her purse") is struck: she was kept in the tower. It reads: *He thought of her in the hall the second day, with a loaf and a smile for every man of them, Rast and the worst of them too.*
+- **C3** (0094 ×2, 0096, 0099): Mormont's law was made **ten** days before day 63, not nine.
+- **C4** (0094, 0099): Aemon on Egg: strike "against their father and the whole of the court", "a girl from the Riverlands with no name worth the having", "given up a betrothal and half a kingdom's goodwill"; Aemon was then "a young maester, newly chained" (not "at the Citadel… chain half forged"); in 0099 Egg looks down the hall at "the Blackwood girl he would marry".
+- **C5** (0100): "the little lord's voice had said once, in a dream" reads **"Hesperiel had told her once, in a dream, a long time ago."**
+- **C6** (0100): "In Winterfell, on day sixteen, in the solar" reads **"In Winterfell, in the bakehouse."**
+- **C7** (0100): Jon's pick: "where he must have dropped them eight days ago" reads **"where a fresh pick and a bucket of sand stood waiting by the rail, frosted over."**
+- **C8** (0100): "Eight days. Five days out and three back." reads **"Eight days, there and back."**
+- **C9** (0100): Thorne's "twelve years" (twice) reads **fifteen**.
+- **C10** (0100): Noye's thirty strokes "ten days ago" reads **eleven**.
+- **C11** (0100): Typo: "with arms like a bull's neck; arm" reads **"with an arm like a bull's neck"**.
+- **C12** (0100, player): The wind reaches her and Aemon; only its cold does not. Her promise reads **"you won't feel the cold at all, I promise"**; "It did not touch her. It never did." reads **"The cold in it did not touch her. It never did."**; "the maester began to shiver even through her arms" reads **"the maester's old legs began to shake with standing"**; the hall talk reads **"Wigg says she had her arms round him the whole way, and her cloak round the both of them."**
+- **C13** (0092): Jon cannot see north from the Wall's south stair. He does not look north and count; he hears the horn and a man at the top shouting down **"—eight! All eight—and the girl—grey cloak—"**. The count in the yard stands.
+- **C14** (0094): Mormont's "the old sword with the wolf—no, the bear on the pommel" reads **"the old sword with the bear on the pommel"**.
+- **C15** (0093): Jon's memory of "the rose-gold light pouring out of her palms into Bran's broken body in the weed-grown yard" and "*I have a light. In me.*" reads **"the light half Winterfell swore had poured out of her into Bran's broken body"** and ***Not his back. I didn't have enough.***
+- **C16** (0094): Lark: "Ser Benjen had told him *not here*" reads **"She had told him *not here*"**; "He had known it on the ridge, when she counted them" reads **"He had known it below the ridge, holding the garrons, watching the light on the lip"**.
+- **C17** (0094): Benjen's "Catelyn Tully's face going white as milk at the gate of Winterfell" reads **"Catelyn Tully, come north from Riverrun, finding him already in the nursery"** (cf. ch. 001 C7).
+- **C18** (0096): Her line "And as if it had been waiting a long time for someone to say something back." is struck (cf. ch. 004 C7); she says only that it sounded old, very old.
+- **C19** (0094, 0096, 0099): Time at Castle Black: "walked his yard for a moon" → **"for ten days"**; "known Clydas for a moon" → **"since he came"**; "perhaps twice in a moon" → **"perhaps twice since he came"**; "every night for a week" (twice) → **"both nights"**.
+- **C20** (0091): "We're only five days from the Wall. Less." reads **"two days"**.
+- **C21** (0093): Mormont's "You sent him one asking for men" reads **"You sent him a letter asking for men"** (by Tyrion's hand).
+- **C22** (0099): "One north and east to Winterfell. One south…" reads **"One south to Winterfell. One further south still, to King's Landing…"**
+- **C23** (0100): "in another hollow, in another morning… white faces bending over her" reads **"in that same hollow, on another night… and a white face bending over her"**.
+- **C24** (0099): "a white old burn scar across the back of one" reads **"a thin white scar across one of them"**.
+- **C25** (0100): "like the toy castle Pip's father had carved for him the Midwinter before the fever" reads **"like the little wooden castle the sisters set out on the orphanage windowsill every Midwinter, the one Pip had loved"**.
+- **C26** (0096): "in the kitchens at the Fist… old Garrick the gatekeeper" reads **"in the tavern kitchen at home… old Garret"**.
+- **C27** (0093): Mormont's "every man's who was on that ridge" reads **"every man's who rode with him"** (six rangers signed).
+- **C28** (0096): Grenn "on the woodpile steps with a split log" reads **"in the doorway of the common hall"**.
+- **C29** (0096): "forty men" (twice) reads **"twenty men"**; "a dozen men down that end" reads **"half a dozen"**.
+- **C30** (0100): Thorne's "And yesterday they let eight" reads **"And this time they let eight"**.
+- **C31** (0094, 0096): Aemon's "fifty years" reads **"sixty-five years"**; "I have spent fifty years reading what I could" reads **"I have spent sixty-five years having read to me what I could"**.
+- **C32** (0099): "*rubrum,*" is struck (Latin; an anachronism).
+- **C33** (0091): "seven men behind him" and "seven rangers" read **six**; "free folk all of them" reads **"free folk all but one of them"** (Waymar Royce).
+- **C34** (0096): Jon's "A girl who couldn't read the letters of it yet" reads **"A girl who could only just write the letters of it"**.
+- **C35** (0094): Aemon "had stopped eating again" reads **"had stopped eating"** (the earlier time was in the erased loop).
+
+**Adopted:**
+
+- A1 (0091): Mother Rook's "They made you, I think, daughter. Out of the morning, for the long night. I hear it in the leaves" stands as an old half-blind woman's hunch from a faint touch of the old sight; she knows nothing for certain, and Aviel does not know who "they" are.
+- A2 (0091; slips 2 and 41): Lay on Hands needs only 5 points to cure a disease, so her pool could have cured the two other children; she stopped because she was too exhausted (level 1 that day; the swaying is exhaustion, not a cost of the ability). "I haven't got enough" means her strength, not her pool. The ability was under-used; this sets no precedent that exhaustion limits it.
+- A3 (0100; slip 7): The passage after "Grenn went." is its own short **DONAL NOYE** section; his thought that Thorne is the kind who lets other men say things is his own suspicion, not knowledge.
+- A4 (0100; slip 14): "She had never been cold in her life" is true: she always ran warmer than anyone ("a coal in my belly"); the full immunity came on her arrival in this world.
+- A5 (0092, 0094, 0096, 0100; slip 24): Rast comes down from the ice on day 66: his sentence ran twelve days (Mormont's "fortnight", day 54, was loose). He was in the yard on day 63, having come down the Wall stair at the horn like Jon. Thorne's "had been on the Wall a fortnight chipping ice" reads **"had been sent up the Wall to chip ice"**.
+- A6 (0091, 0094; slip 42): NPCs feeling her warmth at a distance (Aemon across the yard; Mother Rook at twenty paces) is their own impression, not a power at range.
+- A7 (0091; slip 43): the side of smoked bacon came from her bag and went to the wildlings with the honey, bread, apples and cheese.
+- A8 (0094; slip 44): Benjen at Winterfell when Ned came home from the war is campaign extrapolation (the books are silent).
+- A9 (0091; slip 45): "Daughter of the morning" stands: Mother Rook means her colouring.
+
+**Rulings:**
+
+- R1 (0098): *Lesser restoration* on Aemon's age-clouded eyes works (a): it lifts what covers or blocks a sense (clouding, sickness, poison) but cannot regrow what is gone; Aemon sees with old eyes (near things, faces, firelight; dim at a distance); Bran's severed spine stays beyond it.
+- R2 (0101, standing steering): she befriends Grenn when he takes Jon's place at the foot of her stair (puzzled why he is there and where Jon is; they talk night after night), and seeks out the ranging men: Othor (whom she likes a lot), Lark, Hake, Jafer, Mallador, Garth.
+- R3: Milestone: none this chapter.
+
+### Player Reviews
+
+> Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
