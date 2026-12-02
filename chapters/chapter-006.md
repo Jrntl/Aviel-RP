@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0118, 2026-12-02T19:09:20Z
+- **Last checkpoint:** Exchange 0119, 2026-12-02T20:01:17Z
 - **Gaps:** none
 
 ---
@@ -1481,6 +1481,159 @@ The skip stops at the first major event. Three threads are building, and one of 
 <!-- /exchange 0118 -->
 
 <!-- session resumed at 2026-12-02T19:09:15Z | marker-id: resume:8935ce64-e6e9-4953-9a58-2dd48196dde6 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0119
+<!-- exchange: 119 | id: bbba0de5-b9f9-45ef-9327-b5b2a068682b | kind: transcribed | label: jsonl-match | sha256: 1ebb50a8109986c443f33ff4e6bd0859a712b7b69ea60ca96412ec0568873ea7 | time: 2026-12-02T19:13:09Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+**((Time skip: about three weeks, days 68–89. Castle Black, with Thorne's plans in motion: 80% + 10% = 90%. d100 = 31: something happens. Thorne's move comes in the practice yard. Jon keeping his temper: d20 16 + 2 = 18 vs DC 15. He holds.))**
+
+---
+
+The snow came and went and came again, thin and grey, the way it does at the end of a long summer, as if the sky could not quite make up its mind.
+
+Aviel did the bread. Every morning before light, in Hobb's kitchens, with her sleeves rolled to the elbow and her kerchief tight, until the smell of it reached the barracks and men started turning up at the kitchen door before the bell, pretending they had come for something else. Hobb stopped pretending he minded.
+
+On the second day after the snow began, she wrote to Bran. The maester helped, and the letter went by raven to Winterfell with the next bird. It was a page and a half long. It took her the whole morning. She spelled *saddle* three different ways and the maester let her keep the third.
+
+She taught the rangers. Once a week, in the yard by the armoury, standing on the mounting block with Uncle Benjen at her elbow, she told them what Sergeant Brask had taught her. How the dead move. How they fall. How to make them stay down. More men came each week, not fewer. Morrec did not come again. Neither did most of the men from the door end of the barracks. Ser Alliser never came at all. But he was always somewhere at the edge of the yard while she talked: in the armoury door, or at a window, or crossing between the towers with his cloak snapping. He never looked at her when she looked at him.
+
+The maester taught her too. Every morning, after the bread. The twelve mosses and all their names, and the roots, and how to set a broken finger, and what a fever smells like on the third day. He could see the plants now. He held them up to the window, an inch from his face, and named them to her in High Valyrian, and she guessed them back wrong, and he told her how wrong. By the third week she was guessing them right half the time.
+
+On Grenn's nights she went down to the bottom step and sat with him till the candle died. She learned all about the farm and the pigs, and his mother, who had died when he was small, and the girl in the next village who had laughed at him. She told him about Baldur's Gate, a piece at a time, as if she were feeding him a loaf in slices. On the fourth Grenn night he brought a candle of his own, so the talking could go on longer. On the sixth he told her he was going to be a ranger, like Othor, and she said he would be a very good one, and he went red to the roots of his hair.
+
+On Jon's nights she sat with Jon. Those nights they did not always talk.
+
+She sat with the rangers at supper. Othor saved her a place at the third table now, on the bench beside him, and nobody else sat in it, even when she wasn't there. Lark taught her a whistle, two fingers and a bent tongue; she could not do it, and they laughed at her for a week. Hake gave her a whetstone for her sword and showed her how to use it properly, and told her she had been doing it wrong all her life, and she said Sergeant Brask had said the same thing, and Hake said Sergeant Brask sounded like a man of sense.
+
+Every day at noon she took bread to the forge.
+
+Rast never said thank you. He never said anything. But every day at noon he was looking at the door when she came in, and every day the loaf she left on the bench was gone by the time she came back for the basket.
+
+On the eighth day of the snow, a new recruit came up the kingsroad behind a wagon of salt beef and turnips. He was a lord's son from the Reach, enormously fat, round-faced and pink and terrified, with a voice that went high when he was frightened, which was always. His name was Samwell Tarly. He told the whole yard on his first morning that he was a craven, as though it were a thing they ought to know at once. And Ser Alliser Thorne looked at him the way a cat looks at a mouse that has walked into the room and lain down, and called him Ser Piggy.
+
+Aviel heard about it at noon. She went and found him that evening, sitting alone at the end of a bench in the hall with his food untouched and his face blotched from crying. She sat down beside him without asking, and put a honey cake on his trencher, and told him her name. He stared at the cake. Then at her. Then he burst into tears again.
+
+She stayed until he ate it.
+
+---
+
+**JON**
+
+It came on the twelfth day after Jon's sentence ended, in the practice yard, in front of everyone. He had known it would come. He had only wondered when.
+
+Ser Alliser had put Sam in the ring against Halder. It was not a fight. It was not even a lesson. Halder hit him and Sam fell down and curled up in the mud with his arms over his head, squealing, and Ser Alliser said *get up, Ser Piggy,* and Halder hit him again. Jon had watched it happen three days running. On the third day he had stepped into the ring and put his blade across Halder's, and Grenn had stepped in beside him, and then Pyp, and Halder had looked at the three of them and lowered his sword. Ser Alliser had looked at the three of them for a long time. Then he had smiled the thin smile, and set Jon to fight Grenn and Pyp both at once, and Jon had taken a beating for it and not cared.
+
+Today Ser Alliser did not put Sam in the ring. He walked down the line of recruits slowly, with his hands clasped behind his back, looking at each of them, and stopped in front of Jon.
+
+"Lord Snow," he said.
+
+"Ser."
+
+"I've been thinking," said Ser Alliser. He said it pleasantly, loudly enough for the whole yard to hear: recruits, and the brothers at the rail, and the men crossing to the armoury who slowed down to listen. "About your little cook. And her lessons. Every man who goes beyond the Wall must hear her, the Lord Commander says. How the dead move. How they fall." He paused. "And how to talk to the Others in their own tongue, no doubt. When she's in the mood."
+
+A ripple went down the line. Jon kept his eyes on the wall of the armoury behind Thorne's head.
+
+"I wonder," said Ser Alliser, "whether she speaks it in bed, Lord Snow. To you. On your nights at the bottom of her stair." He tilted his head. "Does she whisper to you in that tongue? Like ice cracking? It must be very—"
+
+Jon's sword hand closed on the hilt.
+
+He felt it close. He felt the leather of the grip creak under his fingers and the whole of his arm go tight, all the way to the shoulder, and the blood go up into his face like a fire catching. He felt Grenn go still on one side of him and Pyp on the other. He saw, at the edge of his eye, Sam at the end of the line with his round face gone white. He saw the brothers at the rail lean forward. He saw, very clearly, the whole of the next moment: his blade out of its sheath and the flat of it across Thorne's mouth, and Thorne going down in the mud, and the shout, and the Old Bear's face, and the black cells under the Lord Commander's tower, and his oath gone before he had ever sworn it.
+
+He thought of Father, in the yard at Winterfell, saying nothing.
+
+He took his hand off the hilt.
+
+"She's under the Lord Commander's law, ser," said Jon. He said it flatly, without heat, as loud as Thorne had spoken, so that every man in the yard heard it. "So am I. So are you." He looked Ser Alliser in the eye. "If you've a charge to bring against her, bring it to him. He's in his tower. I'll walk you there."
+
+Nobody said anything.
+
+The silence went on. Jon watched it go round the yard. Watched the brothers at the rail look at Thorne, and then at each other, and then away. Somebody at the back, one of the older rangers, gave a short hard laugh, the kind a man gives when he sees another man step on a rake.
+
+Ser Alliser Thorne looked at him a long moment. His lean face did not change at all. But Jon saw his eyes, and what was in them, and knew that something had just been settled between the two of them that would not be unsettled.
+
+"Back to your places," said Ser Alliser at last. "Halder. Ser Piggy. In the ring."
+
+Jon went back to his place. His hand was shaking. He folded it into his other arm so no one would see.
+
+That night, at the foot of the stair, he did not tell her. Grenn told her, two nights later, on his own night. Jon found out because the next evening she came down with her candle and her cup, sat down beside him on the step without a word, and put her head on his shoulder. She stayed like that the whole night.
+
+---
+
+**MORMONT**
+
+The birds came in on the twenty-first morning of the snow, three of them together out of the south, grey with cold. Clydas brought the letters up to the solar before Jeor had finished his porridge.
+
+Two of the letters bore the seal of the Hand of the King, the direwolf of Stark in grey wax. The third was sealed in gold. A crowned stag.
+
+Jeor broke the first of the direwolf seals himself and read it with his porridge going cold. It was in Ned Stark's own hand, close and careful, the hand of a man who wrote few letters and meant each one.
+
+*The King has read your letter, and the girl's. So has the council.* The Hand did not say how the council had taken it, which told Jeor a good deal. *His Grace commands that two hundred men be sent to the Wall before the year's end, from the city's dungeons and from such lords as can spare them. I will see it done. I would send more if I could. I have spoken to my brother's report with every man who would listen.* There was a space. Then, in the same careful hand, a little further down, as if written later: *Lord Commander, the King has written to the girl himself. I could not stop him, and I am not certain I should have. But I would have her know, from me, that King's Landing is not Winterfell. There are those here who remember her name. She must choose freely. Tell her I said so. E. S.*
+
+The second direwolf letter was addressed to Jon Snow. Jeor did not open it. He put it to one side.
+
+He looked at the third letter for a long time before he broke the gold.
+
+It was not in Robert Baratheon's hand. The king did not write letters; he had men for that. It was in a clerk's hand, round and neat. But it read like Robert. Jeor could hear him in every line, the big laughing voice, the wine in it.
+
+*To the girl who made my honey cakes, at the Wall.*
+
+*Your letter came. The Lord Commander's too. Ned read it out to the whole council and Pycelle near choked on his chain. The dead walking, by the Seven. I'd laugh if it were anyone else. It isn't, so I won't.*
+
+*You'll have your men. Two hundred. Ned will see to it. You asked for a thousand. Two hundred is what a king can send who has a kingdom to keep. Don't sulk about it.*
+
+*And here's a bargain for you, since you're a cook and cooks know bargains. Come south. To King's Landing. I'll give you a kitchen in the Red Keep, the best in the Seven Kingdoms, and silk to wear in it, and nobody to touch you that you don't want touching, on my word as king. And the day you ride through the gate, I'll send the Wall another hundred men. Out of my own purse. Three hundred, then. Tell the Old Bear that.*
+
+*My knee is better. You'll want to know.*
+
+*The queen says you should come. She says it would be a kindness to have such a healer at court. So there it is. Even Cersei wants you.*
+
+*Robert R.*
+
+Jeor sat in his solar with the letter in his big hands, and his porridge cold, and his raven muttering on its perch. He read it twice. Then he read Ned Stark's letter again. The part at the bottom. *There are those here who remember her name.*
+
+*The queen says you should come.*
+
+He thought about Tyrion Lannister at his own table, two moons gone, with a cup of wine in his small hand, saying in that dry voice, *my sister hanged a maid, my lord. For far less than this girl has done.*
+
+"Clydas," he said. "Fetch her. And the bastard. And Benjen. And ask the maester if he'll come down." He put the letter on the table, face up, and smoothed it flat with his palm. "And Clydas. Bring her up here before you tell her anything. I'll read it to her myself."
+
+---
+
+She came in with flour on her hands. She always did, at this hour; she must have come straight from the trough. She stood in front of his table in her grey cloak and her blue kerchief, with Jon Snow at her back, and Benjen by the door, and the maester in the chair by the fire with his clear old eyes on her face. She looked at the letter on the table, at the golden seal, and her eyes went wide.
+
+Jeor read it to her. All of it. The men. The bargain. The kitchen and the silk. *My knee is better.* *The queen says you should come.* Then he read her Ned Stark's lines from the bottom of the Hand's letter, slowly, word for word. *She must choose freely. Tell her I said so.*
+
+When he had finished, nobody said anything.
+
+The girl stood in front of his table with her floury hands hanging at her sides. Jeor watched her face. He had expected it to go red, or white, or crumple. It did none of those things. It went still, and thoughtful, and very far away, the way it went when Aemon asked her a hard question about a root.
+
+Behind her, Jon Snow had not moved. He stood with his hands at his sides and his face like a shut door. But Jeor Mormont had commanded men for a long time, and he could see the boy's knuckles.
+
+"A hundred men," said the girl at last, slowly. "If I go. Another hundred. For the Wall."
+
+"Aye," said Jeor.
+
+"Three hundred altogether." She was counting. He could see her counting. "That's— that's a whole castle. That's Greyguard, or Stonedoor. The ones with nobody in them." She looked at the map on his wall, where the forts along the Wall were marked, most of them with a black cross. She had looked at that map on her first night here and asked why so many had crosses, and he had told her. "That's another three for every mile."
+
+"It is," said Jeor.
+
+"And the queen wants me to come." She frowned a little. "The little lord said— Tyrion said she wasn't kind. And the man who came to Bran's room said *watch the lion*." She looked down at her hands. "But the queen sent me a cake once. Before. With her own hands." She was quiet. "I don't know which is true."
+
+Nobody answered her. Jeor did not think there was anyone in the room who could.
+
+She turned round, then. Not to Jeor. Not to Benjen, or the maester. To Jon Snow, standing behind her with his face shut and his knuckles white.
+
+She looked at him for a long moment, without saying anything at all.
+
+<!-- /exchange 0119 -->
+
+<!-- session resumed at 2026-12-02T20:01:01Z | marker-id: resume:ecfc096d-b71b-4c32-a1b3-85fdad071a88 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
