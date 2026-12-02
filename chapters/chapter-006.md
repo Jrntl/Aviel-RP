@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0123, 2026-12-02T20:40:03Z
+- **Last checkpoint:** Exchange 0124, 2026-12-02T20:51:30Z
 - **Gaps:** none
 
 ---
@@ -1904,6 +1904,159 @@ She sat down on the step below him, so that her face was lower than his, the way
 <!-- /exchange 0123 -->
 
 <!-- session resumed at 2026-12-02T20:38:56Z | marker-id: resume:344d5a70-f96c-4749-a300-c8a928bda68a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0124
+<!-- exchange: 124 | id: 1f992d00-af1b-427d-974b-5f67118bc95d | kind: transcribed | label: jsonl-match | sha256: 3f6791e046c87680b34b42d0cb6aed64b82f86897b122c704981a69648dab66b | time: 2026-12-02T20:41:02Z -->
+
+**Player:**
+
+> Jon pov to her saying she will stay and sam pov at the steps, continue
+
+**GM:**
+
+**JON**
+
+The queen says you should come.
+
+He heard the Old Bear read it, in that rough slow voice that made every word sound like something carved, and felt it go into him like a nail.
+
+He was standing behind her, by the door, where Clydas had put him when they came in. He could see the back of her head under the blue kerchief, and her shoulders under Lady Stark's grey wool, and her hands hanging at her sides with the flour still on them. He could see the letter on the Old Bear's table, and the gold seal broken in two halves, a stag's crown on one and its antlers on the other. *A kitchen in the Red Keep. Silk to wear in it. Nobody to touch you that you don't want touching, on my word as king.*
+
+He thought of the queen at Winterfell, in the yard, the morning after Bran fell. Golden and still, watching from the window of the Great Keep while he held the girl in the dawn. He had not known why the queen was watching. He had felt it, though, the way you feel a draught on the back of your neck. He thought of the sellsword in Bran's room with a knife, and the maid they found hanging, and Father's face at the beheading, set like stone. He thought of what the dwarf had said at the Old Bear's supper with a cup of wine in his small hand: *my sister hanged a maid, my lord.*
+
+And he thought: *a hundred men.*
+
+He had stood on the Wall at night and counted the castles with no one in them. Nineteen forts, and three of them manned. *Three for every mile isn't enough,* she had said once on the kitchen step, before she had ever seen the Wall, before she knew there was a Wall to see. A hundred more men was a castle. It was a stretch of ice with someone on it. It was a ranging that came home.
+
+The Old Bear finished Father's lines. *She must choose freely. Tell her I said so.*
+
+And she turned round and looked at him.
+
+Jon had thought, these weeks, that he knew every look her face could make. He was wrong. This one he had never seen. She was not frightened. She was not shy. She was not pink. She was looking at him the way a person looks at a map: carefully, all over, trying to find the place where they are.
+
+*Say it,* he thought. *Say don't go.*
+
+He did not say it. He stood with his hands at his sides and his face shut and did not say anything at all, because if he opened his mouth he did not know which of the two things would come out of it. *Don't go*, which was the whole of him. Or *go*, for the hundred men, which was the oath he had not sworn yet and already meant to keep. He had told her on the Wall stair: *if it's hard, it's mine to carry.* So he carried it. He stood there and held it, both halves at once, and let her look.
+
+She looked a long time. Then she turned back to the Old Bear.
+
+He did not hear all of it. He heard *please tell him thank you.* He heard *I'm glad about his knee.* And then he heard *I'm staying*, plain and small and sure, the way she said *it needs onion*, as though there had never been anything else to say. And something in his chest that he had been holding since the gold seal broke let go all at once, so suddenly that he heard himself make a sound. A small one. He hoped no one else had heard it.
+
+Then she asked the King to send the hundred men anyway. For honey cakes. With extra cinnamon.
+
+Maester Aemon laughed. Uncle Benjen put his hand over his mouth. The Old Bear put his face in his hands. And Jon stood by the door of the Lord Commander's solar and felt his own face come open, and could not have shut it again if the Old Bear had ordered him to on pain of hanging.
+
+She turned and saw him. She went pink to the hair, and looked at the floor.
+
+---
+
+Afterward, on the stair down from the solar, the Old Bear caught him by the sleeve.
+
+"Snow." He held out the second direwolf letter, the one with Jon's name on it. "From the Hand. Your father." He looked at Jon from under his grey brows a long moment. Then he said, gruffly, "She'd have gone, you know. If you'd said a word. Either word."
+
+"I know, my lord," said Jon.
+
+"Aye," said the Old Bear. "I thought you did." And he went back up his stair with his raven muttering, and left Jon alone with the letter.
+
+He read it on the bench at the foot of the maester's tower, in the grey snow-light. It was short. Father's letters were always short.
+
+*Jon. Your uncle writes that you are well, and that you have friends, and that you stood between a frightened boy and a beating. I am proud of you. Arya asks after you every day. I have found her a teacher, a Braavosi, a dancing master of sorts; she will tell you of it herself when she can spell it. Sansa is well.*
+
+*Benjen writes of the girl also. I would not have either of you hurt. Remember what you mean to swear, and remember that the swearing is yours to do, no one else's. Whatever you choose, you are my son. E.*
+
+Jon read it three times. Then he folded it very small and put it inside his doublet, against his chest, and sat on the bench in the snow until the bell rang for supper.
+
+---
+
+**SAM**
+
+He did not know how to begin. He never knew how to begin anything. So in the end he simply began in the middle, the way he had been taught never to do, all in a rush, with his voice going higher and higher.
+
+The storeroom. The door open a crack. The sallow man with the broken nose coming out of it, and his hand in his sleeve. *Maester's errand.* The step up the stair, and the smell of him. *Fat lads fall down stairs, you know. Easy. Happens all the time.* The pat on the cheek.
+
+He told it with his eyes on the cup in his good hand, because he could not look at her while he did. When he finished, his teeth were chattering, and not from the cold.
+
+Nobody said anything for a moment.
+
+"Morrec," said Grenn. His slow voice had gone very flat. "Broken nose. That's Morrec."
+
+"I don't know his name," Sam whispered. "I didn't— I've only seen him. In the yard. At the end of the hall."
+
+"Morrec," said Grenn again. He had gone a dull red in the candlelight, all the way up into his hair, and his big hands had closed on his knees.
+
+The girl had not said anything at all. Sam made himself look at her.
+
+She was sitting on the step below him with her chin on her knees and her candle beside her, looking at the door of the storeroom at the bottom of the stair. Her face was puzzled. Not frightened. Puzzled, the way it went when the maester asked her a hard question about a root.
+
+"Which shelf?" she said.
+
+Sam blinked at her. "What?"
+
+"Which shelf was he at? Did you see? Did he take a jar, or was it from the twists of paper?"
+
+"I— I didn't see. He was coming out. His hand was in his sleeve. Something small."
+
+She got up. Before either of them could say anything, she had picked up her candle and gone down the last three steps to the storeroom door, and opened it.
+
+It was not locked. Sam had not known that it wasn't. He supposed nobody had ever thought it needed to be; it was the bottom of the maester's own tower, and the Watch did not steal from the maester. She went in with the candle held up, and Sam, after a long moment, heaved himself up and went after her, with Grenn behind him filling up the doorway.
+
+It was a small room, hardly bigger than a cupboard. It smelled of dried herbs and dust and something sharp and medicinal underneath. Shelves ran up the walls from floor to ceiling, crowded with jars and pots and stoppered flasks and little twists of paper tied with string, each one with a scrap of parchment pasted on it in Clydas's small neat hand.
+
+The girl held the candle up to the shelves and went along them slowly, reading. Her lips moved. Sam saw her stop at some of the labels, frowning, sounding them out. *Milk of the poppy.* *Willow bark.* *Nightshade.* She knew the jars, he realised. She had been up here every morning for three weeks with the maester. She knew where everything lived.
+
+She stopped.
+
+"Here," she said.
+
+It was a small brown jar on the third shelf, with a wax seal over the top. The label said *Sweetsleep*. The wax had been cut cleanly round the rim with a knife, and pressed back down, not quite straight. When she lifted the jar, Sam could see even from where he stood that it was lighter than it ought to be. She took the lid off and tilted it to the candle. There was a pale crystalline powder in the bottom, like coarse salt. Not much of it. Perhaps a third.
+
+"It was full," she said slowly. "On the first morning. The maester showed me. He said it was the most dangerous thing on the shelf. He said a pinch helps a man with a bad heart sleep, and three pinches stops his heart altogether." She looked at the jar. "It was full."
+
+Grenn, in the doorway, made a sound low in his throat.
+
+Sam looked at the jar, and at the girl holding it, and felt the cold go all the way down him from his scalp to his feet.
+
+The girl turned the jar in her hands. Her face was still puzzled. And then, slowly, it changed. Sam watched it change. It went soft, and sorry, and something very like pity came into it.
+
+"Oh," she said quietly. "Oh, poor man. He must not be able to sleep."
+
+Sam stared at her.
+
+"It happens," she said. "Men who've had a hard life. They lie awake. Old Garret at home did, after his roof fell in; he'd sit up by the hearth all night with his eyes open. Sweetsleep's the only thing that helps some of them." She put the lid back on the jar, carefully, and pressed the wax round. "But he shouldn't have just *taken* it. He should have asked the maester. He'll take too much, not knowing. A pinch is all it should ever be." She frowned. "I'll tell the maester in the morning. And then the maester can talk to him. Kindly. So he knows how much."
+
+Sam opened his mouth.
+
+He looked at Grenn, in the doorway. Grenn was looking at her. Sam saw Grenn's face, slow and heavy and honest, and saw it understand. Not what she had said. What she hadn't. He saw Grenn understand it all at once: the jar, and the sleeve, and the stair, and the man on it who had said *fat lads fall down stairs*. He saw Grenn's eyes go past her, up the dark stair, to the door at the top of it where she slept. Then they came to Sam's, and held them.
+
+Neither of them said anything.
+
+She put the jar back on the shelf. She came out of the storeroom and closed the door behind her and looked at the two of them, Sam white and Grenn red, and her face went puzzled again.
+
+"What's wrong?" she said. "Sam, you're shaking. Is it your hand?" She took his good hand in hers, warm, and looked at him with her gold eyes full of concern. "Was it him? Was it the stair? Did he frighten you?" She drew a breath. "Nobody's going to push you down any stairs. I won't let them. I'll walk you back to the barracks myself. Every night, if you want."
+
+Sam looked down at her small warm hand round his. He thought of the man's mild voice, and the pat on his cheek, and the jar, a third full. He thought of her sitting down beside him on his first night with a honey cake when he was crying, and not going away.
+
+He could not say it. He tried. He could not find the words to make her see a thing that she had no shape in her head to hold. She did not think like that. She did not *know* how.
+
+"Grenn," said Sam. His voice cracked.
+
+"I know," said Grenn quietly. He stood up off the step. He looked very big in the candlelight, and very slow, and very certain. "I'll tell Noye. First light. Before the bread."
+
+"Tell Noye what?" said the girl.
+
+Neither of them answered her.
+
+She walked Sam back across the dark yard to the barracks, as she had said she would, holding his good hand the whole way. At the barracks door she squeezed it, and smiled up at him, and said *sleep well, Sam*, and went back across the yard toward the tower, small in her grey cloak, with her candle bobbing.
+
+Sam stood in the barracks doorway and watched her go. He watched her reach the step, and say something to Grenn, and Grenn say something back. He watched her go up the stair. He watched the candle move behind the arrow slits in the tower wall, turn by turn, upward, until it stopped at her window, and went out.
+
+Then he looked down the long dark room of the barracks behind him, toward the far end. The door end. The pallets there were all dark, all still. He could not tell which of them was Morrec's. He could not tell whether Morrec was asleep.
+
+He stood there a long time. Then he went to his pallet and lay down in his blanket with his bandaged hand on his chest, and did not sleep at all.
+
+<!-- /exchange 0124 -->
+
+<!-- session resumed at 2026-12-02T20:51:22Z | marker-id: resume:c2904648-3174-4bb5-8401-9f0fcb6aacfa | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
