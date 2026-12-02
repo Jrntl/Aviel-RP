@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0130, 2026-12-02T23:30:20Z
+- **Last checkpoint:** Exchange 0131, 2026-12-02T23:58:37Z
 - **Gaps:** none
 
 ---
@@ -327,6 +327,173 @@ And then Hake was in the doorway, and Bedwyck, and behind them, coming across th
 <!-- /exchange 0130 -->
 
 <!-- session resumed at 2026-12-02T23:29:44Z | marker-id: resume:4e38613f-d9f7-4aff-96a0-23212f502f49 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0131
+<!-- exchange: 131 | id: 992cd4de-6ddf-436a-aea7-a167b46ae403 | kind: ooc | label: captured | sha256: bdb243db32b06ca7d72aadfcde1a2c2d32ae96458464f266fb657ba9a4aca8c2 | time: 2026-12-02T23:31:23Z -->
+
+**Player:**
+
+> ((Above all, she won't let harm come to Jon. Even if she has to put herself in danger. That is something she would do))
+>
+> Continue. Jon POV and others
+
+**GM:**
+
+**MORMONT**
+
+He saw the blood before he saw anything else. Then the girl, on her knees in it.
+
+He stopped in the door of the shed with his raven on his shoulder and took it in the way he had been taught to take in a field after a fight, all at once, before anyone could start telling him what he was looking at. Snow, white as a sheet, held in the big recruit's arms with his hands empty. A builder with Snow's sword, the blade red to the hilt. A knife buried in the stacked pine on the far side of the shed. Thorne just inside the door with his two men behind him, and his mouth closing slowly on whatever he had been about to say. And Morrec on his back in the sawdust in a dark pool, with the girl kneeling over him, her two hands on his arm, and the last of her light going out between her fingers like the end of a sunset.
+
+The wound was closed. Jeor could see it from the door. A long raw seam, pink and puckered, running from the man's shoulder across his ribs, where an hour ago there would have been bone showing.
+
+The girl sat back on her heels. She looked down at her hands. They were red to the wrists.
+
+"Who drew first?" said Jeor.
+
+Nobody answered at once. Then one of the builders, a grey old man called Harmon whom Jeor had known for twenty years, cleared his throat.
+
+"The bastard, my lord," said Harmon. "Snow. Came in at the door and said a thing to Morrec, and Morrec said a thing back, and Snow drew." He hesitated. "And then Morrec had a knife out of his boot. Quick as a snake. Went for the lad's face. Slipped in his own blood or he'd have had his eye."
+
+"A knife," said Jeor.
+
+"Aye, my lord." Harmon pointed at the pine. "That one."
+
+Jeor looked at the knife. A short grey thing, not Watch issue, the kind of blade a man keeps in his boot for years against the day. Then he looked at Morrec, on his back in the sawdust, staring up at the girl kneeling over him as though she were a ghost.
+
+"What did he say to you?" said Jeor to Snow. "Before you drew."
+
+Snow said nothing. His jaw was clamped so tight Jeor could see the muscle jumping in it. He was not looking at Jeor. He was looking at the girl.
+
+"Lord Commander." Thorne's voice. Smooth, cool, reasonable. "The boy came in here hunting. Before witnesses. He drew steel on a sworn brother of the Night's Watch and cut him to the bone. Whatever Morrec said—"
+
+"I heard you, ser," said Jeor without looking round. "I'll hear you again, in my solar, when I ask." He let that sit. "Hake. Bedwyck. Snow to the ice cells. Morrec as well, when he can stand. A knife from a man's boot is steel too." He looked at Snow. "You'll keep till morning, boy. I'll judge it at dawn, in the yard, before every man who saw and every man who didn't. Until then you'll sit in the dark and think."
+
+Hake took Snow's arm. The boy went without a word. At the door he looked back once, over his shoulder, at the girl kneeling in the blood. Jeor saw his face. He wished he had not.
+
+---
+
+They argued it in his solar until the candles burned down.
+
+Thorne first, standing in front of the table with his hands clasped behind his back, every word laid down like a card. *Steel drawn on a brother. Witnesses. A wound that would have killed a man, if not for the cook. If the Lord Commander's law is to mean anything—his law for her, which he gave before the whole yard—then it must mean something for the men who break the peace over her too. Otherwise every brother at Castle Black learns that the bastard may do as he likes, because the Lord Commander is fond of the bastard's uncle, and the girl.* Thorne did not raise his voice once. He did not need to. *The Shadow Tower,* he said, at the end. *Or Eastwatch. Away from her. For his own sake, my lord, as much as the Watch's.*
+
+Then Benjen, in the window, flat and hard. *Morrec had sweetsleep enough for twenty men and a knife in his boot. You know it and I know it. The boy found out what was meant for her, and did what any man with blood in him would do.* And Thorne, cool: *Found out from whom? A frightened fat boy full of poppy? The Lord Commander searched him himself and found nothing.*
+
+Then Aemon, from his chair, very quietly, so that they all had to stop and listen. *I have known a great many young men, Jeor, who did a foolish thing once, out of love. The question is never whether to punish them. It's whether the punishment makes them better men or breaks them.*
+
+And Thorne again, softly: *Some things are better broken, Maester, before they break something else.*
+
+Jeor sat behind his table and listened to all of them and said almost nothing.
+
+He thought of the yard tomorrow at dawn. Two hundred men. Every one of them knowing by now that the Stark bastard had drawn steel on a builder for the girl, and every one of them waiting to see what the Old Bear would do about it. If he was soft, Thorne would see the whole barracks told why, and the door end would be right, and Morrec's friends would believe there was one law for the bastard and another for them. If he was hard, the boy went to the Shadow Tower, three hundred miles of ice away, and stayed there; and Thorne would have exactly what he wanted; and the boy would have lost the only thing he had ever been sure of, and gained a hatred he would carry for the rest of his life.
+
+And the girl would be here, alone, with Morrec in the builders' hall and Thorne in the practice yard and two hundred thieves and rapers coming up the kingsroad from King's Landing before the snow.
+
+He sent them all away, at last, without giving any of them an answer. He sat alone in the solar with his raven and his cold wine, and looked at the map of the Wall on his wall, the nineteen castles with their crosses, and could not find an answer either.
+
+---
+
+**JON**
+
+The ice cells were cut into the foot of the Wall itself, below the Lord Commander's tower: a row of narrow wooden doors set into the ice, and behind each one a room the size of a horse stall, walled and floored and roofed in ice. There was no light. There was a straw pallet that had frozen stiff, and a bucket. The cold came out of the walls at him from every side at once, steady and patient, the way it came off the Wall at night on the top, except that here there was no wind to carry it away, and nowhere to go.
+
+He sat on the frozen pallet with his back against the ice and his arms round his knees and shook.
+
+He did not think about the cold. He thought about his sword going into Morrec's arm, and the sound it made. He thought about the blood on the sawdust. He thought about Father, standing in the yard at Winterfell saying nothing, and about the oath he had not sworn yet and now perhaps never would, and about the Shadow Tower, which he had heard men talk of: a black tower on a mountain at the western end of the Wall, a month's ride from anything, where they sent men the Old Bear did not want to see again.
+
+Most of all, he thought about her. On her knees in Morrec's blood, with her hands on him and her light pouring out, healing the man who had meant to—
+
+He did not let himself finish it. He had not been able to finish it all day.
+
+He did not know how long he sat there. Long enough for the light under the door to go from grey to nothing. Long enough to stop feeling his feet. Then he heard voices outside. Hake's, low and gruff. And another, small and clear, that he would have known anywhere.
+
+"Just for a little," she was saying. "Please, Hake. I won't open it. I promise. I know I'm not allowed. I only want to sit here."
+
+A long silence. Then Hake, very low: "I'll be at the end of the row, girl. With my back turned. And my bad ear toward you."
+
+Footsteps going away. Then a soft sound, close, against the other side of the door: someone sitting down on the ice outside it.
+
+There was a slot in the door at the height of a man's knee, for passing in bread and water. A wooden flap covered it. Jon heard the flap lift. A thin grey line of lantern light came in across the ice floor. And then, through the slot, a small hand.
+
+He knelt down on the ice in the dark and took it.
+
+It was warm. Of course it was warm. It was the warmest thing in the world. It went into his frozen fingers like the first fire of winter, and up his arm, and he heard himself make a sound that was not anything he wanted anyone to hear. He held on to her hand with both of his and put his forehead down against the rough frozen wood of the door, and held on.
+
+"You're so cold," she whispered, on the other side. "Oh, Jon. You're so cold."
+
+"I'm all right."
+
+"You're not. You're shaking. I can feel it." Her fingers tightened round his. "I'll stay. Till you're warm. Hake said."
+
+They stayed like that for a long time. He could not see her. He could only feel her hand, and hear her breathing on the other side of the door, and every so often a small sound that might have been crying, and might not.
+
+"You healed him," he said at last. Into the wood.
+
+"He was bleeding," she said, as though that were the whole of it. "He'd have died, Jon. He'd have died, and then they'd have hanged you." Her voice shook. "I couldn't let them hang you."
+
+Jon could not speak.
+
+"The Old Bear's going to judge it in the morning," she said. "In the yard. Grenn told me. And Ser Alliser wants him to send you away. To the Shadow Tower. Grenn said Ser Alliser said it in the solar. For your own sake, he said." Her fingers had gone very tight round his. "That's a long way, isn't it. The Shadow Tower."
+
+"Aviel—"
+
+"It's at the other end of the Wall," she said. "I looked. On the map. It's the farthest one there is."
+
+"Aviel. Listen to me." He held her hand hard, in the dark, through the hole in the door. "Whatever he does, it's my doing. Not yours. I drew. I'd do it again." He heard his own voice crack and could not stop it. "Don't do anything. Do you hear me? Don't go to him. Don't ask him for anything. Don't— whatever you're thinking, don't."
+
+She was quiet on the other side of the door for a long time.
+
+"I'm not thinking anything," she said at last. Very small.
+
+He knew that voice. He had heard it on the kitchen step, and on the landing of the Wall stair. It was the voice she used when she had already decided something and did not want him to see it.
+
+"Aviel."
+
+"I'll stay till you're warm," she said. "And then I'll go and make the bread."
+
+---
+
+**AVIEL**
+
+She stayed till his hand stopped shaking. Then she gave it one last squeeze through the slot, and let the flap fall, and stood up, and went back along the row of ice doors past Hake with his back turned, out into the night.
+
+She did not go to make the bread.
+
+She went across the yard to the Lord Commander's tower, where there was still a candle burning in the solar window, very high up. The man on the door looked at her in the lantern light. He did not ask her what she wanted. He stood aside.
+
+She went up the stair. She had decided on the step outside the ice door, holding Jon's hand, while he told her not to. She had decided the way she decided everything, all at once and then for always, like dough going into the oven. There was no taking it out again after that. Cook used to say so.
+
+The Old Bear was sitting alone at his table, with his raven asleep on its perch and a cup of wine in front of him that he had not drunk. He looked up when she came in. His face was grey and old and very tired. He did not seem surprised to see her.
+
+"Girl," he said.
+
+She stood in front of his table in Lady Stark's grey cloak, with Morrec's blood dried brown on it to the knees, and her hands folded in front of her, and looked at him.
+
+"My lord," she said. "Ser Alliser says the men will fight because of me. That they're angry because I'm here, and Jon is— because Jon and I— and that's why Morrec, and the stair, and all of it." She took a breath. "And Ser Alliser says you should send Jon to the Shadow Tower. Away from me. So there's no more trouble."
+
+The Old Bear said nothing.
+
+"So don't," said Aviel. "Send me instead."
+
+The Old Bear's face did not move.
+
+"The King asked me to come," she said. Her voice was steady. She was surprised how steady it was. "To King's Landing. He said a hundred more men, the day I ride through the gate. So send me south, my lord. Write to him that I've changed my mind. Then the men won't have anything to fight about, because I won't be here. And the Wall gets its hundred men. And Jon stays." She swallowed. "Jon stays, and says his words, the way he always meant to. And nobody sends him to the end of the world for me."
+
+"And the queen," said the Old Bear. Very quietly. "Who says you should come."
+
+"I know," said Aviel.
+
+"Ned Stark wrote that there are those in King's Landing who remember your name. You heard him. Tyrion Lannister sat at this table and said his sister would have you dead inside a moon."
+
+"I know," said Aviel. "Three people said the soup's burnt. I believe them." She looked down at her folded hands. Then up again, straight into the Old Bear's eyes, the way she had not been able to look at him the first time she stood in this room. "But it's me she wants, my lord. Not Jon. If I'm far away from Jon, then nobody can hurt Jon to get at me. Not the queen. Not Ser Alliser. Not anyone."
+
+The candle guttered. On its perch, the raven woke, and put its head on one side, and looked at her with one black eye, and said nothing at all.
+
+Jeor Mormont sat behind his table and looked at her for a long, long time.
+
+<!-- /exchange 0131 -->
+
+<!-- session resumed at 2026-12-02T23:58:09Z | marker-id: resume:b408a475-29a7-40a8-99a3-43f729b8d0f2 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
