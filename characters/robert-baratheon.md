@@ -35,6 +35,12 @@ Booming, coarse, laughing.
 | Knows | Dawn day 36: Ned at his door with a bound prisoner, asking for the queen's grey maid; then screams: the queen's woman hanged herself | Ch. 002, exch. 0041 | 1 |
 | Knows | Sarro named the hanged Senelle as the woman; Cersei's story (jealous maid acting alone); he took her hand off his arm. Ruled: 'the maid did it, on her own' in public; Sarro to die by Ned's hand; the healer to go south in his household under Baratheon guard if she will; 'It's your bastard, isn't it?' | Ch. 002, exch. 0042 | 1 |
 | Knows | Day 36 afternoon: she refused, going to the Wall (the dead; a man came in the night with a knife and she'd feel safer far off — C7); Ned said 'I knew' it was for Jon. Told her to send a raven to him, not the queen, if she changes her mind; she asked about his knee | Ch. 002, exch. 0043 | 1 |
+| Knows | About day 80: Mormont's letter, with her name at the bottom of it (to her: 'The Lord Commander's letter came, with your name at the bottom of it'). Ned read it out to the whole council and 'Pycelle near choked on his chain': the dead walk beyond the Wall | Ch. 006, exch. 0119 (as corrected, C11) | 2 |
+| Believes | The dead walk: 'The dead walking, by the Seven. I'd laugh if it were anyone else. It isn't, so I won't' | Ch. 006, exch. 0119 | 2 |
+| Knows | Commanded two hundred men for the Wall, Ned to see it done: 'The Old Bear wants a thousand; he always does. Two hundred is what a king can send who has a kingdom to keep. Don't sulk about it.' Wrote to her (a clerk's hand), 'To the girl who made my honey cakes, at the Wall': come south to a kitchen in the Red Keep, 'the best in the Seven Kingdoms', with silk and 'nobody to touch you that you don't want touching, on my word as king', and a hundred more men from his own purse the day she rides in ('Three hundred, then. Tell the Old Bear that'); 'My knee is better. You'll want to know' | Ch. 006, exch. 0119 (as corrected, C11) | 2 |
+| Knows | The queen says the girl should come, 'a kindness to have such a healer at court' ('Even Cersei wants you') | Ch. 006, exch. 0119 | 2 |
+
+- **Does not know:** her own letter (still with Tyrion, due in King's Landing about day 100); Aemon's sight; her answer (Mormont's reply flies day 89)
 
 ## Relationship to the PC
 

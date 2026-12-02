@@ -6,7 +6,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black (back from the ranging, day 63)
 - **First appeared:** Chapter 002
-- **Last appeared:** Chapter 005
+- **Last appeared:** Chapter 006
 - **Campaign facts:** has ranged beyond the Wall and fought wildlings for fourteen years; has ranged with Hake for twelve (ch. 005, exch. 0088, 0091). Was at Winterfell when Ned came home from the war with the infant Jon (campaign extrapolation, ch. 005 A8; the books are silent)
 
 ## Appearance
@@ -23,8 +23,8 @@ Wry, direct.
 
 ## Motivations
 
-- **Current agenda:** Rest his rangers; press Mormont on what an Other at the Wall means (more men, the Great Ranging's question); keep his eye on Jon and on her; he cannot see the end of this one ('He'll swear the oath… And then what?').
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Stand beside her at the rangers' lessons; press Mormont on the dead and the men to come; watch Jon and her.
+- **Agenda last updated:** Ch 006 end, day 88
 
 ## Knowledge
 
@@ -35,6 +35,7 @@ Wry, direct.
 | Knows | Jon sits with her every evening (from Ned); Jon asked to go to the Wall; he said 'think… ask me again' | Ch. 002, exch. 0021 | 1 |
 | Knows | Jon asked again (day 36 morning); he agreed: they ride north the morning the court rides south | Ch. 002, exch. 0043 | 1 |
 | Knows | Night 36: Ned asked him to take Jon north 'and see that he lived' | Ch. 002, exch. 0046 | 1 |
+| Knows | Day 34, the morning after Bran's fall (off-page; adopted, A4): she told him herself that she mended what she could and the rest wasn't there to mend ('You told me yourself, the morning after') | Ch. 006, exch. 0116 (recalled; A4) | 1\* |
 | Knows | Day 37: she asked to go; he refused; she told him how the dead move (no tiring, cut apart or burn), that they 'hate light… another kind' (would not say which), holding a corridor three abreast with oil and fire, feeling the cold of one behind you | Ch. 002, exch. 0046 | 1 |
 | Knows | Day 37 evening: Ned's case (the hanging, Sarro, 50 dragons, 'you're afraid'); 'it's on you' / 'It's on me'. Conditions: she obeys his orders, the Old Bear decides at Castle Black, hair covered | Ch. 002, exch. 0046 | 1 |
 | Knows | Day 38: she brought him a mutton pasty ('You don't eat enough, Jon says') | Ch. 002, exch. 0046 | 1 |
@@ -64,6 +65,21 @@ Wry, direct.
 | Suspects | The whole road home he turned over 'This time' together with the tunnel ('Benjen, I—', stopped 'as though a hand had closed on her throat') and her foreknowledge of where the dead were, how many, and how to burn them. He does not understand it and does not think he wants to | Ch. 005, exch. 0094 | 2 |
 | Knows | (campaign extrapolation, A8) He has known Jon since he was a babe in Ned's arms, coming home up the kingsroad at the end of the war 'with no name and no mother'; remembers Catelyn Tully, come north from Riverrun, finding him already in the nursery | Before the campaign (recalled ch. 005, exch. 0094, as corrected, C17) | 1 |
 | Knows (heard by noon) | By noon, day 64 (hall talk; 'not a man in Castle Black who had not heard it'): the maester can see again; the girl put her hands on his eyes in the night and light came out of them. At dawn he went up the Wall in the cage in her arms and stood at the edge looking at the sunrise; Wigg (on the winch) says 'she had her arms round him the whole way, and her cloak round the both of them'. 'Clydas says he can read. Near to. If you hold the page up… Clydas says he cried' (the hall also had it that Clydas 'saw the light under the door': rumour; he was in the rookery). At noon Aemon came into the common hall on Clydas's arm and looked at every man's face, and the whole hall stood | Ch. 005, exch. 0100 (hall talk as corrected, C12) | 2 |
+| Knows | Day 65 evening, in his solar, Mormont: 'I want every ranger who goes beyond the Wall to hear what she has to say. You'll stand by her. They'll listen if you do.' At supper Benjen told the rangers' tables: the yard by the armoury, an hour past noon tomorrow | Ch. 006, exch. 0110 | 2 |
+| Knows | Day 66, an hour past noon, the yard by the armoury (50+ men; Benjen beside her on a mounting block): her lore of the dead — they don't tire or feel pain; they want you in the middle, never go down among them; high ground, by day; fire and oil from above, upwind; cut off the hand that holds you and step on it, it keeps crawling; **burn your own dead before they're cold** (Brask: the Flaming Fist buried theirs in the crypts and had to fight them). Morrec asked 'what did you promise them?'; she: 'Nothing… It didn't ask me for anything… Why would I promise it anything? It made those poor people get up. It made a little boy with no shoes come up the hill at me. I wouldn't promise it a cup of water'; Morrec: 'Then why'd it let you go?'; she: 'It said nobody had spoken its voice since the singers in the trees. And I did, because Cook said you always answer people properly. Maybe that's why'; Benjen: she promised and asked it nothing; questions to him or the Lord Commander, 'Not to her'; Hake and Othor stood to it | Ch. 006, exch. 0110 (as corrected, C19; A1) | 2 |
+| Knows | Morrec by sight and name: a sallow, narrow-faced builder with a broken nose, from the door end, who came up from Oldtown on a convict ship three winters back and has never, to his knowledge, been beyond the Wall | Ch. 006, exch. 0110 | 2 |
+| Suspects | Thorne is behind Morrec's question. He watched the whole lesson from the armoury door, smiling at her 'like a man who has planted something and come back to find it has come up', and stopped when he saw Benjen looking. *'That didn't start with Morrec'* | Ch. 006, exch. 0110 | 2 |
+| Knows | Day 66 after the lesson: told her if a man asks that again, send him to him — 'It wasn't a question… Some ask it so everyone else will hear it asked'; of Morrec: 'I don't think he was angry at all. That's what I didn't like' | Ch. 006, exch. 0111 | 2 |
+| Knows | Robb's raven (Luwin's hand), arrived dusk day 67: Mormont's letter sent on to Lord Eddard; Winterfell will send what men and grain it can spare before the snows; 'My brother Bran woke this morning… He is himself. He remembers nothing of his fall. His legs are dead, and Maester Luwin says they will stay so… He asks for Jon… and for the lady with the light… a light under him, rose and gold, so he wasn't afraid… tell her thank you' | Ch. 006, exch. 0113 (as corrected, C12) | 2 |
+| Knows | Night 67: brought the letter to the step and read it to her and Jon; she wept; she said her 'new door', which took away Aemon's dark, might reach Bran's legs | Ch. 006, exch. 0113 | 2 |
+| Knows | Night 67: counselled her (thirteen days; snows; Mormont's leave and an escort; Bran's back broken through, as he saw at Winterfell); she will ask the maester first; gave her Robb's letter to keep | Ch. 006, exch. 0116 | 2 |
+| Knows | Days 68–88: stood at her elbow at each weekly lesson on the mounting block (how the dead move, how they fall, how to make them stay down). More men came each week; Morrec and most of the door-end men never came again; Thorne never came, but was always at the edge of the yard (armoury door, a window, crossing between towers) | Ch. 006, exch. 0119 | 2 |
+| Knows | About day 78 (off-page; adopted, A6): wrote to Ned by raven that Jon is well, has friends, and stood between a frightened boy and a beating (Sam, about day 77), and wrote of the girl also | Ch. 006, exch. 0124 (Ned's letter; A6) | 2 |
+| Knows | Day 88, three ravens from King's Landing: the Hand (Ned) to Mormont — the King commands two hundred men for the Wall before the year's end, from the dungeons and the lords; 'King's Landing is not Winterfell. There are those here who remember her name. She must choose freely. Tell her I said so'; a sealed letter from Ned to Jon; the King's letter to her (clerk's hand): 'The Lord Commander's letter came, with your name at the bottom of it'; two hundred men ('The Old Bear wants a thousand; he always does'); 'Come south… a kitchen in the Red Keep… silk… nobody to touch you that you don't want touching… the day you ride through the gate, I'll send the Wall another hundred men. Out of my own purse… My knee is better… The queen says you should come… Even Cersei wants you.' Mormont read it to her before Jon, Benjen and Aemon; she counted: three hundred men, 'another one for every mile' | Ch. 006, exch. 0119 (as corrected, C11, C28) | 2 |
+| Knows | Day 88, her words in the solar: Tyrion said the queen wasn't kind; 'the man who came to Bran's room said *watch the lion*'; 'the queen was nice to me once. Before. When I took her the cakes. She asked me to be her cook, too'; 'I don't know which is true' | Ch. 006, exch. 0119 (as corrected, C8) | 2 |
+| Knows | Day 88, Mormont's solar: she answered the King: thanks for the men, the kitchen and the silk; glad of his knee; 'I'm staying. The Wall needs me more than his kitchen does'; asked him to send the other hundred men anyway, for honey cakes every Midwinter with extra cinnamon; she might come in the spring 'to see the kitchen'. Mormont will write it ('every word'); Aemon laughed; she signs her own name | Ch. 006, exch. 0123 | 2 |
+
+*Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006 (adopted off-page, A4).*
 
 ## Relationship to the PC
 

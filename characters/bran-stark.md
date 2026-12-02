@@ -47,6 +47,9 @@ House Stark (and per book canon).
 | Knows | Saw her and Jon on the step, not touching | Ch. 002, exch. 0026 | 1 |
 | Knows | Climbed the broken tower (day 33); saw the queen and Ser Jaime coupling; Jaime asked 'How old are you, boy?' ('Fourteen') and pushed him | Ch. 002, exch. 0027 | 1 |
 | Knows (dream) | Falling; the crow: 'Fly… Or die'; a rose-gold light slowed his fall; her voice: 'Hold on with both hands. You promised'; something said 'Ah… There you are' | Ch. 002, exch. 0030 | 1 |
+| Knows | Woke day 65 at Winterfell; legs dead; remembers nothing of the fall; dreamed of a rose-gold light under him; asks for Jon and 'the lady with the light' | Off-screen, day 65 (told in Robb's letter, ch. 006, exch. 0113) | 2 |
+| Knows | At his asking, Robb wrote to Castle Black for Jon and to thank 'the lady with the light' ('He made me promise to write it') | Ch. 006, exch. 0113 | 2 |
+| Knows (if the raven arrived; sent day 70) | Her letter to him, written with Maester Aemon (begun day 68, copied fair and sent day 70; a page and a half; 'saddle' in her third spelling). Exact text not on-page; per her plan: thanks for his thanks; sorry about his legs; get a good, gentle horse and a saddle with a back and straps, like a man in her city who lost both legs to a cart and rode everywhere after; the snow from the top of the Wall; he should still climb, 'Just differently' | Ch. 006, exch. 0116, 0119 (A7) | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

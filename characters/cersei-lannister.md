@@ -41,6 +41,10 @@ Cool, cutting.
 | Knows | The attempt failed; Sarro alive and could name Senelle; sent for Ser Meryn; her cover story (night 35) | Ch. 002, exch. 0041 | 1 |
 | Knows | Watched Jon hold the girl at dawn day 34 | Ch. 002, exch. 0035/0037 | 1 |
 | Knows | (Jaime, court talk) the girl refused Robert and goes north with Benjen | Ch. 002, exch. 0043, day 36 | 1 |
+| Knows | About day 80, at court: Mormont's letter of the dead beyond the Wall, read out to the small council by Ned, with the girl's name under the Lord Commander's (she is at Castle Black) | Ch. 006, exch. 0119 (Robert's letter, as corrected, C11; secrets, Off-Screen Developments) | 2 |
+| Knows | She urged Robert to summon the girl south ('a kindness to have such a healer at court'); Robert wrote offering a Red Keep kitchen and a hundred more men if she comes | Ch. 006, exch. 0119 | 2 |
+
+- **Does not know:** Aemon's sight; her refusal (Mormont's reply flies day 89)
 
 ## Relationship to the PC
 

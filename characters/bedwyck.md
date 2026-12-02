@@ -4,6 +4,7 @@
 - **Affiliation:** Night's Watch, Benjen Stark's escort north
 - **Status:** Alive
 - **First appeared:** Chapter 003
+- **Last appeared:** Chapter 006
 
 ## Personality
 
@@ -20,3 +21,6 @@ Ranger called Giant because he is small (canon)
 | Knows | The company's laugh at her first sight of the Wall ('It must have taken him a very long time'); arrival at Castle Black | Ch. 003, exch. 0058 | 1 |
 | Knows | Gave her blackberries; mouthed the letters at Tyrion's lessons | Ch. 003, exch. 0057 | 1 |
 | Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed | Ch. 005, exch. 0092 | 2 |
+| Knows | Day 65 supper: Benjen went round the rangers' tables: the yard by the armoury, an hour past noon tomorrow; 'The girl will tell you about the dead. Come and listen' | Ch. 006, exch. 0110 | 2 |
+| Knows | Day 66, an hour past noon, the yard by the armoury (50+ men; Benjen beside her on a mounting block): her lore of the dead — they don't tire or feel pain; they want you in the middle, never go down among them; high ground, by day; fire and oil from above, upwind; cut off the hand that holds you and step on it, it keeps crawling; **burn your own dead before they're cold** (Brask: the Flaming Fist buried theirs in the crypts and had to fight them). Morrec asked 'what did you promise them?'; she: 'Nothing… It didn't ask me for anything… Why would I promise it anything? It made those poor people get up. It made a little boy with no shoes come up the hill at me. I wouldn't promise it a cup of water'; Morrec: 'Then why'd it let you go?'; she: 'It said nobody had spoken its voice since the singers in the trees. And I did, because Cook said you always answer people properly. Maybe that's why'; Benjen: she promised and asked it nothing; questions to him or the Lord Commander, 'Not to her'; Hake and Othor stood to it | Ch. 006, exch. 0110 (as corrected, C19; A1) | 2 |
+| Knows (likely; every ranger who goes beyond the Wall is ordered to hear her) | Days 68–88: her weekly lessons on the mounting block with Benjen beside her (how the dead move, how they fall, how to make them stay down); more men each week; Morrec and most door-end men did not come again; Thorne never came but was always at the edge of the yard | Ch. 006, exch. 0119 | 2 |

@@ -4,9 +4,9 @@
 
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
-**Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0106, 2026-12-02T15:01:41Z
-**Last saved exchange:** 106
+**Last chapter played:** Chapter 006 *A Lamp in the Window* (closed 2026-12-02)
+**Last checkpoint:** Exchange 0128, 2026-12-02T21:48:58Z
+**Last saved exchange:** 128
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,28 +24,38 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 4th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 28th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 64
-- **Time of day:** afternoon (chapter end)
+- **Campaign day:** 88
+- **Time of day:** night (chapter end)
 
 ## Current Location
 
 - **Region:** the North
 - **Place:** Castle Black
-- **Immediate surroundings:** Maester Aemon's round room at the top of the maester's tower, below the rookery
+- **Immediate surroundings:** the Lord Commander's solar
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Asleep in her room below Aemon's since dawn (sent to bed: 'one night in a bed… I said two'); unhurt; exhaustion 0 | One 2nd-level slot spent (night 63) |
+| Aviel | Gone up to bed after walking Sam to the barracks (night 88); unhurt; exhaustion 0 | Means to tell Aemon in the morning that someone took sweetsleep |
+| Grenn | On the step (his night) | Will tell Noye at first light |
+| Sam | Awake on his pallet in the barracks | Morrec's threat |
 
 ## Current Situation
 
-**Loop 2**, chapter 005 closed at day 64, afternoon, Castle Black. The ranging is home, all eight alive. The yard kiss; Benjen's report; Mormont's ravens (signed by her) flew at first light. Her light restored Aemon's sight (night 63–64); at his asking Mormont keeps it out of every letter. At dawn she took Aemon up the Wall to see the sunrise and held Jon's hand; Jon is back chipping ice off the Wall stair (until about day 70). She is asleep. Unknown to her: the barracks talk, Thorne's new question ('what she promised them'), Grenn's report to Noye (Rast to Noye's bellows from day 66; Grenn to share Jon's watch at the stair). Healer lessons resume after two nights in a bed (about day 66). Only she remembers loop 1.
+**Loop 2**, chapter 006 closed at night 88, Castle Black. Three weeks have passed since the return (lessons, bread, the step, Sam). The King offered her a Red Keep kitchen and a hundred more men; she stays and asked for the hundred anyway. Sam saw Morrec leave the maester's unlocked storeroom with something in his sleeve; the sweetsleep jar is a third full; she believes Morrec cannot sleep. Grenn will tell Noye at first light. **Anchor-05 is due on her waking, day 89** (run `anchor anchor-05` at the start of chapter 007, after `save`). Only she remembers loop 1.
 
 **Chapter 005 slips and rulings:** all resolved at chapter end (2026-12-02) and logged in chapter 005 End-of-Chapter Notes (C1–C35, A1–A9, R1–R3) and `world/canon.md`.
+
+**Chapter 006 slips and rulings:** all resolved at chapter end (2026-12-02): chapter 006 End-of-Chapter Notes C1–C35, A1–A8, R1–R7, and `world/canon.md`.
+
+**Her answer (day 88):** she stays; Mormont writes the King for her (thanks; send the hundred anyway; honey cakes every Midwinter; perhaps in spring). Anchor-05 is due the next morning on waking.
+
+**Was pending (day 88), now answered:** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
+
+**New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
@@ -53,7 +63,7 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-Chapter 006 opens at Castle Black on day 64 or after, as the player chooses (she wakes; the first night Grenn takes Jon's place at the foot of the stair; Rast comes down day 66; Healer lessons resume).
+Chapter 007 opens on the morning of day 89 at Castle Black, on her waking (anchor-05: run `anchor anchor-05` after `save`, before narrating). Grenn goes to Noye; she means to tell Aemon about the sweetsleep; Thorne learns she refused the King.
 
 ## Thread Register
 
@@ -70,10 +80,15 @@ Chapter 006 opens at Castle Black on day 64 or after, as the player chooses (she
 | Her letter to the King asking for men (with Tyrion, going south) | 003 | active | Tyrion, Robert | 003 | |
 | Thorne's enmity; the barracks and the maester's stair | 003 | active | Thorne, Rast | 003 | |
 | Healer training with Aemon | 003 | active | Aemon | 005 | Ten workweeks from day 54; paused days 55–63; resumes after two nights in a bed (about day 66) |
-| Bran asleep at Winterfell, dreaming | 002 | active | Bran, Catelyn | 002 | |
 | The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
 | Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |
 | Theon's grudge | 002 | dormant | Theon | 002 | |
+| The King's offer: she stays; she asked for the other hundred men anyway (honey cakes every Midwinter; perhaps in spring) | 006 | active | Robert, Mormont, Ned | 006 | Two hundred men coming before the year's end |
+| Sam Tarly: friend; reads to Aemon and teaches her letters | 006 | active | Sam, Aemon | 006 | |
+| Morrec and the sweetsleep: she thinks he can't sleep and means to tell the maester | 006 | active | Morrec, Sam, Grenn | 006 | Grenn and Sam fear worse |
+| Rast: she healed his hands; bread every noon | 006 | active | Rast, Noye | 006 | |
+| The rangers' lessons (weekly, with Benjen) | 006 | active | Benjen, the rangers | 006 | |
+| Thorne and Jon: the yard (day 82) | 006 | active | Thorne, Jon | 006 | |
 | Aemon sees again; Mormont keeps it out of every letter (the queen, the archmaesters, the High Septon, every lord would want her) | 005 | active | Aemon, Mormont | 005 | She heard Aemon's reasons |
 | Mormont's letters of the dead and an Other, to Winterfell and the King's own hand, with her name under his | 005 | active | Mormont, Robert, Robb | 005 | Flew at first light day 64 |
 | Gerta's band and Mother Rook (the true tongue), gone west | 005 | dormant | Gerta, Mother Rook | 005 | |
@@ -90,6 +105,7 @@ Chapter 006 opens at Castle Black on day 64 or after, as the player chooses (she
 | Bran's climb (her promised secret) | 002 | 002 | He fell; she healed his body |
 | Ned south as Hand; Jon to the Wall | 002 | 003 | Both done |
 | The search for Waymar Royce | 003 | 004 | Found and burned (loop 2) |
+| Bran asleep at Winterfell | 002 | 006 | He woke day 65, legs dead; her new light cannot mend his back (Sefton, day 68); she wrote to him |
 | Her oath to Mormont (obey Benjen) and her promise to Jon to come back | 003 | 005 | Both kept: all eight home, day 63 |
 | Aemon's eyes: can *lesser restoration* reach them? | 002 | 005 | Yes: he sees, dimly at a distance (ruling a). Bran's severed spine stays beyond it (she does not yet know) |
 

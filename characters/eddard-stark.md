@@ -67,8 +67,12 @@ House Stark (and per book canon).
 | Knows | Robert's ruling (maid acted alone; healer south under his guard); Ned beheaded Sarro by the godswood gate, day 36; she sat with Sarro and sang. She told Robert she goes to the Wall; Ned knew it was for Jon | Ch. 002, exch. 0042–0043 | 1 |
 | Knows | Lysa's letter ('The Lannisters murdered Jon Arryn') | Ch. 002, exch. 0041 | 1 |
 | Knows | Night 36 / day 37 talks with Benjen; told her Benjen's conditions; gave her the grey mare and had her sword, shield and mail returned | Ch. 002, exch. 0046–0047 | 1 |
+| Knows | Mormont's letter (sent on by Robb from Winterfell; the King's own copy at court, about day 80): the dead walk beyond the Wall; twenty burned; an Other spoke; Benjen's report; her name under the Lord Commander's. He read it out to the whole council ('Pycelle near choked on his chain') and wrote to Mormont: 'The King has read your letter, and the girl's name on it. So has the council'; he has 'spoken to my brother's report with every man who would listen' | Ch. 006, exch. 0113, 0119 (as corrected, C11) | 2 |
+| Knows | The King commands two hundred men for the Wall before the year's end, from the city's dungeons and such lords as can spare them, and Ned will see it done ('I would send more if I could'). The King wrote to the girl himself (a Red Keep kitchen, a hundred more men if she comes south); Ned could not stop him and is 'not certain I should have' | Ch. 006, exch. 0119 | 2 |
+| Suspects | 'There are those here who remember her name' (the queen; cf. Sarro and Senelle). Through Mormont: 'King's Landing is not Winterfell… She must choose freely. Tell her I said so' | Ch. 006, exch. 0119 | 2 |
+| Knows | From Benjen's raven (sent about day 78; adopted, A6): Jon is well, has friends, and 'stood between a frightened boy and a beating'; Benjen 'writes of the girl also'. Ned wrote to Jon (it reached him day 88): proud of him; Arya asks after him every day and has a teacher, 'a Braavosi, a dancing master of sorts'; Sansa is well; 'Remember what you mean to swear, and remember that the swearing is yours to do, no one else's. Whatever you choose, you are my son' | Ch. 006, exch. 0124 (A6) | 2 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding; Aemon's sight (kept out of every letter); her answer to the King (Mormont's reply flies day 89); her own letter to the King (still with Tyrion, due in King's Landing about day 100)
 
 ## Relationship to the PC
 
