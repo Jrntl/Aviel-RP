@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0115, 2026-12-02T18:39:30Z
-**Last saved exchange:** 115
+**Last checkpoint:** Exchange 0116, 2026-12-02T18:54:34Z
+**Last saved exchange:** 116
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 7th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 8th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 67
-- **Time of day:** night
+- **Campaign day:** 68
+- **Time of day:** afternoon
 
 ## Current Location
 
@@ -54,6 +54,8 @@
 (e) exch. 0111, 'in the morning nobody else remembered' (her loop-1 death) — it was night (cf. ch. 005 C23). Inventions for the dossier at chapter end: she swore her oath alone on the cliffs above the harbour at home, the night the light first answered her; Brask: 'it's never their fault… Put them down gentle and hate the one who did it'; her promise to Grenn (exch. 0111): not to say in the yard that she would make peace with the Others, only to 'people who have cloths'.
 
 (f) exch. 0112, Jon 'eleven years old' when he came at Theon — Theon came as ward when Jon was about twelve; (g) exch. 0112, 'seven hundred feet of air at his left shoulder' / 'Seven hundred feet' — Jon was about a third of the way up (two hundred-odd feet). Lay on Hands: a few points spent on Rast's hands (day 67).
+
+(h) exch. 0116, Jon: 'Bran's eleven' — Bran is fourteen (player flagged; correct). Precedent established in play (exch. 0116, under ruling R1): her new door found nothing to take away in Sefton's arm, a severed nerve twenty years old; she now knows it cannot mend Bran's back. Her letter to Bran (day 68, with Aemon) to go by raven.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 

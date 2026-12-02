@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0115, 2026-12-02T18:39:30Z
+- **Last checkpoint:** Exchange 0116, 2026-12-02T18:54:34Z
 - **Gaps:** none
 
 ---
@@ -1227,6 +1227,191 @@ Say **Continue** when you're ready. The scene is paused on the step, at the mome
 Say **Continue** to go back to the step.))
 
 <!-- /exchange 0115 -->
+
+#### Exchange 0116
+<!-- exchange: 116 | id: dfc244c9-d0ee-47ea-a1b0-b81436312e06 | kind: transcribed | label: jsonl-match | sha256: 4efda93fcffbac97607aca690c45f1574dbb48c1da7a1c6eb7f87f7759855d34 | time: 2026-12-02T18:40:36Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**JON**
+
+"Go," said Jon.
+
+He heard himself say it. It came out of him before he had decided anything, the way his arm had gone round her a moment before; and once it was out he found that he meant it, all the way down, and that meaning it felt like swallowing a stone.
+
+She turned and looked at him. Her face was still wet.
+
+"If it can," said Jon. "If there's any chance it can. Bran's eleven." He made himself keep his voice level. "He climbed everything. Every wall in Winterfell. Every tree in the godswood. He used to sit on the gargoyles on the First Keep and feed the crows. If there's any chance at all—" He stopped. "Go."
+
+She did not say anything. She only looked at him, a long time, in the lantern light, with something in her face he did not have a name for.
+
+Uncle Benjen lowered the lantern a little.
+
+"It's thirteen days to Winterfell," he said. "Down the kingsroad. Thirteen days with a good horse and a good escort, and the snows coming. The first of them might catch you on the road back, if you come back at all before spring." He said it the way he gave a report: flat, every fact in its place. "You'd need the Lord Commander's leave. He'll give it, I think, but he'll not like it. He's set you to teach his rangers. And he'll not send you alone, so he'll have to spare men to ride with you, and he's none to spare."
+
+"I know," said Aviel, very low.
+
+"And Luwin says the boy's back is broken through," said Uncle Benjen, more gently. "Not cracked. Broken. I saw him at Winterfell, girl, before the court left. I saw where it was." He paused. "You told me yourself, the morning after. You mended what you could and the rest wasn't there to mend."
+
+"I know," she said again.
+
+She sat on the step with her hands in her lap and her face turned to the lantern. Jon watched her think. He could see it, the way you see weather coming over a moor, all the things crossing her face one after another: Bran, and the road, and the Old Bear, and the rangers waiting in the yard to be told about the dead, and the snow. And him. He saw that too. Her eyes came to him and went away again, quickly, as if they had touched something hot.
+
+"Cook used to say," she said at last, slowly, "that you don't light the big oven for one loaf. Not until you know it draws." She wiped her face with the back of her hand. "It takes half a day to heat the big oven. And all that wood. And if the flue's blocked, you've wasted the wood and the day and you've still got no bread." She looked up at Uncle Benjen. "I don't *know* if the door can do it. I only know it took away the maester's dark. A dark isn't the same as a broken back." She swallowed. "I'll ask the maester. In the morning. He'll know what a broken back is, inside. He knows everything inside people. And then I'll know if I should light the oven."
+
+Uncle Benjen looked at her for a long moment. Then he nodded once, slowly, and Jon thought there was something almost like relief in his long face.
+
+"That's sense," he said. "That's good sense, girl." He rolled Robb's letter up again carefully and held it out to her. "Here. Keep it. Jeor won't want it back. It's more yours than his."
+
+She took it. She held it in both hands against her chest, the way she had held the wooden wolf he had carved for her at Winterfell.
+
+Uncle Benjen went back across the yard with his lantern. Jon watched it go, bobbing, small, until the door of the Lord Commander's tower swallowed it.
+
+Then it was only the two of them on the step again, and the candle burning down, and Ghost.
+
+"You said go," said Aviel.
+
+"I meant it."
+
+"I know you meant it." She turned the little curl of parchment over in her fingers. "That's why it was hard to hear." She did not look at him. "You'd let me go thirteen days away, for Bran. Even if I didn't come back until spring."
+
+"He's my brother."
+
+"I know." She was quiet. Then, very low: "I'd have gone. If you'd said don't. I'd still have gone. For Bran." She drew a breath. "But I'm glad you said go. Because then it's not something I did to you. It's something we did."
+
+Jon sat on the cold step and could not answer her at all.
+
+---
+
+**AEMON**
+
+"A broken back," said Maester Aemon, "is not a dark."
+
+He said it gently. He had been listening to her for a quarter of an hour: the letter, read aloud from the little curl of parchment she held in both hands as though it were made of glass; the boy waking; the light he had dreamed; *tell her thank you.* And then the door, the new door, and the oven that might not draw, and her small serious voice asking him what a broken back was, inside.
+
+He could see her now, in the grey morning light from the window, kneeling on his rug in front of his chair with her hands knotted together. He could see how hard she was trying not to hope. It was in the set of her small mouth, and the way she held her shoulders.
+
+"Tell me what you felt," he said. "When the door opened in me. When it took the dark away."
+
+She thought about it, gravely.
+
+"It was like a cloth," she said. "Over a table. A cloth that had been there so long it had— it had grown into the wood a bit. And the door took hold of the edge of it, and lifted. And under it, the table was still there. Your eyes were still there. They were only covered up."
+
+"Yes," said Aemon. "I think that's very nearly right." He leaned forward a little in his chair. "The milk in an old man's eyes is a clouding. It's laid over the eye like a skin on cold milk. The eye underneath is old and tired, but it's whole. Your door took the skin away, and there was something under it to see with."
+
+He held out his hand, and she took it at once, the way she always did, warm.
+
+"Now," he said. "Your back. Here." He turned her hand over and put two of his fingers on the inside of her wrist. "You feel that? Under the skin. The cords that go to your fingers. There's a cord like that, child, inside your back. Inside the bones of it, down the middle, like the marrow down the middle of a bone. Thick as your thumb. Every message from your head to your legs runs along it, the way a raven flies along the same road every time. When a back breaks badly, that cord is crushed, or torn through." He let go of her wrist. "Then the message from the head can't reach the legs. Not because something's laid over it. Because the road isn't there any more."
+
+She was very still.
+
+"Luwin is a good maester," said Aemon. "If Luwin says the boy's back is broken through, it is. And if it's broken through, then what lies between his head and his legs isn't a cloth on a table. It's a table that's been sawn in half."
+
+She looked at him. He watched it go into her, slowly, the way cold water goes into a cloth.
+
+"But I don't know," said Aemon. "Hear me. I don't know. I've never seen a door like yours. There's no book in the vaults below us that tells of one. It may be that it can do things I can't imagine. I am only telling you what's inside a back. I can't tell you what's inside you."
+
+"Then how do I know," she said, very low, "whether to light the oven?"
+
+Aemon was quiet for a moment. He looked past her, out of the window, at the grey morning, where a thin fall of snow had begun to drift down past the glass. The first he had seen in sixty-five years. He had not told anyone. He had sat here at dawn and watched it come down.
+
+"You find a loaf," he said, "that's the same as the one you want to bake. A smaller loaf. And you try the oven on that." He turned back to her. "There's a man in this castle called Sefton. One of Bowen Marsh's stewards; he keeps the stores. Twenty years ago, before he took the black, a wildling's axe caught him in the shoulder at the Shadow Tower. Down through here." He touched his own shoulder, where the neck met it. "It cut through the cords that go to his arm. The arm's been dead ever since. Hangs at his side like a sleeve. He feels nothing in it and moves nothing in it." He paused. "It is not a broken back. But it's the same kind of thing. A road that isn't there any more."
+
+He watched her face.
+
+"If your door can mend Sefton's arm," said Maester Aemon, "it may be able to mend the boy. And if it can't—"
+
+"Then it can't mend Bran," said Aviel.
+
+"Then I think it can't," said Aemon. "Yes."
+
+---
+
+**AVIEL**
+
+Sefton was an old man, older than Uncle Benjen, with a grey beard cut short and a long patient face like a horse's. He came up the maester's stair at noon because Clydas asked him to, and stood in the doorway of the round room with his good hand holding his dead one by the wrist, the way a man carries a bundle. He looked at the maester, and at her, and at the maester's eyes, which were looking back at him. Then he looked at her again.
+
+"Clydas says you want to try your light on my arm," he said. His voice was slow and dry. "Like the maester's eyes."
+
+"If you'll let me," said Aviel. "Please. I don't know if it'll work. I want to know whether it can mend a thing like your arm. Because there's a boy at Winterfell whose back is broken, and if it can mend yours, it might mend his, and if it can't—" Her voice caught. She made it go on. "Then I'll know. Either way you'll be helping me. And it won't hurt. I promise."
+
+Sefton looked at her for a long moment with his long patient face. Then he came and sat on the stool by the fire, and held out his dead arm across his knee, by the wrist, with his good hand.
+
+"Never expected it back, girl," he said. "Twenty years. Lost the use of it at the Shadow Tower, and I've not missed it as much as you'd think. Learned to do my tallies left-handed." He looked down at it. "But try. If it helps the boy."
+
+She knelt down in front of him. She took the dead arm in both her hands. It was cool, and heavy, and the muscles in it had wasted away so that the skin hung loose on the bone; but it was whole. Whole to look at. It looked like an arm. That was what made her want to cry, before she had even started. It *looked* like an arm.
+
+She put one hand flat on his shoulder, where the maester had shown her, where the old scar was, a long white seam under his shirt that she could feel through the wool. She put the other on his wrist.
+
+She shut her eyes. She went down into her light, past all the rooms she knew, to the new door. She put her hand on it. She opened it.
+
+The light came up out of her and into him, rose and gold, down through his shoulder and along the dead arm. She felt it go. She went with it, the way she always did, feeling for the thing that was wrong, the cloth over the table.
+
+There was no cloth.
+
+She felt along the old scar inside him, along the place where the axe had gone through. She felt the light go into it, and look, and look, the way you put your hand into a cupboard in the dark for the salt and keep feeling along the shelf for it. There was nothing laid over anything. Nothing that had got in and shouldn't be there. Nothing to take hold of and lift. There was only a place where something had been once, a long time ago, and wasn't. Like reaching for the shelf and finding the shelf itself was gone.
+
+The door had nothing to take away. It stood open in her, and the light went through it, and came back with its hands empty.
+
+She held on longer than she needed to. She knew it. She held on until her own hands were shaking and the light was flickering in her palms like a candle in a draught, because she could not bear to let go; because as long as she held on, she didn't have to know. Then the maester's voice said, very gently, from his chair, "Child." And she let go.
+
+She opened her eyes.
+
+Sefton's arm lay across his knee where it had been. Dead. Cool. A little pink, where her light had been, as if it had been in the sun. That was all.
+
+Sefton looked down at it. He moved his good hand off the wrist, and the dead hand slid off his knee and hung at his side like a sleeve, exactly as it had for twenty years.
+
+"Well," he said quietly. "Thank you for trying, girl."
+
+She could not say anything. She nodded. She stayed kneeling on the rug, and Sefton got up, slowly, and touched her shoulder once with his good hand, awkwardly, and went out. She heard him going down the stair, step by step, slow.
+
+She knelt there and looked at the empty stool.
+
+*A table that's been sawn in half.*
+
+Bran on the gargoyles of the First Keep, feeding the crows. Bran telling her his secret on the battlements, the day before the court came: *I'm going to climb the broken tower, all the way to the top, nobody's ever done it.* Bran falling, and her running, and her hands on him in the weeds at the foot of the tower with the light pouring out of her until there was nothing left. *Not his back. I didn't have enough.* She had thought, all this time, somewhere very deep where she didn't look at it, that it was only that she hadn't had *enough*. That if she had had more light, or a stronger light, or a different light—
+
+It wasn't enough she hadn't had. It was the shelf.
+
+She started to cry.
+
+She did not try to stop. She knelt on the maester's rug with her face in her hands and wept for Bran, for his legs and the trees in the godswood and the gargoyles and the crows, and for Sefton's arm, and for the shelf that wasn't there. After a while she felt the maester's hand come down on her head, light and dry as a leaf, and stay there.
+
+He did not say anything. He did not tell her it was not her fault, or that she had done all anyone could, or any of the things people say. He only sat in his chair with his hand on her head and let her cry. She was glad. She did not think she could have borne it if he had said any of those things.
+
+It was a long time before she stopped. She thought it was probably more than half an hour. She did not think the maester was counting.
+
+When she lifted her head at last, her face was hot and stiff, and her eyes ached, and outside the window the snow was still coming down, thin and slow and grey.
+
+"I won't light the oven," she said. Her voice was a croak.
+
+"No," said the maester.
+
+She sat back on her heels. She looked at the curl of parchment on the floor beside her, where she had put it down. Robb's letter. *He says to tell her thank you.*
+
+"Maester," she said. "Will you help me write to him? To Bran. I can do the letters. Tyrion taught me. But I spell them wrong, and I want it to be right."
+
+The old man looked down at her with his clear old eyes. Something in his face moved.
+
+"What will you say?" he asked.
+
+Aviel thought about it. She thought about it the way she thought about everything, carefully, as if it deserved a proper answer.
+
+"I'll say thank you for saying thank you," she said. "And I'll say I'm sorry about his legs. And I'll say he should get a horse. A good one, a gentle one. Because there was a man at home in the Lower City who lost both his legs to a cart, and he had a saddle made with a back on it, and straps, and he rode everywhere after. Faster than anybody." She wiped her nose on her sleeve. "And I'll tell him about the snow from the top of the Wall. Because he likes high places. And I'll say he should still climb. Just differently."
+
+Maester Aemon looked at her for a long moment.
+
+Then he reached for the pen and the inkpot on the table beside his chair, and a clean sheet of parchment, and held them out to her.
+
+"Begin," he said. "And I'll tell you how wrong you are."
+
+<!-- /exchange 0116 -->
+
+<!-- session resumed at 2026-12-02T18:53:56Z | marker-id: resume:a0f893f8-e10a-43e6-b624-d54351daa4cf | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

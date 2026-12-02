@@ -68,6 +68,7 @@ Wry, direct.
 | Knows | Day 66 after the lesson: told her if a man asks that again, send him to him — 'It wasn't a question… Some ask it so everyone else will hear it asked'; of Morrec: 'I don't think he was angry at all. That's what I didn't like' | Ch. 006, exch. 0111 | 2 |
 | Knows | Robb's raven (Luwin's hand), arrived dusk day 67: Mormont's letter sent on to Lord Eddard; Winterfell will send what men and grain it can spare before the snows; 'My brother Bran woke four mornings past… He is himself. He remembers nothing of his fall. His legs are dead, and Maester Luwin says they will stay so… He asks for Jon… and for the lady with the light… a light under him, rose and gold, so he wasn't afraid… tell her thank you' | Ch. 006, exch. 0113 | 2 |
 | Knows | Night 67: brought the letter to the step and read it to her and Jon; she wept; she said her 'new door', which took away Aemon's dark, might reach Bran's legs | Ch. 006, exch. 0113 | 2 |
+| Knows | Night 67: counselled her (thirteen days; snows; Mormont's leave and an escort; Bran's back broken through, as he saw at Winterfell); she will ask the maester first; gave her Robb's letter to keep | Ch. 006, exch. 0116 | 2 |
 
 ## Relationship to the PC
 
