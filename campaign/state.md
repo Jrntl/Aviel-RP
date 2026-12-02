@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0116, 2026-12-02T18:54:34Z
-**Last saved exchange:** 116
+**Last checkpoint:** Exchange 0117, 2026-12-02T18:57:20Z
+**Last saved exchange:** 117
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -56,6 +56,8 @@
 (f) exch. 0112, Jon 'eleven years old' when he came at Theon — Theon came as ward when Jon was about twelve; (g) exch. 0112, 'seven hundred feet of air at his left shoulder' / 'Seven hundred feet' — Jon was about a third of the way up (two hundred-odd feet). Lay on Hands: a few points spent on Rast's hands (day 67).
 
 (h) exch. 0116, Jon: 'Bran's eleven' — Bran is fourteen (player flagged; correct). Precedent established in play (exch. 0116, under ruling R1): her new door found nothing to take away in Sefton's arm, a severed nerve twenty years old; she now knows it cannot mend Bran's back. Her letter to Bran (day 68, with Aemon) to go by raven.
+
+**Player rulings (OOC exch. 0117–0118):** she stays a full paladin (no multiclass; no story boon or open question for regrowth). Pacing feedback: 'the story is starting to drag a little' — move faster: fewer quiet beats per turn, time skips to the next major development.
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 

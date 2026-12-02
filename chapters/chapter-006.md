@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0116, 2026-12-02T18:54:34Z
+- **Last checkpoint:** Exchange 0117, 2026-12-02T18:57:20Z
 - **Gaps:** none
 
 ---
@@ -1412,6 +1412,42 @@ Then he reached for the pen and the inkpot on the table beside his chair, and a 
 <!-- /exchange 0116 -->
 
 <!-- session resumed at 2026-12-02T18:53:56Z | marker-id: resume:a0f893f8-e10a-43e6-b624-d54351daa4cf | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0117
+<!-- exchange: 117 | id: c91c899d-90bd-4513-a5eb-bed210e5df70 | kind: ooc | label: captured | sha256: 88d425c1860cbf5731e11c68b8acbdba340bfe00c9302a7bf05a10cd50081c78 | time: 2026-12-02T18:55:00Z -->
+
+**Player:**
+
+> ((Bran is 14
+>
+> Would there be a way for her to get the regeneration spell? Multi class or somethin? Or a different way?))
+
+**GM:**
+
+((OOC: **Bran is fourteen.** You're right. Jon's "Bran's eleven" is logged to be corrected at chapter end.
+
+**Can she get *regenerate*?** Not soon by the rules, but there are paths.
+
+**By the rules (5e):**
+- ***Regenerate*** is a 7th-level spell on the cleric, druid and bard lists. Paladins never get it. Their spells stop at 5th level, at paladin 17. The best a paladin gets is *greater restoration*, and that doesn't regrow anything either.
+- **Multiclassing** works by each class's own level. To prepare a 7th-level spell she would need **13 levels** in the second class, which makes her character level 18.
+  - **Cleric and druid are closed to her.** Both need Wisdom 13, and she has 11.
+  - **Bard is open** (it needs Charisma 13, and she has 18). It also fits her: the singer, the harp, Hearth and Song.
+  - The catch is time. At our slow milestone pace (levels 4 and 5 took two chapters each), bard 13 is years of play away.
+- **A *regenerate* scroll doesn't help.** She can't read it unless the spell is on her class list.
+- **Nothing in Westeros works like a *wish* or a cleric's *divine intervention*.**
+
+**By the story:**
+- **A boon from a power in this world**, earned in play: something old enough to mend what's gone, found and bargained with. It would fit how magic works in these books, where nothing comes free. I won't say which powers exist or whether any would agree; she'd have to find out in play. If you want it, we'd set it up as a house rule, like *proof against ice and fire*: what it does, and that it's earned in the story rather than given.
+- **A new milestone feature,** a special reward at a turning point. It's a weaker fit, because it skips the search.
+
+**One thing worth weighing:** in the books, Bran's broken legs are bound up with where his story goes. Mending them would be a huge change. That's allowed, but it's a big one, and the world would react.
+
+**My recommendation:** put a new **open question** in the dossier: *"Can anything in this world mend what is gone, such as Bran's back?"* and let her look for the answer in play. You could also start her on **bard levels at future milestones**, if you like that for her as a person. That's a slow path to *regenerate* that suits who she is, but don't count on it for Bran any time soon.
+
+Tell me which you'd like (the open question, bard levels, a house rule, or none) and I'll record it. Then say **Continue**.))
+
+<!-- /exchange 0117 -->
 
 ---
 
