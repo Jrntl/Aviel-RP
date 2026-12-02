@@ -97,6 +97,13 @@
 | Mother Rook: half blind twenty winters; the last of her clan to speak the true tongue (nobody else for a hundred years). Gerta's band: the cold came on them nine days before day 61; Lida's baby is a girl; they went west | Ch. 005 (0091) | |
 | The brothers call her "the Maiden come down out of the glass", "the Maiden" | Ch. 003, 005 | |
 | Jon serves a fortnight chipping ice off the Wall stair from day 56 (about to day 70); Rast's sentence ends day 66 | Ch. 005 (0092; A5) | |
+| Turn and turn about: from night 64 Grenn and Jon take alternate nights at the foot of the maester's stair (Grenn the even nights) | Ch. 006 (0107–0123) | |
+| Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she teaches the rangers weekly about the dead (burn your own dead), Benjen beside her | Ch. 006 (0109–0110) | |
+| The maester's storeroom at the foot of his stair is unlocked; jars labelled in Clydas's hand; sweetsleep on the third shelf ('a pinch… three pinches stops his heart'); on day 87 the jar was left a third full | Ch. 006 (0123) | `locations/castle-black.md` |
+| Samwell Tarly reached Castle Black about day 75; from about day 78 he reads to Aemon each evening and teaches her letters | Ch. 006 (0119, 0123) | |
+| Morrec: a sallow, broken-nosed builder from Oldtown, a convict and a forger; one of Thorne's door-end men; Rast wagered three stags with him on the maester's stair (ch. 003) | Ch. 006 (0110, 0112, 0123; A5) | |
+| Sefton: an old steward under Bowen Marsh with an arm dead twenty years from a wildling axe at the Shadow Tower | Ch. 006 (0116) | |
+| King Robert commands two hundred men for the Wall before the year's end (from the dungeons and the lords); offered her a Red Keep kitchen and a hundred more men if she came south; she refused (day 88) and asked for the hundred anyway, for honey cakes every Midwinter | Ch. 006 (0119, 0123) | |
 
 ## Divergences from Book Canon
 
@@ -113,6 +120,8 @@
 | Radiant energy and wights | Fire (and dragonglass, Valyrian steel) are the known ways to destroy wights; there is no radiant power in Westeros | Radiant energy, which comes only from outside Westeros (the PC), is especially effective against wights, which count as undead; the Others are not undead and take radiant damage only as ordinary damage. Westerosi lore is unchanged: nobody in Westeros knows this | Player decision (OOC), 2026-11-30 | 001 |
 | Maester Aemon's sight | Blind until his death (AFFC) | Sees again, dimly at a distance, from night 63–64 (298 AC) | Her *lesser restoration* (ruling R1, ch. 005) | 005 |
 | The Watch's word to the King | Mormont writes for men; no witness of the dead until the wights at Castle Black | Mormont's letter of day 63 bears first-hand witness of twenty dead burned and an Other's parley, signed by Benjen, six rangers and Aviel | Benjen's ranging lived (loop 2) | 005 |
+| Men for the Wall | Robert ignores the Watch's pleas | Robert commands two hundred men for the Wall (Ned's urging; her name on Mormont's letter) | Mormont's witnessed letter; Robert's fondness for her | 006 |
+| Samwell Tarly and Maester Aemon | Sam becomes Aemon's steward after his vows, through Jon | Sam reads to Aemon from about day 78, through her | She befriended him on his first night | 006 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
 
@@ -144,6 +153,14 @@
 | the side of smoked bacon came from her bag and went to the wildlings with the honey, bread, apples and cheese. | ch. 005 (0091; slip 43) | — | 2026-12-02 | Adopted | A7 |
 | Benjen at Winterfell when Ned came home from the war is campaign extrapolation (the books are silent). | ch. 005 (0094; slip 44) | — | 2026-12-02 | Adopted | A8 |
 | "Daughter of the morning" stands: Mother Rook means her colouring. | ch. 005 (0091; slip 45) | — | 2026-12-02 | Adopted | A9 |
+| her "Why would I promise it anything?… I wouldn't promise it a cup of water" was an untrue outburst in the yard, thinking of the barefoot boy; she took it back to Grenn (0111) and Jon (0113). She does not hate the Others. | ch. 006 (0110, slip d) | — | 2026-12-02 | Adopted | A1 |
+| Tyrion told her and Jon by a fire on the road north (days 40–53, off-page): "my sister is not kind". | ch. 006 (0119, 0123, 0124, slip k) | — | 2026-12-02 | Adopted | A2 |
+| Mormont showed her his wall map of the Wall's castles on her first night (day 53, off-page) and named the empty ones (Greyguard, Stonedoor). | ch. 006 (0119, item 23) | — | 2026-12-02 | Adopted | A3 |
+| she told Benjen the morning after Bran's fall (day 34, off-page) that she mended what she could and the rest was not there to mend. | ch. 006 (0116, item 24) | — | 2026-12-02 | Adopted | A4 |
+| Morrec can read: a forger sent from Oldtown; so he found the sweetsleep among Clydas's labels. | ch. 006 (0123, backfill) | — | 2026-12-02 | Adopted | A5 |
+| Ned's letter to Jon rests on a raven Benjen sent south about day 78. | ch. 006 (0124, item 26) | — | 2026-12-02 | Adopted | A6 |
+| her letter to Bran was begun on day 68 and copied fair and sent on day 70. | ch. 006 (0119, item 25) | — | 2026-12-02 | Adopted | A7 |
+| Mormont likely heard her sing (his shutter opened). | ch. 006 (0109, backfill) | — | 2026-12-02 | Adopted | A8 |
 
 ## Retcons
 
@@ -233,6 +250,41 @@
 | 2026-12-02 | 005 | C33 (0091): "seven men behind him" and "seven rangers" read **six**; "free folk all of them" reads **"free folk all but one of them"** (Waymar Royce). | Chapter-end check; player ruled correct |
 | 2026-12-02 | 005 | C34 (0096): Jon's "A girl who couldn't read the letters of it yet" reads **"A girl who could only just write the letters of it"**. | Chapter-end check; player ruled correct |
 | 2026-12-02 | 005 | C35 (0094): Aemon "had stopped eating again" reads **"had stopped eating"** (the earlier time was in the erased loop). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C1 (0109, slip a): Mormont's "four days ago" (the kiss) reads **"two days ago"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C2 (0109, slip b): "the hall at noon two days ago, with men standing off the benches as she came in" reads **"the hall at supper the day before, with men standing off the benches as she came in"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C3 (0109, slip c): "nine—ten days ago, the night she swore" reads **"eleven days ago, the night she swore"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C4 (0111, slips e and 9): "in the morning nobody else remembered, when the cold was coming up into her from the ground and she couldn't feel her hands" reads **"on the night nobody else remembered, when her blood was going out of her into the snow and her fingers would not reach the little wolf at her belt"** (she is proof against cold). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C5 (0112, slip f): Jon "eleven years old" reads **"twelve years old"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C6 (0112, slip g): "seven hundred feet of air at his left shoulder" and "Seven hundred feet." read **two hundred feet**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C7 (0116, slip h): "Bran's eleven" reads **"Bran's fourteen"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C8 (0119, slip i): "But the queen sent me a cake once. Before. With her own hands." reads **"But the queen was nice to me once. Before. When I took her the cakes. She asked me to be her cook, too."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C9 (0119, slips j and 10c): Mormont's memory "two moons gone… my sister hanged a maid, my lord. For far less than this girl has done" reads **"not six weeks gone… saying in that dry voice, my sister would have her dead inside a moon"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C10 (0123, slip l): Strike "and once, the day Sam arrived, leaning against the armoury wall while the girl stood on a mounting block and told the rangers how to burn the dead" (that lesson was before Sam came). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C11 (0119, item 1): The King and the Hand answer Mormont's letter with her name on it, not her own (still with Tyrion). Ned: **"The King has read your letter, and the girl's name on it."** Robert: **"The Lord Commander's letter came, with your name at the bottom of it. Ned read it out to the whole council…"**; **"You'll have your men. Two hundred. Ned will see to it. The Old Bear wants a thousand; he always does. Two hundred is what a king can send…"** ("My knee is better" stands.) | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C12 (0113, item 3): Robb's "My brother Bran woke four mornings past" reads **"My brother Bran woke this morning"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C13 (0109, 0111, item 4): Brask's crypts: **"in the old crypts under the Outer City, he took me down with them. Twice."** and **"the crypts under the Outer City"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C14 (0119, item 5): "Grenn told her, two nights later, on his own night" reads **"Grenn told her the next night, on his own night"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C15 (0109, item 6a): "She knew what Jon's face did when he was lying… found an empty shelf." reads **"But he had said it. Jon didn't say things he didn't mean; he never had. So it was true. He didn't know."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C16 (0112, item 6b): Strike "Something hard, and something frightened… held out a hand." and "She thought later that perhaps he could not; perhaps he did not know how." "she thought, looking at it, that it was the face of a person who has been carrying something heavy… where to put his arms" reads **"she did not know what it meant. She hoped it meant they didn't hurt any more."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C17 (0116, item 6c): Strike "That's why it was hard to hear." "But I'm glad you said go. Because then it's not something I did to you. It's something we did." reads **"But I'm glad you said go." She went pink to the ears and looked at the parchment, not at him.** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C18 (0123, item 6d): "She knew that face… how heavy it was." reads **"She had seen that face on the landing of the Wall stair, when she asked whether she would have to go away. She had not known what it meant then, either."**; "He would say go now… So she didn't ask him." reads **"If she asked him, he might say go again, and mean it. She did not want to hear him say it. So she didn't ask him."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C19 (0110, item 7): "I think maybe nobody had talked to it in a long time. Properly. Like a person… And it didn't know what to do about that." reads **"It said nobody had spoken its voice since the singers in the trees. And I did, because Cook said you always answer people properly. Maybe that's why."** (cf. ch. 004 C7, ch. 005 C18). | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C20 (0124, items 10a and k): Jon's memory of "what the dwarf had said at the Old Bear's supper… my sister hanged a maid, my lord" reads **"what the dwarf had said by the fire on the road north, with his cup in his small hand: my sister is not kind"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C21 (0124, item 10b): "the way she said it needs onion" reads **"the way she said I brought soup"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C22 (0107, item 11): "She braided her hair properly… tight and neat the way Cook liked it, so nothing could fall in the soup, and tied the faded blue kerchief over it" reads **"She braided her hair as well as it would braid, which was not well, and tied the faded blue kerchief tight over it the way Cook liked, so nothing could fall in the soup"**; Grenn's "her hair braided tight under a blue kerchief" reads **"her hair in a braid already coming loose under a blue kerchief"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C23 (0107, item 12): "She looked at the maester's door on her way past and heard him snoring" reads **"She went up the last turn of the stair to the maester's door first, and heard him snoring"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C24 (0110, item 13): Rast's "four days ago. Halfway up" reads **"three days ago. Two hundred feet up"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C25 (0116, item 14): Bran's secret reads **"Bran telling her his secret on the kitchen step, the night before the hunt, with a honey cake in his fist: I'm going to climb. The broken tower. You can see the whole wolfswood from the top."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C26 (0112, item 15): "in eight days of chipping" reads **"in eleven days of chipping"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C27 (0111, item 16): Grenn's "the voice she'd used last night" reads **"the voice she'd used two nights ago, his first night on the step"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C28 (0119, item 17): "That's another three for every mile." reads **"That's another one for every mile."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C29 (0113, item 18): "since the second night at Castle Black" reads **"since the first night at Castle Black"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C30 (0110, item 19): "saying conium, conium, conium" reads **"saying the High Valyrian word for it under her breath, three times"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C31 (0119, item 20): "the black cells under the Lord Commander's tower" reads **"the ice cells"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C32 (0123, 0124, item 21): "from the far end of the barracks" reads **"from the door end of the barracks"**; "toward the far end. The door end." reads **"along the dark pallets nearest him, by the door. The door end."** | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C33 (0109, 0111, item 22a): "Somewhere on top of the Wall… Jon could hear the crunch of the gravel stop." reads **"High on the Wall, the lantern of a brother walking his round stopped moving."**; strike 0111's "Somewhere on top of the Wall a brother walking his round stopped, and started again." | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C34 (0109, item 22b): "where the moon was coming up over the top of the Wall" reads **"where the moonlight lay on the frozen mud"**. | Chapter-end check; player ruled correct |
+| 2026-12-02 | 006 | C35 (0108, 0112, 0119, 0123, 0124, item 25): "three people she trusted" reads **"three people"**; "I will look after him. I promise." reads **"Look after him," Lady Stark had said; and she had said, "I will, my lady. I promise."**; "The twelve mosses" reads **"The twelve herbs"**; "the smithy on the Wide at home, where the chandler had sold her the rope" reads **"the smithy on the Wide at home, by the chandler's where she bought her rope"**; "Grenn brought me your cloak back" reads **"Grenn brought the cloak back"**; Jon sat "until the bell rang for supper" reads **"until the bell rang for dinner"**. | Chapter-end check; player ruled correct |
 
 ## Unresolved Canon Questions
 
