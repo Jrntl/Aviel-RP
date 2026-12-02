@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0114, 2026-12-02T18:37:52Z
+- **Last checkpoint:** Exchange 0115, 2026-12-02T18:39:30Z
 - **Gaps:** none
 
 ---
@@ -1198,6 +1198,35 @@ Away from him.
 Say **Continue** when you're ready. The scene is paused on the step, at the moment she realises the new door might reach Bran.))
 
 <!-- /exchange 0114 -->
+
+#### Exchange 0115
+<!-- exchange: 115 | id: acc60980-b73c-4888-9bd1-28fb02fe0f75 | kind: ooc | label: captured | sha256: 40689a4504fd9bf152ea8ddffe218d8185ccef620bfda389569467a1f626c7bf | time: 2026-12-02T18:38:04Z -->
+
+**Player:**
+
+> ((Did the catspaw attack on Bran happened?))
+
+**GM:**
+
+((OOC: **Not as in the books.** It was replaced by an earlier attack, and Aviel was there for it (chapter 002).
+
+- **What happened instead:** in the books, the catspaw comes about a week after the court leaves, with a Valyrian steel dagger, and Summer saves Catelyn. Here, Cersei hired a Myrish sellsword from the camp, **Sarro**. He came on the **night of day 35**, while the court was still at Winterfell. He set fire to the library tower to pull the guards away, then went into Bran's room to kill both Bran and Aviel.
+- **How it ended:** she put him down with *sleep* and he was taken alive.
+- **The aftermath:**
+  - Sarro confessed to Ned and Catelyn: a maid in grey silk with a lion on it, and fifty dragons.
+  - That night Cersei had Ser Meryn Trant strangle her maid Senelle and hang her to look like suicide.
+  - Robert ruled in public that the maid acted alone, but turned cold to Cersei in private.
+  - Ned beheaded Sarro.
+  - Before he died, Sarro told Aviel "Watch the lion". She half believes it.
+
+**The knock-on effects:**
+- **No dagger and no wound to Catelyn,** and no second attempt after the court left. So Catelyn never rode south, and **Tyrion was never arrested at the inn**. That's why he could ride south freely with her letter.
+- **The Lannister–Stark war's trigger is much weaker for now.** It still could come, through Ned's own investigation in King's Landing.
+- **Bran's waking** (day 65) is the point where I'll look again at whether Catelyn does anything. As things stand there's still no dagger and nothing new to send her south.
+
+Say **Continue** to go back to the step.))
+
+<!-- /exchange 0115 -->
 
 ---
 
