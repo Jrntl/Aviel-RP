@@ -13,8 +13,8 @@ Big, slow, loyal (canon)
 
 ## Motivations
 
-- **Current agenda:** Keep his ears open; report to Noye, not Jon; take turns with Jon at the foot of the maester's stair, every other night ('his own idea').
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Turns on her stair; wants to be a ranger like Othor; will tell Noye of Morrec and the sweetsleep at first light day 90; protects Sam.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 

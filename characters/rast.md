@@ -9,8 +9,8 @@
 
 ## Motivations
 
-- **Current agenda:** On the Wall chipping ice until day 66; Thorne's man for the stair; Noye means to put him on the bellows.
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** The forge bellows until about day 96; eats her bread every noon and says nothing; Morrec's wager partner; Thorne's man, or not — unsettled since she healed his hands.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 

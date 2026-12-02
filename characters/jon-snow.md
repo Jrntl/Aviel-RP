@@ -26,8 +26,8 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** Training under Thorne; chipping ice off the Wall stair until about day 70 (caught on the Wall at night looking for the ranging); keeps watch at the foot of the maester's stair at night (now alternating with Grenn, by Noye's design); in love with her before the whole Watch; the vows 'before another year is out' (Aemon) — he answered 'Yes, Maester', but they no longer sound the same to him.
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Back in Thorne's yard since day 70; protects Sam with Grenn and Pyp; checked Thorne before the yard on day 82 (lasting enmity now); alternates nights on her stair with Grenn; has Father's letter ('the swearing is yours to do'); she stays — the vows within the year, harder than ever.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Loyalties and Allegiances
 

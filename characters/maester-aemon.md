@@ -15,8 +15,8 @@ Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 
 
 ## Motivations
 
-- **Current agenda:** Shelter her; resume her Healer lessons after two nights in a bed; keep her tongues and his own healing out of every letter south; see what he can while he can; decide what to say to Jon before the vows (he thinks of Egg).
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Her Healer lessons (about half done by day 89); Sam reads to him each evening and teaches her letters; keep his sight and her gifts out of letters south.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 

@@ -23,8 +23,8 @@ Wry, direct.
 
 ## Motivations
 
-- **Current agenda:** Rest his rangers; press Mormont on what an Other at the Wall means (more men, the Great Ranging's question); keep his eye on Jon and on her; he cannot see the end of this one ('He'll swear the oath… And then what?').
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Stand beside her at the rangers' lessons; press Mormont on the dead and the men to come; watch Jon and her.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 

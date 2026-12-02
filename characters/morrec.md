@@ -18,8 +18,8 @@ Mild-voiced, sly; asks questions instead of making accusations.
 
 ## Motivations
 
-- **Current agenda:** Spread Thorne's question: what did she promise the Others?
-- **Agenda last updated:** Ch 006, day 66
+- **Current agenda:** Desert north before the snows close the woods, and take her with him drugged with the stolen sweetsleep, 'to her friends beyond the Wall' (Thorne's hint); silence Sam ('fat lads fall down stairs').
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 

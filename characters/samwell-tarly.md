@@ -18,7 +18,8 @@ Book Sam: frightened, bookish, kind, self-confessed craven.
 
 ## Motivations
 
-- **Current agenda:** survive Thorne's yard; per book canon.
+- **Current agenda:** Survive Thorne's yard; read to Aemon each evening and teach her letters; terrified of Morrec, but he told her and Grenn on night 89.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 

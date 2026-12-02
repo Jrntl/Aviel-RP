@@ -14,8 +14,8 @@ Big, old, bald, bearded; a talking raven on his shoulder (canon)
 
 ## Motivations
 
-- **Current agenda:** His letters of the dead and an Other fly to Winterfell and the King (day 64), her name under his; keep Aemon's sight out of every letter (agreed); the hanging law; men from the King; Rast to Noye's bellows if Noye asks; think later about the bastard's oath.
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Write the King her answer (she stays; send the hundred anyway); receive the two hundred men before the year's end; her lessons for the rangers; the hanging law; Noye's word about the door end; watch Thorne.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 

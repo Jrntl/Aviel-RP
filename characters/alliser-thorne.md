@@ -14,8 +14,8 @@ Lean, hard, sour (canon)
 
 ## Motivations
 
-- **Current agenda:** Break Jon Snow; turn the Watch against her: the resentment play failed with Aemon's sight, so now the question 'what did she promise the Others?' through his two talkers; Rast down from the Wall day 66.
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Break Jon Snow, who checked him before the yard (day 82); torment Sam; and, through Morrec, be rid of her without touching her (GM-only plot 'The deserter's bargain'), now that she has refused the King.
+- **Agenda last updated:** Ch 006 end, day 89
 
 ## Knowledge
 
