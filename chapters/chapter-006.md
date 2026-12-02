@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0121, 2026-12-02T20:09:55Z
+- **Last checkpoint:** Exchange 0122, 2026-12-02T20:11:33Z
 - **Gaps:** none
 
 ---
@@ -1688,6 +1688,25 @@ Then it goes back to the solar and her answer to the King.
 Say **Continue** when you're ready.))
 
 <!-- /exchange 0121 -->
+
+#### Exchange 0122
+<!-- exchange: 122 | id: 2155c4cd-7c84-4079-8ef9-364c24e3a5fc | kind: ooc | label: captured | sha256: a60759c68396729fa3a267b4683498cf94a2c4773eba05af41902b3577b2b82a | time: 2026-12-02T20:10:37Z -->
+
+**Player:**
+
+> ((I also think that it would be nice if it results in ine of her deaths. Maybe after she conquers it, she wouldn't want to stay at the wall. But also, she is stubborn and she would miss Jon too much. Conflicting feelings))
+
+**GM:**
+
+((OOC: Noted, with one honest limit: **I won't decide her death in advance. The dice will.** Thorne's plan will put her in danger that can really kill her: a drugged girl carried north of the Wall at night, by men with nothing to lose. Every uncertain step will be rolled openly, and the rolls will stand. If she dies, it'll be written in full, with an aftermath, as before. If she gets out of it alive, that stands too.
+
+I've recorded your note about what comes after, whether that comes through a death or just a very near thing. Once she has come through this, she won't want to stay at the Wall any more. But she's stubborn, and she'd miss Jon too much to leave him. Both feelings at once.
+
+**One technical point:** where she would wake after a death is GM-only, and it's set in advance, as the rules require. That's done.
+
+Say **Continue** and the next turn opens with Sam.))
+
+<!-- /exchange 0122 -->
 
 ---
 
