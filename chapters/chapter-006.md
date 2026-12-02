@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0117, 2026-12-02T18:57:20Z
+- **Last checkpoint:** Exchange 0118, 2026-12-02T19:09:20Z
 - **Gaps:** none
 
 ---
@@ -1448,6 +1448,39 @@ Then he reached for the pen and the inkpot on the table beside his chair, and a 
 Tell me which you'd like (the open question, bard levels, a house rule, or none) and I'll record it. Then say **Continue**.))
 
 <!-- /exchange 0117 -->
+
+#### Exchange 0118
+<!-- exchange: 118 | id: a7051d2e-e181-418a-9697-c1cad2cfd4e0 | kind: ooc | label: captured | sha256: 655d45f186fe2e2e6ae1177f5b2740a496f3fe6130664cf41fe9a76a8db65cad | time: 2026-12-02T18:57:31Z -->
+
+**Player:**
+
+> ((No, keep her as a full paladin then.
+>
+> The story is starting to drag a little))
+
+**GM:**
+
+((OOC: Understood. She stays a full paladin, and I've recorded that.
+
+You're right about the pacing. Since the return we've had a run of quiet, close scenes: the bench, the step, the stair landing, the forge, Sefton. Each one was fine alone, but together they've stalled the story. From now on I'll put more events into each turn and skip time when nothing major is happening.
+
+**My proposal: a time skip of about two to three weeks, to around day 85–90.** I'll roll on the skip table openly. The routine goes by in summary:
+- the bread and the rangers' lessons;
+- her nights talking with Grenn;
+- Jon's last days chipping ice;
+- Sam arriving at the Wall.
+
+The skip stops at the first major event. Three threads are building, and one of them should lead:
+
+- **(a) Thorne makes his move.** Jon is back in Thorne's practice yard, and Rast is out of the forge. The talk about "whose she is" turns into something done, not just said.
+- **(b) The King answers.** Mormont's letter, with her name on it, reaches Robert. A royal raven comes back with men, and with something for her. The queen sees her name again.
+- **(c) Beyond the Wall answers.** Her story has reached the free folk's gathering in the Frostfangs. Someone comes to the Wall asking for "the morning-haired woman who speaks the true tongue".
+
+**My recommendation:** **(b)** as the main event, with **(a)** coming to a head on the way. Pick a letter, combine them, change the skip's length, or just say **Continue** and I'll go with my recommendation.))
+
+<!-- /exchange 0118 -->
+
+<!-- session resumed at 2026-12-02T19:09:15Z | marker-id: resume:8935ce64-e6e9-4953-9a58-2dd48196dde6 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
