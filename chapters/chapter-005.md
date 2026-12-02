@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0093, 2026-12-02T01:02:55Z
+- **Last checkpoint:** Exchange 0094, 2026-12-02T01:21:55Z
 - **Gaps:** none
 
 ---
@@ -760,6 +760,141 @@ He did not move. He sat there with her until the stars had turned halfway round 
 <!-- /exchange 0093 -->
 
 <!-- session resumed at 2026-12-02T01:02:36Z | marker-id: resume:3a09b963-cd69-4bcb-ac62-881103726332 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0094
+<!-- exchange: 94 | id: c79a10eb-3359-4b28-b39e-fa8a463dac6a | kind: transcribed | label: jsonl-match | sha256: 04e1ea085b250f7cc37adf0b0210687a1704221e54a96a3e6ede56e50cf378bd | time: 2026-12-02T01:04:01Z -->
+
+**Player:**
+
+> Multiple POVs of the kiss
+
+**GM:**
+
+**MORMONT**
+
+The Lord Commander of the Night's Watch had made a law in his yard nine days ago. He had stood on these very steps with his raven on his shoulder and two hundred men in front of him and a Riverlands rapist on his knees in the mud, and he had said: *any man who lays a hand on that girl, any hand, for any reason, without her leave, will hang.* He had meant every word. He had watched Noye lay on thirty strokes to drive it home.
+
+He had not thought to say anything about what would happen if *she* laid hands on one of *them.*
+
+He stood on the steps and watched her do it. He could not have stopped her if he had tried, and he did not try; he did not think, afterward, that he had been capable of moving at all. He watched the rangers come out of the tunnel, all eight, Benjen's face grey as ash, and felt the cold knot that had sat in his belly for eight days loosen so suddenly it made him dizzy. He watched the girl push back her hood and look round the yard like a woman coming up out of deep water. He watched the bastard come down the Wall stair like a stone down a well. And he watched her get down off her garron and run across his yard and take Ned Stark's bastard by the face and kiss him in front of the whole of the Night's Watch, the way Jeor Mormont had not been kissed in thirty years, nor ever, if he was honest, not like that.
+
+He thought of Lynesse.
+
+He did not want to. He had not thought of his son's wife in years. The Hightower girl with the silver-gold hair, who had married Jorah for his sword and his name and his castle at the edge of the world, and found it cold, and wanted silk; and Jorah had sold men to slavers to buy her silk, and fled across the narrow sea to save his head, and left Bear Island and the old sword with the wolf—no, the bear on the pommel—to come back to his father like a debt. Jeor had thought then, and thought ever since: *that's what love does to a man. Makes him a fool. Makes him a thief. Makes him forget his oaths.*
+
+He watched the girl kiss the bastard in his yard with her feet off the ground, and the bastard kiss her back as though he were drowning; and he thought it again. *That's what love does.* And he thought of the oath the bastard would swear, a year from now or less, in the weirwood grove beyond the Wall. *I shall take no wife.* And of the girl standing there in the snow, listening to him say it.
+
+And then she pulled back, and saw them all, and went red as a forge-coal, and said *oh, no* in a voice like a kicked kitten, and hid her face in the bastard's doublet. And the bastard laughed. Jon Snow, who had walked his yard for a moon with a face like a funeral bell. Laughed, out loud, with his head thrown back, like a boy.
+
+And old Dywen said the thing about oaths. And Jeor Mormont, Lord Commander of the Night's Watch, who had made a law in his yard nine days since and meant every word, stood on the steps of his tower and found that he was laughing too, so hard his raven fell off his shoulder and had to flap back up, squawking *corn, corn,* indignant.
+
+He did not know why. He was not sure he wanted to know. He thought, wiping his eyes with the back of his hand, that it might simply be because they were all alive. All eight. Out of a ranging he had been very afraid he would never see come back. And because a man could not hold his breath forever, and he had been holding his for eight days.
+
+He would think about the bastard's oath later. He would think about a great many things later. Not now.
+
+---
+
+**BENJEN**
+
+He sat his garron by the tunnel gate and watched his brother's son laugh, and could not, for a long moment, see properly.
+
+He had known Jon all his life. Since the boy was a babe in Ned's arms, coming home up the kingsroad from the south at the end of the war, with no name and no mother and Catelyn Tully's face going white as milk at the gate of Winterfell. He had watched him grow. A solemn little boy, standing at the edge of things, watching. A grave, quiet, prickly youth, who looked at Robb with a love that had something underneath it like a splinter under a nail. A young man of one-and-twenty who had asked, every time Benjen came south, to be taken back to the Wall, and whom Benjen had always said *think* to, and *not yet,* because he had not wanted to put a boy who had never been happy in his life into a black cloak and watch him go cold.
+
+He had never once seen Jon laugh like that.
+
+He did not think Ned had either.
+
+The girl was hiding in Jon's doublet now, scarlet to the ears, with her small fists knotted in the wool. Her feet were still off the ground. And Jon was holding her up against him with one arm round her waist and the other hand spread across her back, and laughing, with his head thrown back and his eyes wet, as though something had broken open in him that had been shut since the day he was born.
+
+*You did that,* Benjen thought, looking at the girl. *Not the wings. Not the Other. Not twenty dead burned on a slope. This.*
+
+He thought about the ridge. About her standing on it with the light coming out of her back like dawn, counting under her breath as the dead burned. *Eighteen. Nineteen.* About her saying, after, leaning on Othor, with her voice breaking: *nobody went this time.*
+
+*This time.* He had thought about those words for five days and four nights, the whole road home. He did not understand them. He did not think he wanted to. He only knew that she had stood in the tunnel under the Wall eight days ago with her hand pressed flat over her heart and said *Benjen, I*—and stopped, as though a hand had closed on her throat; and that she had known where the dead were before they found them, and how many, and how to burn them; and that every one of his men was alive.
+
+He looked at Jon, laughing, with her in his arms.
+
+*He'll swear the oath,* Benjen thought. *He'll kneel in the grove and say it, and mean it, because he's Ned's son and he's never broken his word in his life. And she'll stand there and listen. And then what?*
+
+He did not know. He was a ranger, not a septon. He could find a trail in the snow and a dead man in the trees, and he had found both; but he could not see the end of this one, and he did not think anyone could.
+
+He got down off his garron. He went across the yard. He put his hand on the girl's shoulder, very gently, and she came out of Jon's doublet and looked up at him with her burning face and her gold eyes.
+
+"You brought us home," he told her. "All of us. Every one."
+
+---
+
+**THORNE**
+
+Ser Alliser Thorne did not laugh.
+
+He stood in the door of the armoury with his arms folded and his lean hard face set like a fist, and watched the whole of the Night's Watch make fools of themselves in the yard over a kitchen slut and a bastard; and did not laugh. He did not see anything to laugh at. He saw a great deal to remember.
+
+He saw the girl run across the yard and put her hands on the boy and her mouth on his in front of two hundred sworn brothers. He saw the boy kiss her back. He saw the Lord Commander on his steps, laughing, with his raven flapping. He saw Benjen Stark, who should have known better, who was First Ranger and a Stark and should have known *far* better, walk across the yard and put his hand on her shoulder like a father at a wedding. He saw the men, his men, the recruits he had been beating into shape for three moons, every one of them grinning like idiots at the sight of a bastard with a whore in his arms.
+
+*Any man who lays a hand on that girl, without her leave, will hang.* The Old Bear's law. Given in this yard. Thorne had stood here and heard it.
+
+The girl had given her leave, it seemed. To one man. To Lord Snow.
+
+Thorne looked at the bastard's face, laughing, and thought about the stair of the maester's tower in the dark, and about Rast, who had been on the Wall a fortnight chipping ice for wagering on it, and was due down in three days. He thought about a hundred men in the barracks who had watched the bastard kiss her in the yard today, and who would lie on their pallets tonight in the dark and think about it, and about how it was that a bastard who had not yet even said his words should have what not one of them was allowed to touch.
+
+He thought about how very much a man could make of that, if he were patient.
+
+He was a patient man. He had been a patient man ever since the sack of King's Landing, when he had knelt to a usurper and come north to freeze for it, while lesser men kept their lands. He could wait.
+
+He turned and went back into the armoury, and did not look at the yard again. Behind him he heard them still laughing.
+
+---
+
+**LARK**
+
+Lark had been in love with her since the first night beyond the Wall, when she took his hand by the fire and the warmth went into him like summer.
+
+He knew it was stupid. He was seventeen and a goose-thief from Oldtown in a black cloak, and she was the most beautiful thing he had ever seen in his life, and she held his hand every night for eight nights and never once looked at him the way she was looking at the Stark bastard now. He had known that, a little, all along. He had known it on the ridge, when she counted them, and in the valley, when she spoke the old tongue to the crone and fed the free folk out of her magic bag, and every night, lying with his back to hers in the dark, listening to her not sleep. He had known she was somebody else's. He had not known whose.
+
+He knew now.
+
+He sat his garron at the back of the column by the tunnel gate and watched her run across the yard at Jon Snow and kiss him off his feet, and something in his chest went *ah* and folded up quietly, like a bird folding its wings.
+
+And then she went red. And hid. And Snow laughed. And the whole yard laughed. And Lark found that he was grinning so hard his face hurt, grinning like a fool, and could not stop; because she had held his hand every night for eight nights, and cried in the dark where she thought he could not hear her, and stood on a ridge and burned twenty dead men so that he would not have to die there; and she was home, and she was happy. He had never seen her happy. Not once, the whole ranging. Not really. She had smiled at them, and fed them, and held their hands, and every bit of it had had something under it, something grey and frightened and very old, like a stone at the bottom of a clear stream.
+
+There was nothing under it now. He could see her face, what there was of it, red as a forge-coal and pressed into the bastard's doublet. There was nothing under that at all.
+
+Lark put two fingers to his lips, and whistled. Long and high and sweet, the way he used to whistle on the bridges over the Honeywine in summer. Ser Benjen had told him *not here,* beyond the Wall. This was not beyond the Wall. This was home.
+
+Half the yard looked round at him. He did not care. He whistled the whole tune through, all of it, till the end, and nobody told him to stop.
+
+---
+
+**AEMON**
+
+He heard it from his window.
+
+He had not been in the yard. He did not go into the yard any more, not in the cold, not with his legs as they were; he sat in his chair by the fire in his round room with his hands on his staff and listened to the castle through the shutters, as he had listened to it for fifty years. He had heard the horn. *Rangers returning.* He had heard Clydas go to the window and draw in his breath. He had heard the hooves come ringing out of the tunnel, and counted them, as he always did, by the sound. Eight. All of them.
+
+Then he had heard a silence.
+
+A great, long, perfect silence, the whole yard of Castle Black gone still at once, the way a hall goes still when a king walks in. And then Clydas, at the window, saying in a strange choked voice, *Oh. Oh, Maester. She's— he's— oh, gods.* And then the bastard, laughing.
+
+Aemon had known it was the bastard. He had heard Jon Snow speak perhaps a dozen times, in a voice like a door closing, grave and careful and proud; he had never heard him laugh. He knew it all the same. A man's laugh is his voice turned inside out. And then the whole yard, roaring.
+
+He sat in his chair by the fire and listened to it, and did not ask Clydas what had happened. He did not need to. He had felt her come back. The moment the tunnel gate opened, before the horn had finished, before Clydas had said a word; through the shutters, through the stone, across the whole width of the yard, like a hand laid on his face in the cold. Warm. Spring sun through a window.
+
+He had missed it so badly, for eight days, that he had stopped eating again.
+
+He thought of Egg. He always did, now, when she was near. Egg, who had married for love, against their father and the whole of the court, a girl from the Riverlands with no name worth the having; who had given up a betrothal and half a kingdom's goodwill for her, and never once regretted it, and been the happiest king Aemon had ever known. Aemon had been at the Citadel then, with his chain half forged and his vows half taken. He had thought his little brother a fool. He had thought, *duty is the thing. Duty is the only thing. A man who lets his heart decide for him will lose everything he has.*
+
+He had been very young.
+
+He listened to the bastard laughing in the yard below, and the girl's small strangled voice, and the whole Watch roaring round them; and he thought of the oath that boy would swear in the grove beyond the Wall, before long, kneeling in the snow before the heart tree. *I shall take no wife.* He thought of the girl standing there, in her grey cloak, listening.
+
+He thought of what he would say to the boy, when the time came; for the time would come, he knew it would, it always did. He did not know yet. He was a hundred years old and had been sure of very few things in his life, and of this least of all.
+
+"Clydas," he said. "When they've done laughing, ask her to come up. When she has a moment. And bring some of that mulled wine. The good one." He paused. "And some bread. I find I'm hungry."
+
+<!-- /exchange 0094 -->
+
+<!-- session resumed at 2026-12-02T01:21:36Z | marker-id: resume:cd0eef2f-5d0e-4d69-9b5a-7c9c70279d9c | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
