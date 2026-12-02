@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 005 *You Brought Us Home* (closed 2026-12-02)
-**Last checkpoint:** Exchange 0106, 2026-12-02T15:54:05Z
-**Last saved exchange:** 106
+**Last checkpoint:** Exchange 0107, 2026-12-02T16:42:31Z
+**Last saved exchange:** 107
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 4th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 5th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 64
-- **Time of day:** afternoon (chapter end)
+- **Campaign day:** 65
+- **Time of day:** morning
 
 ## Current Location
 
@@ -39,7 +39,7 @@
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Asleep in her room below Aemon's since dawn (sent to bed: 'one night in a bed… I said two'); unhurt; exhaustion 0 | One 2nd-level slot spent (night 63) |
+| Aviel | Castle Black, day 65; slept day 64 and night 64 (first night in a bed); exhaustion 0; slots full | Lent Lady Stark's cloak to Grenn for night 64 (to be returned) |
 
 ## Current Situation
 

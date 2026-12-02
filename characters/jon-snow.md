@@ -99,6 +99,7 @@ House Stark; Robb above all.
 | Knows | Night of day 63–64: heard the ravens start and Aemon laughing; Clydas: 'He can *see*, boy. Go. Fetch the Old Bear'; woke Mormont; stood in Aemon's doorway while Aemon and Mormont spoke (no word of the sight in the letters: the queen, the archmaesters, the High Septon, the lords); Aemon looked at him by the fire and bade him sit 'where I can see you' | Ch. 005, exch. 0099 | 2 |
 | Knows | Night 63–64 by Aemon's fire; Aemon: 'Before another year is out… you'll kneel in the grove and say them' — 'Yes, Maester'. Dawn day 64: rang for the cage; rode up with Aemon and her; at the top she took his hand and warmed it; he held it through the sunrise; then took up the fresh pick waiting by the rail, frosted over, and went down the Wall stair to his punishment | Ch. 005, exch. 0100 (as corrected, C7) | 2 |
 | Knows | Rast is on the ice for wagering on the maester's stair and comes down 'in three days' (day 66) — likely channel: Rast works the Wall stair too (A5; not on-page). Jon knows which barracks men laughed loudest about the maester's stair | Ch. 005, exch. 0096 | 2 |
+| Knows | Day 64: fell asleep at noon in his bowl; at supper Grenn offered to take the stair turn and turn about ('Pyp snores'); Jon: 'Thank you' | Ch. 006, exch. 0107 | 2 |
 
 - **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding
 
