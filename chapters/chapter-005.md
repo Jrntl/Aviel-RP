@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0101, 2026-12-02T14:07:44Z
+- **Last checkpoint:** Exchange 0102, 2026-12-02T14:09:22Z
 - **Gaps:** none
 
 ---
@@ -1988,6 +1988,36 @@ Earlier flags, still waiting for your ruling at chapter end:
 Say **correct all**, or pick out any to adopt or change. I'll log them in the End-of-Chapter Notes and `world/canon.md` when the chapter ends.))
 
 <!-- /exchange 0101 -->
+
+#### Exchange 0102
+<!-- exchange: 102 | id: af5899a5-7124-41bf-a9d6-e3b1bfe28f94 | kind: ooc | label: captured | sha256: 9af80bd2c079b9b651eac9fe4c316bfa16184646bc2ab5594e344faadd701198 | time: 2026-12-02T14:07:54Z -->
+
+**Player:**
+
+> ((
+> 1. Just make it a small section from Niye's POV instead of cutting it - adopt
+> 8. She had never been cold in her life is correct (immunity came when she arrived to this world, but she was already inherently warmer than a normal human. "Cook says I have a coal in my belly" - adopt
+>
+> Correct everything else
+>
+> There is another I believe need to be corrected "the wind didn't touch either of them" not true, the wind touches her and Aemon. The cold, she doesn't feel and help Aemon keep warm. But they wouldn't necessarily know that))
+
+**GM:**
+
+((OOC: All recorded and pushed. They'll go into the End-of-Chapter Notes and `world/canon.md` when the chapter closes.
+
+- **Adopted, reshaped (1):** the passage after "Grenn went." becomes its own short **DONAL NOYE** section. His line about Thorne stands as Noye's own suspicion. It rests on Thorne calling her a whore in the yard and baiting Jon, not on proof. I've logged it in his record as "Suspects".
+- **Adopted (8):** "She had never been cold in her life" is true. She has always run warmer than anyone ("a coal in my belly"); the full immunity came when she arrived. I'll add that to the dossier at chapter end.
+- **Corrected:** Hesperiel, not the little lord; the bakehouse; the fresh pick; "eight days, there and back"; fifteen years; eleven days; the typo.
+- **Corrected, the wind:** the wind reaches them both; only its cold doesn't reach her, and her arms keep it off Aemon.
+  - Her promise to him becomes *"you won't feel the cold at all"*.
+  - *"The cold in it did not touch her."*
+  - At the end he stops because *"the maester's old legs began to shake with standing"*, not because he shivers.
+  - In the hall, Wigg says only that *"she had her arms round him the whole way, and her cloak round the both of them"*. He couldn't know about the cold. Wigg's record is corrected to match.
+
+Say **Continue** when you're ready.))
+
+<!-- /exchange 0102 -->
 
 ---
 
