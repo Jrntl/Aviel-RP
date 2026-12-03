@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0145, 2026-12-03T11:59:13Z
+- **Last checkpoint:** Exchange 0146, 2026-12-03T13:32:39Z
 - **Gaps:** none
 
 ---
@@ -1959,6 +1959,178 @@ Whether it happens depends on what people do, and on the dice.
 Say **Continue** for the ride home.))
 
 <!-- /exchange 0145 -->
+
+#### Exchange 0146
+<!-- exchange: 146 | id: 1e2a5384-8efc-44fb-9152-43ace9ba592b | kind: transcribed | label: jsonl-match | sha256: e50277e208cdc79cc5737f305d49740cdad11572b80d3748eaa4cb3849f9f9d9 | time: 2026-12-03T13:06:48Z -->
+
+**Player:**
+
+> Continue, Benjen POV and others
+
+**GM:**
+
+**((Rolls, shown openly.**
+- **Ride home (four days):** d100 35 vs 80%. **Something happens.** Which, d4 = 3: **stray dead.**
+- **Castle Black while she was away:** d100 49 vs 80%. **Something happens.** Which, d6 = 2: **Morrec deserts.**
+- **The dead on the road:** **four**, by day, on the march, seen in time (d20 16 vs DC 12). Her AC is 18; the rangers' is 13.
+  - **Round 1:** at her 15, miss. At Lark 21, hit for 6. At Garth 21, hit for 3. At Lark 13, miss. The rangers' fire: d100 92, needing 75 or less. **Fails.**
+  - **Round 2:** at Lark 21, hit for 4 (**Lark down to 3 of 13**). At Garth 10, miss. At her 10, miss. At Othor 6, miss. Her sword: 8, miss; then 25, hit for **31**, and one of the dead is destroyed. The fire: 86. **Fails.**
+  - **Round 3:** at her 9, miss. At Garth 20, hit for 5 (**Garth down to 7 of 15**). At Othor 9, miss. The fire: 64. **The rest burn.**
+- **Her plea to the Lord Commander:** Persuasion with *Emissary of Peace*, d20 12 + 7 + 5 = **24**. On 22+, **he takes the first children through now**. Is Thorne there? d100 71 vs 60%. **No.)**
+
+---
+
+**BENJEN**
+
+They came out of the trees on the second day of the ride home, at noon, in the full light, which was the worst of it. Benjen had thought, after the girl's lessons, that the dead kept to the dusk. They did not. They came walking out of the black pines on the south side of the track in the thin white sunlight, four of them, with snow on their shoulders and blue fire in their eyes, as if the day were nothing to them at all.
+
+Lark saw them first. Lark always did. And the girl a heartbeat after him, with her head turning and her hand going to her chest.
+
+"*Off the track,*" said Benjen. "Up. The rocks. Oil—"
+
+But they were in the open, strung out along a forest track with the trees close on both sides, and there was no high ground nearer than the rocks a hundred yards back. The dead did not wait. They came straight at the column, at the nearest men: at Lark and Garth, who had been riding rearguard and were furthest from the oil.
+
+Benjen saw the first of them reach Lark. It took him by the arm and the throat and dragged him off his garron, and Lark screamed. Another had Garth by the leg. Jafer and Mallador were fighting the oil skins off a panicking garron's pack. Hake had his sword out and was hacking at a dead woman's arms. Othor was roaring and swinging at a fourth that kept coming.
+
+And the girl went past Benjen on foot, at a run, with her sword out and her hair streaming, straight at the thing that had Lark.
+
+It had him down in the snow. It was on top of him. Its hands were round his throat. Benjen saw Lark's heels drumming. He saw the thing turn its head as the girl came, and saw its face.
+
+The first swing missed. The thing twisted and her blade went past it into the snow. Then she set her feet the way her Flaming Fist had taught her, and opened her light, and swung again.
+
+It hit. Benjen would remember the sound. Not steel on flesh. Something more like a door slamming in a great wind. The light went down the blade into the dead man's back and roared up through him from inside, rose and gold, so that for a moment every man on the track could see the bones of him lit like a lantern. And then the thing came apart over Lark in a burst of ash and black smoke, and fell in pieces in the snow, and lay there burning.
+
+Then Jafer had the oil skin free at last, and Othor had a torch going, and they burned the rest of them. It took three throws and both skins and nearly every torch they had left. When it was done, Garth was sitting in the snow with his leg bleeding through his breeches, cursing. And Lark was lying on his back, very still, with his throat purple and his arm bent wrong below the elbow and his eyes half open.
+
+The girl was already on her knees beside him.
+
+She did not stop to look at anything else. She put her hands on Lark's throat, and then his arm, and the light came again, softer this time, the gentle rose of it, and Benjen watched the purple go out of the boy's neck and the arm straighten under her hands with a small wet sound. Lark coughed, and dragged in a breath like a man coming up out of deep water, and opened his eyes, and looked up at her.
+
+"There," she said. "There. There." She was crying. "You're all right. You're all right, Lark."
+
+"You came," said Lark, hoarse. "I saw you come."
+
+She went to Garth next, and did his leg. Garth sat in the snow and let her, and did not curse once while she did it, which Benjen thought was the strangest thing he had seen all day.
+
+Then Benjen went to look at the dead.
+
+He always did now. Since Will. Since he had turned a dead man's head in the snow with his glove and seen a face he knew. He went from one smoking heap to the next with his sword in his hand. Two of them were free folk, a man and a woman in skins and furs, too burned to know. The third wore black. So did the fourth. The one the girl had burned.
+
+He knelt by the girl's one, and turned what was left of the head, and stopped.
+
+A sallow face, or what had been one. A nose broken once, long ago, and set badly. And on the left arm, where the sleeve had burned away, a long seam running from the shoulder down across the ribs. Pink, and puckered, and perfectly healed. Old wound, new skin. He had seen that seam made. He had seen her make it, kneeling in the sawdust of the east shed with a man's blood to her elbows.
+
+"Morrec," said Benjen.
+
+Behind him, he heard the girl stop breathing.
+
+There was a pouch on the dead man's belt. It had not burned through. Benjen cut it loose with his knife and opened it. Flint and steel. A few coppers. A crust of bread, frozen hard. And at the bottom, wrapped in a twist of oilcloth and tied with waxed string, a fistful of something pale and crystalline, like coarse salt, that glittered in the cold noon sun.
+
+He did not need the maester to tell him what it was.
+
+He knelt in the snow and held it in his hand, and looked at the dead man's healed arm, and then at the girl.
+
+She was standing a few paces off, white to the lips, with her hands hanging at her sides and Lark's blood still on her fingers. She was looking at Morrec. At his arm. At the seam she had made.
+
+"He was going north," said Benjen quietly. "With that. Over the Wall. While you were beyond it." He did not say the rest. He did not need to. He saw her face, and saw that for once in her life she had understood a thing without having to be told.
+
+She did not say anything for a long time.
+
+Then she came and knelt down in the snow beside what was left of Morrec, the way she had knelt beside Will. She did not put her hand on him this time. She only looked.
+
+"I healed him," she said. Very small. "I thought he couldn't sleep."
+
+Benjen had nothing to say to that. He put his hand on her shoulder, and left it there, and let her look.
+
+---
+
+**JON**
+
+He was on the Wall when the horn blew. Not on punishment; on watch, his first night watch on the top as a recruit, Ser Alliser's doing, in the cold and the wind. He heard it before he saw anything. One long note, from the gate tower below. *Rangers returning.*
+
+He did not drop anything this time. He did not run down the stair. He stood at the edge of the Wall with his spear in his hand and made himself look, and count.
+
+Fourteen garrons coming out of the trees onto the white ground in the last of the light. Thirteen black riders. One grey.
+
+He counted them three times to be sure. Then he went down the stair, not running, not quite.
+
+She was in the tunnel when he got there, getting down off her garron, stiff and slow and grey with cold, though he knew she was never cold. Her face was thin. There was blood dried brown on the cuffs of Lady Stark's cloak. She turned and saw him at the yard end of the tunnel, and did not run to him across the frozen mud this time. She just stood still and looked at him, the way you look at a fire after a long day in the snow.
+
+Then she walked to him. And put her arms round him in the tunnel, with every ranger of Uncle Benjen's ranging round them stamping and blowing, and put her face against his chest, and held on.
+
+"You came back," said Jon into her hair.
+
+"I always come back," she said. "I told you."
+
+Then she said, against his chest, so low he barely heard it: "Morrec's dead, Jon. He went north. He had the sweetsleep with him. And he was out there, and they got him, and he got up again. And I burned him." Her voice broke. "I healed his arm. I saw the place. On him. Where I healed it."
+
+Jon held her. He did not say anything. There was nothing to say. He thought of Morrec in the sawdust with his blood going out of him and her hands on his arm. He thought of the twist of pale powder going north over the Wall while she was beyond it, on the Fist, with Uncle Benjen and twelve men, talking to a king. He thought of how close it had come. He did not know how close. He thought perhaps he would never know.
+
+He held her tighter, and thanked the old gods, and Uncle Benjen, and Lark, who had seen them first, and the light in her hands.
+
+Over her head, across the tunnel, he saw Uncle Benjen watching them. His uncle's long face was grey with tiredness. In his gloved hand was a small twist of oilcloth tied with waxed string. He held it up, once, so Jon could see it, and then he turned and went out into the yard toward the Lord Commander's tower, walking fast.
+
+---
+
+**MORMONT**
+
+The girl came to his solar that same night, as he had known she would. She had not even taken off her cloak. Benjen had been and gone, and left the twist of oilcloth on his table, where it lay now between the candle and the wine, glittering.
+
+Morrec, gone over the Wall by rope from the abandoned stretch past the east sheds on the third night of her absence, with Brannet from the door end and a coil of builders' rope and the maester's sweetsleep. Found on the kingsroad north of the Fist, risen, burned by the girl's own hand. And the powder in his pouch.
+
+Jeor had sent for the fat Tarly boy at once, and sat him on the stool, and told him in front of Clydas and the maester that he had been right. All of it. Every word. The boy had burst into tears, which Jeor had expected. Then the boy had stopped crying and said, in his high wobbling voice, *I should have told sooner, my lord. I was afraid.* Which Jeor had not expected at all.
+
+He had not sent for Thorne. Thorne would hear soon enough. Thorne could stand in the yard tomorrow and swear on his knighthood he had never spoken a word to Morrec that any man could carry; and it would be true, and every man in the yard would know exactly what it was worth.
+
+And now the girl stood in front of his table, small and grey and bloodstained, with her hands folded, and told him about Mance Rayder.
+
+She told it all. The smoke on the hills, as far as the Frostfangs. Thirty thousand and more. The dead coming back for their wives at night. *I'd rather through a gate.* The little black carving of a woman with a horn, which she took out of her cloak and laid on his table beside the oilcloth, very carefully, as if it might break. And then she told him what she had promised.
+
+"The children," she said. "First. And the mothers with babies. And the old ones. Not all of them. Not the fighting men. Just the ones who can't run when the dead come for them at night." She stood very straight. "I promised him I'd ask, my lord. Properly. As many times as it takes. So I'm asking. This is the first time."
+
+Jeor looked at her a long while across the candle.
+
+He had sat up all night once already over this. Over his maps, the morning the wildling woman came to his gate. He had known then that it would come to this. He had known it the moment Benjen said *thirty thousand*. Not the gate. Not yet. But this. Somebody standing in front of his table asking him to let the first of them through.
+
+He had thought it would be Benjen. He had thought he would say no.
+
+"You know what you're asking," he said. "You know what the Watch is for. Eight thousand years. We hold the Wall against them."
+
+"Against the dead," said the girl. "And the cold. You told me so. The first night." She did not drop her eyes. "The children aren't the cold, my lord. They're running from it. Like we would."
+
+Jeor said nothing. He looked at the twist of oilcloth on his table. At the little black carving beside it. At the girl.
+
+He thought of the dead walking on the kingsroad north of the Fist in the full light of noon. Four of them, two in black. He thought of thirty thousand wildlings on the hills with the cold behind them, and of what would come over his Wall in the spring if Mance Rayder could not bring them through a gate. They would come over it anyway. Through it, over it, under it. One way or another. And the Watch, with three hundred convicts on the way and a thousand men for three hundred miles, would hold it for a day, or a week, and then not.
+
+And he thought of a hundred children of the free folk, living under his roof. Fed from his kitchens. Taught in his yard. A hundred sons and daughters of every clan from the Frozen Shore to the Antler River, inside his Wall, in his keeping.
+
+There was another word for that, he thought, in the old Northern tongue of the First Men, older than the Wall. He had learned it from his own father, on Bear Island, a long time ago.
+
+*Hostages.*
+
+"Not through Castle Black's gate," said Jeor Mormont slowly. "Not here, under every eye in the castle. Through the gate at the Nightfort. It's been dead two hundred years, but the tunnel's still sound, Othell says, and it's a day's ride east, where there's nobody to see but the builders. A few at a time. A score at most, each time, children and their mothers and the old, and no man of fighting age among them. Every one counted in. Every one fed. And every clan that sends a child, sends one from its chief's own hearth." He looked at her. "You understand what that means, girl? They come into my keeping. Every one of them. And if Mance Rayder breaks his word, or any clan of his raids south of this Wall, they'll still be in my keeping."
+
+She looked at him. He watched her work it out, slowly, the way she worked out everything.
+
+"Like a promise," she said. "That you can hold in your hand."
+
+"Like a promise," said Jeor. "Aye."
+
+"And you'll write to Lord Eddard? And the King?"
+
+"I'll write to the Hand and the Warden and every lord in the North, and they'll all tell me I've gone mad, and I'll do it anyway, until they tell me different." He sat back in his chair, heavily. He felt very old. "And Thorne will tell the yard I've given the Wall to the wildlings because a cook asked me nicely. And half the yard will believe him. And maybe he'll be right." He picked up the little black carving from the table and held it out to her. "Send your word to Mance Rayder. However he told you to. Tell him the first score at the Nightfort, a moon from now, at the new moon. And tell him if he's lied to you, I'll hang him from the top of the Wall myself, and I'll not ask his name first."
+
+She took the carving. She held it in both hands against her chest.
+
+She did not say thank you. She did not say anything at all. She stood in front of his table in her bloodstained grey cloak and looked at him. Then she came round the table, which nobody had ever done in all his years as Lord Commander, and put her arms round his neck, and held on.
+
+Jeor Mormont sat very still in his chair with a cook's arms round his neck and her hair in his beard, and his raven staring at them from its perch with its head on one side.
+
+"*Corn,*" said the raven, after a while. Very quietly. As if it understood.
+
+<!-- /exchange 0146 -->
+
+<!-- session resumed at 2026-12-03T13:32:17Z | marker-id: resume:4f64801e-7962-486b-9538-3ddd66925585 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
