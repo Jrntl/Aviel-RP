@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0142, 2026-12-03T11:33:44Z
+- **Last checkpoint:** Exchange 0143, 2026-12-03T11:52:23Z
 - **Gaps:** none
 
 ---
@@ -1744,6 +1744,153 @@ Beside him, the girl drew a long breath and let it out. Benjen felt her straight
 Say **Continue** for the parley at the Fist.))
 
 <!-- /exchange 0142 -->
+
+#### Exchange 0143
+<!-- exchange: 143 | id: e34f4e2d-5ba9-4e06-838b-d92c25179400 | kind: transcribed | label: jsonl-match | sha256: 41b5c78df2d693e078b0741c3508ea43ee7ddcb2e0a0c19370bbc25b48abc44e | time: 2026-12-03T11:34:43Z -->
+
+**Player:**
+
+> Continue, Mance POV and others
+
+**GM:**
+
+**MANCE**
+
+He had seen her before. That was the joke of it. The whole long walk up from the Milkwater, with Gerta grim at his shoulder and Tormund breathing like a bellows behind, he had been turning it over and laughing at it, quietly, inside himself.
+
+He had come over the Wall in the summer for King Robert's feast. A lark. A wager with himself: could a man who had worn the black at Castle Black for twenty years walk into Winterfell under the King's own nose, with a lute on his back and a brown cloak over his own, and eat the King's food and drink the King's wine and walk out again? He could. He had. He had sat at the end of a bench in the lower hall with the King's men and the Lannister men and the Stark men and sung for his supper, and watched Robert Baratheon get drunk, and Jaime Lannister look bored, and the Imp look at everything. He had watched Ned Stark, whom he remembered as a grave young man at the Wall years ago, sit at the high table looking like a man with a stone in his boot.
+
+And on the morning of the feast, in the kitchen yard, he had heard someone singing.
+
+He had followed it, because he was a singer and singing was what he followed. He had come round the corner of the bakehouse and found a girl with her sleeves rolled to the elbow, kneading dough at a trestle in the sun, with her hair falling out of a kerchief. Pink and gold. He had never seen hair that colour on anyone. She was singing a song he did not know, in a tongue he did not know, with a voice so clear and plain it made the hair stand up on his arms. He had stood in the shade of the bakehouse door and listened to it through to the end. Then she had looked up and seen him, and gone red to the ears, and he had seen her eyes.
+
+He had traded her a verse. "The Dornishman's Wife." She had laughed at the end of it. She had given him a cake shaped like the sun, still hot from the oven, and told him she was sorry, she had to work, the King was coming. He had eaten the cake. It was the best thing he had put in his mouth in twenty years.
+
+Two days later the whole of Winterfell was talking about how she had knelt over Ned Stark's broken boy at the foot of a tower and filled him with light until his bones knit. Mance had been in the stables, saddling a stolen horse, when he heard it. He had stood very still in the straw for a long moment. Then he had ridden north, and said nothing to anyone, and thought about it every day since.
+
+And then Gerta had come into his camp in the Frostfangs with half a band of starving free folk and a tale about a morning-haired girl with gold eyes, who spoke the true tongue to old Mother Rook and healed Lida's babe with light from her hands. *Made out of the morning,* the old woman had said, *for the long night.*
+
+And Mance Rayder had sat by his fire and laughed until Dalla asked him if he had gone mad.
+
+Now he came up the last of the slope to the old stone ring on the Fist of the First Men, with his hands empty and open at his sides and his eleven behind him, in plain sight of every crossbow on the wall. And there she was. Standing beside Ben Stark on the highest stones, small, in a grey cloak, with her hair blowing loose in the cold wind and her gold eyes on his face.
+
+He saw her know him. He watched it happen. Her eyes went wide. Her mouth fell open. And then her whole face broke into a smile so wide and so delighted that for a moment he forgot that there were thirty crossbows pointed at his chest.
+
+"*You're the singer!*" she said. "From the yard! At Winterfell! You sang the one about the Dornishman's wife, and I laughed so much I spilled the honey!" She turned to Ben Stark beside her, alight. "Uncle Benjen, it's the singer! I gave him a cake!"
+
+Ben Stark's long Stark face did something Mance had not seen it do in all the years they had ranged together.
+
+"*Winterfell,*" said Ben Stark.
+
+"The King's feast," said Mance pleasantly. "I was under your brother's roof for three days, Ben. Ate his food. Drank his wine. Sang for his supper." He bowed to the girl, low, the way he had once bowed to the ladies at Castle Black when he was young and had a cloak with no red in it. "And I ate your cake, my lady. I've not forgotten it. I've been trying to describe it to my wife for half a year, and she's sick of hearing about it."
+
+The girl went pink.
+
+"I'm not a lady," she said. "I'm a cook."
+
+"So you are," said Mance Rayder, and smiled at her. "So you are."
+
+---
+
+**BENJEN**
+
+They sat in the old ringfort on the Fist of the First Men, on stones the First Men had piled up ten thousand years ago, with the wind coming over the top of the hill and the fires of thirty thousand wildlings smoking on the hills to the north. And the King-beyond-the-Wall told them what he wanted.
+
+Benjen had expected lies. Mance had always been a good liar; it was half his charm. But he did not lie, or not that Benjen could see. He sat on a stone across from them with his elbows on his knees and his red-patched cloak round him, and told it plainly, the way rangers gave their reports.
+
+"The dead are walking," said Mance. "Not here and there. Everywhere. North of the Milkwater, all along the Frostfangs, up the Frozen Shore. Whole villages, Ben. Whole clans. They go out to hunt and don't come back, and then they do come back, at night, with blue eyes, for their wives. We burn our dead. We always have. It's not enough any more." He looked at the girl. "And behind the dead, the cold. The ones who make them. Moving. Every winter a little further south. This winter, a great deal further." He spread his empty hands. "So I've gathered every free man and woman north of your Wall into the one place. Thirty thousand. More. Every clan, every band, every giant and every skinchanger, men who've been killing each other since the Long Night. And come the spring, or sooner, I mean to bring them south. Through the Wall. Before the cold comes behind us."
+
+"Through the Wall," said Benjen flatly.
+
+"Through it, over it, under it. One way or another." Mance's voice did not change. "I'd rather through a gate, Ben. With women and children walking, and not running, and not dead. That's why I'm here."
+
+Benjen said nothing for a long moment.
+
+"You know what the Old Bear will say," he said at last.
+
+"I know what Jeor Mormont will say." Mance smiled a little. "I know what the Watch has said for eight thousand years. *We are the shield that guards the realms of men.* I said it myself, once, kneeling in the snow." He looked at the girl again. "But I didn't come for Jeor Mormont. Gerta told me the morning-haired girl talks to the old ones in their own tongue. Mother Rook told me she was made for the long night. I knelt in your brother's kitchen yard and ate her cake. And then I heard she'd filled his broken boy with light." He leaned forward, his elbows on his knees, and his eyes went to the girl's face and stayed there. "So tell me, my lady cook. What do you know about the cold?"
+
+And she told him.
+
+Benjen sat beside her on the cold stone and listened to her tell it, and found he could not have stopped her if he'd tried. She told it the way she told everything: plainly, step by step, the way a cook tells her scullions how to gut a fish. The ridge. The twenty dead in the hollow. The fire. The pale thing at the edge of the trees, taller than any man, with armour that moved like water and a voice like ice breaking on a lake. How it had spoken. How she had understood it. How she had answered it in its own tongue.
+
+Benjen watched Mance's face while she told that part. He had never seen it so still.
+
+"It said the dead are the land's," she said. "That the cold takes them and gives them back. It said every summer the warm things come north with their fires and their steel, a little further, and they don't belong there. And they built a wall to keep the cold out, and forgot why. It said *we did not forget.*" She swallowed. "It said the cold would come. Not that summer. But it would come. And it wouldn't stop at the Wall. And it wouldn't ask what we were." She looked down at her hands. "And then it said it would remember that I spoke with its voice. And that I was sorry for the boy."
+
+The wind came over the top of the hill.
+
+"It spoke to you," said Mance Rayder. Very quietly.
+
+"Yes."
+
+"In words. Its own words. And you answered it." He was looking at her as though she were a door he had walked past every day of his life and never once seen open. "Gods. Gods, girl. Do you know what you're saying? Nobody talks to them. Nobody. Not in all the songs. Not the old women, not the greenseers. They don't *talk*. They kill, and they make the dead, and they go away."
+
+"This one talked," said the girl simply. "So I talked back. It would have been rude not to."
+
+Mance stared at her. Then he put back his head and laughed. A great helpless laugh, rolling out over the old stones of the Fist, so that his own people turned round to look at him, and the big red-bearded one at the back, Tormund, said *what?* in a voice like an avalanche.
+
+"Rude," said Mance, wiping his eyes. "Rude. Oh, gods. Gerta, you didn't tell me the half of it."
+
+"I didn't know the half," said Gerta, from behind him, grim.
+
+Mance sat back on his stone. He was not laughing now. He looked at the girl for a long time, and then at Benjen, and then north, at the smoke of his thirty thousand on the hills.
+
+---
+
+**AVIEL**
+
+He was nice. She had known he would be. She had known in the kitchen yard at Winterfell, when he stood in the bakehouse door with his lute and sang the one about the Dornishman's wife and did the voices, all of them, so that she laughed until she spilled the honey all over the trestle.
+
+He was sad, too. She had not noticed that in the yard. She saw it now, sitting on the old stones across from him with the wind in her hair. It was in his face when he looked north at the smoke. She did not know what it meant. But she had seen that look before, on Lord Eddard's face, at Winterfell, the day before he went south.
+
+"So," said the wildling king at last. He leaned forward again. "Here it is, my lady cook. Plainly, since you like things plain. I want my people south of that Wall before the cold comes. I'd rather walk them through a gate than climb it or break it. Jeor Mormont won't open his gates for me if I ask. He'd hang me first." He spread his hands. "But I think he might listen to you."
+
+Uncle Benjen made a small sound beside her.
+
+"I can't promise he'll open the gates," said Aviel. She said it carefully, because it was true and she wanted to get it right. "I can't promise anything for the Lord Commander. He's the Lord Commander. I'm a cook."
+
+"No," said Mance. "I know you can't."
+
+"But I can ask him." She looked at him. "I can tell him everything you said. The villages. And the children. And the dead coming back for their wives at night. And that you'd rather walk through a gate than climb it." She thought. "And I can ask him to let the children through, at least. And the old ones. And the mothers with babies, like Lida. Before anyone else. Even if he won't let anyone else." She swallowed. "I promise I'll ask him. Properly. However many times it takes."
+
+Mance Rayder looked at her a long moment. Something moved in his face.
+
+"And if he says no?"
+
+"Then I'll ask him again," said Aviel. "And again. Cook always said you can't get bread to rise by asking once. You have to keep at it."
+
+Beside her, Uncle Benjen put his hand over his eyes.
+
+The wildling king did not laugh this time. He sat on his stone and looked at her, and then he reached into his cloak, slowly, so the men on the wall could see his hand. When he brought it out there was something in it. A small thing, on a thong of leather. A carving, black and old and worn smooth with handling: a little figure, no longer than her finger, of a woman with a horn at her lips.
+
+"My mother's," said Mance. "Before she died. Before I was given to the Watch." He held it out. "Show it to anyone north of the Wall, any free man or woman, and they'll know you came from me. They'll let you pass. They'll feed you." He paused. "And if you ever have something to say to me that Jeor Mormont won't send by raven, give it to anyone wearing furs on the right side of the Wall and say my name. It'll find me."
+
+She took it. It was warm from his hand. She held it in both of hers and looked at it.
+
+"Thank you," she said. "I'll keep it safe. I promise."
+
+"I know you will," said the King-beyond-the-Wall. He stood up. His eleven stood up behind him. He looked down at her, and then at Uncle Benjen, and his face went sad again, the way it had when he looked at the smoke.
+
+"One more thing, my lady cook," he said. "Since you were rude enough to talk to the cold, and it was rude enough to answer." He hesitated. "If it ever talks to you again. Ask it what it wants. Not what it's going to do. We all know what it's going to do. What it *wants*." He looked north. "Nobody's ever asked. In eight thousand years. I'd like to know."
+
+Then he bowed to her again, low, and turned, and went away down the slope with his people behind him, toward the smoke on the hills. Gerta went last. At the bottom of the slope she turned round, and lifted her spear to the girl on the hill, once, and went on.
+
+Aviel stood on the old stones of the Fist of the First Men with the little black carving warm in her hands and the wind in her hair, and watched them go until the trees took them.
+
+"Girl," said Uncle Benjen beside her. Very quietly. "Do you know what you just promised?"
+
+"Yes," said Aviel. "To ask."
+
+"To ask the Lord Commander of the Night's Watch to open the gates of the Wall to thirty thousand wildlings."
+
+"Only the children first," said Aviel. "And the mothers. And the old ones." She looked up at him. "That's not so many, is it?"
+
+Uncle Benjen looked at her for a long time. Then he looked north, at the smoke going up from the hills as far as the white teeth of the Frostfangs. He did not answer.
+
+<!-- /exchange 0143 -->
+
+<!-- session resumed at 2026-12-03T11:51:52Z | marker-id: resume:9063f9bf-6319-4ec2-816b-ed866879b135 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
