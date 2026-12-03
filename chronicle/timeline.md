@@ -52,3 +52,9 @@
 | 298 AC, 11th moon, 27th day | 117 | Four dead on the road home, among them Morrec, who had deserted north with the sweetsleep; Lark and Garth hurt and healed | Haunted forest | 007 | Present |
 | 298 AC, 11th moon, 29th day | 119 | Back at Castle Black; Mormont agrees to take the first free folk children, mothers and old through the Nightfort at the new moon, a score at a time, with chiefs' children as hostages | Castle Black | 007 | Present |
 | 298 AC, 11th moon, 30th day | 120 | She will go to the Nightfort crossings; Mormont sends Jon too, as Benjen's steward | Castle Black | 007 | Present |
+| 298 AC, 12th moon, 2nd day | 122 | She cast *find steed*: Aurael, a ki-rin, came over the Wall into the yard | Castle Black | 008 | Present |
+| 298 AC, 12th moon, 7th day | 127 | Thirteen dead at the north gate, burned from the top by her method; no brother hurt | Castle Black | 008 | Present |
+| 298 AC, 12th moon, 23rd day | 143 | The Nightfort party leaves: Benjen, twenty rangers, Othell's builders, stewards, Jon, Aurael and her | Castle Black | 008 | Present |
+| 298 AC, 12th moon, 25th–28th days | 145–148 | Four days' storm at Deep Lake; Aurael flew over the Wall and found the free folk waiting | Deep Lake | 008 | Present |
+| New year (year label pending ruling), 1st moon, 1st day | 151 | The Nightfort gate opened: twenty-two free folk crossed (old Harl; Dormund son of Tormund; Lida and her daughter, named Morning); a pale watcher in the trees did not answer her 'What do you want?' and left | The Nightfort | 008 | Present |
+| 1st moon, 3rd day | 153 | Benjen holds the Nightfort with ten rangers and the builders; she stays with the free folk; Jon takes the seven hostage children and the tally to Castle Black | The Nightfort | 008 | Present |
