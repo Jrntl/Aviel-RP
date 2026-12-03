@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0168, 2026-12-03T21:53:31Z
+- **Last checkpoint:** Exchange 0169, 2026-12-03T21:55:46Z
 - **Gaps:** none
 
 ---
@@ -1983,6 +1983,50 @@ As things stand after 0165, my odds are **Robb 40%, the Wall 35%, Winterfell 25%
 You can pick one, have me roll with these odds, or change the odds if you think I've weighed something wrong.))
 
 <!-- /exchange 0168 -->
+
+#### Exchange 0169
+<!-- exchange: 169 | id: eb4f0c94-67a0-4b7d-82b1-63a358ca2619 | kind: transcribed | label: captured | sha256: 07d599e9d57206d0a49fde87aa58092a7027bf2128e2d24e1cb0fe9b3af3a9b2 | time: 2026-12-03T21:53:49Z -->
+
+**Player:**
+
+> I am tempted with him going south. What are so sub options to that. He could leave without telling her, he could leave and tell her not to come. What else
+
+**GM:**
+
+((OOC: Here are the ways Jon could go south. Some combine (for example, 5 with any of the others). One fact shapes all of them: **Aurael can fly, and Jon knows it.** He can't outride her if she decides to follow.
+
+1. **He leaves without telling her.** He rides south from Castle Black and sends a letter to the Nightfort.
+   - It breaks no oath, but it goes against what he told her and against how he's been with her all along.
+   - She would find out within days and could catch him in a day or two on Aurael.
+   - Likely result: she follows anyway, hurt. Or she obeys the letter and stays, hurt. Either way it costs trust between them.
+
+2. **He tells her, and tells her not to come.** This is honest, but the choice becomes hers. She has already said "you're not going to a war without me."
+   - Being stubborn, she'd most likely follow, either at once or a little later.
+   - A bare "don't come" is the weakest way to keep her at the Wall.
+
+3. **He tells her and asks her to stay for a reason that matters to her.** For example: "Keep the door. Twenty come at every new moon, and nobody else can heal them. You promised Mance."
+   - This is much likelier to hold, because it leans on her own promise rather than on his wish.
+   - It's still a real conflict for her, and whether she stays would be up to her.
+
+4. **He asks her to go to Winterfell while he goes to Robb.** She would look after Bran and Rickon in the home that Ned and Robb have left.
+   - This mixes going south with the Winterfell option. It's close to the Wall and far from the Queen.
+   - Bran asked for "the lady with the light."
+   - It keeps them in the same part of the world without putting her in the war.
+
+5. **He goes as the Old Bear's envoy.** Mormont sends him to Robb with letters: the dead, the crossings, a plea for men and food, and leave for the free folk in the Gift.
+   - He goes with Mormont's blessing and a reason to come back, and he stays tied to the Watch while still unsworn.
+   - Whether Mormont would do this is his decision and isn't settled. It would depend on how Jon asks.
+
+6. **He takes her with him.** She comes as she said she would, and Aurael with her.
+   - Benjen keeps the crossings without her.
+   - Robb's war would gain a healer and a ki-rin, which changes a great deal. News of it would reach King's Landing, and the Queen.
+
+7. **He goes with a promise to return by a set time.** For instance, "before the year's out, I'll stand in front of you and tell you what I am," which answers Mormont's own demand.
+   - This isn't a separate path. It's a frame that fits any of the others and gives him a reason to come back north.
+
+So you can pick a route and a framing, have me roll among the routes, or leave it to Jon. If I roll the route, I'd weight it by his character: 3 and 4 likeliest, since he puts her safety first; 6 less likely; and 1 least likely, since it's the least like him.))
+
+<!-- /exchange 0169 -->
 
 ---
 
