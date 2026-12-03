@@ -24,24 +24,24 @@
 ## Current In-World Date
 
 - **Year (AC):** 298 by canon; under 30-day moons day 151 began a new year (label pending ruling at chapter end)
-- **Moon / day:** 1st moon, 24th day (campaign convention: 30-day moons)
+- **Moon / day:** 2nd moon, 1st day (new moon) (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 174 (Jon); she is at the Nightfort, last on-page night 162
-- **Time of day:** night
+- **Campaign day:** 180
+- **Time of day:** deep night
 
 ## Current Location
 
 - **Region:** the Wall
-- **Place:** Castle Black (Jon); the Nightfort (Aviel)
-- **Immediate surroundings:** the top of the Wall at Castle Black
+- **Place:** the Nightfort
+- **Immediate surroundings:** the open door in the Wall; the clearing beyond; the pines
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | The Nightfort, with the free folk, Benjen and Aurael (off-page since night 162) | Knows Robert dead and Ned taken; does not know of the execution |
-| Jon Snow | Castle Black, top of the Wall, night 174 | Unsworn; has just heard his father was beheaded on day 171; held against Thorne |
-| Mormont, Aemon, Sam, Grenn, Thorne; the seven hostages | Castle Black | Mormont broke the news; Thorne taunted |
+| Aviel | The Nightfort door, night 180, back from the parley; unhurt | Knows Ned is dead; will go south with Jon; wants to see Mance first |
+| Jon Snow | At the door | Unsworn; the Watch's envoy to Robb with Mormont's letters; asked her to stay and lost |
+| Benjen, Aurael, Ghost, rangers; sixteen new free folk | The Nightfort | |
 
 ## Current Situation
 
@@ -77,6 +77,8 @@
 **Exch. 0163 (Jon, days 152–160), rolls shown:** event on the ride east 27 vs 50% (d4 4: a rider with news); rider on day 4 of the road (day 156, Black Jack Bulwer); Thorne taunts 91 vs 45% (no; Jon's d20 3 moot); Robb's raven before day 160: 35 vs 50% (yes, day 159); Robb asks Jon to come: 57 vs 40% (no). Invented/fixed: Mormont's orders for the Nightfort (Benjen holds it; free folk in the old kitchens; seven hostages to Castle Black, among them Dormund and Wat). Aemon told Jon who he is (canon AGOT Jon VI speech, moved by the news; Jon unsworn).
 
 **Exch. 0165 rolls, shown:** Jon's choice d100 36 (1–25 south to Robb, she comes; 26–75 stays on the Wall unsworn for now; 76–90 the Wall and his words; 91–100 south alone): **stays, unsworn**. Ride back 100 vs 70%: nothing (Castle Black day 167). Castle Black days 167–174: 12 vs 90%, event; d6 1 Thorne acts; d6 5 provokes Jon openly; Jon's restraint d20 19+1 = 20 vs DC 13: holds (fight rolls made in advance, moot). Ned's fate 54 (1–60 executed; 61–90 sent to the Wall; 91–100 kept): **executed** day 171 (168+d4 3); raven 3 days: Castle Black day 174.
+
+**Exch. 0172 rolls, shown:** Mormont 13 (envoy); ride with the wagons 80 vs 70% (nothing; Nightfort day 179); the Nightfort days 163–179 5 vs 70% (event, d6 1: free folk out of turn); Benjen opens out of turn 98 vs 60% (no); band of 8 (d6+4), day 172 (163+d12); a death while waiting 88 vs 20% (none); crossing 16 (2d6+12), incident 81 vs 30% (none); the watcher 43 (1–25 withdraws; 26–65 waits and speaks; 66–85 speaks and tests; 86–100 hostile): speaks.
 
 **Exch. 0164 rolls, shown:** Jon's ride west (several days, travel) 76 vs 70%: nothing; three days, arriving dusk day 162. The Nightfort, days 153–162 (busy, plans in motion) 28 vs 70%: event, d6 3, **the watcher returns**: from night 156 (d8 3) it stands every night between the pines (d100 38: watches only). Black Jack Bulwer brought Robert's death on day 157 and stays at the Nightfort.
 
@@ -124,7 +126,8 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-**Now (night, day 174):** Jon stays on the Wall unsworn (his choice, night 162). He told the Old Bear on day 167 and is to go back to the Nightfort with the new-moon supplies about day 178. Today the raven came: Lord Eddard was beheaded at Baelor's Sept on day 171. Thorne taunted Jon in the hall and Jon held. She does not know yet (no raven at the Nightfort; the next rider or Jon will bring it). **The fork:** what Jon does now that his father is dead, and how she learns.
+**Now (night 180):** they go south (player's choice, OOC 0172). Jon is the Watch's envoy to Robb (Mormont, day 175) and tried to make her stay; she will not. Before leaving she is settling what she can: the second crossing is done (sixteen); she has parleyed with the watcher and promised to come back 'when the white comes' to listen; next she wants to speak with Mance (Aurael can fly her north to his camp). Then goodbyes (Lida and Morning, Benjen, Castle Black: Mormont, Aemon, Sam, Grenn, Dormund and the seven) and the road south.
+**Promises to record at chapter end (dossier proposal):** to the watcher, to come back when the white comes and listen; she gave it her name.
 
 Chapter 008 opens at Castle Black after day 120: about three weeks until the Nightfort party leaves (about day 143) for the first crossing at the new moon (about day 150). She must send word to Mance. Jon goes as Benjen's steward.
 
