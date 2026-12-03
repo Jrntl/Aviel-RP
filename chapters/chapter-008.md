@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0154, 2026-12-03T17:19:06Z
+- **Last checkpoint:** Exchange 0155, 2026-12-03T17:33:00Z
 - **Gaps:** none
 
 ---
@@ -192,6 +192,125 @@ It was fear.
 <!-- /exchange 0154 -->
 
 <!-- session resumed at 2026-12-03T17:18:25Z | marker-id: resume:fdf4a4f6-5e08-4394-8f84-ba394be98d5b | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0155
+<!-- exchange: 155 | id: 980c3b27-a71e-4886-8f64-c60410b21c07 | kind: transcribed | label: unverified | sha256: ae4b99c09499d2dd88e8b7af21112815506d718d4f881deb72cf303ea4c04320 | time: 2026-12-03T17:19:55Z -->
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**JON**
+
+It lay down in the snow outside the kitchen door that evening and would not be moved.
+
+The Old Bear had tried. Not by force; Jon did not think the Old Bear was such a fool as that. He had come down off his steps at noon, in his furs, with his raven on his shoulder and no axe, and stood in front of the creature with his big grey face set like a fist. He had asked it, plainly, what it was and what it wanted in his castle.
+
+It had looked down at him from its great height with its amber eyes. "*I am what she called,*" it said. "*I keep her. I will harm no one in your castle who does not try to harm her.*" Then, after a moment, almost apologetically: "*And I will not go in your hall. I am too big for your hall.*"
+
+The Old Bear had stared at it a long time. Then he had grunted, and turned on his heel, and gone back up his steps, and said over his shoulder to nobody in particular, "*Somebody* fetch it some hay." Nobody had. Nobody had dared.
+
+So it lay in the snow outside the kitchen door, folded up on itself like a great golden hound with its long legs tucked under it and its horn resting on its forelegs, and the snow melted in a wide wet ring all round it. Men crossed the yard the long way to avoid it. Hobb would not come out of the kitchens at all. She went in and out past it a dozen times that afternoon, with bread and pots and baskets, and every time she went past it she put her hand on its neck without thinking, the way you touch a doorpost in a house you love.
+
+Jon came across the yard to it after supper, alone. He had not decided to. Ghost came with him, close at his knee.
+
+It lifted its head as he came. The amber eyes found him, the way the maester's found him now. It did not say anything. It watched him come.
+
+He stopped a few paces off. Ghost sat down in the snow beside him, very straight, and looked up at the creature with his red eyes, and did not growl. Jon had never seen Ghost not growl at something so big.
+
+"*You're the one with the wolf,*" said the creature. Aurael. Its voice came to him both ways at once, out loud and somewhere inside his head, warm and low. It was the strangest thing he had ever felt.
+
+"Jon Snow," said Jon.
+
+"*I know.*" Something moved in its great face that might, in a person, have been a smile. "*She says your name the way she breathes. I heard it a dozen times this afternoon before I had seen you twice.*"
+
+Jon felt his face go hot. He did not know what to say to that, so he said nothing.
+
+The creature looked at him for a long time. It was not the way men looked at him, Ser Alliser or the Old Bear or the door-end men. It was not a weighing look. It was patient, and very old, and somehow sad.
+
+"*She told me,*" said Aurael at last, "*that she said she wants to marry you. On the step. And that you said if you were not going to kneel in a grove and promise never to take a wife, you would ask her.*"
+
+Jon's throat closed.
+
+"*She told me as if it were a thing that had already broken,*" said the ki-rin quietly. "*And as if it were the most precious thing she had ever been given. Both at once.*" It shifted its great head on its forelegs. "*I have been watching her for a long time, wolf-boy. Longer than you would believe. I have seen her give everything she had to people who did not deserve a crust of it. I have seen her loved, and lose it. I have seen her die.*" The amber eyes held his. "*I am not going to tell you what to do about your grove. That is yours. But I will tell you one thing, so that you know it from me and not from anyone else.*"
+
+"What?" said Jon. His voice came out rough.
+
+"*Whatever you choose,*" said Aurael, "*choose it so that she does not have to watch you be sorry for it. She has had enough of that. She does not need any more.*"
+
+Jon stood in the snow outside the kitchen door and looked at the creature, and could not speak at all.
+
+Then the kitchen door opened, and she came out with a basket on her hip and the light behind her, and saw them both, and stopped. Her eyes went from Jon to the ki-rin and back.
+
+"What are you talking about?" she said suspiciously.
+
+"*Hay,*" said Aurael gravely. "*He was offering me some. I said I don't eat it.*"
+
+She looked at Jon. Jon looked at the ki-rin. The ki-rin looked at nothing at all, with great dignity, and laid its head back down on its forelegs.
+
+---
+
+**AEMON**
+
+He came down at dawn to see it. He made Clydas bring him all the way across the yard in the snow, on his arm, step by slow step, wrapped to the eyes in furs. He stood in front of it, as close as he dared, and looked up.
+
+It was the first creature out of a book he had ever seen with his own eyes.
+
+Not out of any book he had read. He had searched, in the night, while Clydas slept, holding the pages an inch from his nose by the candle. There was nothing. No book in the vaults under Castle Black, nor any he remembered from the Citadel eighty years gone, spoke of such a thing. A creature of the dawn, gold-scaled, horned, that walked on the air and spoke with a woman's voice. The septons' books had angels in them, after a fashion; the Valyrians had dragons; the First Men had their children of the forest and their giants. None of them had *this.*
+
+He looked up at it, standing in the snow with the dawn coming over the Wall behind it and the light on its scales, and thought of dragons. He could not help it. He had not seen a dragon in his life. Nobody living had. But he had read every word ever written about them, and he thought, looking up at this creature: *this is how they must have looked to the men who first saw them. Before they were weapons. Before they were ours.*
+
+"*Valar morghulis,*" he said softly, in the old tongue of his house, without quite knowing why.
+
+The ki-rin looked down at him with its amber eyes.
+
+"*Valar dohaeris,*" it answered, in High Valyrian purer than his own. Purer even than the girl's. Then, after a pause, in the same tongue, with something almost like a smile in that bell of a voice: "*Though I would say, Maester, that in my experience some of us have served long enough.*"
+
+Aemon Targaryen stood in the snow on Clydas's arm, a hundred years old, and laughed until he had to sit down on the bench by the kitchen door.
+
+---
+
+**MORMONT**
+
+It was the girl who thought of it. Of course it was.
+
+She came to his solar on the second morning, flour on her hands, with the ki-rin's great golden head filling his window behind her where it had lain down in the yard to wait. She said, in her small plain voice, "My lord. Mance said give word to anybody in furs on the right side of the Wall, and say his name. But there isn't anybody in furs here. And it's a long way to the Frostfangs. And the new moon is coming."
+
+Jeor looked at her. Then past her, at the window. At the creature.
+
+"No," he said.
+
+"She can fly," said the girl. "She can fly to the Frostfangs and back in a day, she says. And she speaks every tongue there is, so she can talk to anyone. And nobody will shoot at her, because nobody would dare." She took a breath. "And she has Mance's token. I'll lend it her. I'll tie it to her horn."
+
+"And when thirty thousand wildlings look up and see *that* come down out of the sky at them—"
+
+"Then they'll know it's from me," said the girl simply. "Because Gerta told them about me. And Mother Rook said I was made out of the morning." She looked at him with her gold eyes perfectly serious. "And she's made out of the morning too. Anyone can see that."
+
+Jeor sat behind his table and looked at her, and at the creature in his window, and found that he did not have an answer. He seldom did, with her. It was beginning to be a habit.
+
+He wrote it himself, in his own crabbed hand: the terms. The Nightfort. The new moon. A score at a time, no men of fighting age, a child from every chief's hearth. *And if you break your word, Rayder, I'll hang you from the top of the Wall, and I'll not ask your name first.* He sealed it with his own seal, and gave it to the girl, and she went down into the yard and tied it with Mance's little black carving to the base of the creature's horn with a strip of blue cloth torn from her own kerchief.
+
+He went to the window to watch.
+
+The ki-rin rose to its feet in the snow. It lowered its great head to the girl, and she put her arms round its neck and said something to it that Jeor could not hear. Then it lifted its head and looked across the yard at the Stark bastard, standing by the barracks door with his wolf. Jeor saw the boy look back. Neither said anything that Jeor could hear. But the bastard nodded, once, very slightly. As if he had been given something to keep, and accepted it.
+
+Then the ki-rin went up.
+
+It went up the way it had come down: into the air as if onto a stair, in a long rising spiral of gold, up and up past the top of the Wall, so that every man on the Wall and in the yard stopped what he was doing and turned his face up to watch. At the top it hung for a moment against the hard blue morning sky, catching the sun. Then it turned north, and went away over the haunted forest, very fast, getting smaller and smaller, a fleck of gold, a spark, until it was gone.
+
+In the yard below, the girl stood in the snow with her face turned up to the empty sky and her hands pressed together in front of her, very hard. The bastard crossed the yard to her, unhurried, the way a man crosses a yard who has every right to. He stood beside her. He did not touch her. He only stood there with her, looking north.
+
+Jeor Mormont watched them from his window a long time.
+
+"*Corn,*" said his raven softly, on its perch behind him.
+
+"Aye," said Jeor. "I know."
+
+<!-- /exchange 0155 -->
+
+<!-- session resumed at 2026-12-03T17:32:32Z | marker-id: resume:c22439a5-3766-4359-aaa9-fd33e67f354b | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0154, 2026-12-03T17:19:06Z
-**Last saved exchange:** 154
+**Last checkpoint:** Exchange 0155, 2026-12-03T17:33:00Z
+**Last saved exchange:** 155
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 12th moon, 2nd day (campaign convention: 30-day moons)
+- **Moon / day:** 12th moon, 3rd day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 122
+- **Campaign day:** 123
 - **Time of day:** afternoon
 
 ## Current Location
