@@ -39,9 +39,9 @@
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | The Nightfort, top of the Wall, night 162; unhurt | Knows: Robert dead (day 157), and now Ned taken; has asked the watcher every night; slept little |
-| Jon Snow | Beside her on the Wall | Unsworn; Mormont's leave to carry the news; promised Mormont to come back before riding south |
-| Benjen Stark, Aurael, Ghost | Benjen below with the letters; Aurael on the Wall-top; Ghost with Jon | Benjen sworn; grieving |
+| Aviel | The Nightfort, with the free folk, Benjen and Aurael (off-page since night 162) | Knows Robert dead and Ned taken; does not know of the execution |
+| Jon Snow | Castle Black, top of the Wall, night 174 | Unsworn; has just heard his father was beheaded on day 171; held against Thorne |
+| Mormont, Aemon, Sam, Grenn, Thorne; the seven hostages | Castle Black | Mormont broke the news; Thorne taunted |
 
 ## Current Situation
 
