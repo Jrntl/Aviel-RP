@@ -89,13 +89,13 @@
 - She **cannot tell anyone**. Trying brings something terrible.
 - Anchors are fixed and GM-only; she learns where she wakes only by dying. Her first anchor is the moment she wakes after being found.
 
-### Build: level 5 aasimar paladin (Oath of Redemption)
+### Build: level 6 aasimar paladin (Oath of Redemption)
 
 | | |
 |---|---|
 | **Ability scores** (point buy, racial bonuses applied) | Str 15 (+2), Dex 10 (+0), Con 13 (+1), **Int 8 (−1)**, Wis 11 (+0), **Cha 18 (+4)** (level 4: +2 Charisma) |
 | **Proficiency bonus** | +3 |
-| **Hit points** | 39 (a guideline, `world/rules.md` → Combat and Danger) |
+| **Hit points** | 46 (a guideline, `world/rules.md` → Combat and Danger) |
 | **Armour Class** | 18 (chain mail and shield) |
 | **Speed** | 30 ft; flying 30 ft while Radiant Soul lasts |
 | **Saving throws** | Wisdom +3, Charisma +7 |
@@ -109,18 +109,19 @@
 
 | Ability | What it does | Source |
 |---------|--------------|--------|
-| **Healing Hands** (aasimar) | Once per long rest, touches a creature and restores hit points equal to her level (5). Pink-gold light. | Volo's; Session Zero |
+| **Healing Hands** (aasimar) | Once per long rest, touches a creature and restores hit points equal to her level (6). Pink-gold light. | Volo's; Session Zero |
 | **Light Bearer** (aasimar) | Knows the *light* cantrip (Charisma). | Volo's; Session Zero |
 | **Radiant Soul** (aasimar, level 3) | Once per long rest, as an action, for 1 minute: her wings unfurl (flying speed 30 ft) and once on each of her turns one attack or spell deals extra radiant damage equal to her level. | Volo's; Session Zero |
 | **Angelic guide** (aasimar) | A being who speaks to her in dreams. A full character and a possible romantic interest; its true nature and aims are GM-only. | Volo's; brief §3 |
 | **Divine Sense** | 5 times per long rest (1 + Cha), as an action: senses celestials, fiends and undead within 60 ft and consecrated or desecrated places. | Paladin 1 |
-| **Lay on Hands** | A pool of 25 hit points per long rest, given by touch; 5 from the pool cures one disease or neutralises one poison. | Paladin 1 |
+| **Lay on Hands** | A pool of 30 hit points per long rest, given by touch; 5 from the pool cures one disease or neutralises one poison. | Paladin 1 |
 | **Fighting Style: Protection** | With a shield, as a reaction, imposes disadvantage on an attack against a creature within 5 ft of her. | Paladin 2 |
-| **Spellcasting** | Four 1st-level and two 2nd-level slots per long rest; prepares Cha + half level = **6** paladin spells a day, plus her oath spells. | Paladin 2 |
+| **Spellcasting** | Four 1st-level and two 2nd-level slots per long rest; prepares Cha + half level = **7** paladin spells a day, plus her oath spells. | Paladin 2 |
 | **Divine Smite** | On a melee weapon hit, spends a slot: +2d8 radiant (+1d8 per slot level above 1st; +1d8 more against undead or fiends). | Paladin 2 |
 | **Divine Health** | Immune to disease. | Paladin 3 |
 | **Oath spells** (always prepared) | *sanctuary*, *sleep*; *calm emotions*, *hold person* (level 5). | Redemption 3, 5 |
 | **Extra Attack** | Two attacks when she takes the Attack action. | Paladin 5 |
+| **Aura of Protection** | While she is conscious, she and every friendly creature within 10 ft add **+4** (her Charisma) to their saving throws. | Paladin 6 |
 | **Channel Divinity: Emissary of Peace** | Once per short rest (shared), as a bonus action: +5 to Persuasion for 10 minutes. | Redemption 3 |
 | **Channel Divinity: Rebuke the Violent** | Once per short rest (shared), as a reaction when an attacker within 30 ft damages someone other than her: the attacker makes a Wisdom save or takes radiant damage equal to the damage it dealt (half on a success). | Redemption 3 |
 | **Sentinel Shield** (magic item) | While she holds it: advantage on initiative rolls and on Wisdom (Perception) checks. No attunement. | DMG; player, Session Zero |
@@ -133,7 +134,7 @@
 - **She does not know she has it.** Speech in any tongue simply comes to her as meaning. When she is addressed in a tongue, she answers in it without noticing, unless someone points it out or she has cause to notice.
 - It comes up only in play, naturally and with reason. Its source and purpose are GM-only.
 
-- **Prepared spells** (player, 2026-12-01; six by the rule, Cha 4 + half level 2): *bless*, *cure wounds*, *shield of faith*, *divine favor*, *protection from evil and good*, ***lesser restoration*** (*detect magic* set aside for now). Oath spells always prepared: *sanctuary*, *sleep*, *calm emotions*, *hold person*. Cantrip: *light*.
+- **Prepared spells** (player, 2026-12-03; seven by the rule, Cha 4 + half level 3): *bless*, *cure wounds*, *shield of faith*, *divine favor*, *protection from evil and good*, ***lesser restoration***, ***aid***. She may change them after any long rest from the whole paladin list. The player's spells of interest: *aid*, *bless*, *branding smite*, *find steed* (and, pending a rules ruling, *prayer of healing*, *shining smite*, *warding bond*; *consecration* is not a 5e spell). Oath spells always prepared: *sanctuary*, *sleep*, *calm emotions*, *hold person*. Cantrip: *light*.
 
 ### Oath of Redemption
 
@@ -203,7 +204,7 @@ Hers alone, sworn to no god or order. Tenets:
 |---------|-----------|-------|
 | 003 | Reached the Wall, having saved Bran, faced down a paid killer without bloodshed, refused queen and king, and crossed the North | 4 (+2 Charisma) |
 | 004 | Her first death and return; changed a canon event (Benjen's ranging lives); twenty dead burned without a loss | 5 |
-| 007 | The parley at the Fist and the first crossings (Mance's march changed); the dead twice on the road | 6 (approved 2026-12-03; level-6 changes to be confirmed) |
+| 007 | The parley at the Fist and the first crossings (Mance's march changed); the dead twice on the road | 6 (applied 2026-12-03: HP 46, Aura of Protection +4, Lay on Hands 30, seven prepared, *aid*) |
 
 ## Condition
 
