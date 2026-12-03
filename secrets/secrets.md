@@ -180,6 +180,7 @@
 | Day 115 | Mance Rayder parleys with her and Benjen at the Fist | The Fist | Free folk |
 | Day 120 | Thorne writes south, to a man at King's Landing 'who would understand', of the wildlings and the woman who speaks the Others' tongue; the letter goes with a Mole's Town carter on the next supply wagon (a moon or two) | Castle Black → King's Landing | Thorne |
 | About day 120 | Mormont writes to the Hand, the Warden at Winterfell and the northern lords of the free folk crossings at the Nightfort | Castle Black | News in Transit |
+| Day 123 | Mance's council: seven clans give a child (Tormund's Dormund; Gerta's band; four small clans); Styr, Harma and Varamyr refuse. Aurael saw the forest full of the dead lying still under the snow | The Milkwater | The Nightfort crossings |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit

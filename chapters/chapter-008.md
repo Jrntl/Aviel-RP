@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0155, 2026-12-03T17:33:00Z
+- **Last checkpoint:** Exchange 0156, 2026-12-03T17:52:25Z
 - **Gaps:** none
 
 ---
@@ -311,6 +311,149 @@ Jeor Mormont watched them from his window a long time.
 <!-- /exchange 0155 -->
 
 <!-- session resumed at 2026-12-03T17:32:32Z | marker-id: resume:c22439a5-3766-4359-aaa9-fd33e67f354b | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0156
+<!-- exchange: 156 | id: 66076b28-d41b-4478-a50d-aeafaef10a80 | kind: transcribed | label: unverified | sha256: 758ea249aa59537f0b73d4438bac9bb6bc3615dc53c4dd8e14a094ba8098bf30 | time: 2026-12-03T17:33:59Z -->
+
+**Player:**
+
+> Continue, Mance POV and others
+
+**GM:**
+
+**MANCE**
+
+He was on the riverbank arguing with Styr when the children started screaming.
+
+Not the screaming of children being killed. He knew that sound; every man north of the Wall knew it, this winter. This was the other kind. High and shrill and helpless, a whole camp's worth, rolling down the long white valley of the Milkwater from the north end of the camp to the south like a gust of wind. And under it the deeper shouts of men, and the trumpeting of mammoths, and a sound Mance had never heard in his life: the giants, all of them, every giant in the camp, roaring at once.
+
+He turned round. So did Styr. So did every free man and woman on the riverbank.
+
+Something was coming down out of the sky.
+
+It came down over the long ridge to the south, out of the hard blue afternoon, in a slow wide spiral, the way an eagle comes down onto a kill. It was gold. It caught the low sun and blazed with it, so that men flung up their arms against it. It was enormous. As big as a mammoth, near enough, but nothing like one: long and graceful, with a stag's legs and a horse's neck and a single horn like a spear of copper. It came down over the camp, over the cookfires and the tents and the wagons and the screaming children, and settled in the open snow at the edge of the river, not fifty paces from where Mance stood. Light as a leaf. It folded its legs under it and lay down, and looked round with great mild amber eyes at thirty thousand free folk with spears in their hands.
+
+Nobody threw anything. Afterward Mance thought that was the strangest part of the whole day. Thirty thousand free folk, who would put a spear in anything that moved, and not one of them threw.
+
+"Gods," said Styr the Magnar of Thenn beside him, in the True Tongue, which he used only when he was frightened. "Old gods, what is *that?*"
+
+Mance did not answer. He was looking at the creature's horn. At the base of it, tied there with a strip of faded blue cloth, something small and black hung on a leather thong.
+
+He knew it. He had carried it next to his heart for thirty years.
+
+He walked out across the snow toward the creature. He heard Dalla say his name behind him, sharp. He did not stop. He walked out alone with his hands empty at his sides, the way he had walked up the Fist of the First Men to the girl, and stopped ten paces from it, and looked up.
+
+"*Mance Rayder,*" said the creature.
+
+It said it out loud, in a woman's voice with a bell at the bottom of it, and the whole riverbank went silent.
+
+"Aye," said Mance. His own voice came out rough. "That's me."
+
+"*I have a letter for you,*" said the creature. "*From the Lord Commander of the Night's Watch. And a message from the girl you gave this to.*" It lowered its great head, slowly, until the horn was within reach of his hand. "*She asked me to tell you she asked. Properly. And that this was the first time. And that he said yes.*"
+
+Mance looked at the little black carving hanging from the horn on its strip of blue. His mother's horn-blower. He put out his hand, and untied the cloth, and took down the letter folded underneath it, sealed with black wax and a bear. He broke the seal with his thumb. He read it, standing in the snow with thirty thousand free folk watching him.
+
+*The Nightfort. The new moon. A score at a time. Children, mothers, the old. No man of fighting age. A child of every chief's hearth into my keeping, against your word. And if you break it, Rayder, I'll hang you from the top of the Wall myself, and I'll not ask your name first.*
+
+He read it twice. Then he folded it, and looked up at the creature.
+
+"Who are you?" he said quietly. "*What* are you?"
+
+"*My name is Aurael,*" said the creature. "*I keep her. That's all you need to know, King-beyond-the-Wall.*" A pause. "*She told me you asked her to ask the cold what it wants. She hasn't had the chance. But I flew over your forest today, from the Wall to this river.*" Its amber eyes went south, toward the long dark line of trees on the far ridge. "*I don't know what the cold wants. I'm not of this world. But I'll tell you what I saw from the air. Your forest is full of the dead. Under the snow. Thick as seed in a field. They're lying still. Waiting.*"
+
+Mance stood very still.
+
+"*Waiting for what,*" said the ki-rin softly, "*I don't know. But I'd not keep thirty thousand people in one valley much longer, if I were you.*"
+
+---
+
+They argued it in Mance's tent until the moon rose.
+
+Every chief who mattered was there, or near enough. Tormund, red-faced and roaring, who had decided within a quarter hour that the golden creature was the best thing he had ever seen and the girl who sent it was his own long-lost sister. Styr, cold and hard and still frightened, who would give the crows nothing, not a child, not a dog, not a crust. Harma Dogshead, who spat on the floor of the tent at the word *keeping*. Varamyr Sixskins, sitting very still in the corner with his eyes half closed. Mance knew he was somewhere else, behind the eyes of the shadowcat that prowled the edge of the camp, watching the ki-rin sleep by the river. Half a dozen others. Gerta, by the tent flap, grim, with her spear.
+
+"Hostages," said Harma. "Chained in their castles. Our children. For *their* word."
+
+"For *ours*," said Mance. "The Old Bear's word's his own. It's ours he wants a hold on. I'd want the same."
+
+"You'd send your own, then?"
+
+Mance looked at Dalla, who sat by the brazier with her hands folded over her belly. He did not answer.
+
+In the end it went the way such things always went, among the free folk. Some said yes and some said no, and nobody could make anyone do anything. Tormund said yes, roaring, and named his youngest son, Dormund, who was eleven and had his father's voice. Gerta said yes for her band and for Lida's girl. Four other chiefs of the smaller clans said yes, quietly, looking at their hands. Styr said no. Harma said no, and spat again, and walked out. Varamyr said nothing at all, which meant no, and meant also that he would be watching.
+
+Seven clans, then. Seven children of seven hearths. And a score of mothers and babes and old ones from among the weakest, to go first.
+
+It was not thirty thousand. It was not a gate. But it was a start.
+
+Mance sat in his tent after they had gone, with the letter in one hand and his mother's carving in the other, and looked at the brazier. He thought of the girl on the Fist, sitting on a stone with the wind in her hair, saying *it would have been rude not to.*
+
+Then he got up and went out to the river, where the golden creature lay in the snow with its eyes half closed and the moonlight on its scales.
+
+"Tell her yes," he said. "Seven chiefs. Seven children. A score at the new moon. Tell her Mance Rayder says thank you." He hesitated. Then he held out the little black carving on its strip of blue. "And give her this back. Tell her she's earned it."
+
+---
+
+**LIDA**
+
+Lida stood at the edge of the firelight with her daughter asleep in the fur sling against her chest, and watched the golden thing lift out of the snow by the river and go up into the moon.
+
+Gerta had told her. Lida had not believed it, at first. Then she had seen it come down out of the sky, and she had believed it, and been so frightened her legs went to water.
+
+*The morning-haired one sent it. The crow girl. The one who held your babe.*
+
+Lida had not let anyone else hold her daughter since that day in the frozen valley. Not Gerta. Not Mother Rook, before the old woman died in the snow on the road west and they burned her and her true tongue with her. Nobody. Her daughter had been dying, hot and slack and silent against her breast, two days without taking the teat. And a girl with hair like the sky at sunrise had come out from among the crows and taken her in her two hands, and light had come out of her, and the fever had broken like ice going out on a river in spring.
+
+She looked down at the small face in the sling. Pink. Asleep. Breathing.
+
+*A score, at the new moon. Through the Wall, at the old dead castle. Mothers and babes first.*
+
+Gerta had asked her, at the tent flap, in her grim flat way: *will you go?*
+
+Lida had not answered then. She answered now, to herself, standing in the snow and watching the gold spark go away south toward the Wall until the night took it.
+
+*Yes.*
+
+---
+
+**AVIEL**
+
+She was on the Wall when Aurael came back. Jon had brought her up. It was his night on the top, and the Old Bear had looked at her across the yard at dusk, standing in the snow with her face turned north, and said gruffly, *Snow. Take her up. She'll only stand there all night otherwise.*
+
+So she stood at the edge of the Wall in the dark and the wind, at the top of the world, beside Jon with his spear, and watched the north. The stars were out. The Ice Dragon's blue eye was up over the haunted forest, pointing the way Aurael had gone. She was not cold. She never was. But she had her hands pressed together so hard that her fingers ached.
+
+"She'll come back," said Jon quietly, beside her.
+
+"I know," said Aviel. "She said so." She swallowed. "I just— I only found her yesterday. And I sent her away the next morning. Over the haunted forest. Where the dead are." Her voice cracked. "What if—"
+
+"Then you'll call her again," said Jon. "She said so. Every time. Wherever you are."
+
+She looked at him in the dark.
+
+"You remembered," she said.
+
+"I was standing in the tunnel mouth," said Jon. "I heard every word." He was quiet a moment. "I don't think I'll ever forget any of it."
+
+She did not know what to say to that. So she put her hand into his, on the top of the Wall, in the wind, and he held it, and they watched the north together.
+
+The moon was halfway up when she saw it. A spark of gold, very small, very far off, over the black line of the forest. Then bigger. Then a long gold shape coming in low over the trees, catching the moonlight. Then rising, up the face of the Wall in a long easy spiral, so that the brothers on the walk threw themselves flat again. Then over the top, and down onto the ice beside them, light as a cat, scattering gravel.
+
+Aurael folded her legs and lay down on the top of the Wall, and lowered her great golden head to Aviel. There was a strip of blue cloth tied at the base of her horn, and on it, swinging, a little black carving of a woman with a horn at her lips.
+
+"*He says yes,*" said Aurael. "*Seven chiefs. Seven children. A score at the new moon.*" She breathed out, warm, over Aviel's face. "*He says thank you. And he says to give you this back. He says you've earned it.*"
+
+Aviel let go of Jon's hand and put both her arms round Aurael's neck, there on the top of the Wall, and held on.
+
+Over her shoulder, Aurael's amber eyes found Jon's in the moonlight.
+
+"*She was frightened,*" said the ki-rin. In his head only, Jon realised. Not out loud. Only to him. "*While I was gone.*"
+
+"Yes," said Jon softly.
+
+"*Thank you for standing with her,*" said Aurael.
+
+<!-- /exchange 0156 -->
+
+<!-- session resumed at 2026-12-03T17:51:55Z | marker-id: resume:0dfd31ee-e611-49f5-a5e5-7b5ae462c95c | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

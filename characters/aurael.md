@@ -30,6 +30,7 @@ Speaks aloud in any tongue and in the mind (telepathy 120 ft); calls her 'child'
 |---|---|---|---|
 | Knows | Her name before she gave it ('I heard it spoken… before you can remember'); has been looking for her 'for so long'; she does not remember it ('It doesn't matter. I remember you') | Ch. 008, exch. 0154 | 2 |
 | Knows | Day 122: told Mormont 'I keep her. I will harm no one in your castle who does not try to harm her'; lay outside the kitchen door; Aviel told her of the step ('I want to marry you' — 'I'd ask you'); spoke with Jon ('choose it so that she does not have to watch you be sorry for it'). Day 123 dawn: Aemon greeted her in High Valyrian ('Valar morghulis' — 'Valar dohaeris… some of us have served long enough'). Day 123: carried Mormont's sealed terms and Mance's token north to the free folk | Ch. 008, exch. 0155 | 2 |
+| Knows | Day 123: flew from the Wall to the Milkwater; saw the forest full of the dead under the snow, lying still; spoke with Mance and gave him the terms; carried back his yes and the token. Night 123: landed on the Wall top by her and Jon; to Jon in his mind: 'She was frightened… Thank you for standing with her' | Ch. 008, exch. 0156 | 2 |
 
 ## Secrets (GM-only)
 

@@ -17,3 +17,4 @@ Broad rather than tall, white-bearded, a voice like an avalanche (book canon; th
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |---|---|---|---|
 | Knows | Day 115: one of Mance's eleven at the Fist; saw Mance laugh at her 'rude not to' | Ch. 007, exch. 0143 | 2 |
+| Knows | Day 123: saw Aurael; at Mance's council said yes and named his youngest son Dormund, eleven, as hostage | Ch. 008, exch. 0156 | 2 |
