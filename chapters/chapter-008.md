@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0161, 2026-12-03T19:57:10Z
+- **Last checkpoint:** Exchange 0162, 2026-12-03T20:28:52Z
 - **Gaps:** none
 
 ---
@@ -982,6 +982,240 @@ Everything is saved through exchange 0160. Say "Continue" for more of the canon 
 <!-- /exchange 0161 -->
 
 <!-- session resumed at 2026-12-03T19:51:54Z | marker-id: resume:1cf148bd-0eb1-4998-833b-c5c1c822fc50 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0162
+<!-- exchange: 162 | id: 31da1323-0022-4ed8-beb8-9d17a3287ff4 | kind: transcribed | label: captured | sha256: f9f42c33f0faa4700f99a53e240ca2f2dc06008b9deef584e249f35d5b3f4df5 | time: 2026-12-03T20:00:06Z -->
+
+**Player:**
+
+> Continue, Littlefinger POV and others
+
+**GM:**
+
+((Interlude, continued: the canon characters, not Aviel. These are omniscient sections, so what they show is known to you, not to her. Her own day is still day 151 at the Nightfort; these sections run from day 151 to day 154. Rolls, shown openly:
+
+**The hunt**
+- Robert dies on the hunt: d100 89 vs 85%. **No.**
+- What happens instead, d6 3: **he kills the boar himself, drunk and unhurt.** Days until he's home: d4 1.
+
+**Before he returns**
+- Ned told the girls (about day 148) that they would sail home after the hunt. Does Sansa go to the Queen about it? d100 88 vs 80%. **No.**
+- Cersei's answer to a King who is alive and about to hear the truth: d100 **14**. On 1–40 she strikes at Robert again before Ned can speak; 41–75 she strikes at Ned; 76–90 she sends the children to the Rock; 91–100 she waits and denies. **She strikes at Robert again.**
+- The cup at the boar feast: d100 15 vs 55%. **He dies in his sleep.**
+
+**After his death** (these were rolled first, before the hunt roll, in case the King died; he died a day late, so they stand)
+- Whom Ned trusts with the gold cloaks: d100 **80**. On 1–65 he goes to Littlefinger; 66–100 to Janos Slynt himself. **Slynt.**
+- Ned in the throne room: d100 **42**. On 1–55 he is taken unhurt; 56–85 taken wounded; 86–95 killed; 96–100 he escapes. **Taken unhurt.**
+- Jory: d100 69 vs 70%. **Falls.**
+- Arya escapes: d100 5 vs 80%. **Yes.**))
+
+---
+
+**ROBERT**
+
+He killed the boar himself.
+
+That was the thing. That was the thing he wanted all of them to remember, and he told it at the feast, and told it again, louder, so the far tables heard. Renly had wanted the honour of the spear, and Ser Barristan had said *Your Grace, let the hounds hold it,* in that old-woman voice of his. Lancel had been at his stirrup with the skin of strongwine like a mother with a teat. And the boar had come out of the thicket black and stinking with its tusks like two curved knives, and Robert Baratheon had got down off his horse, drunk as a septon at a wedding, and set the spear the way his father's master-at-arms had taught him at Storm's End forty years ago, and taken it full in the chest.
+
+The spear had bent. It had not broken. He had felt the beast's weight come up the ash shaft into his arms and his shoulders and his bad knee, and he had held. He had roared in its face and held, and it had died on the steel with its little red eyes on him. Then he had sat down in the bracken and laughed until he could not breathe.
+
+So: the feast. The boar on a spit in the middle of the Small Hall, glazed with honey and stuffed with apples, and the court eating it, and Robert eating more of it than anyone. Lancel kept filling his cup. Cersei sat at his side in green silk and smiled when he told the story, every time, as though it were the first.
+
+"To the boar!" Robert bellowed, and drank. "To the spear that bent and didn't break!" He drank again. And then, because he was drunk and happy and the hall was warm, and because there was something he had been thinking about since the kingswood, lying in the bracken with the dead pig beside him: "And to the girl at the Wall! The one with the cakes!" He stood up, swaying, and held his cup high. "She asked after my knee! Do you hear me? Not one of you lickspittles has asked after my knee in fifteen years! The knee held!" He slapped it. "Tell her the knee held, Ned. Write and tell her. Ned! Where's Ned?"
+
+Ned was at the end of the high table. He had not been drinking. He looked at Robert across the hall with a face Robert could not read, and lifted his cup a little way, and set it down.
+
+*Sour as a lemon,* Robert thought. *Always was. He'll have something to tell me in the morning, he said. Some bloody tax.* He sat down heavily. Lancel filled his cup. He drank it. It was sweeter than strongwine had any right to be, and he thought the boy had put honey in it, for the girl, and laughed at that, and drank the rest.
+
+He went up to bed past midnight with Ser Boros at his elbow. Cersei did not come. She never came. He lay on his back in the great bed in the dark, with the room turning slowly round him the way it did. He thought of the boar's eyes. He thought of the spear bending. He thought of Lyanna, as he always did at the end. Lyanna at Harrenhal with the flowers in her hair. And then, for some reason, of a girl in the kitchen yard at Winterfell with flour to her elbows, who had looked at him the way nobody had looked at him since he was eighteen. As though he were a decent man.
+
+*A thousand men,* he thought. *She asked for a thousand. I sent three hundred. Should've sent the thousand. I'll send the rest. In the morning. Ned can—*
+
+The room stopped turning. He slept.
+
+He did not wake.
+
+---
+
+**LITTLEFINGER**
+
+Petyr Baelish had watched the Queen's hand all through the feast of the boar.
+
+It was a habit with him: hands. Faces lied. Hands forgot to. And Cersei Lannister's hands, which were long and white and beautiful and usually as still as a statue's, had been busy that night. They had touched the stem of her cup without lifting it. They had smoothed silk that did not need smoothing. And once, as young Lancel went past with the flagon, they had rested for the space of a breath on the boy's sleeve.
+
+Petyr had not known what it meant. He had made a note of it all the same, the way he noted everything, and gone to bed.
+
+The bells began before dawn.
+
+He lay and listened to them with his hands folded on his chest. He counted them, from habit. Then he got up, and dressed with care in grey velvet and his silver mockingbird. He sat by his window with a cup of watered wine and watched the sky over the Blackwater go from black to grey, and thought.
+
+*So. Not the boar after all.*
+
+He had been almost sure it would be the boar. He had heard Lancel's flagon talked of in the stables, and the strongwine, and a king who would want his spear. It was the kind of death that wrote its own song. *Brave King Robert, slain by the beast of the kingswood.* Then the rider had come in from the forest yesterday noon, hoarse and grinning. *The King's killed it himself, my lords! Struck it on the spear, drunk as a lord, and it never touched him!* Petyr had watched the Queen take the news on the steps of Maegor's Holdfast. She had smiled. She had said *the gods are good.* And she had gone inside, walking a little faster than a queen walks.
+
+*And then last night,* he thought, *a hand on the boy's sleeve. And this morning, bells.* Pycelle would be saying *his heart* by now, wringing his old spotted hands over the bed. *Drink and surfeit, my lords. A great man's great appetites. Very sad.* And no one would ever say otherwise. No one but the Hand. Who had stood up at the end of the high table last night with a face like a winter funeral, and who had something to tell the King in the morning.
+
+Petyr drank his wine and admired it. The board had been set up wrong for a year, and it had kept trying to fall. And now it was falling.
+
+He had thought, last spring, that the Starks and the Lannisters would need some help to hate each other properly. He had been prepared to help. Then the Queen had done it for him, in Winterfell, with her own maid and her own gold. A Myrish sellsword in the Lord of Winterfell's own house with a knife for a crippled boy and a cook. The Queen's maid found hanged before breakfast. It had been almost too easy. Except that Robert, who did not want to know, had said *the maid acted alone*, and made it true by saying it. And Ned Stark, who did want to know, had let him, because Robert was his king and his brother and his friend.
+
+So Petyr had gone to the honourable Lord Stark instead, a moon ago, as a friend. *My lord, you'll want to see this.* Chataya's on a warm night, the girls in their silks, and a babe at the breast with black hair. Then the street of steel, and an armourer's apprentice with Robert's jaw. He had walked Ned Stark to the edge of the truth and let him fall in, and been charming throughout, and at the end of it he had looked the man in his grey northern eyes and said, quite truthfully: *Trust no one in this city, my lord. Not Varys. Not Renly. Not me.*
+
+He had meant it as a joke. Ned Stark had taken it as advice. That was the trouble with honest men. You never knew which of your jokes they would take seriously.
+
+The King was dead. There was no will; Petyr would have heard. There would be no paper naming the Hand Protector of the Realm, no regency, no seal. Nothing between Ned Stark and the Queen but the gold cloaks of the City Watch, two thousand men in mail, who would do whatever their commander said. And their commander would do whatever Petyr said.
+
+He waited all day for Ned Stark to come to him and ask.
+
+The day went by. Lord Stark did not come.
+
+He came instead, near midnight, to Janos Slynt.
+
+Petyr heard it from Janos himself, an hour after. Slynt came to his door in a hooded cloak with his frog's face sweating, and stood in his chamber turning his hat round and round in his big hands. *The Hand came to me,* he said. *Himself. With his seal. He wants the Watch in the throne room tomorrow, my lord, at his back, to take the Queen and her children into custody. And he promises—*
+
+"I'm sure he promises a great deal," said Petyr. "What did you tell him?"
+
+"Yes, my lord. I told him yes. What was I to tell him? He's the Hand."
+
+"Quite right." Petyr poured him a cup of wine. He felt, for a moment, a small sharp pleasure, the kind he had felt as a boy at Riverrun when Brandon Stark's blade had come down on him and he had got up anyway. *He went round me,* he thought. *He took me at my word. Good for him.* "You told the Hand of the King yes, Janos. Now you'll go and tell the Queen of the Seven Kingdoms what you told him. And then you'll do whatever she asks you to do. And when it's done, the Queen will remember who sent you to her." He smiled. "She'll remember. I'll see to it."
+
+When Slynt had gone, he put on his cloak and walked the long way round to Maegor's Holdfast himself. He had a price to name, and he thought it best to name it before the Queen had time to think of a cheaper one. Harrenhal, he thought. The rents of Harrenhal, and the lordship, and the castle, which was cursed and half ruined and the largest in the Seven Kingdoms. A lord. *Lord Baelish of Harrenhal.* A boy from the smallest of the Fingers.
+
+It was a long walk, and he passed the time thinking about the cook.
+
+He had been thinking about her a good deal, lately, in the idle way he thought about anything that might one day be useful. The girl in the North, at the end of the world. The King had wept over her letter at supper. *The last person who asked after my knee was Lyanna.* The Queen had smiled at that, and Petyr had seen her smile, and known it for what it was. She had wanted the girl brought south. She had urged Robert to it. *A kindness, to have such a healer at court.* Petyr had wondered then what the Queen meant to do with her, once she had her. Now the Old Bear wrote of the dead walking, and signed the girl's name under it. The Old Bear opened gates in the Wall to wildlings because she asked him nicely. At Winterfell, they said, she had put a broken boy back together with her hands.
+
+A girl a king weeps over and a queen hates. A girl a Lord Commander cannot refuse. And she was very beautiful, they said. Hair like the morning. Petyr had known a girl at Riverrun with hair like autumn, a long time ago, and he did not think about her any more, as a rule.
+
+*Not yet,* he thought. *She's a piece. I don't yet know the game she belongs to.* He put her away in the back of his mind, the way he put away everything, and climbed the stair to the Queen's door.
+
+---
+
+**NED**
+
+He had stood at Robert's bed at dawn and looked at him. That was what he kept coming back to, all that day and the next. Not Pycelle's wringing hands. Not Cersei in the doorway in grey, dry-eyed, with Joffrey at her side already wearing his father's look of being owed something. Robert. On his back in the great bed, with his mouth a little open and his hands loose on the coverlet, his face red still from the feast, as though he had only gone to sleep drunk, as he had a thousand nights before.
+
+*His heart,* Pycelle said. *Drink and surfeit. I warned His Grace, my lords. I warned him many times.*
+
+Ned had looked at the cup on the table by the bed, empty, with a dark ring in the bottom. He had looked at Cersei. She had looked back at him with her green eyes and said nothing at all. He had told her, under the oak in the godswood, that he would tell the King the truth when the King came back from his hunt. The King had come back from his hunt. And he had not lived to hear it.
+
+*You win or you die.*
+
+He did not have one scrap of proof. He knew it as he stood there. He had never in his life had proof of anything against Cersei Lannister. He had a dead sellsword's word and a hanged maid and a book of lineages and three golden children. Now he had a cup.
+
+There was no will. Robert had not been a man for wills; he had been going to live forever. There was no letter naming Eddard Stark Protector of the Realm, no regency, nothing but the chain of office round his neck. And that was the dead King's, and would be the new King's to take back, the moment the new King thought of it.
+
+Renly came to him in the afternoon, in the Tower of the Hand, pale and fierce and very young. *A hundred swords, my lord. My own men. Tonight. We take the children before she can move, and hold them. Whoever holds them holds the throne.* Ned heard him out and told him no. He would not drag frightened children from their beds in the night like a sack of meal. He would not have it said that the Hand of the King began his regency with the blood of children, or the threat of it. He had seen the bodies of Rhaenys and Aegon wrapped in Lannister cloaks before the Iron Throne, a long time ago. He would not be that. Renly looked at him a long moment, and went away without another word, and by nightfall he was gone from the city with Ser Loras and fifty men, riding south.
+
+Ned wrote to Stannis. *The throne is yours by right. Come with all the strength you can.* He sealed it and gave it to a rider. Then he sat a while in his solar with his hands flat on the table.
+
+The gold cloaks. Without them he had his household guard: some fifty Winterfell men against the Queen's Lannister swords and the whole of the Kingsguard. With them he had two thousand.
+
+He thought of Littlefinger. Littlefinger, who had walked him through the brothels and the forges and the stews of the city all that moon, helpful, amused, and had said at the end of it, with his grey-green eyes smiling: *Trust no one in this city, my lord. Not me.* Ned had distrusted him from the first day in this city, and had been glad of the warning, and believed it. So he did not go to Littlefinger. He went to Janos Slynt himself, near midnight, with his own seal and his own word, and promised the Commander of the City Watch a lordship and lands when Stannis came.
+
+Slynt said yes. Ned went to bed and did not sleep.
+
+In the morning he went to the throne room.
+
+Joffrey was on the Iron Throne already, in cloth-of-gold, with the barbs rising round him, too big for him. Cersei stood at the foot of the steps, and the Kingsguard in their white cloaks stood along the wall below the throne. Ser Barristan, old and straight. Ser Meryn. Ser Boros. Ser Jaime Lannister, at the bottom of the steps with his hand on his sword, looking down the long hall at Ned with an expression of mild interest. Pycelle, Varys and Littlefinger stood by the council table. The gold cloaks lined the walls, a hundred of them, two hundred, with Janos Slynt at their head.
+
+Ned walked up the hall with Jory at his shoulder and twenty men of Winterfell behind him: Tomard, Varly, Cayn, all of them. And he said it. He said it plainly, before the court, with no paper in his hand: that Joffrey was no son of Robert's, nor Myrcella nor Tommen, but bastards born of incest. That by the laws of the Seven Kingdoms the throne passed to Robert's brother Stannis, Lord of Dragonstone. That as Hand of the King he took the Queen and her children into custody until Lord Stannis came. He turned to Slynt. "Commander. Take them."
+
+Cersei laughed.
+
+"You come before my son's court with no letter," she said, "no will, no seal but your own, and you call him a bastard on his father's throne." She did not even raise her voice. "Ser Barristan. Seize this man. He is a traitor."
+
+Ser Barristan did not move. He looked from the Queen to the Hand, and his old face was terrible.
+
+And Janos Slynt said, "Now," and the gold cloaks lowered their spears and drove them into the backs of the men of Winterfell.
+
+It was very quick. Ned saw Varly go down with a spear through him from behind. Cayn got his sword half out of its sheath before three of them took him. Tomard turned and caught a spearhead in his belly and sat down. Ned drew his own sword. He was whole; his legs were sound, his arm was strong, and he had been fighting since before most of these men were born. He killed the first gold cloak who came at him and opened the second from shoulder to hip. But there were so many of them.
+
+Jory fought toward him across the floor of the throne room, through the spears, roaring Ned's name, with his sword red to the hilt, and got clear of them. And for a moment he was clear, and running, not toward Ned but past him, toward the steps of the throne and the Queen standing at the foot of them.
+
+Ser Jaime Lannister stepped down to meet him.
+
+It took no time at all. One stroke turned Jory's sword aside, and the next went in under his ear. Jory Cassel, who had been at Ned's back since he was a boy of nine, who had ridden with him to the Tower of Joy and back, fell at the foot of the Iron Throne with his blood running out across the stones toward the Queen's slippers. Cersei stepped back from it, a little, so it would not touch her.
+
+Ned was still fighting when he felt the point of a dagger at his throat, just under the jaw, and a hand on his shoulder, light as a friend's.
+
+"You were quite right not to trust me, my lord," said Littlefinger, very softly, at his ear. "You ought to have extended Janos the same courtesy."
+
+Ned let his sword fall.
+
+They took him alive. They took him without a scratch on him, which was a cruelty of its own. He stood among the dead men of Winterfell with gold cloaks holding his arms. He looked at Jory on the floor, and at the boy on the Iron Throne, who was smiling. And at Ser Barristan Selmy, who had not moved at all and was looking down at his own hands. Then they marched him out of the throne room, down and down into the black cells, and shut him in the dark.
+
+---
+
+**ARYA**
+
+She was standing on one leg on the end of a bench in the Small Hall when the Lannisters came, which was a stupid way to be standing when men came to kill you, and she knew it even then.
+
+"Again," Syrio had been saying. "Balance, child. A water dancer stands on one toe for hours." And then the door, and five men in Lannister crimson, with Ser Meryn Trant in his white cloak and his white armour in front of them. *Arya Stark,* said Ser Meryn. *Come with us, child. Your father wants you.*
+
+And Syrio, who was no bigger than a stick, laughed in his face. *If Lord Eddard wished to see the girl,* he said, *Lord Eddard would send his own men. Not Lannister men. A Kingsguard knight should know this. Why do you not know this?*
+
+Then they were fighting. Syrio had nothing but his wooden sword, and he broke one man's fingers with it, and another man's head, and stood between them and her, dancing. He said, without looking round, *Arya child. Run.* And Arya ran.
+
+She ran the long way, the way she knew from chasing cats, down through the kitchens and across the yards and up the serpentine steps. At the stables a boy caught at her arm and shouted *Here! She's here!*, and she put Needle through him without thinking. *Stick them with the pointy end.* It went in so easily. He sat down in the straw, surprised, and she pulled it out and ran on and did not look back.
+
+The Tower of the Hand was full of Lannister men. She saw it from the bottom of the steps: the door broken, a Winterfell man lying on the threshold with his face in the dirt. She heard somebody screaming high up inside, and knew it was not Sansa, and was glad, and then hated herself for being glad.
+
+So she went down instead. Down, the way she had gone once before, chasing the black tom. Under the castle, past the great dark cellar where the dragon skulls grinned in the torchlight. On into the tunnels, through the cold and the black and the smell of the river, until she came out at last on the mud below the walls with the Blackwater running brown and wide in front of her and the whole city above.
+
+She stood in the mud with Needle in her hand and blood on Needle, and looked up at the Red Keep.
+
+*Not today,* she thought.
+
+---
+
+**SANSA**
+
+She had not told the Queen.
+
+She had wanted to. Gods, she had wanted to. When Father said *you'll sail home on the* Wind Witch *when the King comes back from his hunt*, she had wept the whole night, and in the morning she had walked all the way across the bridge to Maegor's Holdfast in her blue silk to throw herself at the Queen's feet and beg. *Let me stay. Let me marry Joffrey. Don't let them take me away.* She had got as far as the Queen's door. And then she had thought of Father's face. Of Lady, whom she had lost, and of the girl at Winterfell, the cook with the hair, who had taught her the song about the little lantern and said *your father loves you more than anything in the world. I can see it.* And she had stood at the door with her hand up to knock, and had turned and walked back across the bridge, and wept again.
+
+It did not matter. They came for her anyway. Lannister men, with Septa Mordane screaming on the stair until she stopped. They brought her to Maegor's Holdfast and put her in a pretty room with a fire. And the Queen came, and sat down beside her, and took her hand, and was kind.
+
+"Your father is a traitor, sweetling," said the Queen. "But you're not. You've done nothing wrong. Have you?"
+
+"No, Your Grace," whispered Sansa, and for once in her life it was the truth. It did not help at all.
+
+---
+
+**TYRION**
+
+He had not been in the throne room. He had been abed, in point of fact, with a Lysene girl and a head like a broken pot. He heard about it at noon the way the whole city heard about it, from a serving man who could not stop shaking. *The Hand, m'lord. The Hand tried to take the throne. They've killed all his men. Ser Jaime killed the captain of his guard. They say the floor—*
+
+Tyrion sent him away and sat on the edge of the bed for a long time.
+
+He had looked at Robert's body that morning. He had gone in with the rest of the family, as was proper, and stood at the foot of the great bed and looked. He had seen dead men before, a good many. He had seen men who died of drink and surfeit, too. Their faces did not look like that. They did not lie on their backs so neatly, with their hands folded on the coverlet like a good child's. And he had seen the cup.
+
+He found Cersei in the evening, in her solar, alone, with the light going red in the windows. She was drinking. She was very beautiful and very calm. And he saw what he had not seen at the King's supper three moons ago, when Robert wept over a cook's letter and his sister smiled. He saw that she was happy.
+
+"Keep him alive," said Tyrion.
+
+She looked at him over the rim of her cup.
+
+"Stark," he said. "Keep him alive, sweet sister. Whatever else you do. Alive, he's a hostage. He's the one thing between you and twenty thousand Northmen coming down the kingsroad with his son at their head. He's the one thing between Father and a war he hasn't made ready for. Dead, he's a martyr, and every lord north of the Neck will hang a Lannister for him. Put him on the Wall, if you like. Let him take the black. That's what the North does with its inconvenient men." He climbed up onto a chair and poured himself a cup of her wine, uninvited. "His bastard's there already. They can keep each other company."
+
+"Joffrey is king," said Cersei. "Joffrey will decide."
+
+"Joffrey," said Tyrion, "is thirteen, and spiteful, and the last person in the Seven Kingdoms who ought to decide anything." He drank. "You poisoned Robert," he said. He said it quite mildly. He watched her face.
+
+She did not even blink. "Robert died of his own appetites. Everyone knows it. Pycelle says so."
+
+"Everyone does know it. Pycelle does say so." Tyrion set the cup down. "I wish I were as sure as Pycelle of anything." He looked at her a while longer. Then he climbed down off the chair, and bowed, and went out. Behind him his sister sat at her window in the last red light, with her cup in her hand, the Queen Regent of the Seven Kingdoms, smiling at nothing.
+
+He went back to his own rooms and sat by the dead fire, and did not send for the Lysene girl.
+
+Somewhere at the far end of the world, he thought, there was a bastard boy on a Wall of ice whose father was in a black cell. And a cook who had asked a king, in a letter with the *S* backwards, for a thousand men, and had got three hundred, and a king who had raised a cup to her the night he died. Somebody ought to write and tell them. Nobody would. Not in time. The ravens would fly from the Red Keep tonight in Joffrey's name, and they would say *the Hand has tried to steal the throne*, and that was what the Wall would hear.
+
+Tyrion Lannister sat alone in the dark and found he had no stomach for wine. That had never happened to him before.
+
+<!-- /exchange 0162 -->
+
+<!-- session resumed at 2026-12-03T20:28:41Z | marker-id: resume:43e058a6-f550-4850-ad72-3e7b7babc3ba | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
