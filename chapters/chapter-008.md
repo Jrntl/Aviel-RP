@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0170, 2026-12-03T22:01:15Z
+- **Last checkpoint:** Exchange 0171, 2026-12-03T22:12:23Z
 - **Gaps:** none
 
 ---
@@ -2048,6 +2048,68 @@ Jon knows she'd follow; she said so on the Wall. So for him, going south means t
 Do you want Jon to go south, or shall I roll with those odds?))
 
 <!-- /exchange 0170 -->
+
+#### Exchange 0171
+<!-- exchange: 171 | id: 0b77948d-e06e-486b-9f26-7387572ae9f2 | kind: ooc | label: captured | sha256: 72e02d718fbfb5022a623518b9d5b2fbe1220290aec8511e979a614614e38008 | time: 2026-12-03T22:01:40Z -->
+
+**Player:**
+
+> ((Let's run some quick predictions here. As a reader I want to know the possibilities of this option being entertaining.
+>
+> What is most likely to happen at the wall the. Will the great raiging happen still. The war at the wall?
+>
+> What about Jon's weight at the war with Robb. Tywin didn't have the chance to prepare for war this time as Catelyn did not take Tyrion. The riverlands ahve not been massacred. That will have an impact.
+>
+> What about the red wedding. I believe that would be a VERY VERY interesting point of death for Aviel.
+>
+> Speaking of, Aviel. She has abilities that nobody else does in westeros. She will have weight on the war for sure
+>
+> Plus she has been so safe, she has only died once and fixed it right away kn her second loop. I have almost forgotten she can die and come back))
+
+**GM:**
+
+((OOC: These are predictions worked out from what's in play now. Nothing here is scripted, and the dice still decide. I've left out anything GM-only.
+
+**1. The Wall without them**
+- **The Great Ranging probably won't happen as in the books.** In the books it had three causes: Benjen lost, Othor and Jafer rising inside Castle Black, and Mormont deciding to find out. All three were prevented. Mormont has a parley and a door instead.
+- **The crossings would take the biggest hit.** The free folk come because of her: Mance's trust, his token, "the morning one." Benjen can keep the door, but without her each new moon is shakier: fewer people, more suspicion, or a clan that tries to force the door. If the crossings fail, the free folk go back to the books' path of storming the Wall, possibly sooner than in the books.
+- **The war at the Wall** depends on what the Others want, which is GM-only. Her "What do you want?" is one of the few threads that might lead somewhere other than war. Leaving it unanswered is a real cost.
+- **The Queen's man** is still on the road north among the three hundred. He would reach the Wall and find her gone, so the Queen would need a new plan, and the south is her ground.
+- **The Wall isn't going anywhere, but it won't stand still either.** If they come back, it may be to a different Wall.
+
+**2. Jon in Robb's war: a different war from the books**
+- **Tywin is behind.** He only began mustering after Ned's arrest. There's no Gregor burning the Riverlands, no siege of Riverrun, and Jaime is a Kingsguard in King's Landing rather than leading an army. The Riverlands are intact and on Robb's side.
+- **No Whispering Wood and no captured Jaime.** In the books, Robb's great early victory was over a Lannister army that was already in the field. Here he has the first move. He could strike the westerlands before Tywin is ready, or go down the kingsroad. He also has no high-value hostage to trade for Sansa.
+- **Jon's weight.** He's a good swordsman with a direwolf and, in the books, a sharp political mind. Robb trusts him more than any of his lords do. Two things follow:
+  - He'd be close to Catelyn, which is uncomfortable for both of them.
+  - Robb may want an heir named before battle. In the books, Robb's will names Jon. Here the lords could see him and Robb could do it sooner. That could put Jon's parentage in play sooner too.
+
+**3. The Red Wedding**
+It's a chain of causes, not a date, and the chain is weaker here:
+- In the books, Robb needed the Twins to cross the Green Fork because Tywin's host was in the Riverlands. That need produced the Frey marriage pact.
+- Robb then broke the pact by marrying Jeyne Westerling after storming the Crag.
+- Tywin and Roose Bolton exploited the breach.
+
+Without the siege and the burned Riverlands, Robb may never need the Twins, so the pact might never form. If something like it does form, she'd be inside it, and she doesn't read people. Her Divine Sense finds the undead, not traitors. As a death it would be enormous: she'd wake in the past remembering it, and have to try to prevent it without being able to tell anyone why. I can't steer the story toward it, because that would be railroading. I won't steer her away from it either.
+
+**4. Her weight in the war: large**
+- **Healing.** She heals more each day than any maester in Westeros, *prayer of healing* treats six people at once, and her aura protects everyone near her. Lords who would have died, won't.
+- **Aurael.** A flying scout who covers a hundred miles or more a day, sees whole armies, carries messages and talks to anyone. That's a strategic advantage nobody in Westeros has, though she isn't an army-killer. Her Multiattack comes only at level 11.
+- **Her oath cuts both ways.** As a paladin of Redemption she fights only as a last resort. She would heal Lannister prisoners, ask for parleys, and refuse to kill when the lords want killing. That's friction inside Robb's camp.
+- **She becomes a target.** A golden creature in the Stark host is news that reaches King's Landing, the Faith and Tywin. The Queen already believes the prophecy points at her. In the south, every enemy wants her dead, and many of them are good at it.
+
+**5. Her safety**
+You're right that she's been relatively safe. One death in 170 days, and a quiet stretch since. The south changes that.
+- **Lethality.** Under our rules it's maximum, and hit points are only a guideline. A crossbow bolt while she sleeps, poison in a cup, a knife in a crowd: any of these can kill her regardless of HP, and I won't soften the rolls.
+- **The cost of dying grows over time.** She always returns to her current anchor, and anchors only move forward at turning points I set in advance. Where hers is now is GM-only. In general, though, the more she lives through after an anchor, the more a single death undoes. In the south, a death could cost her a great deal of hard-won ground, and she would remember all of it.
+
+**Overall:** going south trades the Wall's slow, strange story (the door, the watcher, the Queen's man arriving) for a fast, deadly one, with a war she can tip one way or the other, a prophecy closing in, and Jon's place in his family. Both are good stories. The south has more ways to kill her.
+
+Jon's odds are unchanged (Robb 40, the Wall 35, Winterfell 25). You can pick, or tell me to roll.))
+
+<!-- /exchange 0171 -->
+
+<!-- session resumed at 2026-12-03T22:11:55Z | marker-id: resume:c2a2ebc3-8691-4dbd-a33e-7d62559664b5 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
