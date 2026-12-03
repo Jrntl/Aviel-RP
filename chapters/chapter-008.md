@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0160, 2026-12-03T19:46:41Z
+- **Last checkpoint:** Exchange 0161, 2026-12-03T19:57:10Z
 - **Gaps:** none
 
 ---
@@ -960,6 +960,28 @@ Everything above is written down in the records. Please rule on S1–S9 and on p
 <!-- /exchange 0160 -->
 
 <!-- session resumed at 2026-12-03T19:46:23Z | marker-id: resume:3c714857-cd9d-4efb-8310-f0fbcf7fb877 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0161
+<!-- exchange: 161 | id: 9c8f6301-d9d9-41a1-bc50-3e398b86e9ab | kind: transcribed | label: captured | sha256: 509200dd66b9bee0967ef39e6a9fa35b77978b1d7792a5489ef5e17244d824d8 | time: 2026-12-03T19:46:51Z -->
+
+**Player:**
+
+> Approve as recommended. I remembered incorrectly froma  previous role play in which Jamie was taken prisoner
+
+**GM:**
+
+((OOC: That's settled, then. I've written down your rulings:
+- **S1–S9:** corrected as recommended. The changes go into the chapter's end notes when the chapter closes.
+- **Ned's warning to Cersei:** kept as written.
+- **Jaime:** nothing to change.
+
+In this campaign Jaime is still in King's Landing as a Kingsguard and has never been taken prisoner.
+
+Everything is saved through exchange 0160. Say "Continue" for more of the canon characters or to go back to Aviel, or name the POVs you'd like.))
+
+<!-- /exchange 0161 -->
+
+<!-- session resumed at 2026-12-03T19:51:54Z | marker-id: resume:1cf148bd-0eb1-4998-833b-c5c1c822fc50 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

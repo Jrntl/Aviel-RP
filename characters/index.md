@@ -8,16 +8,16 @@
 | Jon Snow | jon-snow.md | House Stark | Alive | 001 | 007 | Canon |
 | Robb Stark | robb-stark.md | House Stark | Alive | 001 | 002 | Canon |
 | Theon Greyjoy | theon-greyjoy.md | Greyjoy / ward | Alive | 001 | 002 | Canon |
-| Jory Cassel | jory-cassel.md | Stark guard | Alive | 001 | 002 | Canon |
+| Jory Cassel | jory-cassel.md | Stark guard | Dead (throne room, day 154) | 001 | 008 | Canon |
 | Harwin | harwin.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
 | Alyn | alyn.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
 | Cayn | cayn.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
 | Desmond | desmond.md | Stark guard | Alive | 001 | 002 | Canon (minor) |
-| Eddard Stark | eddard-stark.md | House Stark | Alive | 001 | 007 | Canon |
+| Eddard Stark | eddard-stark.md | House Stark | Prisoner (black cells, day 154) | 001 | 008 | Canon |
 | Catelyn Stark | catelyn-stark.md | House Stark | Alive | 001 | 002 | Canon |
 | Maester Luwin | maester-luwin.md | Winterfell | Alive | 001 | 002 | Canon |
-| Sansa Stark | sansa-stark.md | House Stark | Alive | 001 | 002 | Canon |
-| Arya Stark | arya-stark.md | House Stark | Alive | 001 | 002 | Canon |
+| Sansa Stark | sansa-stark.md | House Stark | Hostage (Maegor's Holdfast, day 154) | 001 | 008 | Canon |
+| Arya Stark | arya-stark.md | House Stark | Missing (escaped the Red Keep, day 154) | 001 | 008 | Canon |
 | Bran Stark | bran-stark.md | House Stark | Alive | 001 | 002 | Canon |
 | Septa Mordane | septa-mordane.md | Winterfell | Alive | 001 | 002 | Canon |
 | Gage | gage.md | Winterfell | Alive | 001 | 002 | Canon (minor) |
@@ -31,7 +31,7 @@
 | Rickon Stark | rickon-stark.md | House Stark | Alive | 002 | 002 | Canon |
 | Old Nan | old-nan.md | Winterfell | Alive | 002 | 002 | Canon |
 | Sara | sara.md | Winterfell kitchens | Alive | 002 | 002 | Original |
-| Robert Baratheon | robert-baratheon.md | King | Alive | 002 | 007 | Canon |
+| Robert Baratheon | robert-baratheon.md | King | Dead (in his sleep after the boar feast, night 152–153) | 002 | 008 | Canon |
 | Cersei Lannister | cersei-lannister.md | Queen | Alive | 002 | 007 | Canon |
 | Jaime Lannister | jaime-lannister.md | Kingsguard | Alive | 002 | 002 | Canon |
 | Tyrion Lannister | tyrion-lannister.md | Lannister | Alive | 002 | 003 | Canon |
@@ -94,3 +94,4 @@
 | Dalla | dalla.md | Free folk (Mance's wife) | Alive | 007 (mentioned) | 007 (mentioned) | Canon |
 | Albett | albett.md | Night's Watch (recruit) | Alive | 007 | 007 | Canon (minor) |
 | Janos Slynt (GM-only) | janos-slynt.md | City Watch of King's Landing | Alive | — | — | Canon |
+| Petyr Baelish | petyr-baelish.md | Small council (master of coin) | Alive | 008 | 008 | Canon |
