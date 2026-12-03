@@ -24,15 +24,15 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 11th moon, 25th day (campaign convention: 30-day moons)
+- **Moon / day:** 11th moon, 29th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 115
+- **Campaign day:** 119
 - **Time of day:** afternoon
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** the Fist of the First Men, beyond the Wall
+- **Place:** Castle Black
 - **Immediate surroundings:** the Lord Commander's solar
 
 ## Present in Scene
@@ -76,6 +76,10 @@
 **Rolls (exch. 0141):** preparation days 106–111: d100 91 vs 70%, nothing; the ride: d100 38 vs 80%, event: straggling dead (d4 = 3): four dead at dusk on the third day (113) while making camp; seen in time (d20 17); four grabs: three miss, one hits her for 6 (HP 39→33); her sword: hit (radiant and smite, 20 damage, one destroyed; a 1st-level slot spent), then a miss; the rangers burn the rest (d100 63 ≤ 70) with no one else hurt. One of the dead wears the black: Will, of Waymar Royce's ranging (canon prologue).
 
 **Day 115:** at the Fist with Benjen and twelve rangers; her arm bruised (HP 33/39; one 1st-level slot spent on a smite, day 113). Mance Rayder coming up the hill with Gerta and ten more. GM decision (player's leave, OOC 0142): Mance was at Winterfell for the feast (canon) and met her; details GM-only in mance-rayder.md.
+
+**Her promise to Mance (day 115):** to ask the Lord Commander, properly and as many times as it takes, to let the free folk through — the children, the old and the mothers first. Possession: Mance's mother's carving (a woman with a horn at her lips), a token of safe passage. Mance's request: ask the cold what it wants.
+
+**Rolls (exch. 0146), shown in the narration:** ride home days 116–119: d100 35 vs 80% → event, d4 3 → straggling dead. Castle Black while she was gone: d100 49 vs 80% → event, d6 2 → Morrec deserted (night 113, north over the Wall by rope with one door-end man, Brannet, and the sweetsleep). The dead on the road (day 117, by day, seen in time d20 16): four — Morrec, Brannet and two free folk. Round 1 (her AC 18; rangers AC 13): #1 at her 15, miss; #2 at Lark 21, hit 6; #3 at Garth 21, hit 3; #4 at Lark 13, miss; fire d100 92 (needs ≤75), fails. Round 2: #2 at Lark 21, hit 4 (Lark 3/13); #3 at Garth 10, miss; #1 at her 10, miss; #4 at Othor 6, miss; her sword 8 miss, then 25 hit for 31: #2 (Morrec) destroyed; fire 86, fails. Round 3: #1 at her 9, miss; #3 at Garth 20, hit 5 (Garth 7/15); #4 at Othor 9, miss; fire 64, the rest burn. She healed Lark and Garth with Lay on Hands. On Morrec's body: an oilcloth twist of sweetsleep. Her plea to Mormont (day 119, with Emissary of Peace): Persuasion d20 12 + 7 + 5 = 24 → he takes the first children through now, a few at a time, while he writes south; Thorne not present (d100 71 vs 60%).
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 

@@ -82,5 +82,6 @@
 | Wigg | wigg.md | Night's Watch (winch) | Alive | 005 | 005 | Original |
 | Bowen Marsh | bowen-marsh.md | Night's Watch (Lord Steward) | Alive | 006 (mentioned) | 006 (mentioned) | Canon |
 | Mance Rayder | mance-rayder.md | Free folk (King-beyond-the-Wall) | Alive | 007 | 007 | Canon |
+| Tormund | tormund.md | Free folk | Alive | 007 | 007 | Canon |
 | Othell Yarwyck | othell-yarwyck.md | Night's Watch (First Builder) | Alive | 007 | 007 | Canon |
 | Pycelle | pycelle.md | Grand Maester; small council | Alive | 002 (mentioned) | 006 (mentioned) | Canon |
