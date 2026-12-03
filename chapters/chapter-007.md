@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0144, 2026-12-03T11:53:55Z
+- **Last checkpoint:** Exchange 0145, 2026-12-03T11:59:13Z
 - **Gaps:** none
 
 ---
@@ -1917,6 +1917,48 @@ All of these are logged for the chapter end as corrections, and I've fixed Mance
 Say **Continue** for the ride home from the Fist.))
 
 <!-- /exchange 0144 -->
+
+#### Exchange 0145
+<!-- exchange: 145 | id: 39718745-83c7-480e-a12d-b25b173330f1 | kind: ooc | label: captured | sha256: f1536efae827377178b9a3c5f9bd63b875a7a49719bc2830410443467326904c | time: 2026-12-03T11:54:14Z -->
+
+**Player:**
+
+> ((30k wildings vs 1k brothers of the watch. Is there a way they can cross and trust they will be peaceful?))
+
+**GM:**
+
+((OOC: Yes. It's hard, but it isn't fantasy. **The books actually show it being done:** in *A Dance with Dragons*, Jon lets the free folk through the Wall. Here's what makes it possible, and what makes it dangerous.
+
+**What makes trust possible:**
+- **Hostages.** This is the old Northern way, and the one the books use. Every clan chief gives a son or a daughter to be held at the Wall. If the clan keeps the peace, the hostages are safe; if not, they aren't. Thirty thousand people become a few hundred families with someone to lose.
+- **Land on the Wall's side, not the realm's.** South of the Wall lie the Gift and the New Gift, wide empty lands that belong to the Night's Watch itself. They've been half deserted for a century. Settling the free folk there keeps them on Watch land, under Watch eyes, rather than loosing them on the North.
+- **Men for the empty castles.** The Watch has a thousand men for nineteen castles. Free folk fighters could garrison the abandoned forts beside brothers, holding the Wall against the very thing they're fleeing. Three hundred convicts are already on the way to Greyguard and Stonedoor.
+- **A few at a time, through one gate.** Not all thirty thousand at once. Small groups over weeks, weapons left at the gate, counted in and settled before the next lot comes. The children, the mothers and the old first, as she promised to ask.
+- **Proof of the common enemy.** Southern lords won't believe in the dead until they see one. A wight, or a wight's hand, brought south would change minds. In the books, Mormont sends one to King's Landing, and it rots before anyone looks.
+
+**What makes it dangerous:**
+- **The Watch's whole purpose** has been holding the wildlings out for eight thousand years. Many brothers would see opening the gate as treason. In the books, Jon's own brothers stab him for doing it.
+- **Authority.** Mormont commands the Wall, but settling wildlings anywhere in the North touches the Warden of the North (Ned, so Robb in practice) and the King. Northern houses like the Umbers and the Karstarks have centuries of raids to remember.
+- **The free folk themselves** don't kneel. Mance can't promise that every one of thirty thousand will keep any peace. One raid, and the whole thing breaks.
+- **Thorne** is already telling the men she belongs to the Others. Her pleading for the wildlings would hand him the proof he wants.
+
+**What she can bring to it:**
+- **Tongues.** She speaks every tongue, including the Old Tongue the giants and old clans use, so she can carry words both ways without anything lost.
+- **Mance's token,** which proves she speaks for him.
+- **Her Oath of Redemption, and the paladin power that goes with it: *Emissary of Peace*.** It's a real boost when she pleads with someone, though one good conversation won't move a Lord Commander on its own.
+- **Witnesses.** Benjen and twelve rangers who saw the Fist, the smoke, and the dead on the road.
+
+**My honest read:** this won't be settled in one conversation. It's a thread for a whole chapter or more. It would take:
+- persuading Mormont;
+- getting word to Winterfell and King's Landing;
+- terms Mance can accept;
+- something terrible from the north to force everyone's hand.
+
+Whether it happens depends on what people do, and on the dice.
+
+Say **Continue** for the ride home.))
+
+<!-- /exchange 0145 -->
 
 ---
 
