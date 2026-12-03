@@ -10,7 +10,7 @@
 
 ## Appearance
 
-Big, red-bearded, a voice like an avalanche (book canon).
+Broad rather than tall, white-bearded, a voice like an avalanche (book canon; the beard corrected from red, ch. 007 C14–C40).
 
 ## Knowledge
 

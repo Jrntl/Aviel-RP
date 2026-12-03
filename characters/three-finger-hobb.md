@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 006
+- **Last appeared:** Chapter 007
 - **Campaign facts:** has made the bread at Castle Black for twenty years (Aemon, ch. 005, exch. 0100)
 
 ## Appearance

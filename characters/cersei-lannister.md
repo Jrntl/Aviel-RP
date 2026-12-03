@@ -4,8 +4,9 @@
 - **Canon or original:** Canon
 - **Age:** about 32 (book canon)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** King's Landing (the Red Keep)
 - **First appeared:** Chapter 002
+- **Last appeared:** Chapter 007
 
 ## Appearance
 
@@ -45,7 +46,9 @@ Cool, cutting.
 | Knows | She urged Robert to summon the girl south ('a kindness to have such a healer at court'); Robert wrote offering a Red Keep kitchen and a hundred more men if she comes | Ch. 006, exch. 0119 | 2 |
 | Knows | About day 92, the Small Hall: Robert read Mormont's letter aloud (she stays; send the hundred anyway; honey cakes every Midwinter, extra cinnamon) and laughed; she urged him to write back that the hundred are coming and he'll hold her to the cakes. She believes the girl is Maggy's 'younger and more beautiful'; means to have Ser Meryn find a man in the black cells among the two hundred bound for the Wall — pardon, gold and a place in a Lannister household for one small thing on a dark night | Ch. 007, exch. 0135 | 2 |
 
-- **Does not know:** Aemon's sight; her refusal (Mormont's reply flies day 89)
+| Knows | About day 92 (extends the row above): Ned spoke in council of 'his brother's dead men and his brother's Other' until Robert granted two hundred ('oh, very well, Ned, two hundred, gods be good, stop talking'). The gold cloaks are going through the black cells under the Red Keep, picking men who would rather freeze than hang. She means Ser Meryn to find the man, as he was 'very useful once before, at Winterfell, with a maid and a length of rope'. She knows only that the girl stays at the Wall, behind seven hundred feet of ice, with Benjen Stark, the Old Bear and Ned's bastard | Ch. 007, exch. 0135 (as corrected, C4, C5, bleed ruling) | 2 |
+
+- **Does not know:** Aemon's sight; Mormont's law for the girl, or the men at Castle Black who stand up off their benches for her (no channel had reached King's Landing by about day 92: struck from her thoughts, ch. 007 bleed ruling)
 
 ## Relationship to the PC
 

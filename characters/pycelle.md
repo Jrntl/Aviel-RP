@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** King's Landing (the Red Keep)
 - **First appeared:** Chapter 002 (mentioned only: Robert's letter to Ned, 'A fever, Maester Pycelle says')
-- **Last appeared:** Chapter 006 (mentioned only: Robert's letter to her, exch. 0119)
+- **Last appeared:** Chapter 007 (on-page in the Small Hall, exch. 0135)
 
 ## Appearance
 
@@ -43,8 +43,9 @@ Per book canon.
 |-----------------------------|--------|----------------------|------|
 | Knows | Mormont writes to King's Landing every year of his command begging for men; the answers have been thieves, halfwits 'and a polite letter from Grand Maester Pycelle' (Tyrion's view) | Ch. 003, exch. 0064 | 1 |
 | Knows | About day 80, at the small council: Ned read out Mormont's letter (the dead walk beyond the Wall; twenty burned; an Other spoke; Benjen's report; the girl's name under the Lord Commander's); Robert: 'Pycelle near choked on his chain' | Ch. 006, exch. 0119 (Robert's letter, as corrected, C11) | 2 |
+| Knows | About day 92: brought Mormont's raven from the rookery to Robert at table in the Small Hall and heard it read (she stays; the hundred anyway; honey cakes with extra cinnamon). Robert: 'Pycelle! Paper!' to write back | Ch. 007, exch. 0135 | 2 |
 
-- **Does not know:** Aemon's sight (kept out of every letter); her own letter to the King (still with Tyrion); her answer to the King (Mormont's reply flies day 89)
+- **Does not know:** Aemon's sight (kept out of every letter); her own letter to the King (still with Tyrion)
 
 ## Relationship to the PC
 

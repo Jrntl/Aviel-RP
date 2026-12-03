@@ -4,12 +4,12 @@
 - **Affiliation:** recruit, Thorne's favourite, Riverlands thief
 - **Status:** Alive
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 006
-- **Campaign facts:** his ice sentence for wagering on the maester's stair ran twelve days, day 54 to day 66 (Mormont's 'fortnight' was loose); he works on the Wall stair, like Jon (ch. 005 A5)
+- **Last appeared:** Chapter 007
+- **Campaign facts:** his ice sentence for wagering on the maester's stair ran twelve days, day 54 to day 66 (Mormont's 'fortnight' was loose); he works on the Wall stair, like Jon (ch. 005 A5). Noye kept him at the forge bellows past the end of his moon (about day 96) (ch. 007, A4); he was not in the practice yard on day 93 (C6)
 
 ## Motivations
 
-- **Current agenda:** The forge bellows (until about day 96, then the yard); caught her when she slipped; silent.
+- **Current agenda:** The forge bellows (Noye kept him on past day 96, A4); caught her when she slipped; silent.
 - **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
@@ -30,7 +30,7 @@
 | Knows | Day 89 first light, from the loft: heard Grenn and Sam tell Noye of Morrec, the storeroom and the sweetsleep; Noye: 'don't say a word to anyone… Not to Morrec. Not to Ser Alliser. Or I'll know' | Ch. 007, exch. 0129 | 2 |
 | Knows | Dawn day 90, the yard before the whole Watch: Morrec, for the knife in his boot, twenty lashes (Noye), the builders' hall under Othell, barred from the maester's stair 'within a stone's throw… while I live'; Jon, for drawing steel, sent west to the Shadow Tower to serve Ser Denys Mallister 'for the winter, and longer', leaving with the supply train in three days, to carry the lessons on the dead, and to take his vows there, 'Not here'; Jon: 'Yes, my lord'. Then she walked out of the crowd to the foot of the steps | Ch. 007, exch. 0132 | 2 |
 | Knows | Dawn day 90 in the yard: she asked before the Watch to be sent south instead ('I'm not a brother… Lord Eddard said I must choose freely. So I choose. I'll go south. And Jon stays'); Jon refused ('I'll go west. I'll go gladly. Don't send her south. Not for me. Not to that woman'); Mormont: 'The girl goes nowhere… She'll not be sent south to buy anything'; Jon gets Morrec's law — twenty lashes, there and then, same whip, same hand (Noye); back to the yard and the Wall stair; vows in the grove beyond the Wall when Mormont judges him fit; 'the Shadow Tower can wait for another fool'; and she is not to lay hands on his back for three days, or twenty more. Jon counted the strokes aloud and did not scream; Grenn, Pyp and Sam carried him to the barracks; she stood by the kitchen door and watched every stroke and did not go to him | Ch. 007, exch. 0133 | 2 |
-| Knows | Day ~99: caught her elbow when she slipped on the ice at the forge door, then let go as if she were hot iron | Ch. 007, exch. 0138 | 2 |
+| Knows | Day ~99 (the fourth day of the snow), still at Noye's bellows: caught her elbow when she slipped on the ice at the forge door, then let go as if she were hot iron | Ch. 007, exch. 0138 (A4) | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 
