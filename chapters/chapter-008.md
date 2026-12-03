@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0163, 2026-12-03T21:03:32Z
+- **Last checkpoint:** Exchange 0164, 2026-12-03T21:21:52Z
 - **Gaps:** none
 
 ---
@@ -1519,6 +1519,183 @@ Jon put his heels to the garron and rode on into the west.
 <!-- /exchange 0163 -->
 
 <!-- session resumed at 2026-12-03T21:03:10Z | marker-id: resume:254fdf4f-e037-432b-aa2c-3924343e3f54 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0164
+<!-- exchange: 164 | id: 3b387f39-1cf2-40ae-a0c0-3691c0070a6e | kind: transcribed | label: unverified | sha256: 019f09cfb5e92bffe7a8316f760e786efc19f04367a971ff372c7d72ae8e1f85 | time: 2026-12-03T21:06:34Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Rolls, shown openly:
+
+**Jon's ride west** (several days, travel)
+- Does something happen? d100 76 vs 70%. **No.** Pushing hard, he takes **three days** and reaches the Nightfort at dusk on day 162.
+
+**The Nightfort while he was away** (days 153–162: busy, with plans in motion)
+- Does something happen? d100 28 vs 70%. **Yes.** What, d6 3: **the watcher comes back.**
+- From which night, d8 3: **night 156.**
+- What it does, d100 38: on 1–40 it watches only; 41–75 it comes nearer or leaves a sign; 76–100 it sends the dead. **It watches only.**
+
+A correction to the last header: I gave the ride east a 50% chance of an event. The time-skip table gives 70% for several days of travel. The roll was 27, which succeeds either way, so nothing changes. It's on the slip list.))
+
+---
+
+**JON**
+
+He came to the Nightfort at dusk on the third day, with the garron blown and Ghost limping a little on a forepaw, and the sky in the west the colour of a bruise going yellow at the edges.
+
+The yard was not dead any more. That was the first thing he saw. There was smoke going up from three of the kitchen chimneys, and a line of washing strung between two fallen pillars, frozen stiff. Someone had swept a path through the snow from the kitchen steps to the old well. Two free folk boys were throwing snowballs at each other in the lee of the broken gatehouse, shrieking, and stopped dead when they saw a crow ride in on a garron with a white wolf at his heels. Then they knew the wolf, and went on throwing.
+
+The yard smelled of bread.
+
+Uncle Benjen came out of the kitchen door while Jon was still getting down. He came across the snow fast, and stopped, and looked at Jon's face.
+
+"Black Jack told us the King," he said. "What else?"
+
+Jon took the letters out of his saddlebag and gave them to him. He could not say it out loud. He had thought for three days how he would say it, and when it came to it he could not. Benjen looked at him a moment longer, and then he took the letters, and broke the Old Bear's seal, and read them by the light from the kitchen door. The King's council's first. Then Robb's.
+
+Jon watched him read. He saw his uncle's face go still the way his father's went still, the way all the Starks' faces went still. Benjen read them both through to the end. Then he folded them, very carefully, along their old folds, and put them inside his doublet, and stood a while in the snow without saying anything.
+
+"Where is she?" said Jon.
+
+Benjen lifted his eyes to the Wall.
+
+---
+
+**BENJEN**
+
+He had been ten years old the last time he saw Ned cry. Their mother's funeral, in the crypts, with the torches. Ned had been fourteen and very grown, and had stood at the foot of the stone with his face white and wet. Brandon beside him with his arm round him. Lyanna on Benjen's other side, holding Benjen's hand so hard it hurt. Their father in front of them all with his back straight, as Lord of Winterfell, not weeping. Benjen remembered thinking that Ned looked very old. He remembered thinking that if Ned could cry, then it must be all right to.
+
+They were all dead now but Ned and him. Father and Brandon in the throne room at King's Landing, before the war. Lyanna in the south, in the mountains, at the end of it. And now Ned in a black cell under the same castle, *for treason*, with his men cut down around him in the throne room. Jory Cassel among them, likely. Benjen remembered Jory as a boy of nine, running at Ned's heels in the yard at Winterfell with a wooden sword.
+
+He had chosen the Wall. He had been nineteen, and Ned was Lord of Winterfell and had a wife from the south and a son, and a bastard he would not speak of, and there was no place for a third son but this one. And he had wanted it. He had wanted the black cloak and the haunted forest and the cold, and the brothers who did not care whose son you were. He had knelt in the grove at Castle Black and said his words, and meant them, and had never once been sorry.
+
+He was sworn. He could do nothing. He would stay on the Wall and hold the Nightfort and open the door at the new moon. And Ned would sit in his cell in King's Landing, and Robb would march, and Benjen Stark would hear of it by raven, moons late, a thousand miles from any of it.
+
+He stood in the snow and looked at his brother's son, who was not sworn, and who was looking up at the Wall with his heart in his face.
+
+*I won't tell you,* Benjen thought. *I can't. Ned never told me. That's the one thing he gave me that I've kept.*
+
+"She's up there," he said. "She goes up every night. The ki-rin carries her. It came back, Jon. On the third night after you left. The thing between the pines. It stands there till dawn and watches her, and she stands on the top of the Wall and asks it what it wants, over and over, in that tongue of hers. And it never answers." He was quiet. "She knows about the King. She doesn't know the rest."
+
+"I'll tell her," said Jon.
+
+"I know you will," said Benjen.
+
+---
+
+**JON**
+
+He did not know how he was going to get up the Wall. The old stair at the Nightfort had fallen in two hundred years ago, Benjen said. The winch had rotted away. Seven hundred feet of sheer ice in the dark.
+
+Then the snow lifted off the yard in a long soft rush, and the ki-rin came down out of the dark and landed in front of him.
+
+She was bigger than he remembered. Every time he saw her she was bigger than he remembered. Gold in the dusk, as tall at the shoulder as the gatehouse door, with her mane drifting about her neck as though she stood in water, and the long horn catching the last light from the west. Her amber eyes looked down at him.
+
+*Get on,* said Aurael, in his head. *She wants you. She doesn't know it yet. She's been up there every night for a week asking the cold what it wants, and not once asked herself.*
+
+Jon had never ridden anything but a horse. He put his hand on the warm gold shoulder, and the ki-rin knelt for him in the snow like a great beast in a tapestry, and he climbed up. Ghost whined at her feet. *I'll bring him back,* said Aurael to the wolf, quite gravely. And Jon did not know if the wolf understood, but Ghost sat down in the snow and stopped whining.
+
+Then the yard fell away under them.
+
+He did not remember much of it after. The wind. The dark. The Wall going past on his right hand, so close he could have touched it, blue-black and endless, the ice glittering where the starlight caught it. The kitchen fires dwindling below to three red sparks in a black yard. He held on to her mane and did not breathe. Then they were over the top, and the ki-rin came down soft as a falling leaf on the ice of the walk, and folded her legs, and he slid off and stood up on the top of the Wall at the Nightfort, in the wind, with the whole of the north spread out below him under the stars.
+
+She was standing at the edge.
+
+She was in her grey cloak with the hood down and her hair blowing loose. She had her hands pressed together in front of her, the way she always did. She was looking down, north, over the clearing on the other side and the black line of the haunted forest beyond it.
+
+Jon looked where she was looking.
+
+Between two great soldier pines at the edge of the trees, very small and far below, something was standing. Pale as the snow. He would not have seen it at all if it had not been so still. Two points of blue light, low down, where its eyes would be. Looking up. At her.
+
+Cold went through him that had nothing to do with the wind.
+
+"*What do you want?*" she called down. In that other tongue, the one like ice cracking on a lake in spring. Her voice went out over the clearing, small and clear. "*Please. What do you want? I'll listen. I promise I'll listen.*"
+
+The pale thing did not move.
+
+She stood a moment longer. Then she let her hands fall. She turned round, and saw him.
+
+"*Jon,*" she said.
+
+Her whole face changed. She came across the ice to him so fast he thought she would go off the edge, and threw her arms round him, cloak and snow and all. She was warm. She was always warm. He stood there on the top of the Wall with her arms round him, and found that he could not move.
+
+"You came back," she said into his cloak. "You came back early. Did the Old Bear send you? Did you ask him nicely?" She lifted her face. "Is it the next supplies? Uncle Benjen said not for weeks. Is Dormund all right? Did the little Hornfoot girl wear her—"
+
+She stopped.
+
+He did not know what was in his face. He thought, afterward, that she must have seen something in it, for her to stop. And then he remembered that she did not see things in faces. She never had. She had stopped because his arms were not round her. They were at his sides.
+
+"Jon?" she said.
+
+He told her.
+
+He told her all of it, standing on the top of the Wall at the Nightfort, in the wind, with the pale thing watching below. His father taken. The throne room and the gold cloaks. *His household men, resisting the King's justice, were put to the sword.* Jory, probably. Sansa in the Queen's keeping, writing letters in her own hand that were not her own words. Nothing of Arya. Nothing at all. Robb calling the banners, the Greatjon and the Karstarks and the Umbers, marching for Moat Cailin. *I won't ask you to break your words. Stay. Look after her.*
+
+She listened to all of it without saying anything. She stood very close in front of him with her hands holding the front of his cloak, and her face turned up to his, and he watched it, the whole time. He watched the light go out of it a little at a time.
+
+"But he's *good*," she said, when he had finished. As though it were an argument. As though that settled it. "Lord Eddard. He's the best person. He's the most— He didn't let the King make me go south. He said I had to choose. He wrote it." Her voice wobbled. "Treason is when you try to hurt the King. Isn't it? He would never. He *loved* the King. You could see it, at Winterfell. In the yard. Everybody could see it."
+
+"It says he tried to stop Joffrey being king," said Jon. "It doesn't say why."
+
+"Then there must be a why." She was crying now, without seeming to notice it, the tears running down her face in the starlight. "There must be a good why. Because it's *him.*" She swallowed. "And Arya. Arya's—" She stopped. Then, quite suddenly, she gripped his cloak harder and said, "Jon. She has Needle."
+
+He looked at her.
+
+"She has Needle," she said again, fierce. "You gave it to her. I saw. Nobody knows she has it but us. She has Needle, and she's quick, she's the quickest person I ever saw, she climbed out of the kitchen window at Winterfell with a whole pie once and Gage never even saw her. If nobody knows where she is, it's because she *ran.*" She held on to him. "She ran, Jon. I know she did."
+
+He had not thought of it. In four days he had not let himself think about Arya at all, because he could not bear to. *Stick them with the pointy end.* He put his arms round the girl at last, there on the top of the Wall, and held on, and for a long moment neither of them said anything.
+
+Then she said, into his shoulder, small: "Aurael can fly."
+
+Jon went still.
+
+"She can fly *fast*," said the girl. "Faster than any horse. Over everything. We could go to King's Landing. We could go and ask them. The queen sent me a cake once, with her own hands. I could ask her. I could tell her about Lord Eddard, how good he is, and ask her nicely to let him out, and promise he'll—"
+
+"*No,*" said Jon.
+
+It came out so loud that she flinched. Behind them, on the ice, he felt the ki-rin lift her great head.
+
+"No," he said again, and made his voice quieter, and could not make it gentle. "The Queen's the one who has him. Do you understand? It's the Queen who put him there. Her son's the king. Tyrion told you, on the road. *My sister isn't kind.* And the man in Bran's room, the one who came for you with the knife, he said *watch the lion.*" He had her by the shoulders. He did not remember taking hold of her. "If you fly into King's Landing on a golden horse and knock on the Queen's door and ask her nicely, she'll put you in the cell next to him. Or worse. You don't— you don't *see* people. You never have. You'd walk right up to her and smile."
+
+"*He's right, child,*" said Aurael behind them, aloud. Her voice was low and very calm. "*I'll carry you anywhere in this world. But not to that city, not to ask nicely. I've looked at it from a long way off. It's full of knives.*"
+
+The girl looked from Jon to the ki-rin and back. Her face crumpled. Not into tears. Into something more stubborn than that.
+
+"Then what do we *do*?" she said.
+
+Jon let go of her shoulders.
+
+"I don't know," he said.
+
+He told her the rest then. Because it was the only thing left to tell. That he had not said his words. That Robb did not know it. Robb thought him sworn, a black brother for life, and so Robb had not asked him to come. That the Old Bear had looked at him in the solar and said *you're not sworn, Snow, and I'll not chain you.* That the maester had told him a thing about himself that Jon would keep till he died. And had said *I will not tell you what to do. That is why it is yours.* That he had promised the Old Bear he would come back to Castle Black and say to his face what he meant to do, before he rode anywhere.
+
+"And I don't know," said Jon. "I've been riding for three days and I don't know. Robb's going to war. My father's in a cell. I'm not sworn. There's nothing holding me here but—" He stopped.
+
+She was looking at him. She did not know how to read his face. She had never known. She looked at it anyway, the way she always did, very hard, as if she could make herself learn.
+
+"If you go to Robb," she said slowly, "I'm coming."
+
+"You can't."
+
+"I'm *coming*," she said. "You'll get hurt. People get hurt in wars, Jon, that's what wars are, I've seen one, at home, the Lower City in the riots, and there was nobody to make it better. If you go, I'm coming, and I'll be there when you get hurt, and I'll fix it." Her voice broke. "Even if— even if it means Morning. And Harl. And the next twenty at the new moon. Even if it means I don't keep my promise to Mance." She was crying again, properly now. "I don't want to choose that. I don't want to. But you're not going to a war without me. You're *not.*"
+
+Jon stood on the top of the Wall and looked at her.
+
+*Love is the bane of honour,* the maester had said. *The death of duty.* He had not understood it, at the time, in the warm room. He thought he understood it now. Whatever he chose, she would choose it with him. If he went south to Robb, she would leave the twenty-two and the twenty after them and the promise she had made in the snow at the Fist, and follow him to the war, and not say she minded. If he went back to Castle Black and knelt in the grove, he would be choosing the Wall over his father in his cell and Robb on the road and Arya somewhere with Needle. And he would be choosing it over her, too, for good and all. *No wife.*
+
+Below them, between the pines, the pale thing was still standing. Still looking up.
+
+The girl wiped her face with the heel of her hand. She took a long breath, and let it out. Then she looked up at him, very straight, the way she had looked at the Old Bear in his solar and asked him for things nobody else would have dared to ask.
+
+"Jon," she said. "What do *you* want?"
+
+<!-- /exchange 0164 -->
+
+<!-- session resumed at 2026-12-03T21:21:04Z | marker-id: resume:dfd72a8c-de26-4e3f-a1b8-f9d82361d807 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
