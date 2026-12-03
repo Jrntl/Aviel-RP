@@ -2554,11 +2554,246 @@ Both reports also show I keep using **flash-forwards** ("he would remember that 
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Chapter title:** *Through a Gate* (agreed by the player 2026-12-03).
+- **Where play stopped:** loop 2, day 120 (298 AC, 11th moon, 30th day), Castle Black: the Nightfort crossings agreed (first score at the new moon, about day 150); she will go, and Jon as Benjen's steward. Anchor-05 was set on waking, day 89 (after exch. 0128).
+- **Rolls (all shown in the narration):** search of Morrec d20 7+3=10 vs DC 15, not found; Morrec moves within two nights d100 64, no; Jon's restraint d20 1+2 vs DC 16, breaks; d6 1, steel; Morrec's knife d20 12, yes; Jon's cut 11 vs AC 11, 8 damage; Morrec's slash 1+3, miss; parted after one exchange. Mormont's sentence d100 29 (sent away); Morrec sent away d100 76 vs 70%, no; Mormont's answer to her public offer d100 79 (Jon stays, twenty lashes; no one south). Skip days 96–106 d100 41 vs 90% → d6 5 (free folk messenger, day 105); Morrec d100 51, hesitates. Mance's invitation: Mormont d100 46 (parley at the Fist). Preparation d100 91 vs 70%, none; ride north d100 38 vs 80% → d4 3 (dead, day 113: four; one grab hit her for 6; her sword 22 for 20 damage; fire 63). Ride home d100 35 → dead (day 117: four, Morrec among them; Lark down to 3, Garth to 7; her sword 25 for 31; fire on the third try). Castle Black while away d100 49 → d6 2 (Morrec deserts). Her plea: Persuasion with Emissary of Peace d20 12+7+5=24 (first children through now); Thorne present d100 71 vs 60%, no. Jon to the Nightfort d100 86 (goes).
+- **Files updated:** state, summaries, timeline, characters (backfill), relationships, locations (Castle Black; new: the Fist, the Nightfort, King's Landing), secrets, canon clock, world/canon.md, player/character.md.
 
 ### Corrections and Retcons
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+All agreed by the player on 2026-12-03 ("approve all as recommended"); the exact replacement texts are quoted in Detail A and B below.
+
+- **C1 (a, 0129, 0133, 0137):** Mormont has been Lord Commander **eleven** years (four places).
+- **C2 (c):** Othell Yarwyck's file made (records).
+- **C3 (d, 0129, 0133, 0148):** Mormont's "Clydas could not keep his mouth shut about anything" is corrected (Clydas is a clam); Thorne's "Clydas said" stands as hall gossip (A3).
+- **C4 (g, 0135):** Cersei: married about fourteen years; the Wall seven hundred feet; strike "eight hundred leagues".
+- **C5 (h, 0135):** Cersei did not think of "the Tyrell girl" (anachronism).
+- **C6 (i, 0135):** Thorne sets Halder and **Albett** on Jon (Rast was at the bellows).
+- **C7 (j, 0137):** Hake's "four days ago" reads **three**.
+- **C8 (k, 0138, and knock-ons in 0138 and 0143):** the free folk's message as corrected; Jon's echoes ("if they've been told the same thing"; "He's heard she knows what it wants") and Mance's "talks to the old ones in their own tongue" corrected to match.
+- **C9 (l, 0138):** strike Jon's "where something had once bent over her in the dark and asked her what she was".
+- **C10 (m, 0140):** Ned's "You may not have my name, but you have my blood" (a show line) reads **"…in the godswood, saying nothing, the way he said most things. Starks did not break their word."**
+- **C11 (n, 0138, 0140, 0141, 0143):** Mance and Benjen never served together; Mance served at the **Shadow Tower**. All lines placing Mance at Castle Black or with Benjen are corrected (Detail B, item 2).
+- **C12 (o, 0146):** the Nightfort lies **some days' ride west**; its old gate was sealed with stone, and Othell's builders will open it (item 14).
+- **C13 (p, 0148):** the free folk speak the Common Tongue (language lines corrected).
+- **C14–C40 (0129–0148):** the chapter-end check's items 3–21 and 24–27 as recommended (Detail B): day count after the flogging (healing at dawn day 92; Grenn's night 90); the forest track south of the Fist; Gerta's valley two days from the Wall, Lida held the baby; nineteen others in the hollow, about four moons, under three moons; "twice" in the crypts; she sees the four dead only when she opens her light (no new sense); nine years old and twelve years; the vows first told on the kitchen step; Lady Stark's promise wording; Tormund's white beard; Mormont's estimate before the Fist ("tens of thousands, uncounted"); the Shadow Tower's distance; Aemon blind about ten days in Jon's time; Aemon knows of Viserys and Daenerys; Thorne's "this summer"; the five flash-forwards struck; "a dozen bows"; Jorah a slaver; the snow in the first week; the minor bundle.
+- **Knowledge bleed corrected:** Benjen "heard" how she healed Morrec (not "seen"); Cersei's thoughts lose Mormont's law and the men standing.
+
+**Adopted:**
+
+- A1 (b, 0129): Noye lost his arm at the siege of Storm's End (book canon).
+- A2 (f, 0134): Ned's twenty-and-twenty at the Eyrie stands as Benjen's unconfirmed family tale ("Ned never said").
+- A3 (d, 0129, 0148): Thorne's "Clydas said" is hall gossip.
+- A4 (i, 0141 and later): Noye kept Rast at the bellows past day 96.
+- A5 (0130, 0134): Morrec knew of her "who was it for?" from castle gossip by noon.
+- A6 (0131): Grenn knew Thorne's council words through Clydas and Sam.
+- A7 (0148): Thorne knew "a score at a time" because the Nightfort preparations were common knowledge by day 120.
+- A8 (0131, item 23): her "nobody can hurt Jon to get at me" stands: she repeats what three people told her of the queen.
+- A9: exchange 0148's continuation after the Stop hook ("Committed and pushed") is technical OOC, not narration (player review).
+
+**Rulings:**
+
+- R1 (OOC 0131, player, standing): above all she will not let harm come to Jon, even if she must put herself in danger.
+- R2 (OOC 0136): the player's long-term hopes (Cersei's prophecy; marrying Jon and his parentage; the Dothraki) are guidance, not commitments.
+- R3 (OOC 0147): she would want to be among the children at the Nightfort, though it means leaving Jon (written as conflict).
+- R4: Milestone: level 6 (the parley at the Fist and the first crossings; the dead twice on the road); mechanics confirmed separately.
+- R5 (GM): flash-forwards are forbidden (world/rules.md); repeated images to avoid noted in Detail B item 28.
+
+#### Detail (exact texts, from the chapter-end check)
+
+> #### Detail A — the slips logged in play
+>
+> - **(a) 0129 l.138, "commanded the Night's Watch for twelve years"**
+>   - **Record:** campaign continuity already sets the figure at eleven. Ch. 003, exch. 0059 (l.778) reads "had held his office for eleven years", and the ch. 003 notes record it as an invention.
+>   - **Canon:** the books give no year. AWOIAF dates Mormont's election to 288 AC, after Qorgyle's death, which is about ten years by 298. The campaign's eleven ranks above that.
+>   - **Agreed: correct.** Change "twelve" to **"eleven"** in all four places:
+>     - l.138 (0129): "for twelve years"
+>     - l.662 (0133): "He had commanded it twelve years"
+>     - l.1204 (0137): "writing to kings for twelve years"
+>     - l.1208 (0137): "taken men like that for twelve years"
+>   - The state lists only the first of these.
+> - **(b) 0129 l.112, Storm's End**
+>   - **Canon:** *A Game of Thrones* has Noye lose the arm at the siege of Storm's End in Robert's Rebellion. A glancing axe blow festered and the arm was taken off.
+>   - **Agreed: adopt.** "Storm's End" is right, and "looked down at his own arm on the floor" can stand as the day the arm was taken off.
+>     - Optional polish: "the day at Storm's End when they took off his festered arm and he looked down at it on the floor".
+>     - Record it in `donal-noye.md`, which says only "a smith in a great lord's castle": armourer at Storm's End; lost the arm at the siege.
+> - **(f) 0134 l.811–815, Ned's lashes at the Eyrie**
+>   - **Canon:** not book canon. No source has Ned flogged, and Jon Arryn is the books' fond foster father. A Lord Paramount flogging a highborn ward twice would be remarkable. The line "Jon Arryn's master-at-arms, when Ned was fifteen" is also a muddled fragment.
+>   - **Agreed: adopt** as Benjen's own second-hand family tale, unconfirmed ("Ned never said, and Robert only laughed"). Record it like Gared's account (ch. 001), as a campaign invention, in `eddard-stark.md`, `benjen-stark.md` and `world/canon.md`.
+>   - **If the player wants the books' Jon Arryn kept clean: correct.** Strike from "Your father took twenty, once," through "He still wouldn't." Benjen's next line, "I'm not saying you were right," then follows straight on from his silence.
+> - **(m) 0140 l.1458, "You are a Stark. You may not have my name, but you have my blood."**
+>   - **On-page check:** the line is not in ch. 002. I searched every chapter.
+>   - **Source:** it is HBO's line (S1E2), not the books'. `CLAUDE.md` §6 and `world/canon.md` exclude show material unless the player approves it.
+>   - **Agreed: correct.** Replace with: "He thought of Father, the night before the court rode south, in the godswood, saying nothing, the way he said most things. Starks did not break their word."
+>   - Alternatively, adopt it as an off-page memory only if the player explicitly approves this TV element.
+>
+> #### Detail B — the chapter-end check (items 1–27)
+>
+> 1. **Knock-ons of knowledge bleed (k), still in the text (0138, 0143).** Ruling (k) corrected Gerta's and Mance's lines, but Jon's section and Mance's speech still echo the struck message. The free folk know only what `secrets.md` → News in Transit and `gerta.md` record. **Correct:**
+>    - l.1307: "*He'd like to know if they've been told the same thing.*" → "*He'd like to know what she knows of it.*"
+>    - l.1327: "*The cold is coming. He's heard she knows what it wants. And so does he.*" → "*The cold is coming. He'd like to know what she knows of it.*"
+>    - l.1811 (Mance): "Gerta told me the morning-haired girl talks to the old ones in their own tongue." → "Gerta told me the morning-haired girl speaks the true tongue."
+>
+> 2. **Knock-ons of (n), Mance at the Shadow Tower, missed by the ruling, plus a wrong citation.** **Correct:**
+>    - l.1504 (0140, Mormont): "under a king who had once worn the black at this very castle" → "…at the Shadow Tower".
+>    - l.1761 (0143, Mance POV): "a man who had worn the black at Castle Black for twenty years" → "…at the Shadow Tower for twenty years".
+>    - l.1785 (0143): "the way he had once bowed to the ladies at Castle Black when he was young" → "the way he had once bowed to ladies when he was young".
+>    - **Citation:** Mormont's "He wore the black at this castle for twenty years" (l.1311) is in exch. **0138**, not 0139 (0139 is an OOC exchange). Fix this in state (n) and in the End-of-Chapter Notes. The OOC 0144 cites it the same wrong way.
+>
+> 3. **The day count after the flogging is inconsistent (0133–0137 and records).**
+>    - **Transcript:** Grenn is with Jon "the first morning" and Benjen comes "the second evening". Thorne comes "the third morning" ("Tomorrow you're mine again"). She heals Jon "on the morning of the third day". Jon is in the yard "the morning of the fourth day", Aemon sees him "that evening", and the step scene is that night.
+>    - **Records:** they put the healing and the yard on the same day (93), which the transcript does not allow:
+>      - `jon-snow`, `samwell-tarly`, `pyp` and `grenn` rows: "dawn day 93" healing; `jon-snow` row: "Day 93 yard"
+>      - `alliser-thorne` rows: "Dawn day 92" visit, then "Day 93: saw Jon's back healed"
+>      - `maester-aemon`: "Evening day 93"; `relationships`: "night 93"
+>      - timeline: "day 93: She heals Jon's back; that night on the step"
+>      - state: "until the morning of day 93"
+>    - **Suggested ruling: adopt reading B.** Count the flogging day (90) as the first. Thorne's visit and the healing fall at dawn on day 92, the third day. The yard, Aemon and the step fall on day 93, and the King's raven on day 96.
+>      - This fits the skip header "days 96–106", Jon's "carrying it for twelve days" (0140) and the rota (night 93 is odd, so Jon's). Slip (j) stands as listed.
+>      - Only records change: state ("until the morning of day 92"), the timeline (split into day 92 and day 93), and the four "dawn day 93" rows (to dawn day 92).
+>    - **Reading A instead:** healing on day 93 makes the step night 94. Then (j) is not an error and 0140's "twelve days" becomes "eleven". But Aemon's "It's your night" (0135) would land on an even night, which is Grenn's.
+>    - **Independent of either reading, 0133 l.770:** "That night it should have been Jon on the step. Grenn came instead." Night 90 is even, so it was Grenn's own night (`canon.md`: "Grenn the even nights"; state: night 88 was Grenn's). **Correct** to: "That night was Grenn's on the step, and he came."
+>
+> 4. **Wrong road and wrong direction for Morrec's body (0146 l.2079, l.2103).**
+>    - **Text:** "Found on the kingsroad north of the Fist" and "the dead walking on the kingsroad north of the Fist".
+>    - **Problem:** the kingsroad ends at Castle Black. Benjen's own section has them "strung out along a forest track" on the ride home, which is south of the Fist (`benjen-stark.md`: "Day 117 noon on the track south of the Fist").
+>    - **Correct:** "Found on the track south of the Fist" and "…walking on the forest track south of the Fist".
+>
+> 5. **Gerta's valley: distance and the baby (0138 l.1275).**
+>    - **Text:** "a frozen valley five days' ride north and west, with a starving baby in her arms".
+>    - **Records:** ch. 005 C20 corrected the valley to **two days** from the Wall (day 61, home on day 63). In ch. 005 (0091, l.380–392) Lida held the baby, and Gerta had her spears.
+>    - **Correct:** "a frozen valley two days' ride north and west, with her spears in the snow and Lida's starving baby crying behind her".
+>
+> 6. **Counts and spans at the Fist (0141 l.1691, 0143 l.1785).**
+>    - **Benjen:** "Royce came back to us in a hollow with twenty others" → "**with nineteen others**". The hollow held twenty in all, Royce included (ch. 004 C2; ch. 005 C33; Divergences table).
+>    - **Benjen:** "half a year ago" → "**four moons ago, and more**". The party left before day 1 (ch. 002 C20 has "a moon and more" at day 40), and this is day 113.
+>    - **Mance:** "trying to describe it to my wife for half a year" → "**for nigh on three moons**". The feast was day 31; the Fist is day 115, 84 days later.
+>
+> 7. **"A hundred times in the crypts" (0141 l.1633).**
+>    - **Text:** "the way she had done it a hundred times in the crypts under the Outer City with Sergeant Brask at her back".
+>    - **Record:** the dossier background says she went down **twice** (ch. 006 C13 corrected this point before).
+>    - **Correct:** "the way she had done it in the crypts under the Outer City, both times, with Sergeant Brask at her back".
+>
+> 8. **An undocumented sense of the dead (0141 l.1631–1633).**
+>    - **Text:** "She felt it before anyone saw anything… This was close. Small. A wrongness" comes before she uses Divine Sense.
+>    - **Record:** precedent ch. 004 (ruling b) lets her feel the dead at a distance "only for a great mass, not one or two". Divine Sense (an action, 60 ft) is what finds a few. `CLAUDE.md` §3 forbids granting undocumented capabilities. "The dead in their hundreds" also puts a number on a sense the precedent says gives none.
+>    - **Correct:** "She heard it before anyone saw anything: a branch cracking on the north side of the clearing, and not the wind." Keep the Divine Sense sentence that follows. Change "the dead in their hundreds" → "the dead in great numbers".
+>    - **Or adopt** a new precedent by the player's ruling: a small group close by presses on her faintly.
+>
+> 9. **When Jon chose the Wall (0137 l.1122, l.1154; 0140 l.1424, l.1450).**
+>    - **Text:** "Since I was ten" (and "since he was ten" twice), and "every night for eleven years".
+>    - **Record:** ch. 002 exch. 0044 (l.3565) has "Since he was nine years old and Uncle Benjen had come down from the Wall for the harvest feast".
+>    - **Correct:** "ten" → "**nine**" in all three places, and "eleven years" → "**twelve years**".
+>
+> 10. **Where she first heard the vows (0140 l.1392).**
+>     - **Text:** "Jon had told her, on the road north, the first time".
+>     - **Record:** he said the words to her on the kitchen step at Winterfell (ch. 002, 0044); the dossier records the vows under Knowledge for ch. 002.
+>     - **Correct:** "Jon had told her, on the kitchen step at Winterfell, the first time, and a dozen times since."
+>
+> 11. **A misquote of her promise recurs (0140 l.1412).**
+>     - **Text:** "She had promised Lady Stark. *I will look after him.*"
+>     - **Record:** ch. 006 C35 already corrected this exact misquote. The dossier has "I will, my lady. I promise" (day 39).
+>     - **Correct:** "*Look after him,* Lady Stark had said, and she had said *I will.*"
+>
+> 12. **Tormund's beard is a show detail (0143 l.1831).**
+>     - **Text:** "the big red-bearded one at the back, Tormund".
+>     - **Canon:** in the books his beard is white (ASOS; ADWD's "thicket of white hair"). Red is the HBO casting. `tormund.md` wrongly calls it "red-bearded (book canon)".
+>     - **Correct:** "the big white-bearded one at the back, Tormund". Fix `tormund.md` to "broad rather than tall, white-bearded, a voice like an avalanche".
+>
+> 13. **Mormont knows the host's size too early (0140 l.1504, 1512, 1516).**
+>     - **Text:** "Thirty thousand, the rangers said. Maybe more."
+>     - **Problem:** no ranger has seen the gathering. The Watch has only Gerta's "a king in the Frostfangs… calling the free folk" (day 61) and Benjen's sighting last year (ch. 003 C8). The figure first comes from Mance at the Fist (0143). The text also contradicts itself: 0146 l.2093 has Mormont learn it "the moment Benjen said *thirty thousand*".
+>     - **Correct:**
+>       - l.1504 → "How many, no ranger could say. The villages were empty from the Milkwater to the Frostfangs, the rangers said, and the tracks all went west."
+>       - l.1512 "thirty thousand free folk" → "the free folk"
+>       - l.1516 "not among thirty thousand wildlings" → "not among every wildling in the Frostfangs"
+>
+> 14. **The Nightfort's gate was sealed (0146 l.2111).**
+>     - **Text:** "It's been dead two hundred years, but the tunnel's still sound, Othell says".
+>     - **Canon:** ASOS (Bran IV): the Nightfort's gate was sealed with stone and rubble when the Watch left it. Only Castle Black's, Eastwatch's and the Shadow Tower's gates are open.
+>     - **Correct:** "It's been dead two hundred years, and its gate was sealed with stone when they left it, but the tunnel behind is sound, Othell says, and his builders can open it." Then 0148's "Othell's builders to see the old gate's sound" and Thorne's "a gate that has been shut two hundred years" both fit.
+>
+> 15. **Distance to the Shadow Tower (0131 l.388; 0132 l.585, l.591).**
+>     - **Text:** "three hundred miles of ice away" and "Three hundred miles of ice"; also "keep it three hundred miles from her".
+>     - **Problem:** the whole Wall is 300 miles (her Knowledge, ch. 002; Mormont in 0146: "a thousand men for three hundred miles"). Castle Black lies near the middle and the Shadow Tower near the western end.
+>     - **Correct:** "half the length of the Wall away", "Half the Wall away.", and "half the length of the Wall from her".
+>     - Jon's "a month's ride from anything" (l.402) is his hearsay and may stand.
+>
+> 16. **Aemon blind "for a moon" (0135 l.960).**
+>     - **Text:** "For a moon he had come into rooms where Maester Aemon was, and the old man's milky eyes…"
+>     - **Record:** Jon arrived on day 53 and Aemon has seen since night 63–64, about ten days. Ch. 005 C19 made the same correction.
+>     - **Correct:** "For his first ten days at Castle Black he had come into rooms…"
+>
+> 17. **Aemon, "the last of the dragons anywhere" (0135 l.976).**
+>     - **Text:** "I think perhaps the last of the dragons anywhere."
+>     - **Problem:** in 298 the exiled Viserys and Daenerys are common knowledge, and in AFFC Aemon grieves for Daenerys.
+>     - **Correct:** "…the last of the dragons on this side of the narrow sea."
+>
+> 18. **Thorne's letter, "last summer" (0148 l.2283).**
+>     - **Text:** "a woman who came out of the wolfswood last summer".
+>     - **Problem:** she arrived in the 8th moon of 298, and it is still summer (state: late summer).
+>     - **Correct:** "this summer".
+>
+> 19. **Ruling on (d) Clydas, and its knock-ons.**
+>     - **The listed slip:** Mormont's thought (0133 l.656) contradicts his own "Clydas is a clam, but you'll not keep a thing like this in a tower" (ch. 005, 0099, l.1612).
+>     - **Knock-ons:** two more places have the King's letter's contents known castle-wide:
+>       - 0129 l.202, Thorne: "The whole of Castle Black was laughing about it. Honey cakes… Extra cinnamon."
+>       - 0148 l.2277, Thorne: "it was in his letters, Clydas said; the whole castle knew".
+>     - **Suggested ruling:**
+>       - **Correct** l.656: "because Clydas could not keep his mouth shut about anything" → "because nothing stayed inside a tower at Castle Black, Clydas or no Clydas".
+>       - **Adopt** Thorne's "Clydas said" as hall rumour that pins it on Clydas, as the ch. 005 hall talk did ("Clydas says he can read").
+>
+> 20. **Flash-forwards, which `world/rules.md` → Narrative Preferences forbids ("Interiority in the moment, never flash-forward").** Five lines break the rule. l.1164 is hedged with "he thought" and can stand. **Correct:**
+>     - l.287: strike "He would never, afterward, remember drawing it."
+>     - l.291: "there was a sound Jon would hear in the dark for a long time afterward" → "there was a sound he could not stop hearing"
+>     - l.887: "He would remember that for a long time." → "He could not look away from it."
+>     - l.1583: "Her face did something he would carry with him all day." → "Her face did something that went into him like a blade."
+>     - l.2001: "Benjen would remember the sound." → "Benjen heard the sound."
+>
+> 21. **"Thirty crossbows" at the Fist (0143 l.1777).**
+>     - **Text:** "there were thirty crossbows pointed at his chest".
+>     - **Problem:** Benjen has twelve rangers, "two to a gap, with bows and oil" (l.1707).
+>     - **Correct:** "a dozen bows".
+>
+> 22. **How Grenn knows Thorne's words in the solar (0131 l.436).**
+>     - **Text:** "Grenn said Ser Alliser said it in the solar."
+>     - **Problem:** the Shadow Tower was urged only in Mormont's closed council, and Grenn was not there.
+>     - **Adopt with a channel:** the man on Mormont's door heard it, and the barracks had it by supper. Record that in `grenn.md`.
+>
+> 23. **Voice note, a judgement call (0131 l.488).**
+>     - **Text:** "If I'm far away from Jon, then nobody can hurt Jon to get at me. Not the queen. Not Ser Alliser."
+>     - **Problem:** this reads motives (the dossier's voice note: "She does not read people"; ch. 002 C2–C7 struck similar lines).
+>     - **Correct, if ruled a slip:** "But it's me she wants, my lord. The man with the knife said so. Not Jon. And if I'm not here, there's nothing for anybody to fight about. Cook always said, take the pot off the fire and it stops boiling over."
+>
+> 24. **Jorah's crime (0132 l.519).**
+>     - **Text:** "It made a thief of him and an exile".
+>     - **Canon:** in *A Game of Thrones*, Jorah sold poachers to a Tyroshi slaver.
+>     - **Correct:** "It made a slaver of him and an exile".
+>
+> 25. **The snow's start date (0138 l.1235).**
+>     - **Text:** "in the second week of the eleventh moon".
+>     - **Problem:** the horn on "the tenth morning of the snow" is day 105, so the snow began on day 96, the 11th moon's 6th day (timeline: 6th–15th).
+>     - **Correct:** "in the first week of the eleventh moon".
+>
+> 26. **Knock-ons of (i), Rast at the forge.**
+>     - **Alternative ruling for (i)** instead of Albett: adopt that Noye lent Rast to Thorne's yard that morning. This keeps Rast's look up at Jon (l.952).
+>     - **0138 l.1251:** Rast is "back to the bellows" on about day 99, after his moon (to about day 96, `castle-black.md`). **Adopt:** Noye kept him on. Update `castle-black.md` and `rast.md`.
+>
+> 27. **Minor slips. Correct unless noted:**
+>     - 0130 l.265: "the maester's solar" → "the Lord Commander's solar".
+>     - 0131 l.348: "where an hour ago there would have been bone showing" → "where moments ago…"
+>     - 0146 l.2093: "the morning the wildling woman came to his gate" → "the night the wildling woman came to his gate".
+>     - 0146 l.2069: Jon cannot know "Lark, who had seen them first". Strike the clause.
+>     - 0146 l.2049: "One long note, from the gate tower below". The gate tower stands on the south side and cannot see riders coming from the north. → "from along the top of the Wall".
+>     - 0146 l.2107: the word "in the old Northern tongue of the First Men… *Hostages*" is a Common word, and Mormont knows no Old Tongue (see ruling (p)). → "There was an older word for that, as old as the Wall, the word Northern lords had always used."
+>     - 0148 l.2233 and l.2257: "this moon". Day 89 fell in the 10th moon, so the cutting was last moon. Adopt as loose speech, or change to "this month past".
+>     - 0138 l.1261: the single short horn blast for "Someone at the north gate". Canon horn calls are one blast for rangers, two for wildlings, three for Others. Adopt as an invention and record it in `castle-black.md`.
+>     - 0138 l.1295: Mance swears "by the old gods and the new". Free folk do not keep the Seven. Adopt as Mance's courtesy to the crows (he was raised by the Watch).
+>     - 0141 roll header (l.1569–1570): "vs AC 14" should be AC 13 for Hake (0146) and AC 18 for her. "(16 + 6)" and "(2 + 6)" should be +5 to hit (dossier: Str +2, proficiency +3). No outcome changes.
+>     - 0146 l.2099: "You told me so. The first night." Adopt as part of Mormont's off-page first-night talk with the map (ch. 006 A3).
+
+### Player Reviews
+
+> Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
