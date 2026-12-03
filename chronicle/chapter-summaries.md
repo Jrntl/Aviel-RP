@@ -143,3 +143,19 @@
 **Threads opened:** the King's offer and the two hundred men; Sam; Morrec and the sweetsleep; Rast; the rangers' lessons; Thorne and Jon in the yard.
 
 **Threads advanced or closed:** Bran (closed: awake; his back beyond her); the maester's stair (advanced); Jon's vows (she stays).
+
+## Chapter 007 — Through a Gate
+
+- **In-world date / campaign days:** 298 AC, 10th moon 29th day – 11th moon 30th day (days 89–120), loop 2 (anchor-05 set on waking, day 89)
+- **Locations:** Castle Black (the maester's tower and storeroom, Mormont's solar, the east sheds, the ice cells, the yard, the barracks, the tunnel); the haunted forest; the Fist of the First Men
+- **Characters:** Aviel; Jon Snow and Ghost; Maester Aemon; Clydas; Lord Commander Mormont; Benjen Stark; Donal Noye; Grenn, Pyp, Sam; Hake, Bedwyck, Othor, Lark, Garth, Jafer, Mallador; Ser Alliser Thorne; Morrec; Rast; Othell Yarwyck; Harmon; Gerta; Mance Rayder; Tormund; in King's Landing, Cersei, Robert, Ned, Renly, Pycelle
+- **Transcript:** [chapter-007.md](../chapters/chapter-007.md)
+- **Transcript status:** complete (exchanges 0129–0153)
+
+**Summary:** She told the maester someone had taken the sweetsleep because he could not sleep; Aemon told her it was enough to stop twenty hearts. Mormont searched Morrec and found nothing, barred him from the maester's stair and locked the storeroom. At noon Jon heard it all from Grenn, went to the east sheds and drew steel on Morrec; Morrec pulled a knife; she ran in and healed the man Jon had cut. That night she sat at Jon's ice-cell door holding his hand through the bread slot, then offered Mormont to go south to the King in Jon's place; he refused. At dawn Morrec took twenty lashes and Jon was sentenced to the Shadow Tower; she walked out before the whole Watch and offered herself south, Jon refused her, and Mormont changed the sentence: she goes nowhere, Jon takes Morrec's twenty and stays, and she may not heal him for three days. She stood and watched every stroke, and on the third morning healed his back. That night on the step she told him she wanted to marry him, and he said that if he were not going to kneel in the grove he would ask her. In the great snow Gerta came to the north gate: Mance Rayder wanted to speak with her. Mormont let her go to the Fist of the First Men with Benjen and twelve rangers, but not Jon. On the road they burned four dead, one of them Will of Royce's ranging. At the Fist the King-beyond-the-Wall proved to be the singer from Winterfell's kitchen yard; he told them of thirty thousand free folk fleeing the dead, and she promised to ask the Lord Commander, as many times as it took, to let the children, mothers and old through, and took his mother's carving as a token. On the way home the dead came again, Morrec among them, risen, with the sweetsleep in his pouch; she burned him and healed Lark and Garth. Back at the Wall she asked, and Mormont agreed: a score at a time through the Nightfort at the new moon, chiefs' children as hostages. She will go to the crossings, and Mormont sends Jon with her as Benjen's steward. Off her sight: Thorne wrote south; Cersei means to send a killer north among the three hundred men.
+
+**Key decisions by the PC:** offered herself south for Jon, twice; obeyed Mormont and did not heal Jon for three days; told Jon she wants to marry him; went to parley with Mance; promised to ask for the free folk; asked, and won the first crossings; chose to go to the Nightfort.
+
+**Threads opened:** Mance Rayder and the crossings; her promise to ask; 'ask the cold what it wants'; 'I want to marry you'; Thorne's letter (unknown to her); the Queen's man among the three hundred (unknown to her).
+
+**Threads advanced or closed:** Morrec and the sweetsleep (closed: dead); Jon's punishment (closed); Thorne and Jon (advanced); Jon's vows (Castle Black, within the year).

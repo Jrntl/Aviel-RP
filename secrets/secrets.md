@@ -199,6 +199,7 @@
 | The Others' nature and grievance (partly) | Ch. 004, exch. 0077 (aftermath of loop 1) | An Other's point of view | **The player only**, not the PC |
 | The Others' grievance: the wall, the forgotten wrong, the dead 'are the land's' | Ch. 004, exch. 0085 (loop 2) | The Still One told her | **The PC** (and Benjen's rangers, through her account) |
 
+- **Player only, not the PC (Thorne's POV, ch. 007, exch. 0148):** Thorne wrote south to a man at King's Landing 'who would understand' (the recipient is not named on the page; GM: Janos Slynt), sent by a Mole's Town carter.
 - **Player only, not the PC (Mance's POV, ch. 007, exch. 0143):** Mance was at Winterfell for the King's feast (days 31–33), met her in the kitchen yard, heard of Bran's healing, and slipped away.
 - **Player only, not the PC (Cersei's POV, ch. 007, exch. 0135):** Cersei believes the girl is Maggy's 'younger and more beautiful'; she means to send a man from the black cells north among the two hundred (Ser Meryn to choose him), promised a pardon, gold and a Lannister place, to kill her at the Wall.
 - **Player only, not the PC (omniscient POV, ch. 007, exch. 0129, 0134):** Thorne's patience and his tools (the two hundred from the dungeons; men 'put where a master-at-arms wanted'); Morrec still has the powder hidden, and Thorne once let him understand that 'her friends beyond the Wall' would pay for her; since she healed him, Morrec no longer knows what he means to do.
