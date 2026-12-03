@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
-**Last checkpoint:** Exchange 0136, 2026-12-03T01:04:54Z
-**Last saved exchange:** 136
+**Last checkpoint:** Exchange 0137, 2026-12-03T01:25:06Z
+**Last saved exchange:** 137
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 11th moon, 3rd day (campaign convention: 30-day moons)
+- **Moon / day:** 11th moon, 6th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 93
-- **Time of day:** morning
+- **Campaign day:** 96
+- **Time of day:** afternoon
 
 ## Current Location
 
@@ -57,7 +57,7 @@
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
-**To raise at chapter 007 end:** (a) exch. 0129, Mormont 'commanded the Night's Watch for twelve years' — canon check (Mormont's election, about 289 AC?). (b) exch. 0129, Noye 'the day at Storm's End when he looked down at his own arm' — canon check (where Noye lost his arm). (c) Othell Yarwyck file made. (d) exch. 0133, Mormont: 'Clydas could not keep his mouth shut about anything' — contradicts his own 'Clydas is a clam' (ch. 005). (e) exch. 0133 reuses the brother's lantern on the Wall, flagged as a repeated image. (g) exch. 0135, Cersei: 'fifteen years' smiling at Robert — married 284, about fourteen; 'eight hundred leagues' and 'six hundred feet of ice' — far less than 800 leagues; the Wall is 700 feet. (h) exch. 0135, Cersei thought the prophecy meant 'the Tyrell girl' for a long time — anachronism in 298 (Margaery comes later); correct. (i) exch. 0135, Thorne sets Rast on Jon in the yard — Rast works Noye's bellows until about day 96; correct (another recruit, e.g. Albett). (f) exch. 0134, Benjen's tale of Ned taking twenty and twenty lashes at the Eyrie over a squire's word about Lyanna — not book canon; adopt as campaign invention or strike.
+**To raise at chapter 007 end:** (a) exch. 0129, Mormont 'commanded the Night's Watch for twelve years' — canon check (Mormont's election, about 289 AC?). (b) exch. 0129, Noye 'the day at Storm's End when he looked down at his own arm' — canon check (where Noye lost his arm). (c) Othell Yarwyck file made. (d) exch. 0133, Mormont: 'Clydas could not keep his mouth shut about anything' — contradicts his own 'Clydas is a clam' (ch. 005). (e) exch. 0133 reuses the brother's lantern on the Wall, flagged as a repeated image. (g) exch. 0135, Cersei: 'fifteen years' smiling at Robert — married 284, about fourteen; 'eight hundred leagues' and 'six hundred feet of ice' — far less than 800 leagues; the Wall is 700 feet. (h) exch. 0135, Cersei thought the prophecy meant 'the Tyrell girl' for a long time — anachronism in 298 (Margaery comes later); correct. (i) exch. 0135, Thorne sets Rast on Jon in the yard — Rast works Noye's bellows until about day 96; correct (another recruit, e.g. Albett). (j) exch. 0137, Hake: 'the lad's face in the yard four days ago' — day 90 to night 93 is three days. (f) exch. 0134, Benjen's tale of Ned taking twenty and twenty lashes at the Eyrie over a squire's word about Lyanna — not book canon; adopt as campaign invention or strike.
 
 **Player steering (OOC exch. 0131), standing:** above all, she will not let harm come to Jon, even if she has to put herself in danger.
 

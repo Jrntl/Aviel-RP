@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0136, 2026-12-03T01:04:54Z
+- **Last checkpoint:** Exchange 0137, 2026-12-03T01:25:06Z
 - **Gaps:** none
 
 ---
@@ -1083,6 +1083,141 @@ I've noted all three in the state as your **long-term hopes**, as guidance, not 
 Say **Continue** when you're ready. It's Jon's night on the step, after his talk with the maester.))
 
 <!-- /exchange 0136 -->
+
+#### Exchange 0137
+<!-- exchange: 137 | id: 678e9e9a-b8e2-43c5-af31-76863bdcb402 | kind: transcribed | label: jsonl-match | sha256: dd192b80753b4aac0dcdc6e4b6409a93902933bcfbc19fd3e63cfa30328dbb61 | time: 2026-12-03T01:05:48Z -->
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**JON**
+
+She was on the step before him. He saw her candle from across the yard, a small gold point at the foot of the tower, and the shape of her beside it with her cloak round her knees, and Ghost already lying across her feet, the traitor.
+
+Hake was at the tower door behind her, on a stool, with his hood up and his back against the stone. The Old Bear's order. Two at the stair every night now, a ranger at the door and a boy on the step. Hake nodded to Jon as he came up. His one eye glinted under the hood.
+
+"Lad," said Hake. And then, to nobody in particular: "My bad ear's on this side tonight." He turned his head away.
+
+Jon sat down on the step. She gave him a cup without a word. Mulled wine, hot, with the spice in it from her bag that nobody at Castle Black had a name for. He held it in both hands and did not drink it.
+
+He had come down the maester's stair with Aemon's words in his head and had not been able to get them out. *Choose it whole. With your eyes open, and all of your heart, and once.* He had gone round and round them all through supper. He had not tasted the stew.
+
+"The maester sent for you," she said. "Clydas told me."
+
+"Yes."
+
+"Was it about your back?"
+
+"No," said Jon. "It was about the grove."
+
+She was quiet. She turned her own cup round in her hands. He watched her not ask. He knew she would not ask; she never did, about the grove. She had asked him once, on the Wall stair, whether she would have to go away, and once was all she had ever been able to manage.
+
+"He told me who he was," said Jon. "Before he came to the Wall. He told me about his brother. The king. Egg." He looked at the cup in his hands. "His brother married for love. Against everyone. And was happy. And the maester chose the other way, every time, and he says he doesn't know which of them was right." He swallowed. "He says whatever I choose, I should choose it whole. Once. With all of my heart."
+
+She did not say anything.
+
+"I don't know what the whole of my heart is," said Jon. His voice was very low. "I thought I did. I've always known. Since I was ten. The Wall, and the black, and the words. It was the one thing I was sure of." He turned his head and looked at her. "Then you came out of the wolfswood."
+
+She had gone pink. He could see it even in the candlelight. She was looking hard at her cup.
+
+"What do you want?" said Jon.
+
+She looked up.
+
+"You never say," said Jon. "You asked if you'd have to go away. You offered to go to the queen for me. You've never once said what *you* want. Not on the kitchen step. Not on the Wall. Not ever." He held her eyes. "So I'm asking. What do you want, Aviel?"
+
+She stared at him. Her eyes had gone very wide, and the gold in them had begun, faintly, to glow.
+
+And then she said it. All at once, the way she said everything she had not meant to say, in a rush, before it could be stopped.
+
+"I want to marry you."
+
+It came out of her into the cold air between them and hung there.
+
+He saw her hear it. He saw her face go, in the space of a heartbeat, from pink to scarlet to a colour he had never seen on a human face, a deep burning red that went from her collar to her hair. Her hand flew up to her mouth. Her candle tipped and nearly went over, and Ghost lifted his head off her feet.
+
+"I didn't— I don't— that's not—" She was stammering so badly the words fell over each other. "That's what people *say*, in songs, I didn't mean— I mean, I did mean, but I didn't mean to *say*— Jon, I'm sorry, I'm sorry, forget it, please, it's just a thing that came out, Cook always said my mouth runs ahead of my head like a dog off a lead—"
+
+"Aviel."
+
+"—and I know you can't, I know about the words, I know, I'm not asking, I'm *not*, I'd never ask, I promised Lady Stark—"
+
+"*Aviel.*"
+
+She stopped. She sat there with both hands over her mouth now, and her eyes enormous and wet above them, glowing in the dark like two coins at the bottom of a well.
+
+Jon looked at her for a long time.
+
+He thought of the grove. He thought of the heart tree, and the snow, and himself on his knees in it. He thought of Father, and the oath, and every night for eleven years that he had said the words to himself in the dark. He thought of Ser Alliser crouched by his pallet: *every day after that, for the rest of your life, you'll watch her across the yard and never touch her again.* He thought of the maester. *A man who swears with half a heart breaks both halves.*
+
+And he found that he could not lie to her. Not here, on this step. Not about this.
+
+"If I weren't going to kneel in that grove," said Jon Snow, very quietly, "I'd ask you. Tonight. Here."
+
+The candle burned between them. Neither of them moved.
+
+He had not meant to say it either. It had come out of him the same way hers had come out of her: from somewhere underneath everything, from the place where the whole of his heart was, the place he had not been able to find on the maester's stool. He heard it hang in the air beside hers. He did not take it back.
+
+She took her hands away from her mouth, very slowly. She was not stammering any more. She was not saying anything at all. She was looking at him in the candlelight with her whole face open and wet and burning, and something in it that he would remember, he thought, for as long as he lived, wherever he knelt and whatever he swore.
+
+She did not kiss him. He did not kiss her. They sat on the bottom step of the maester's stair with the candle between them and Ghost across their feet, and she put her hand into his, and he held it. That was all. It was enough. It was more than he could bear.
+
+---
+
+**HAKE**
+
+Hake sat on his stool in the tower door with his hood up and his face turned away and his good ear, the one he had told the lad was his bad one, pointed straight at the step.
+
+He had heard every word.
+
+He had been a ranger thirty years. He had been seventeen once, a long time ago, in a village on the Wolf's Den road, with a girl called Mara who had a laugh like a jay. He had stood in her father's yard one summer evening and not said any of the things he had wanted to say. Then he had gone off to the Wall to get away from a debt and a man whose nose he had broken, and said his words in the grove the next spring, and never gone back. He did not know what had become of her. He had stopped wondering, mostly, round about his fortieth winter.
+
+*I want to marry you.*
+
+*If I weren't going to kneel in that grove, I'd ask you. Tonight.*
+
+Hake sat in the dark and thought about Mara, whom he had not thought about in a long time. He thought about the lad's face in the yard four days ago, white as milk, saying *I'll go gladly.* About the girl's, saying *I choose.*
+
+Gods. Gods, the pair of them.
+
+He did not look round. He sat on his stool with his back to the stone and his face to the night and his one eye stinging, the way it did sometimes in the cold. And he kept his ears open for anyone coming across the yard who had no business there, and did not hear any, and was glad of it. And after a long while, very quietly, so that nobody but himself could hear it, he began to hum. An old tune from the Wolf's Den road that he had not thought of in thirty years.
+
+---
+
+**MORMONT**
+
+The King's second raven came three days later, in the afternoon. It was short. Robert's clerk again, in the same round neat hand.
+
+*The hundred are coming. Out of my own purse, as I said. Three hundred altogether, before the snows close the road, or soon after. The gold cloaks are choosing them now. Ned's found a Watch man to march them north.*
+
+*Tell the girl I'll hold her to the cakes. Every Midwinter. With extra cinnamon. If they come late I'll send the Kingsguard.*
+
+*And tell her the queen says she's very sorry she won't come, and hopes she'll change her mind in the spring.*
+
+*Robert R.*
+
+Jeor read it twice. Then he sat back in his chair with the letter in his hand and his raven muttering on its perch, and looked out of the window at the Wall.
+
+Three hundred men. He had been writing to kings for twelve years asking for men, and never once got more than a few dozen from the dungeons of one lord or another, and here were three hundred, because a cook had made a king a honey cake. It ought to have been the best news to come to Castle Black in his lifetime. He had sat at this table and told her it was another castle on the Wall. Greyguard, perhaps, or Stonedoor. A stretch of ice with men on it.
+
+He thought about who those men would be.
+
+The black cells under the Red Keep. Thieves and cutpurses, rapers and poachers and murderers, the sweepings of the biggest city in the Seven Kingdoms, given the choice between the rope and the Wall. He had taken men like that for twelve years. He knew what they were. Most of them would make brothers, of a kind, in time. Some of them never would. They would come up the kingsroad in a long chained column with some recruiter riding herd on them, and they would walk in at his gate, and the first thing they would see in his yard would be her. Coming out of the kitchen door with a basket on her hip and her hair coming down, giving every man of them a loaf and a smile.
+
+They would never have heard of his law.
+
+*The queen says she's very sorry she won't come.*
+
+Jeor read that line a third time. Then he put the letter down on the table, face up, and smoothed it flat with his palm, and sat looking at it for a long while, with his big hands lying either side of it and his jaw working slowly under his beard.
+
+"Clydas," he said at last. "Fetch me Benjen. And Noye. And Hake." He paused. "And ask the maester if he'll come down. I'll want to talk about how we bring three hundred men into this castle." He looked out at the Wall again, at the long blue-white face of it going up into the grey. "And how we keep one girl safe from them, after."
+
+<!-- /exchange 0137 -->
+
+<!-- session resumed at 2026-12-03T01:24:22Z | marker-id: resume:1a164248-58b2-4963-bbdd-4aa58e6793b0 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
