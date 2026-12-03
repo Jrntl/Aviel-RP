@@ -3,7 +3,7 @@
 - **Full name / titles:** Morrec
 - **House / affiliation:** Night's Watch (builder); one of Thorne's door-end men
 - **Canon or original:** Original
-- **Status:** Alive
+- **Status:** Dead (deserted north night 113; killed beyond the Wall; risen; burned by her, day 117)
 - **Current location:** Castle Black
 - **First appeared:** Chapter 006
 - **Last appeared:** Chapter 006
