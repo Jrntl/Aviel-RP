@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0148, 2026-12-03T14:09:25Z
+- **Last checkpoint:** Exchange 0149, 2026-12-03T14:11:29Z
 - **Gaps:** none
 
 ---
@@ -2301,6 +2301,28 @@ He blew out the candle, and sat in the dark for a long time, and listened to the
 <!-- /exchange 0148 -->
 
 <!-- session resumed at 2026-12-03T14:08:49Z | marker-id: resume:267494ed-d999-4930-81fb-856f3bbe3eed | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0149
+<!-- exchange: 149 | id: a09eaf0b-c64f-4135-a72f-cd7869ba9dad | kind: ooc | label: captured | sha256: 9472a14da7f4f21cc2d261772ade08a4c8a5017aed8abe17809644660dfb894f | time: 2026-12-03T14:09:37Z -->
+
+**Player:**
+
+> ((I thought the freefolk spoke common tongue and the first men tongue was almost lost))
+
+**GM:**
+
+((OOC: You're right. In the books most free folk speak the Common Tongue. The Old Tongue of the First Men is nearly gone: the giants still speak it, and a few far clans. In my last turn I wrote it as if the children and mothers would need her to talk to them in "their own tongue." That's wrong.
+
+**Corrections, logged for chapter end:**
+- **Aviel:** strike *"And the children won't speak the Common Tongue, some of them."* Her *"tell them in their own tongue that it's all right"* becomes *"tell them that it's all right."*
+- **Mormont, his reasoning:** *"nobody else at the Wall speaks the free folk's tongue"* becomes *"the free folk know her name now, and Mance's token, and will trust nobody else to tell them they're safe."*
+- **Mormont, his order:** *"Tell them in their own tongue that the crows won't eat them"* becomes *"Tell them the crows won't eat them."*
+
+Her real value at the Nightfort is trust, not language. She's the woman who healed Lida's baby and carries Mance's token. Her gift of tongues still matters if a giant or one of the old clans comes through. Mother Rook's "nobody has spoken it for a hundred years" stands as true of her own people.
+
+Say **Continue** when you're ready.))
+
+<!-- /exchange 0149 -->
 
 ---
 
