@@ -197,6 +197,7 @@
 | Day 155–156 | The King's death reaches Castle Black by raven (day 155); Mormont sends Black Jack Bulwer to Benjen at the Nightfort; he meets Jon's party near Queensgate on day 156 (roll: event on the road, 27, d4 4) and rides on; reaches the Nightfort about day 157 | The Wall | News in Transit |
 | Day 157 | Ravens in Joffrey's name: Lord Eddard taken for treason; reaches Castle Black the night Jon returns. Robb hears at Winterfell (Sansa's letter in Cersei's words and the council's raven) and calls the banners | Castle Black; Winterfell | News in Transit |
 | Day 159 | Robb's raven reaches Castle Black (roll 35 vs 50%): Father taken; the banners called; to Benjen and Jon; does **not** ask Jon to come (roll 57 vs 40%: no) — 'I'll not ask you to break your words. Stay. Tell Uncle Benjen. Look after her.' Thorne did not taunt Jon over the news (91 vs 45%; Jon's d20 3 moot) | Castle Black | News in Transit |
+| Nights 156–162 | The Nightfort watcher (the same Other as day 151; another of its kind than the ridge one) returns and stands between the pines each night (roll 38: watches only). Black Jack Bulwer reached the Nightfort day 157 with Robert's death and stays under Benjen | The Nightfort | The Others; News in Transit |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit

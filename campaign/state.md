@@ -24,23 +24,24 @@
 ## Current In-World Date
 
 - **Year (AC):** 298 by canon; under 30-day moons day 151 began a new year (label pending ruling at chapter end)
-- **Moon / day:** 1st moon, 10th day (campaign convention: 30-day moons)
+- **Moon / day:** 1st moon, 12th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 160 (Jon); she is at the Nightfort, last on-page day 151
-- **Time of day:** dawn
+- **Campaign day:** 162
+- **Time of day:** night
 
 ## Current Location
 
 - **Region:** the Wall
-- **Place:** Castle Black (Jon); the Nightfort (Aviel, with Benjen, ten rangers, the builders, Aurael and the free folk)
-- **Immediate surroundings:** the north road along the inside of the Wall, Jon riding west
+- **Place:** the Nightfort
+- **Immediate surroundings:** the top of the Wall above the crossing gate; below, the free folk in the Rat Cook's kitchen
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | The Nightfort, day 153 onward; unhurt | Stays with the free folk; does not yet know of Ned's arrest (Robert's death reaches the Nightfort about day 157) |
-| Jon Snow | Riding west from Castle Black at dawn day 160 with the letters | Knows: Robert dead, Ned taken for treason, Robb's banners; unsworn; Mormont let him carry the news to Benjen |
+| Aviel | The Nightfort, top of the Wall, night 162; unhurt | Knows: Robert dead (day 157), and now Ned taken; has asked the watcher every night; slept little |
+| Jon Snow | Beside her on the Wall | Unsworn; Mormont's leave to carry the news; promised Mormont to come back before riding south |
+| Benjen Stark, Aurael, Ghost | Benjen below with the letters; Aurael on the Wall-top; Ghost with Jon | Benjen sworn; grieving |
 
 ## Current Situation
 
@@ -69,10 +70,13 @@
 - S8 (0159, Tyrion, Daenerys): flash-forwards (forbidden): 'It would occur to him later, much later…' and 'It would be a long time yet before anyone did.' → strike. Recommend correct.
 - S9 (0159, Tyrion): he cannot remember 'the smile she had worn the day their mother died bearing him' → **'the smile she had worn at every misfortune of his since they were children'**. Recommend correct.
 - Player flags (OOC after 0159): (P1) godswood → see S1; (P2) Ned warning Cersei though she tried to kill his son → canon Ned (AGOT Eddard XII: he warned her knowing Bran was thrown to hide the incest, for the children's sake); recommend keep; (P3) 'Jaime left a prisoner' → records show Jaime was never held (the prisoner was Sarro, beheaded); asked the player what they meant; (P4) Littlefinger → GM-only plot recorded ('The ladder (no dagger)').
+- S10 (0163, header): the ride east's event chance was stated as 50%; the table (several days, travel) gives 70%. The roll (27) succeeds either way, so nothing changes. Recommend adopt (a header slip only).
 - Gap closed (GM, off-screen): the council where Robert orders Daenerys killed and Ned resigns (AGOT Eddard VIII) was never tracked; recorded about day 132 with Ned reconciled and still Hand (secrets, canon clock).
 - **Records due before the next narration:** knowledge rows for 0157–0159 (the dead at the Wall day 127; departure day 143; the storm; Aurael's flight; the Nightfort crossing day 151 with 22 free folk incl. old Harl, Dormund son of Tormund, Lida and Morning; the watcher leaving; her 'What do you want?'), timeline to day 151, and the year turn to 299 AC.
 
 **Exch. 0163 (Jon, days 152–160), rolls shown:** event on the ride east 27 vs 50% (d4 4: a rider with news); rider on day 4 of the road (day 156, Black Jack Bulwer); Thorne taunts 91 vs 45% (no; Jon's d20 3 moot); Robb's raven before day 160: 35 vs 50% (yes, day 159); Robb asks Jon to come: 57 vs 40% (no). Invented/fixed: Mormont's orders for the Nightfort (Benjen holds it; free folk in the old kitchens; seven hostages to Castle Black, among them Dormund and Wat). Aemon told Jon who he is (canon AGOT Jon VI speech, moved by the news; Jon unsworn).
+
+**Exch. 0164 rolls, shown:** Jon's ride west (several days, travel) 76 vs 70%: nothing; three days, arriving dusk day 162. The Nightfort, days 153–162 (busy, plans in motion) 28 vs 70%: event, d6 3, **the watcher returns**: from night 156 (d8 3) it stands every night between the pines (d100 38: watches only). Black Jack Bulwer brought Robert's death on day 157 and stays at the Nightfort.
 
 **Interlude (exch. 0159, 0162; player's request: the canon characters, not Aviel):** omniscient segments, player-only knowledge. 0162 (Littlefinger and others), rolls shown: Robert dies on the hunt 89 vs 85% (no; he kills the boar, d6 3; one more day, d4 1); Cersei strikes again before Ned can speak (14); sweetsleep in his cup at the boar feast kills him in his sleep night 152–153 (15 vs 55%); Sansa does not tell the Queen (88 vs 80%); Ned goes to Slynt, not Littlefinger (80); Ned taken alive and unhurt (42); Jory killed (69 vs 70%); Arya escapes (5 vs 80%). Aviel's own day stays 151 at the Nightfort; the realm is at day 154. Divergences for `world/canon.md` at chapter end: Robert's death altered (no boar wound, no will); Ned unhurt, arrested via Slynt; Jory dies in the throne room; Sansa did not betray her father. The year label (day 151 would be the turn of the year under 30-day moons, while canon puts Robert's death in 298 AC) to raise at chapter end.
 
@@ -112,7 +116,7 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-**Now (day 160):** Jon rides to the Nightfort to tell Benjen and her that Lord Eddard is taken and Robb has called the banners. He is unsworn. What she does when she hears, and what Jon decides (the Wall, Robb, or her), is the open fork.
+**Now (dusk, day 162):** Jon has reached the Nightfort with the letters. He gave them to Benjen, then went up the Wall to tell her: Lord Eddard taken for treason, his men killed, Arya missing, Sansa held, Robb's banners called, and Robb not asking him to come. She knows that Robert is dead (Black Jack brought it on day 157). The watcher has stood between the pines every night since night 156 and has not answered her. She thought of flying to King's Landing on Aurael to ask for Lord Eddard's release; Aurael and Jon said no. She has asked Jon what he wants to do. **The fork:** Jon's choice (go south to Robb unsworn, go back and swear, or stay), and what she does.
 
 Chapter 008 opens at Castle Black after day 120: about three weeks until the Nightfort party leaves (about day 143) for the first crossing at the new moon (about day 150). She must send word to Mance. Jon goes as Benjen's steward.
 
