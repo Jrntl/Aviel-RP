@@ -23,8 +23,8 @@ Wry, direct.
 
 ## Motivations
 
-- **Current agenda:** Stand beside her at the rangers' lessons; press Mormont on the dead and the men to come; watch Jon and her.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** Lead the Nightfort party (twenty rangers, Othell's builders, stewards, her, Jon as his steward); hold the crossings; watch the forest.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

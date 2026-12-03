@@ -21,8 +21,8 @@ Cool, cutting.
 
 ## Motivations
 
-- **Current agenda:** Sent Senelle to hire a nameless camp-follower sellsword to kill the girl (and, if he can, see the Stark boy never wakes) before the court rides; Jaime is not to know the details.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** Have Ser Meryn choose a man from the black cells to go north among the two hundred and kill her at the Wall.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

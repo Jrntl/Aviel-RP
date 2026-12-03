@@ -15,8 +15,8 @@ Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 
 
 ## Motivations
 
-- **Current agenda:** Her Healer lessons (about half done by day 88); Sam reads to him each evening and teaches her letters; keep his sight and her gifts out of letters south.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** Her Healer lessons; Sam reads to him; counselled Jon ('choose it whole'); keep his sight and her gifts out of letters.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

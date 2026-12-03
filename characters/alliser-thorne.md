@@ -14,8 +14,8 @@ Lean, hard, sour (canon)
 
 ## Motivations
 
-- **Current agenda:** Break Jon Snow, who checked him before the yard (day 81); torment Sam; and, through Morrec, be rid of her without touching her (GM-only plot 'The deserter's bargain'), once he learns she has refused the King (by noon day 89).
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** Morrec is dead and his scheme with him; Jon held under the whip and stays; he writes south to a man at court of the wildlings and the woman who speaks the Others' tongue; patient for the three hundred.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

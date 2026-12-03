@@ -9,8 +9,8 @@
 
 ## Motivations
 
-- **Current agenda:** The forge bellows until about day 96; eats her bread every noon and says nothing; Morrec's wager partner; Thorne's man, or not — unsettled since she healed his hands.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** The forge bellows (until about day 96, then the yard); caught her when she slipped; silent.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

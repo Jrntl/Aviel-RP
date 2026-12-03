@@ -14,7 +14,8 @@ Book canon: First Builder; dour, practical.
 
 ## Motivations
 
-- **Current agenda:** Morrec works the east sheds and sleeps in the builders' hall under his eye (Mormont's order, day 89).
+- **Current agenda:** Builders to the Nightfort to see the old gate sound; lost Morrec from his hall.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

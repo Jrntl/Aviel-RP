@@ -13,8 +13,8 @@ Youngest ranger in Benjen's party, seventeen, from Oldtown; whistles beautifully
 
 ## Motivations
 
-- **Current agenda:** In love with her, and glad she is happy; whistles at Castle Black.
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** Healed by her after the dead dragged him down (day 117).
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

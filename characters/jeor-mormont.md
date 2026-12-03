@@ -14,8 +14,8 @@ Big, old, bald, bearded; a talking raven on his shoulder (canon)
 
 ## Motivations
 
-- **Current agenda:** Write the King her answer (she stays; send the hundred anyway); receive the two hundred men before the year's end; her lessons for the rangers; the hanging law; Noye's word about the door end; watch Thorne.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** The Nightfort crossings at the new moon (a score at a time, chiefs' children as hostages); letters to the Hand, the Warden and the northern lords; three hundred men from King's Landing to split among the castles; watch Thorne; judge Jon fit for his vows in time.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

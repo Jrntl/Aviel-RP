@@ -8,6 +8,11 @@
 - **Last appeared:** Chapter 005
 - **Campaign facts:** the cold came to their village, three days east of the valley, nine days before day 61 (night of day 52), walking in among the huts with blue eyes; her man went out to meet it with an axe and did not come back, and Lida's man died there too. She has carried her spears since. The band: a dozen or more, starving, 'four that can fight', four or five small children (ch. 005, exch. 0088, 0091)
 
+## Motivations
+
+- **Current agenda:** Carried Mormont's answer back to Mance (day 106).
+- **Agenda last updated:** Ch 007 end, day 120
+
 ## Knowledge
 
 | Knows / suspects / believes | Detail | How and when learned | Loop |

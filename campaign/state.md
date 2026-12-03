@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
-**Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
+**Last chapter played:** Chapter 007 (closing); Chapter 006 *A Lamp in the Window* closed
 **Last checkpoint:** Exchange 0149, 2026-12-03T14:11:29Z
 **Last saved exchange:** 149
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 11th moon, 29th day (campaign convention: 30-day moons)
+- **Moon / day:** 11th moon, 30th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 119
+- **Campaign day:** 120
 - **Time of day:** afternoon
 
 ## Current Location
@@ -39,9 +39,7 @@
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Waking in her room below Aemon's, day 89; unhurt; exhaustion 0; full slots and Lay on Hands | Means to tell Aemon that someone took sweetsleep |
-| Grenn | On the step (his night) | Will tell Noye at first light |
-| Sam | Awake on his pallet in the barracks | Morrec's threat |
+| Aviel | Castle Black, day 120; unhurt; rested | Preparing for the Nightfort; Mance's token on a thong |
 
 ## Current Situation
 
@@ -89,7 +87,7 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-Chapter 007 opens on the morning of day 89 at Castle Black, on her waking (anchor-05: run `anchor anchor-05` after `save`, before narrating). Grenn goes to Noye; she means to tell Aemon about the sweetsleep; Thorne learns she refused the King.
+Chapter 008 opens at Castle Black after day 120: about three weeks until the Nightfort party leaves (about day 143) for the first crossing at the new moon (about day 150). She must send word to Mance. Jon goes as Benjen's steward.
 
 ## Thread Register
 
@@ -109,12 +107,14 @@ Chapter 007 opens on the morning of day 89 at Castle Black, on her waking (ancho
 | The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
 | Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |
 | Theon's grudge | 002 | dormant | Theon | 002 | |
+| Mance Rayder and the free folk: her promise to ask; the Nightfort crossings at the new moon (children, mothers, old; chiefs' children as hostages) | 007 | active | Mance, Mormont, Benjen | 007 | She must send word to Mance (anyone in furs, his name, his token) |
+| 'I want to marry you' — 'If I weren't going to kneel… I'd ask you' | 007 | active | Jon | 007 | |
+| Ask the cold what it wants (Mance's request) | 007 | active | an Other | 007 | |
 | The King's offer: she stays; she asked for the other hundred men anyway (honey cakes every Midwinter; perhaps in spring) | 006 | active | Robert, Mormont, Ned | 006 | Two hundred men coming before the year's end |
 | Sam Tarly: friend; reads to Aemon and teaches her letters | 006 | active | Sam, Aemon | 006 | |
-| Morrec and the sweetsleep: she thinks he can't sleep and means to tell the maester | 006 | active | Morrec, Sam, Grenn | 006 | Grenn and Sam fear worse |
 | Rast: she healed his hands; bread every noon | 006 | active | Rast, Noye | 006 | |
 | The rangers' lessons (weekly, with Benjen) | 006 | active | Benjen, the rangers | 006 | |
-| Thorne and Jon: the yard (day 82) | 006 | active | Thorne, Jon | 006 | |
+| Thorne and Jon | 006 | active | Thorne, Jon | 007 | The shed, the lashes; Jon leaves the yard for the Nightfort |
 | Aemon sees again; Mormont keeps it out of every letter (the queen, the archmaesters, the High Septon, every lord would want her) | 005 | active | Aemon, Mormont | 005 | She heard Aemon's reasons |
 | Mormont's letters of the dead and an Other, to Winterfell and the King's own hand, with her name under his | 005 | active | Mormont, Robert, Robb | 005 | Flew at first light day 64 |
 | Gerta's band and Mother Rook (the true tongue), gone west | 005 | dormant | Gerta, Mother Rook | 005 | |
@@ -132,6 +132,8 @@ Chapter 007 opens on the morning of day 89 at Castle Black, on her waking (ancho
 | Ned south as Hand; Jon to the Wall | 002 | 003 | Both done |
 | The search for Waymar Royce | 003 | 004 | Found and burned (loop 2) |
 | Bran asleep at Winterfell | 002 | 006 | He woke day 65, legs dead; her new light cannot mend his back (Sefton, day 68); she wrote to him |
+| Morrec and the sweetsleep | 006 | 007 | He drew a knife on Jon, was flogged, deserted north with the powder and died; she burned him risen (day 117) |
+| Jon's punishment (the Shadow Tower) | 007 | 007 | Changed to twenty lashes; he stays |
 | Her oath to Mormont (obey Benjen) and her promise to Jon to come back | 003 | 005 | Both kept: all eight home, day 63 |
 | Aemon's eyes: can *lesser restoration* reach them? | 002 | 005 | Yes: he sees, dimly at a distance (ruling a). Bran's severed spine stays beyond it (she does not yet know) |
 

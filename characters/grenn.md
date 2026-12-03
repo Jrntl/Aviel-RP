@@ -14,8 +14,8 @@ Big, slow, loyal (canon)
 
 ## Motivations
 
-- **Current agenda:** Turns on her stair; wants to be a ranger like Othor; will tell Noye of Morrec and the sweetsleep at first light day 89; protects Sam.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** Turns on the stair while Jon is away; Sam's friend.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

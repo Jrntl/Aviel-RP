@@ -13,8 +13,8 @@ One-eyed, grey-bearded ranger of Benjen's escort; first to hand her his knife an
 
 ## Motivations
 
-- **Current agenda:** Rest; stand by her and Jon (sworn witness to her leave); door duty at the maester's tower when set.
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** The Nightfort party.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

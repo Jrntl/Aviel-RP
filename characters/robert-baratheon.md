@@ -21,8 +21,8 @@ Booming, coarse, laughing.
 
 ## Motivations
 
-- **Current agenda:** Make Ned his Hand; betroth Joffrey and Sansa; hunt, drink. Ate a platter of her cakes and wanted the cook fetched ('Is she pretty, Ned?'); let it go at Ned's word. Day 34: saw her; 'By the gods, I like her'; offered her the post of King's healer with a tower and his protection.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** Three hundred men for the Wall; holds her to the honey cakes.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

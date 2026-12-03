@@ -12,8 +12,8 @@ Ranger of the Night's Watch in Benjen's party (canon; in the books dies and rise
 
 ## Motivations
 
-- **Current agenda:** Rest after the ranging; fond of her (sat by her through the nightmare; she laughed at his broth).
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** The Nightfort party.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

@@ -26,8 +26,8 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** Back in Thorne's yard since day 70; protects Sam with Grenn and Pyp; checked Thorne before the yard on day 81 (lasting enmity now); alternates nights on her stair with Grenn; has Father's letter ('the swearing is yours to do'); she stays — the vows within the year, harder than ever.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** Back in Thorne's yard; twenty lashes taken and healed; vows at Castle Black when Mormont judges him fit; going to the Nightfort crossings as Benjen's steward (tallies, stores, an axe; not north of the gate); told her 'If I weren't going to kneel in that grove, I'd ask you'; Aemon: choose whole.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Loyalties and Allegiances
 

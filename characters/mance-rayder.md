@@ -4,7 +4,7 @@
 - **House / affiliation:** the free folk (once a ranger of the Night's Watch)
 - **Canon or original:** Canon
 - **Status:** Alive
-- **Current location:** beyond the Wall; came to the Fist of the First Men (day 115)
+- **Current location:** beyond the Wall, the Frostfangs and the Milkwater
 - **First appeared:** Chapter 007
 - **Last appeared:** Chapter 007
 
@@ -14,7 +14,8 @@ Middling height, lean, brown hair going grey; a black cloak patched with faded r
 
 ## Motivations
 
-- **Current agenda:** gather every free folk band in the Frostfangs and get them south of the Wall before the cold comes; learn what the morning-haired woman knows of the cold.
+- **Current agenda:** Bring the free folk south of the Wall before the cold; the first score through the Nightfort at the new moon, if her word comes; wants to know what the cold wants.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 

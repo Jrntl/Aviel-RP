@@ -6,7 +6,8 @@
 
 | Character | Relationship | Attitude toward the PC | Trust | Last changed | Notes |
 |-----------|--------------|-------------------------|-------|--------------|-------|
-| Jon Snow | In love, openly: she kissed him in the yard before the Watch (day 63); she came back as she swore | In love; laughed for the first time; the vows no longer sound the same | High | Ch 005 | Watches the stair nightly; carried her up with her leave; held hands at sunrise |
+| Jon Snow | In love; 'I want to marry you' — 'If I weren't going to kneel… I'd ask you' (night 93); he drew steel for her and took twenty lashes; she offered herself south for him | In love | High | Ch 007 | Going to the Nightfort together |
+| Jon Snow (before ch. 007) | In love, openly: she kissed him in the yard before the Watch (day 63); she came back as she swore | In love; laughed for the first time; the vows no longer sound the same | High | Ch 005 | Watches the stair nightly; carried her up with her leave; held hands at sunrise |
 | Robb Stark | Found her | Dutiful concern, uneasy | — | Ch 001 | Takes her to Winterfell |
 | Theon Greyjoy | Rejected suitor | Humiliated, vengeful | None | Ch 002 | Salt-wife offer refused |
 | Jory Cassel | Found her; her keeper at the holdfast | Wary, grudging respect | — | Ch 001 | |
@@ -21,9 +22,10 @@
 | Jeor Mormont | Lord Commander | Gruff protector; her name under his on letters to the King | High | Ch 005 | Agreed to keep Aemon's sight out of letters |
 | Alliser Thorne | Master-at-arms | Contempt; now sows 'what did she promise the Others?' | None | Ch 005 | Uses the barracks against her and Jon |
 | Grenn, Pyp and the recruits | Friends | Warm, protective; Grenn defended her in the barracks | Some | Ch 005 | Steering (exch. 0101): a real friendship with Grenn, talking at the foot of the stair |
+| Mance Rayder | Parley at the Fist; the singer from Winterfell's kitchen yard | Fascinated, hopeful | Some | Ch 007 | His token; her promise to ask |
 | Samwell Tarly | Friend; she set him to read to Aemon | Adoring, grateful; afraid for her | High | Ch 006 | Told her of Morrec and the storeroom (night 88) |
 | Rast | She healed his hands; bread every noon | Unsettled; silent | — | Ch 006 | Wagered on her stair (ch. 003) |
-| Morrec | Asked what she promised the Others | Hostile (Thorne's man) | None | Ch 006 | Took the sweetsleep; threatened Sam |
+| Morrec | Asked what she promised the Others; she healed the wound Jon gave him | Hostile (Thorne's man); dead | None | Ch 007 | Deserted north with the sweetsleep; died, rose, burned by her |
 | Othor, Lark, Hake, Jafer, Mallador, Garth | The ranging | Fond, protective (Lark in love; Garth no longer says 'witch') | High | Ch 005 | Steering (exch. 0101): she likes Othor a lot, and Lark, and seeks them all out |
 | Gerta, Mother Rook (free folk) | Fed and healed them | Grateful, awed ('made out of the morning') | — | Ch 005 | Gone west |
 | Cutjack Dunne | Assailant | Grudge | — | Ch 003 | Sent to Eastwatch |
@@ -54,6 +56,8 @@
 
 | Chapter | Characters | Change | Cause |
 |---------|------------|--------|-------|
+| 007 | Mormont → Aviel | Gruff protector to fatherly | Her offer to go south for Jon; her embrace |
+| 007 | Mance → Aviel | Curiosity to hope | The Fist |
 | 006 | Sam → Aviel | Stranger to devoted | The honey cake; Aemon's reading |
 | 006 | Grenn ↔ Aviel | Friendship | Nights on the step |
 | 005 | Jon ↔ Aviel | Open love before the Watch | The yard kiss on her return (day 63) |
