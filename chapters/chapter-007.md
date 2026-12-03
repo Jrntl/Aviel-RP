@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0135, 2026-12-03T01:00:39Z
+- **Last checkpoint:** Exchange 0136, 2026-12-03T01:04:54Z
 - **Gaps:** none
 
 ---
@@ -1044,6 +1044,45 @@ He would not ask one now.
 <!-- /exchange 0135 -->
 
 <!-- session resumed at 2026-12-03T01:00:24Z | marker-id: resume:dfc23605-ac78-4dda-8e59-30a7350e52ec | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0136
+<!-- exchange: 136 | id: 73b1ad05-5bea-43c6-a4ff-2733144db61c | kind: ooc | label: captured | sha256: 7cf1f77536bc29dab828722108a6020574506c6b48cae46fda9dfe06206a16e4 | time: 2026-12-03T01:01:23Z -->
+
+**Player:**
+
+> ((What if we make it so Aviel is the girl from Cersei's prophecy... that would be very very interesting. And the worst part. Aviel wouldn't be doing it on purpose. Maybe she marries Jon, Jon's parentage comes to light. So many things could happen. Oh and how I would love for Aviel to go to the dothraki sea as well. Be among the dothraki before Drogo dies
+>
+> Are any of these a possibility?))
+
+**GM:**
+
+((OOC: Yes, all three are possible. None of them is fixed in advance. Each would have to come about through what happens in play. Here's how each one stands.
+
+**1. Aviel as the girl in Cersei's prophecy: already half in motion.**
+- Since the last turn, Cersei believes it. You've now seen her thinking it, from her POV. Aviel knows none of it.
+- That's the most ASOIAF way for it to work. Prophecies in these books tend to come true because the people who fear them act on them. Every move Cersei makes against her raises the chances that Aviel ends up casting her down, without ever meaning to.
+- Whether it actually comes true depends on where the story goes. The prophecy speaks of a *queen*, so for it to be her, she would have to become one somehow.
+
+**2. Marrying Jon, and his parentage coming to light: possible, but hard. Both are big things.**
+- **His vows.** He'll swear within the year, and my estimate is still about 70% that he does. Once sworn, he can't marry her without breaking his oath, or without something releasing him from it. Readers of the books know one way that can happen.
+- **His parentage.** For book mysteries like this one, the campaign follows the strongest evidence in the books, so if you've read them you can guess which way it leans. I won't confirm the answer in OOC; that has to come out through play.
+- **How it might come out:** through people who know or suspect, through papers, or through magic. If it did, it would change everything about who Jon is to the realm, and about what she could become as his wife. That links straight back to point 1.
+
+**3. The Dothraki sea before Drogo dies: possible, but the clock is against it.**
+- **The time:** Drogo's death is driven by its causes, not a date, and those causes are on track. By my rough reading of the books, it's two to three months away.
+- **The distance:** about ten days to Eastwatch, then a winter crossing of the narrow sea to Pentos, then weeks overland to find the khalasar. She'd need to leave very soon.
+- **She has no reason to leave right now.** She has just chosen to stay with Jon, and you've told me she won't let harm come to him. Getting her there in time would take a strong cause in play: being exiled, carried off, or called away by something she can't refuse.
+- **Without that, I'd look at a later meeting with Daenerys instead.** That gets interesting fast. Aviel speaks every tongue when spoken to, including Dothraki, and fire can't burn her, so dragons and pyres matter to her in a way they matter to almost no one.
+
+**Two things I won't do:**
+- **Arrange events** to force any of these. That would be railroading, and the dice and the people of the world still decide.
+- **Confirm GM-only answers** in OOC. I already slipped once this chapter.
+
+I've noted all three in the state as your **long-term hopes**, as guidance, not promises, so I'll keep them in mind when causes come up naturally.
+
+Say **Continue** when you're ready. It's Jon's night on the step, after his talk with the maester.))
+
+<!-- /exchange 0136 -->
 
 ---
 

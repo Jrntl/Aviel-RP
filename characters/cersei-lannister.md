@@ -43,6 +43,7 @@ Cool, cutting.
 | Knows | (Jaime, court talk) the girl refused Robert and goes north with Benjen | Ch. 002, exch. 0043, day 36 | 1 |
 | Knows | About day 80, at court: Mormont's letter of the dead beyond the Wall, read out to the small council by Ned, with the girl's name under the Lord Commander's (she is at Castle Black) | Ch. 006, exch. 0119 (Robert's letter, as corrected, C11; secrets, Off-Screen Developments) | 2 |
 | Knows | She urged Robert to summon the girl south ('a kindness to have such a healer at court'); Robert wrote offering a Red Keep kitchen and a hundred more men if she comes | Ch. 006, exch. 0119 | 2 |
+| Knows | About day 92, the Small Hall: Robert read Mormont's letter aloud (she stays; send the hundred anyway; honey cakes every Midwinter, extra cinnamon) and laughed; she urged him to write back that the hundred are coming and he'll hold her to the cakes. She believes the girl is Maggy's 'younger and more beautiful'; means to have Ser Meryn find a man in the black cells among the two hundred bound for the Wall — pardon, gold and a place in a Lannister household for one small thing on a dark night | Ch. 007, exch. 0135 | 2 |
 
 - **Does not know:** Aemon's sight; her refusal (Mormont's reply flies day 89)
 

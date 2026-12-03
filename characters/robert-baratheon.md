@@ -39,6 +39,7 @@ Booming, coarse, laughing.
 | Believes | The dead walk: 'The dead walking, by the Seven. I'd laugh if it were anyone else. It isn't, so I won't' | Ch. 006, exch. 0119 | 2 |
 | Knows | Commanded two hundred men for the Wall, Ned to see it done: 'The Old Bear wants a thousand; he always does. Two hundred is what a king can send who has a kingdom to keep. Don't sulk about it.' Wrote to her (a clerk's hand), 'To the girl who made my honey cakes, at the Wall': come south to a kitchen in the Red Keep, 'the best in the Seven Kingdoms', with silk and 'nobody to touch you that you don't want touching, on my word as king', and a hundred more men from his own purse the day she rides in ('Three hundred, then. Tell the Old Bear that'); 'My knee is better. You'll want to know' | Ch. 006, exch. 0119 (as corrected, C11) | 2 |
 | Knows | The queen says the girl should come, 'a kindness to have such a healer at court' ('Even Cersei wants you') | Ch. 006, exch. 0119 | 2 |
+| Knows | About day 92: her answer by Mormont's raven (she stays; send the other hundred anyway; honey cakes every Midwinter with extra cinnamon; perhaps in spring); laughed; means to write back that the hundred are coming and he'll hold her to the cakes | Ch. 007, exch. 0135 | 2 |
 
 - **Does not know:** her own letter (still with Tyrion, due in King's Landing about day 100); Aemon's sight; her answer (Mormont's reply flies day 89)
 
