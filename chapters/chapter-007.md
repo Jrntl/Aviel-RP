@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0143, 2026-12-03T11:52:23Z
+- **Last checkpoint:** Exchange 0144, 2026-12-03T11:53:55Z
 - **Gaps:** none
 
 ---
@@ -1891,6 +1891,32 @@ Uncle Benjen looked at her for a long time. Then he looked north, at the smoke g
 <!-- /exchange 0143 -->
 
 <!-- session resumed at 2026-12-03T11:51:52Z | marker-id: resume:9063f9bf-6319-4ec2-816b-ed866879b135 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0144
+<!-- exchange: 144 | id: 5eafe688-b81f-44d5-b6eb-68086bc1a3c7 | kind: ooc | label: captured | sha256: 6dac506ba859c57ccd38aabec43ad3d22e044af3c3595b33dbda7aabd026c9e9 | time: 2026-12-03T11:52:37Z -->
+
+**Player:**
+
+> ((Mance and Benjen's paths never crossed till now. Didn't Mance leave the wall 20 years ago and Benjen been a brother for like 16?))
+
+**GM:**
+
+((OOC: You're right, that's my slip. In the books Mance was a ranger of the **Shadow Tower**, not Castle Black. He went over the Wall before Benjen took the black, so the two never served together. The books don't give exact years for either, but nothing in them suggests the two overlapped, and your timeline fits.
+
+**What needs correcting:**
+- **Mormont (0139):** "He wore the black at this castle for twenty years" becomes *"He wore the black twenty years, at the Shadow Tower."*
+- **Benjen (0141):** "He had ranged with him for ten years, before" goes. Benjen knows him from the stories, and recognises him by the black cloak patched with red silk. Every ranger knows that tale.
+- **Mance's POV (0143):**
+  - He remembers Ned "at the Wall years ago". He knew Ned only by name.
+  - "In all the years they had ranged together" is struck.
+- **Benjen's POV (0143):** "Mance had always been a good liar; it was half his charm" becomes *"Mance Rayder was said to be a fine liar."*
+- **Kept:** Mance calling him "Ben" stands, as a wildling's bluntness toward the man he knows as the First Ranger.
+
+All of these are logged for the chapter end as corrections, and I've fixed Mance's record to match.
+
+Say **Continue** for the ride home from the Fist.))
+
+<!-- /exchange 0144 -->
 
 ---
 
