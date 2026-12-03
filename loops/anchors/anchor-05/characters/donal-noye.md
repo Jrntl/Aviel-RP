@@ -1,0 +1,37 @@
+# Donal Noye
+
+- **Full name / titles:** Donal Noye, armourer and smith of Castle Black
+- **Canon or original:** Canon
+- **Status:** Alive
+- **Current location:** Castle Black
+- **First appeared:** Chapter 003
+- **Last appeared:** Chapter 006
+- **Campaign facts:** a smith in a great lord's castle and a soldier before the Wall. Laid the thirty strokes on Dunne (day 53, eleven days before day 64). Has 'a moon's worth of arrowheads to make before the snows' and wants a man on his bellows (ch. 005, exch. 0100, as corrected C10)
+
+## Appearance
+
+One-armed, broad (canon)
+
+## Motivations
+
+- **Current agenda:** Rast at his bellows until about day 96; Grenn's reports; will hear of Morrec and the sweetsleep at first light day 89.
+- **Agenda last updated:** Ch 006 end, day 88
+
+## Knowledge
+
+| Knows / suspects / believes | Detail | How and when learned | Loop |
+|---|---|---|---|
+| Knows | Day 53, midmorning: the girl rode into Castle Black with Benjen's rangers, Jon Snow, a white wolf and Tyrion Lannister; pushed back her hood to look at the Wall; hair, gold eyes, beauty; blushed scarlet and said 'Hello. I'm sorry. I'm the new cook.' Thorne called her a whore; Jon and Ghost stared him down; Mormont: 'Benjen. What in the seven hells have you brought me?' | Ch. 003, exch. 0058 | 1 |
+| Knows | Mormont's decree in the yard (day 53, before supper): she cooks for Hobb, sleeps in Aemon's tower under his and Mormont's protection; any man who lays a hand on her without her leave hangs from the Wall; Dunne given thirty lashes and sent to Eastwatch | Ch. 003, exch. 0059 | 1 |
+| Knows | Laid the thirty lashes on Dunne | Ch. 003, exch. 0059 | 1 |
+| Knows | Day 63, late afternoon: Benjen's ranging came back early, all eight alive; she ran across the yard and kissed Jon boldly in front of everyone, then went scarlet and hid her face in his doublet; Jon laughed; Dywen: 'Reckon that's one oath he'll have trouble with'; the yard laughed | Ch. 005, exch. 0092 | 2 |
+| Knows (likely; the whole hall listened) | Supper, day 63: Othor told the ranging at the far end of the third table, with Jafer Flowers filling in: Royce's sword in a hundred pieces; twenty dead round a cold fire; the oil and the torches; 'She stood on the ridge with wings of light out of her back. Like the sun. I saw it'; the pale thing at the edge of the trees and its voice like ice breaking; 'she answered it… In its own tongue. Same sound. And it let us go' | Ch. 005, exch. 0100 | 2 |
+| Knows | Day 64 afternoon at the forge, from Grenn: the barracks talk of night 63 at the door end (Pyp's mimicry; 'Funny, is it'; 'like a bitch in heat'; 'guarding her'; 'Rast's down off the ice in three days… a few more [things to say about that stair]'); the voices unseen, older men. Told Grenn to keep it from Jon, report only to him, and take turns with Jon at the stair; means to ask the Old Bear for Rast at his bellows. Saw the cage come down at dawn with the maester in her arms; saw Aemon in the hall at noon | Ch. 005, exch. 0100 | 2 |
+| Suspects | Thorne stands behind the barracks talk: the kind who 'never said the thing themselves, only stood back and let other men say it for them, and smiled' — his own judgement (Thorne's 'whore' in the yard day 53; his baiting of Jon), no proof. Thinks of what a man can do with one arm and two days before Rast comes down | Ch. 005, exch. 0100 (Noye section, adopted exch. 0102) | 2 |
+| Knows | Jon sits at the foot of the maester's stair every night with his wolf (he has seen it himself), and has a week yet chipping ice on the Wall stair. Grenn did not tell Jon about the barracks talk | Ch. 005, exch. 0100 | 2 |
+| Knows | Day 65 morning: asked Mormont for Rast at his bellows for a moon, citing talk at the door end about the girl, Snow and the stair (named no one); granted | Ch. 006, exch. 0109 | 2 |
+| Knows | Day 66 morning: took Rast from the foot of the Wall stair to his bellows for a moon, sleeping in the forge loft, 'Lord Commander's orders' ('Ser Alliser can take it up with the Lord Commander'); men by the woodpile and at the practice-yard rail saw it | Ch. 006, exch. 0110 | 2 |
+| Knows | Day 67 noon: she brought bread to the forge; Rast: 'Twelve days. Because of you'; she: 'I'm sorry. I didn't know'; she healed Rast's split knuckles with her light in three breaths and left him a loaf ('I'll bring more tomorrow'); Noye stood between with his hammer; Rast hid the loaf in his shirt | Ch. 006, exch. 0112 | 2 |
+| Knows (likely; his forge) | Days 68–88: she brings bread to the forge every noon; Rast never speaks, and the loaf is always gone | Ch. 006, exch. 0119 | 2 |
+
+- **Does not know:** Morrec and the sweetsleep (Grenn means to tell him at first light, day 89)

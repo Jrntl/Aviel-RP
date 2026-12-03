@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 006
+- **Last appeared:** Chapter 007
 - **Campaign facts:** a farm boy; his mother died when he was small; the girl in the next village laughed at him; his father's pigs are Big Bess, Brindle, the boar called the Septon, and Ser Pig, his runt; means to be a ranger like Othor (ch. 006, exch. 0111, 0119)
 
 ## Appearance
@@ -14,8 +14,8 @@ Big, slow, loyal (canon)
 
 ## Motivations
 
-- **Current agenda:** Turns on her stair; wants to be a ranger like Othor; will tell Noye of Morrec and the sweetsleep at first light day 89; protects Sam.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** Turns on the stair while Jon is away; Sam's friend.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 
@@ -43,5 +43,15 @@ Big, slow, loyal (canon)
 | Knows | Days 68–88: her nights on the step with him (the farm, the pigs, his mother, the girl who laughed); he means to be a ranger like Othor ('a very good one'); told her of Thorne's words in the yard the next night, his own (night 82) | Ch. 006, exch. 0119 (as corrected, C14) | 2 |
 | Knows | Night 88, his turn: Sam came and sat with him, white, trying to say something | Ch. 006, exch. 0123 | 2 |
 | Knows | Night 88, his turn on the step: Sam told her and Grenn of a sallow, broken-nosed man coming out of the maester's storeroom with something small in his sleeve ('Maester's errand… Fat lads fall down stairs, you know'). Grenn named him: 'Morrec. Broken nose. That's Morrec.' In the unlocked storeroom she found the Sweetsleep jar (small, brown, third shelf), its wax cut and pressed back, a third full: 'It was full. On the first morning… a pinch helps a man with a bad heart sleep, and three pinches stops his heart altogether.' She took it that Morrec cannot sleep ('Oh, poor man') and will tell the maester in the morning so he can talk to him 'Kindly'. Grenn understood what she did not (the jar, the sleeve, the stair, her door at the top of it): 'I'll tell Noye. First light. Before the bread.' She walked Sam to the barracks | Ch. 006, exch. 0124 | 2 |
+| Knows | Dawn day 89, at the forge door with Sam: told Noye all of it (Sam on the stair, the jar, her candle, 'He must not be able to sleep'). In the solar he stopped Sam from answering her 'Who was it for?' (his hand on Sam's shoulder) | Ch. 007, exch. 0129 | 2 |
+| Knows | Day 89 morning, Mormont's solar (Aemon, Clydas, Noye, Sam, Grenn, Benjen, Hake, Bedwyck, and she): Sam's and her account of Morrec and the storeroom; Aemon: two-thirds of the jar would 'stop the hearts of twenty men'; Morrec denied ('a load of kindling… the door standing open… the lad was fuddled… I said mind the stair'); an hour's search of his things found nothing; Mormont sent Morrec to sleep in the builders' hall under Othell and barred him from the maester's stair ('If you're seen on it, I'll take it as an answer'); the storeroom is locked, Clydas keeps the key; Hake and Bedwyck guard the tower door nights again, as well as the boys on the stair. She asked 'Who was it for?' and nobody answered | Ch. 007, exch. 0129 | 2 |
+| Knows | Day 89 noon by the armoury door: told Jon everything, though Noye had said otherwise ('Noye said—'). Jon walked to the east sheds; Grenn followed, calling his name | Ch. 007, exch. 0130 | 2 |
+| Knows | Day 89 noon, the first builders' shed by the east wall: Jon came for Morrec (Grenn had told him everything); Morrec: 'Ask her… Who it was for… Maybe she knows better than you do whose she—'; Jon drew and cut him through the left arm to the bone and across the ribs; Morrec pulled a knife from his boot and slashed at Jon's face, slipped in his own blood, missed, lost the knife in the pine; Grenn and a builder pulled Jon off and took his sword; Thorne at the door: 'Drawing steel on a sworn brother… To the ice cells'; she ran in from the forge, knelt in Morrec's blood and healed his wound with her light; Hake, Bedwyck and the Old Bear arrived | Ch. 007, exch. 0130 | 2 |
+| Knows | Night 89: told her the Old Bear would judge it at dawn in the yard, and that Thorne had said in the solar that Jon should go to the Shadow Tower, 'for your own sake' (he was not at the council; the words reached him through Clydas and Sam, channel adopted A6) | Ch. 007, exch. 0131 (A6) | 2 |
+| Knows | Dawn day 90, the yard before the whole Watch: Morrec, for the knife in his boot, twenty lashes (Noye), the builders' hall under Othell, barred from the maester's stair 'within a stone's throw… while I live'; Jon, for drawing steel, sent west to the Shadow Tower to serve Ser Denys Mallister 'for the winter, and longer', leaving with the supply train in three days, to carry the lessons on the dead, and to take his vows there, 'Not here'; Jon: 'Yes, my lord'. Then she walked out of the crowd to the foot of the steps | Ch. 007, exch. 0132 | 2 |
+| Knows | Dawn day 90 in the yard: she asked before the Watch to be sent south instead ('I'm not a brother… Lord Eddard said I must choose freely. So I choose. I'll go south. And Jon stays'); Jon refused ('I'll go west. I'll go gladly. Don't send her south. Not for me. Not to that woman'); Mormont: 'The girl goes nowhere… She'll not be sent south to buy anything'; Jon gets Morrec's law — twenty lashes, there and then, same whip, same hand (Noye); back to the yard and the Wall stair; vows in the grove beyond the Wall when Mormont judges him fit; 'the Shadow Tower can wait for another fool'; and she is not to lay hands on his back for three days, or twenty more. Jon counted the strokes aloud and did not scream; Grenn, Pyp and Sam carried him to the barracks; she stood by the kitchen door and watched every stroke and did not go to him | Ch. 007, exch. 0133 | 2 |
+| Knows | Day 90: washed Jon's back with Sam; Clydas brought the maester's poppy | Ch. 007, exch. 0133 | 2 |
+| Knows | Night 90 on the step (his own night, by the rota): Jon, waking before the poppy took him, said 'tell her she did right. Not to come' | Ch. 007, exch. 0133 (as corrected, C14–C40) | 2 |
+| Knows | Days 90–92 at Jon's pallet; dawn day 92, the third day, she came and healed his back with her light (the whole barracks lit gold); he held her | Ch. 007, exch. 0134 (day as corrected, C14–C40) | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*

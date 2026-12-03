@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 006
+- **Last appeared:** Chapter 007
 - **Campaign facts:** has made the bread at Castle Black for twenty years (Aemon, ch. 005, exch. 0100)
 
 ## Appearance
@@ -29,3 +29,5 @@ Three fingers on one hand; his mutton (canon)
 | Knows | Day 64 supper: she put barley and a spice from her bag in his mutton and did the onions; he tasted it and left the spice in; let her have the end of the mulled wine for Jon | Ch. 006, exch. 0107 | 2 |
 | Knows | Day 65 noon: gave her soup for Jon on the Wall stair: 'Ser Alliser don't hold with it… Go on, then. I never saw you' | Ch. 006, exch. 0108 | 2 |
 | Knows | Days 68–88: she does the bread every morning before light in his kitchens; men come to the kitchen door before the bell; he stopped pretending he minded | Ch. 006, exch. 0119 | 2 |
+| Knows | Dawn day 90, the yard before the whole Watch: Morrec, for the knife in his boot, twenty lashes (Noye), the builders' hall under Othell, barred from the maester's stair 'within a stone's throw… while I live'; Jon, for drawing steel, sent west to the Shadow Tower to serve Ser Denys Mallister 'for the winter, and longer', leaving with the supply train in three days, to carry the lessons on the dead, and to take his vows there, 'Not here'; Jon: 'Yes, my lord'. Then she walked out of the crowd to the foot of the steps | Ch. 007, exch. 0132 | 2 |
+| Knows | Dawn day 90 in the yard: she asked before the Watch to be sent south instead ('I'm not a brother… Lord Eddard said I must choose freely. So I choose. I'll go south. And Jon stays'); Jon refused ('I'll go west. I'll go gladly. Don't send her south. Not for me. Not to that woman'); Mormont: 'The girl goes nowhere… She'll not be sent south to buy anything'; Jon gets Morrec's law — twenty lashes, there and then, same whip, same hand (Noye); back to the yard and the Wall stair; vows in the grove beyond the Wall when Mormont judges him fit; 'the Shadow Tower can wait for another fool'; and she is not to lay hands on his back for three days, or twenty more. Jon counted the strokes aloud and did not scream; Grenn, Pyp and Sam carried him to the barracks; she stood by the kitchen door and watched every stroke and did not go to him | Ch. 007, exch. 0133 | 2 |

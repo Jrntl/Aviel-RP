@@ -104,6 +104,13 @@
 | Morrec: a sallow, broken-nosed builder from Oldtown, a convict and a forger; one of Thorne's door-end men; Rast wagered three stags with him on the maester's stair (ch. 003) | Ch. 006 (0110, 0112, 0123; A5) | |
 | Sefton: an old steward under Bowen Marsh with an arm dead twenty years from a wildling axe at the Shadow Tower | Ch. 006 (0116) | |
 | King Robert commands two hundred men for the Wall before the year's end (from the dungeons and the lords); offered her a Red Keep kitchen and a hundred more men if she came south; she refused (day 88) and asked for the hundred anyway, for honey cakes every Midwinter | Ch. 006 (0119, 0123) | |
+| Morrec drew a knife on Jon and took twenty lashes (day 90); deserted north over the Wall by rope with Brannet and the maester's sweetsleep (night 113); died beyond the Wall, rose, and was burned by her (day 117) | Ch. 007 (0130–0146) | |
+| Jon took twenty lashes for drawing on Morrec (day 90) in place of the Shadow Tower; he will swear at Castle Black when Mormont judges him fit | Ch. 007 (0133) | |
+| Mance Rayder was at Winterfell for the King's feast, disguised as a singer (his own words at the Fist); a ranger of the Shadow Tower long ago; never served with Benjen | Ch. 007 (0143; C11) | |
+| The free folk gather in the Frostfangs and toward the Milkwater, thirty thousand and more by Mance's count, fleeing the dead; they speak the Common Tongue | Ch. 007 (0143; C13) | |
+| The Nightfort crossings: a score at a time at the new moon (about day 150), children, mothers and old, no fighting men; each clan sends a child of its chief's hearth (hostages); the sealed gate to be opened by Othell's builders; Benjen leads, with her and Jon (Benjen's steward) | Ch. 007 (0146, 0148; C12) | `locations/the-nightfort.md` |
+| Mance's token: his mother's carving, a small black figure of a woman with a horn at her lips, on a thong; free folk will let its bearer pass | Ch. 007 (0143) | |
+| Will, Waymar Royce's tracker, rose and was burned on the road north (day 113) | Ch. 007 (0141) | |
 
 ## Divergences from Book Canon
 
@@ -122,6 +129,9 @@
 | The Watch's word to the King | Mormont writes for men; no witness of the dead until the wights at Castle Black | Mormont's letter of day 63 bears first-hand witness of twenty dead burned and an Other's parley, signed by Benjen, six rangers and Aviel | Benjen's ranging lived (loop 2) | 005 |
 | Men for the Wall | Robert ignores the Watch's pleas | Robert commands two hundred men for the Wall (Ned's urging; her name on Mormont's letter) | Mormont's witnessed letter; Robert's fondness for her | 006 |
 | Samwell Tarly and Maester Aemon | Sam becomes Aemon's steward after his vows, through Jon | Sam reads to Aemon from about day 78, through her | She befriended him on his first night | 006 |
+| Mance Rayder and the free folk | Mance gathers the free folk and attacks the Wall (ASOS) | Mance parleys with her and Benjen at the Fist (day 115); the first free folk children cross at the Nightfort under hostage terms | Her parley and her plea to Mormont | 007 |
+| The Great Ranging | Mormont leads three hundred to the Fist after the wights attack Castle Black | At risk: its causes were prevented; Mormont sends a parley instead | Benjen lived; no wights at Castle Black | 007 |
+| Jon at the Wall | Jon swears with Sam and becomes Mormont's steward | Jon flogged for drawing on Morrec (day 90); goes to the Nightfort as Benjen's steward before his vows | The Morrec affair | 007 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
 
@@ -161,6 +171,14 @@
 | Ned's letter to Jon rests on a raven Benjen sent south about day 78. | ch. 006 (0124, item 26) | — | 2026-12-02 | Adopted | A6 |
 | her letter to Bran was begun on day 68 and copied fair and sent on day 70. | ch. 006 (0119, item 25) | — | 2026-12-02 | Adopted | A7 |
 | Mormont likely heard her sing (his shutter opened). | ch. 006 (0109, backfill) | — | 2026-12-02 | Adopted | A8 |
+| Noye lost his arm at the siege of Storm's End (book canon). | ch. 007 (b, 0129) | — | 2026-12-03 | Adopted | A1 |
+| Ned's twenty-and-twenty at the Eyrie stands as Benjen's unconfirmed family tale ("Ned never said"). | ch. 007 (f, 0134) | — | 2026-12-03 | Adopted | A2 |
+| Thorne's "Clydas said" is hall gossip. | ch. 007 (d, 0129, 0148) | — | 2026-12-03 | Adopted | A3 |
+| Noye kept Rast at the bellows past day 96. | ch. 007 (i, 0141 and later) | — | 2026-12-03 | Adopted | A4 |
+| Morrec knew of her "who was it for?" from castle gossip by noon. | ch. 007 (0130, 0134) | — | 2026-12-03 | Adopted | A5 |
+| Grenn knew Thorne's council words through Clydas and Sam. | ch. 007 (0131) | — | 2026-12-03 | Adopted | A6 |
+| Thorne knew "a score at a time" because the Nightfort preparations were common knowledge by day 120. | ch. 007 (0148) | — | 2026-12-03 | Adopted | A7 |
+| her "nobody can hurt Jon to get at me" stands: she repeats what three people told her of the queen. | ch. 007 (0131, item 23) | — | 2026-12-03 | Adopted | A8 |
 
 ## Retcons
 
@@ -285,6 +303,20 @@
 | 2026-12-02 | 006 | C33 (0109, 0111, item 22a): "Somewhere on top of the Wall… Jon could hear the crunch of the gravel stop." reads **"High on the Wall, the lantern of a brother walking his round stopped moving."**; strike 0111's "Somewhere on top of the Wall a brother walking his round stopped, and started again." | Chapter-end check; player ruled correct |
 | 2026-12-02 | 006 | C34 (0109, item 22b): "where the moon was coming up over the top of the Wall" reads **"where the moonlight lay on the frozen mud"**. | Chapter-end check; player ruled correct |
 | 2026-12-02 | 006 | C35 (0108, 0112, 0119, 0123, 0124, item 25): "three people she trusted" reads **"three people"**; "I will look after him. I promise." reads **"Look after him," Lady Stark had said; and she had said, "I will, my lady. I promise."**; "The twelve mosses" reads **"The twelve herbs"**; "the smithy on the Wide at home, where the chandler had sold her the rope" reads **"the smithy on the Wide at home, by the chandler's where she bought her rope"**; "Grenn brought me your cloak back" reads **"Grenn brought the cloak back"**; Jon sat "until the bell rang for supper" reads **"until the bell rang for dinner"**. | Chapter-end check; player ruled correct |
+| 2026-12-03 | 007 | C1 (a, 0129, 0133, 0137): Mormont has been Lord Commander **eleven** years (four places). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C2 (c): Othell Yarwyck's file made (records). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C3 (d, 0129, 0133, 0148): Mormont's "Clydas could not keep his mouth shut about anything" is corrected (Clydas is a clam); Thorne's "Clydas said" stands as hall gossip (A3). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C4 (g, 0135): Cersei: married about fourteen years; the Wall seven hundred feet; strike "eight hundred leagues". | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C5 (h, 0135): Cersei did not think of "the Tyrell girl" (anachronism). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C6 (i, 0135): Thorne sets Halder and **Albett** on Jon (Rast was at the bellows). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C7 (j, 0137): Hake's "four days ago" reads **three**. | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C8 (k, 0138, and knock-ons in 0138 and 0143): the free folk's message as corrected; Jon's echoes ("if they've been told the same thing"; "He's heard she knows what it wants") and Mance's "talks to the old ones in their own tongue" corrected to match. | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C9 (l, 0138): strike Jon's "where something had once bent over her in the dark and asked her what she was". | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C10 (m, 0140): Ned's "You may not have my name, but you have my blood" (a show line) reads **"…in the godswood, saying nothing, the way he said most things. Starks did not break their word."** | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C11 (n, 0138, 0140, 0141, 0143): Mance and Benjen never served together; Mance served at the **Shadow Tower**. All lines placing Mance at Castle Black or with Benjen are corrected (Detail B, item 2). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C12 (o, 0146): the Nightfort lies **some days' ride west**; its old gate was sealed with stone, and Othell's builders will open it (item 14). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | C13 (p, 0148): the free folk speak the Common Tongue (language lines corrected). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
+| 2026-12-03 | 007 | Knowledge bleed corrected: Benjen 'heard' how she healed Morrec; Cersei's thoughts lose Mormont's law and the men standing | Chapter-end check |
 
 ## Unresolved Canon Questions
 

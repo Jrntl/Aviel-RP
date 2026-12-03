@@ -5,8 +5,8 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 006
-- **Campaign facts:** a smith in a great lord's castle and a soldier before the Wall. Laid the thirty strokes on Dunne (day 53, eleven days before day 64). Has 'a moon's worth of arrowheads to make before the snows' and wants a man on his bellows (ch. 005, exch. 0100, as corrected C10)
+- **Last appeared:** Chapter 007
+- **Campaign facts:** armourer at Storm's End and a soldier before the Wall; lost his arm at the siege of Storm's End in Robert's Rebellion (a glancing axe blow festered and the arm was taken off; he looked down at it on the floor) (book canon; ch. 007, exch. 0129, adopted A1). Laid the thirty strokes on Dunne (day 53, eleven days before day 64). Has 'a moon's worth of arrowheads to make before the snows' and wants a man on his bellows (ch. 005, exch. 0100, as corrected C10)
 
 ## Appearance
 
@@ -14,8 +14,8 @@ One-armed, broad (canon)
 
 ## Motivations
 
-- **Current agenda:** Rast at his bellows until about day 96; Grenn's reports; will hear of Morrec and the sweetsleep at first light day 89.
-- **Agenda last updated:** Ch 006 end, day 88
+- **Current agenda:** Kept Rast at his bellows past day 96 (ch. 007, A4); with Benjen, picks which of the three hundred stay at Castle Black; Grenn's reports.
+- **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
 
@@ -33,5 +33,15 @@ One-armed, broad (canon)
 | Knows | Day 66 morning: took Rast from the foot of the Wall stair to his bellows for a moon, sleeping in the forge loft, 'Lord Commander's orders' ('Ser Alliser can take it up with the Lord Commander'); men by the woodpile and at the practice-yard rail saw it | Ch. 006, exch. 0110 | 2 |
 | Knows | Day 67 noon: she brought bread to the forge; Rast: 'Twelve days. Because of you'; she: 'I'm sorry. I didn't know'; she healed Rast's split knuckles with her light in three breaths and left him a loaf ('I'll bring more tomorrow'); Noye stood between with his hammer; Rast hid the loaf in his shirt | Ch. 006, exch. 0112 | 2 |
 | Knows (likely; his forge) | Days 68–88: she brings bread to the forge every noon; Rast never speaks, and the loaf is always gone | Ch. 006, exch. 0119 | 2 |
+| Knows | Dawn day 89 at the forge: Grenn and Sam told him (Sam on the stair, 'Fat lads fall down stairs', her with the jar and the candle, 'He must not be able to sleep') | Ch. 007, exch. 0129 | 2 |
+| Believes | He 'knew exactly what two-thirds of a jar of sweetsleep was for'. He has known men like Morrec all his life | Ch. 007, exch. 0129 | 2 |
+| Knows | Day 89 morning, Mormont's solar (Aemon, Clydas, Noye, Sam, Grenn, Benjen, Hake, Bedwyck, and she): Sam's and her account of Morrec and the storeroom; Aemon: two-thirds of the jar would 'stop the hearts of twenty men'; Morrec denied ('a load of kindling… the door standing open… the lad was fuddled… I said mind the stair'); an hour's search of his things found nothing; Mormont sent Morrec to sleep in the builders' hall under Othell and barred him from the maester's stair ('If you're seen on it, I'll take it as an answer'); the storeroom is locked, Clydas keeps the key; Hake and Bedwyck guard the tower door nights again, as well as the boys on the stair. She asked 'Who was it for?' and nobody answered | Ch. 007, exch. 0129 | 2 |
+| Knows | Rast was listening from the loft. Noye set him to the bellows: 'Not one word, Rast. Not to Morrec. Not to Ser Alliser. Or I'll know.' He searched Morrec's pallet, blankets, boots, bag, the builders' sheds, the woodpile and the privy for an hour, and found nothing | Ch. 007, exch. 0129 | 2 |
+| Knows | Dawn day 90, the yard before the whole Watch: Morrec, for the knife in his boot, twenty lashes (Noye), the builders' hall under Othell, barred from the maester's stair 'within a stone's throw… while I live'; Jon, for drawing steel, sent west to the Shadow Tower to serve Ser Denys Mallister 'for the winter, and longer', leaving with the supply train in three days, to carry the lessons on the dead, and to take his vows there, 'Not here'; Jon: 'Yes, my lord'. Then she walked out of the crowd to the foot of the steps | Ch. 007, exch. 0132 | 2 |
+| Knows | Dawn day 90 in the yard: she asked before the Watch to be sent south instead ('I'm not a brother… Lord Eddard said I must choose freely. So I choose. I'll go south. And Jon stays'); Jon refused ('I'll go west. I'll go gladly. Don't send her south. Not for me. Not to that woman'); Mormont: 'The girl goes nowhere… She'll not be sent south to buy anything'; Jon gets Morrec's law — twenty lashes, there and then, same whip, same hand (Noye); back to the yard and the Wall stair; vows in the grove beyond the Wall when Mormont judges him fit; 'the Shadow Tower can wait for another fool'; and she is not to lay hands on his back for three days, or twenty more. Jon counted the strokes aloud and did not scream; Grenn, Pyp and Sam carried him to the barracks; she stood by the kitchen door and watched every stroke and did not go to him | Ch. 007, exch. 0133 | 2 |
+| Knows | Dawn day 90: laid twenty lashes on Morrec and twenty on Jon; told Jon, low, 'Count them, lad. Out loud. It helps' | Ch. 007, exch. 0132, 0133 | 2 |
+| Knows | About day 96: summoned with Benjen, Hake and the maester after the King's second raven (the three hundred) | Ch. 007, exch. 0137 | 2 |
+| Knows | Days 96 onward: kept Rast at his bellows past the end of his moon (adopted, A4) | Ch. 007, exch. 0138 (A4) | 2 |
+| Knows | Days 96–105: the great snow; Mormont's council: the three hundred to be split at the gate (fifty to the Shadow Tower, fifty to Eastwatch, the rest to reopen Greyguard, Stonedoor and the Deep Lake), only men Noye and Benjen pick to stay at Castle Black, none near the kitchens or the maester's stair | Ch. 007, exch. 0138 | 2 |
 
-- **Does not know:** Morrec and the sweetsleep (Grenn means to tell him at first light, day 89)
+- **Does not know:** Thorne's letter south (night 120)

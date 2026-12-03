@@ -5,9 +5,10 @@
 - **Canon or original:** Canon
 - **Age:** 35 (book canon)
 - **Status:** Alive
-- **Current location:** the kingsroad south
+- **Current location:** King's Landing (the Red Keep), Hand of the King
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 002
+- **Last appeared:** Chapter 007 (on-page in the Small Hall, exch. 0135)
+- **Campaign facts:** Benjen's family tale, second-hand and unconfirmed (Ned never spoke of it; Robert only laughed when Benjen asked): at the Eyrie, when Ned was fifteen, he struck a Vale squire who said something of Lyanna; Jon Arryn's master-at-arms gave him twenty lashes and made him beg the squire's pardon; he would not, and took twenty more the next day. Campaign invention, not book canon; recorded like Gared's account (ch. 007, exch. 0134, adopted A2)
 
 ## Appearance
 
@@ -71,8 +72,10 @@ House Stark (and per book canon).
 | Knows | The King commands two hundred men for the Wall before the year's end, from the city's dungeons and such lords as can spare them, and Ned will see it done ('I would send more if I could'). The King wrote to the girl himself (a Red Keep kitchen, a hundred more men if she comes south); Ned could not stop him and is 'not certain I should have' | Ch. 006, exch. 0119 | 2 |
 | Suspects | 'There are those here who remember her name' (the queen; cf. Sarro and Senelle). Through Mormont: 'King's Landing is not Winterfell… She must choose freely. Tell her I said so' | Ch. 006, exch. 0119 | 2 |
 | Knows | From Benjen's raven (sent about day 78; adopted, A6): Jon is well, has friends, and 'stood between a frightened boy and a beating'; Benjen 'writes of the girl also'. Ned wrote to Jon (it reached him day 88): proud of him; Arya asks after him every day and has a teacher, 'a Braavosi, a dancing master of sorts'; Sansa is well; 'Remember what you mean to swear, and remember that the swearing is yours to do, no one else's. Whatever you choose, you are my son' | Ch. 006, exch. 0124 (A6) | 2 |
+| Knows | About day 92, the Small Hall: Robert read her answer aloud (she stays; the hundred anyway; honey cakes every Midwinter, with extra cinnamon); Ned smiled slightly and said nothing | Ch. 007, exch. 0135 | 2 |
+| Knows | Has found a Watch man to march the three hundred north (per Robert's letter) | Ch. 007, exch. 0137 | 2 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding; Aemon's sight (kept out of every letter); her answer to the King (Mormont's reply flies day 89); her own letter to the King (still with Tyrion, due in King's Landing about day 100)
+- **Does not know:** anything of Return by Death, her guide, the old gods' binding; Aemon's sight (kept out of every letter); her own letter to the King (still with Tyrion, due in King's Landing about day 100)
 
 ## Relationship to the PC
 

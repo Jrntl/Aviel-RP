@@ -11,3 +11,6 @@
 | The Mollens' holdfast | mollen-holdfast.md | the North | Mollen | No | 002 |
 | Castle Black | castle-black.md | the Wall | Night's Watch | Yes | 003 |
 | The hollow | the-hollow.md | beyond the Wall | — | Yes | 004 |
+| The Fist of the First Men | the-fist-of-the-first-men.md | beyond the Wall | — | Yes | 007 |
+| The Nightfort | the-nightfort.md | the Wall | Night's Watch (abandoned) | No | 007 |
+| King's Landing | kings-landing.md | the Crownlands | the Crown | No | 002 (mentioned); 007 on-page |

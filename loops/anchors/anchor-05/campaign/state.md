@@ -1,0 +1,118 @@
+# Campaign State
+
+> Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
+
+**Campaign status:** IN PLAY — chapter 005
+**Last updated:** 2026-12-01
+**Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
+**Last checkpoint:** Exchange 0128, 2026-12-02T21:48:58Z
+**Last saved exchange:** 128
+**Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
+
+> This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
+
+---
+
+## Campaign Setup
+
+- **Campaign title:** Aviel-RP
+- **Starting point in canon:** 298 AC, 8th moon, 1st day; about a month before King Robert's court reaches Winterfell (`world/canon.md` → Campaign Start Point)
+- **Starting region:** the North: the **wolfswood**, about a day's ride from Winterfell
+- **Premise (agreed with player, Session Zero 2026-11-30):** Aviel, an aasimar paladin from Baldur's Gate, sent to Westeros through her death, is found **unconscious, with her gear**, in the wolfswood by a **hunting party** from Winterfell: **Jon Snow, Robb Stark, Theon Greyjoy and Jory Cassel, with company**. Chapter 001 opens with their POVs as they find her. Her first anchor is the moment she wakes (GM-only details in `secrets/`). The only power she has beyond her level is Return by Death (`world/rules.md` → Return by Death).
+- **Political situation at start:** book canon: Jon Arryn has died in King's Landing; Winterfell does not yet know, nor that the king is riding north.
+
+## Current In-World Date
+
+- **Year (AC):** 298
+- **Moon / day:** 10th moon, 29th day (campaign convention: 30-day moons)
+- **Season:** late summer, the long summer ending
+- **Campaign day:** 89
+- **Time of day:** first light
+
+## Current Location
+
+- **Region:** the North
+- **Place:** Castle Black
+- **Immediate surroundings:** the Lord Commander's solar
+
+## Present in Scene
+
+| Character | Status / disposition (as outwardly shown) | Notes |
+|-----------|-------------------------------------------|-------|
+| Aviel | Waking in her room below Aemon's, day 89; unhurt; exhaustion 0; full slots and Lay on Hands | Means to tell Aemon that someone took sweetsleep |
+| Grenn | On the step (his night) | Will tell Noye at first light |
+| Sam | Awake on his pallet in the barracks | Morrec's threat |
+
+## Current Situation
+
+**Loop 2**, chapter 006 closed at night 88, Castle Black. Three weeks have passed since the return (lessons, bread, the step, Sam). The King offered her a Red Keep kitchen and a hundred more men; she stays and asked for the hundred anyway. Sam saw Morrec leave the maester's unlocked storeroom with something in his sleeve; the sweetsleep jar is a third full; she believes Morrec cannot sleep. Grenn will tell Noye at first light. **Anchor-05 is due on her waking, day 89** (run `anchor anchor-05` at the start of chapter 007, after `save`). Only she remembers loop 1.
+
+**Chapter 005 slips and rulings:** all resolved at chapter end (2026-12-02) and logged in chapter 005 End-of-Chapter Notes (C1–C35, A1–A9, R1–R3) and `world/canon.md`.
+
+**Chapter 006 slips and rulings:** all resolved at chapter end (2026-12-02): chapter 006 End-of-Chapter Notes C1–C35, A1–A8, R1–R7, and `world/canon.md`.
+
+**Her answer (day 88):** she stays; Mormont writes the King for her (thanks; send the hundred anyway; honey cakes every Midwinter; perhaps in spring). Anchor-05 is due the next morning on waking.
+
+**Was pending (day 88), now answered:** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
+
+**New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
+
+**Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
+
+Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard. Spell slots: one 2nd-level spent (*lesser restoration*, night 63); Lay on Hands and the rest as after the long rest of night 62, less what she spent since (none on-page at the Wall).
+
+## Pending Player Decision
+
+Chapter 007 opens on the morning of day 89 at Castle Black, on her waking (anchor-05: run `anchor anchor-05` after `save`, before narrating). Grenn goes to Noye; she means to tell Aemon about the sweetsleep; Thorne learns she refused the King.
+
+## Thread Register
+
+> Every unresolved thread the PC knows about. Threads leave this table only when resolved; quiet ones are marked *dormant*, never deleted. Threads unknown to the PC live in `secrets/secrets.md` → Plots in Motion.
+
+| Thread | Opened in | Status (active / dormant) | Key characters | Last touched | Notes |
+|--------|-----------|---------------------------|----------------|--------------|-------|
+| Her death in Faerûn | 001 | active | Aviel | 003 | Fragments: the cellar, a child on the stairs, a light; a man's face she knew (Dunne's, ch. 003) |
+| Return by Death: she died and woke in the tunnel; the roots stop her telling | 004 | active | Aviel, Jon | 005 | She does not know if she will wake again |
+| Hesperiel's silence since the Wall; his warnings | 001 | active | Hesperiel | 003 | Absent at and beyond the Wall |
+| The Other who spoke to her ('the cold will come') | 004 | active | an Other | 005 | It will remember her; she speaks its tongue and knows it now |
+| The rangers saw her wings and heard her speak like cracking ice; 'Nobody went this time' | 004 | active | Benjen and his rangers, Mormont, Aemon, Jon | 005 | |
+| Jon and the vows | 002 | active | Jon, Benjen, Aemon | 005 | Benjen: 'Can you say them with her watching?'; the yard kiss; Aemon: 'Before another year is out… you'll kneel in the grove and say them' — 'Yes, Maester'; her promise to Lady Catelyn not to make it harder |
+| Her letter to the King asking for men (with Tyrion, going south) | 003 | active | Tyrion, Robert | 003 | |
+| Thorne's enmity; the barracks and the maester's stair | 003 | active | Thorne, Rast | 003 | |
+| Healer training with Aemon | 003 | active | Aemon | 005 | Ten workweeks from day 54; paused days 55–63; resumes after two nights in a bed (about day 66) |
+| The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
+| Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |
+| Theon's grudge | 002 | dormant | Theon | 002 | |
+| The King's offer: she stays; she asked for the other hundred men anyway (honey cakes every Midwinter; perhaps in spring) | 006 | active | Robert, Mormont, Ned | 006 | Two hundred men coming before the year's end |
+| Sam Tarly: friend; reads to Aemon and teaches her letters | 006 | active | Sam, Aemon | 006 | |
+| Morrec and the sweetsleep: she thinks he can't sleep and means to tell the maester | 006 | active | Morrec, Sam, Grenn | 006 | Grenn and Sam fear worse |
+| Rast: she healed his hands; bread every noon | 006 | active | Rast, Noye | 006 | |
+| The rangers' lessons (weekly, with Benjen) | 006 | active | Benjen, the rangers | 006 | |
+| Thorne and Jon: the yard (day 82) | 006 | active | Thorne, Jon | 006 | |
+| Aemon sees again; Mormont keeps it out of every letter (the queen, the archmaesters, the High Septon, every lord would want her) | 005 | active | Aemon, Mormont | 005 | She heard Aemon's reasons |
+| Mormont's letters of the dead and an Other, to Winterfell and the King's own hand, with her name under his | 005 | active | Mormont, Robert, Robb | 005 | Flew at first light day 64 |
+| Gerta's band and Mother Rook (the true tongue), gone west | 005 | dormant | Gerta, Mother Rook | 005 | |
+| Grenn, Othor, Lark and the ranging men: friendships (player steering, exch. 0101) | 005 | active | Grenn, Othor, Lark, Hake, Jafer, Mallador, Garth | 005 | |
+| The King's standing offer ('send a raven to me') | 002 | active | Robert | 003 | |
+
+## Resolved Threads
+
+| Thread | Opened in | Resolved in | Outcome |
+|--------|-----------|-------------|---------|
+| The deserter's justice | 001 | 001 | Gared beheaded; she sat with him |
+| Her sword in the armoury | 001 | 002 | Returned at Winterfell on day 40 |
+| The king's coming | 002 | 002 | The court came and went |
+| Bran's climb (her promised secret) | 002 | 002 | He fell; she healed his body |
+| Ned south as Hand; Jon to the Wall | 002 | 003 | Both done |
+| The search for Waymar Royce | 003 | 004 | Found and burned (loop 2) |
+| Bran asleep at Winterfell | 002 | 006 | He woke day 65, legs dead; her new light cannot mend his back (Sefton, day 68); she wrote to him |
+| Her oath to Mormont (obey Benjen) and her promise to Jon to come back | 003 | 005 | Both kept: all eight home, day 63 |
+| Aemon's eyes: can *lesser restoration* reach them? | 002 | 005 | Yes: he sees, dimly at a distance (ruling a). Bran's severed spine stays beyond it (she does not yet know) |
+
+## Wider Realm (as commonly known)
+
+<!-- The big-picture political/military situation as it would be commonly known where the PC is. The true situation, if different, goes in secrets/secrets.md. -->
+
+## GM Notes
+
+<!-- Reminders, pacing notes, things to follow up on. No secrets here. -->

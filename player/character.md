@@ -89,13 +89,13 @@
 - She **cannot tell anyone**. Trying brings something terrible.
 - Anchors are fixed and GM-only; she learns where she wakes only by dying. Her first anchor is the moment she wakes after being found.
 
-### Build: level 5 aasimar paladin (Oath of Redemption)
+### Build: level 6 aasimar paladin (Oath of Redemption)
 
 | | |
 |---|---|
 | **Ability scores** (point buy, racial bonuses applied) | Str 15 (+2), Dex 10 (+0), Con 13 (+1), **Int 8 (−1)**, Wis 11 (+0), **Cha 18 (+4)** (level 4: +2 Charisma) |
 | **Proficiency bonus** | +3 |
-| **Hit points** | 39 (a guideline, `world/rules.md` → Combat and Danger) |
+| **Hit points** | 46 (a guideline, `world/rules.md` → Combat and Danger) |
 | **Armour Class** | 18 (chain mail and shield) |
 | **Speed** | 30 ft; flying 30 ft while Radiant Soul lasts |
 | **Saving throws** | Wisdom +3, Charisma +7 |
@@ -109,18 +109,19 @@
 
 | Ability | What it does | Source |
 |---------|--------------|--------|
-| **Healing Hands** (aasimar) | Once per long rest, touches a creature and restores hit points equal to her level (4). Pink-gold light. | Volo's; Session Zero |
+| **Healing Hands** (aasimar) | Once per long rest, touches a creature and restores hit points equal to her level (6). Pink-gold light. | Volo's; Session Zero |
 | **Light Bearer** (aasimar) | Knows the *light* cantrip (Charisma). | Volo's; Session Zero |
 | **Radiant Soul** (aasimar, level 3) | Once per long rest, as an action, for 1 minute: her wings unfurl (flying speed 30 ft) and once on each of her turns one attack or spell deals extra radiant damage equal to her level. | Volo's; Session Zero |
 | **Angelic guide** (aasimar) | A being who speaks to her in dreams. A full character and a possible romantic interest; its true nature and aims are GM-only. | Volo's; brief §3 |
 | **Divine Sense** | 5 times per long rest (1 + Cha), as an action: senses celestials, fiends and undead within 60 ft and consecrated or desecrated places. | Paladin 1 |
-| **Lay on Hands** | A pool of 25 hit points per long rest, given by touch; 5 from the pool cures one disease or neutralises one poison. | Paladin 1 |
+| **Lay on Hands** | A pool of 30 hit points per long rest, given by touch; 5 from the pool cures one disease or neutralises one poison. | Paladin 1 |
 | **Fighting Style: Protection** | With a shield, as a reaction, imposes disadvantage on an attack against a creature within 5 ft of her. | Paladin 2 |
-| **Spellcasting** | Four 1st-level and two 2nd-level slots per long rest; prepares Cha + half level = **6** paladin spells a day, plus her oath spells. | Paladin 2 |
+| **Spellcasting** | Four 1st-level and two 2nd-level slots per long rest; prepares Cha + half level = **7** paladin spells a day, plus her oath spells. | Paladin 2 |
 | **Divine Smite** | On a melee weapon hit, spends a slot: +2d8 radiant (+1d8 per slot level above 1st; +1d8 more against undead or fiends). | Paladin 2 |
 | **Divine Health** | Immune to disease. | Paladin 3 |
 | **Oath spells** (always prepared) | *sanctuary*, *sleep*; *calm emotions*, *hold person* (level 5). | Redemption 3, 5 |
 | **Extra Attack** | Two attacks when she takes the Attack action. | Paladin 5 |
+| **Aura of Protection** | While she is conscious, she and every friendly creature within 10 ft add **+4** (her Charisma) to their saving throws. | Paladin 6 |
 | **Channel Divinity: Emissary of Peace** | Once per short rest (shared), as a bonus action: +5 to Persuasion for 10 minutes. | Redemption 3 |
 | **Channel Divinity: Rebuke the Violent** | Once per short rest (shared), as a reaction when an attacker within 30 ft damages someone other than her: the attacker makes a Wisdom save or takes radiant damage equal to the damage it dealt (half on a success). | Redemption 3 |
 | **Sentinel Shield** (magic item) | While she holds it: advantage on initiative rolls and on Wisdom (Perception) checks. No attunement. | DMG; player, Session Zero |
@@ -133,7 +134,7 @@
 - **She does not know she has it.** Speech in any tongue simply comes to her as meaning. When she is addressed in a tongue, she answers in it without noticing, unless someone points it out or she has cause to notice.
 - It comes up only in play, naturally and with reason. Its source and purpose are GM-only.
 
-- **Prepared spells** (player, 2026-12-01; six by the rule, Cha 4 + half level 2): *bless*, *cure wounds*, *shield of faith*, *divine favor*, *protection from evil and good*, ***lesser restoration*** (*detect magic* set aside for now). Oath spells always prepared: *sanctuary*, *sleep*, *calm emotions*, *hold person*. Cantrip: *light*.
+- **Prepared spells** (player, 2026-12-03; seven by the rule, Cha 4 + half level 3): ***consecration***, ***prayer of healing***, *bless*, *protection from evil and good*, *aid*, ***find steed*** (her steed is a **true ki-rin**, fully grown, its abilities unlocking with her level: see `player/ki-rin.md`; she has not yet cast it — in play she will find 'another door' in her light and a companion devoted to her far beyond what the bond explains), *cure wounds*. *Warding bond* replaces one of them once she has a matched pair of platinum rings (a thread in play: Jon may get them, or she may find them). Swap-ins after any long rest: *lesser restoration*, *shield of faith*, *divine favor*, *branding smite* (2014) or *shining smite* (2024), *warding bond*. Oath spells always prepared: *sanctuary*, *sleep*, *calm emotions*, *hold person*. Cantrip: *light*. Other spells of interest are on the 2014 and 2024 paladin lists and *consecration* (house rule, `world/rules.md`, 2026-12-03).
 
 ### Oath of Redemption
 
@@ -203,10 +204,11 @@ Hers alone, sworn to no god or order. Tenets:
 |---------|-----------|-------|
 | 003 | Reached the Wall, having saved Bran, faced down a paid killer without bloodshed, refused queen and king, and crossed the North | 4 (+2 Charisma) |
 | 004 | Her first death and return; changed a canon event (Benjen's ranging lives); twenty dead burned without a loss | 5 |
+| 007 | The parley at the Fist and the first crossings (Mance's march changed); the dead twice on the road | 6 (applied 2026-12-03: HP 46, Aura of Protection +4, Lay on Hands 30, seven prepared, *aid*) |
 
 ## Condition
 
-- **Health / injuries:** unhurt (day 88). Her body reset at her return point; the death of loop 1 left no mark.
+- **Health / injuries:** unhurt (day 120).
 - **Exhaustion / hunger / other:** exhaustion 0 (rested nightly since day 64).
 - **Lasting effects:** the memory of dying in the hollow (loop 1), and of the roots closing on her heart.
 
@@ -231,6 +233,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Wooden direwolf | Small, sitting with its tail round its feet; carved by Jon over three evenings; kept in the pouch on her belt |
 | Grey cloak | Lady Catelyn's, close-woven grey wool lined with grey squirrel, deep hood; too long, hem pinned up (lent to Grenn for night 64, returned) |
 | Whetstone | Hake's gift, for her sword (he showed her how to use it) |
+| Mance's token | His mother's carving: a small black figure of a woman with a horn at her lips, on a leather thong; free folk will let her pass and feed her; give word to anyone in furs and say his name |
 | Robb's letter | The raven letter of day 65 telling of Bran's waking ('tell her thank you'); Benjen gave it her to keep |
 | Faded blue kerchief | Covers her hair |
 | Sun moulds | Little cake moulds shaped like suns, in the bag |
@@ -257,7 +260,7 @@ Hers alone, sworn to no god or order. Tenets:
 - **The Wall (chapter 003):** Castle Black and its people: Lord Commander Mormont (gruff; his law that any man who touches her hangs), Maester Aemon (blind, very old, kind; she sleeps below him), Ser Alliser Thorne (sour; called her a whore, and threatened Jon: 'I'll see you earn her'), Three-Finger Hobb, Donal Noye, Yoren; the recruits Grenn, Pyp, Halder, Toad. The Watch has under a thousand men, once ten thousand. The Ice Dragon star points north (Jon showed her; 'mine'). Benjen's ranging is to find Waymar Royce; a moon, back before the snows. Ask a king for a thousand and he sends two hundred (Tyrion).
 - **Rumours heard:** the deserter Gared's account: white walkers beyond the Wall, 'never men… cold'; he thought he saw the dead 'boy lord' get up. She believes him.
 - **Beliefs that may be mistaken (ch. 004):** that the dead do not move until dusk (wrong: they rose when the oil struck); that the pale one was surprised by her; that somebody gave her the tongues 'so I wouldn't be alone'; she does not know whether she will wake again if she dies.
-- **Beliefs that may be mistaken:** that Cutjack Dunne 'only wanted my bag'; that Hesperiel gave her every tongue; that the queen was nice to her at Winterfell (she now thinks she should be wary of her: Sarro, Tyrion and Lord Eddard all warned her — 'when three people tell you the soup's burnt, it's burnt'); that Morrec took the maester's sweetsleep because he cannot sleep (day 88); that 'the north is theirs, the ones in the trees' (Hesperiel; she does not know who they are); that she cannot go home (Hesperiel: 'I don't think so'); that no god of her world can reach her here; that Hesperiel has never lied to her.
+- **Beliefs that may be mistaken:** that Cutjack Dunne 'only wanted my bag'; that Hesperiel gave her every tongue; that the queen was nice to her at Winterfell (she now thinks she should be wary of her: Sarro, Tyrion and Lord Eddard all warned her — 'when three people tell you the soup's burnt, it's burnt');  that 'the north is theirs, the ones in the trees' (Hesperiel; she does not know who they are); that she cannot go home (Hesperiel: 'I don't think so'); that no god of her world can reach her here; that Hesperiel has never lied to her.
 - **Her guide (chapter 003):** Hesperiel grew thinner each night on the road north ('It's the cold, I think. The further north you go'), and could not reach her at all at the Wall.
 - **Her guide (chapter 001):** Hesperiel told her the girl she saved lived; that this world is beyond her gods' reach and only he can reach her; that it is cruel; to be careful with kindness and not to tell anyone what she is or of him. He did not say why the light did not take her where it should have.
 - **Loop 1 (erased world, ch. 004; what she perceived before dying):** the haunted forest is silent; Waymar Royce's sword lay shattered by cold in a ridge clearing four days north-west of the Wall; a day north-east, twenty dead sat round a cold fire pit in a wildling village in a hollow and rose together at dusk, fast and strong; her light put them down for good, and fire works; Hake and Mallador died; she poured all her Lay on Hands into Othor; then a tall pale being came with light footsteps, the dead stood still, and its touch on her cheek was cool, not cold: 'Warm. She is warm. And she does not burn… What are you?' She understood it. Dying, she felt the cellar again: the second time.
@@ -267,6 +270,7 @@ Hers alone, sworn to no god or order. Tenets:
 - **Castle Black (chapter 005):** all eight came home on day 63. Benjen told Mormont and Aemon everything (the dead, her wings, the Other). Mormont wrote the King's own hand and Winterfell, and she signed under his name (her first letters written for real: AVIEL). She told Jon she cannot say how she knew ('It hurts when I try'). Aemon had stopped eating while she was gone. Her new light lifted the clouding from Aemon's eyes: he sees again, near things clearly, far things dim, after sixty-five years blind (since he was five-and-thirty). She heard him ask Mormont to keep it out of every letter: the queen (Tyrion's warning), the archmaesters, the High Septon and every lord with a blind mother or crippled son would want her, and she would say yes to all of them; Mormont agreed. The vaults under Castle Black hold no account of anyone who ever spoke with the Others (Aemon). She overheard Aemon tell Jon, 'Before another year is out, I think, you'll kneel in the grove and say them', and Jon say 'Yes, Maester'. Jon was set a fortnight chipping ice off the Wall stair for going up at night to look for the ranging. The top of the Wall at sunrise: the Ice Dragon's blue eye is 'Jon's' star.
 - **Castle Black (chapter 006):** Grenn and Jon take turns on her stair, night about. The Old Bear: she may stay as long as she wants and he is Lord Commander; when Jon has said his words, he will be held to them. She teaches the rangers weekly (Benjen beside her). Morrec, a builder from the door end, asked her before the yard what she promised the Others; Benjen answered for her. Grenn warned her not to say she would make peace with the Others: the men need them to be the enemy, and Morrec was asking 'whose you are'. Rast was put on the ice twelve days for a wager about her stair (Jon told her); she healed his hands. Thorne told Jon the barracks say she is the Others' (Jon told her); on day 81 Thorne baited Jon about her before the yard and Jon held (Grenn told her). Bran woke on day 65, his legs dead, and asked for 'the lady with the light' (Robb's letter); her new light cannot mend what is cut, so not his back; she wrote to him. Samwell Tarly came about day 75 (Horn Hill; his father's choice; he can read anything); he reads to the maester and teaches her letters. The maester's storeroom holds sweetsleep ('a pinch… three pinches stops his heart'); on day 88 the jar was a third full; Sam saw Morrec leave the storeroom with something in his sleeve, and Morrec threatened him.
 - **The King's offer (chapter 006, day 88):** two hundred men are coming to the Wall before the year's end. The King offered her a kitchen in the Red Keep, silk, his protection and a hundred more men if she came south ('The queen says you should come'); Lord Eddard wrote that King's Landing is not Winterfell, that some there remember her name, and that she must choose freely. Mormont showed her his map of the Wall's forts on her first night (Greyguard and Stonedoor stand empty).
+- **Castle Black and beyond (chapter 007):** two-thirds of the sweetsleep could stop twenty hearts (Aemon); Morrec was searched and nothing found, then barred from the maester's stair; Jon drew on him in the east shed and she healed Morrec; Jon was sentenced to the Shadow Tower, then, after she offered herself south and he refused her, given twenty lashes instead, and she might not heal him for three days. Jon: 'If I weren't going to kneel in that grove, I'd ask you' (after her 'I want to marry you'). Mance Rayder, the King-beyond-the-Wall, is the singer from Winterfell's kitchen yard; at the Fist he told of thirty thousand free folk and more fleeing the dead, which come back at night for their kin; she told him the Other's words; he asked her to ask the cold what it wants. On the road home Morrec came at them risen: he had deserted north with the sweetsleep; she burned him. Mormont agreed to take the free folk's children, mothers and old through the Nightfort (west, some days' ride; the gate sealed, to be opened) at the new moon, a score at a time, with children of the chiefs' hearths as hostages; she will go, and Jon as Benjen's steward. Tyrion once warned her and Jon by a fire on the road north: 'my sister is not kind.' Will, of Waymar Royce's ranging, rose and she burned him.
 - **Her death and her arrival:** what she remembers of her death in Faerûn, and of anything after it, surfaces in fragments in play. Surfaced so far (ch. 003): Cutjack Dunne's face coming up out of the stream was the face of a man she knew by name and had fed for two winters, in the cellar; she cannot remember the rest. Earlier: the pain, then cold; the smell of wet stone and rot in a cellar; a child's voice going up the stairs; a light; falling through endless white branches with red leaves and carved eyes, held by something warm.
 - **Return by Death:** she does not know of it until her first death.
 
@@ -278,10 +282,13 @@ Hers alone, sworn to no god or order. Tenets:
 | Lord Eddard Stark | Deep gratitude | Saved his son twice and his wife |
 | Lady Catelyn Stark | Trust, gratitude | She saved Bran and Catelyn herself; the cloak: 'Look after him' |
 | Samwell Tarly | Devoted | The honey cake; the maester's reading |
+| Mance Rayder and the free folk | Hopeful trust | The Fist; Lida's babe; Mother Rook |
+| Lark, Garth | Owe her their lives | The dead on the road (day 117) |
+| The yard at Castle Black | Divided | Jon's sentence; the wildlings |
 | Rast | Unsettled, silent | She healed his hands; bread every noon |
 | The door end of the barracks (Morrec and Thorne's men) | Hostile ('whose she is') | The Other's tongue; Jon |
 | Castle Black | Reverence ('the Maiden'); some unease (wings, the Other's tongue) | The ranging home whole; Aemon's eyes; her stew |
-| Lord Commander Mormont | Protective; trusts her witness | Signed her name under his to the King |
+| Lord Commander Mormont | Fatherly; trusts her | Her offer to go south for Jon; the crossings |
 | Maester Aemon | Devoted | She gave him back his sight |
 | Benjen Stark and his rangers | 'You brought us home. All of us' | The ridge; nobody died |
 | Gerta's band (free folk) | Grateful, awed ('daughter of the morning') | Food, the baby, the true tongue |
@@ -309,6 +316,9 @@ Hers alone, sworn to no god or order. Tenets:
 - **Kept (chapter 005):** her oath to Mormont to obey Benjen, and her promise to Jon to come back (day 63).
 - **To Maester Aemon:** "you won't feel the cold at all, I promise" (kept, dawn day 64); "I'll try to cry less than an hour… Maybe half" if her light failed (moot: it worked).
 - **Mormont's letter to the King:** her name signed under the Lord Commander's, witnessing the dead and an Other (day 63).
+- **To Jon (day 111):** 'I'll promise I'll try to come back. More than anything.'
+- **To Mance Rayder (day 115):** to ask the Lord Commander, properly and as many times as it takes, to let the children, the old and the mothers through; to keep his token safe. Asked, and won the first crossings (day 119).
+- **Kept (chapter 007):** Mormont's order not to heal Jon's back for three days.
 - **To Grenn (night 66):** not to say in the yard that she would make peace with the Others; only to 'people who have cloths'.
 - **To Rast:** 'I'll bring more tomorrow' (bread every noon since day 67).
 - **To Sam:** to walk him back to the barracks every night if he wants.
@@ -322,6 +332,7 @@ Hers alone, sworn to no god or order. Tenets:
 
 | Chapter | Change |
 |---------|--------|
+| 007 | Offered herself south for Jon, twice; obeyed and did not heal him for three days; told him she wants to marry him; went to parley with a wildling king, and burned the man she had healed; won the first crossings for the free folk |
 | 006 | Made friends of Grenn and Sam; began to teach the Watch; told Grenn and Jon, and no one else, that she would make peace with the Others; learned her new light cannot mend what is cut; chose the Wall over the King's kitchen |
 | 005 | Came home; forgot to be shy and kissed Jon before the whole Watch, then was shyer than ever; could not tell him how she knew; gave Aemon back his sight; first wondered whether she is making Jon's vows harder (her promise to Lady Catelyn) |
 | 004 | First death and return; first attempt to tell, stopped by the roots; changed the outcome by asking instead of telling; spoke with an Other; nobody went 'this time' |

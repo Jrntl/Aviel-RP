@@ -39,3 +39,16 @@
 | 298 AC, 10th moon, about 15th day | about 75 | Samwell Tarly comes to the Wall; she befriends him and sets him to read to Aemon | Castle Black | 006 | Present |
 | 298 AC, 10th moon, 21st day | 81 | Thorne baits Jon about her in the practice yard; Jon does not break | Castle Black | 006 | Grenn told her (day 82) |
 | 298 AC, 10th moon, 28th day | 88 | Ravens from King's Landing: two hundred men for the Wall; the King offers her a Red Keep kitchen and a hundred more men if she comes south ('The queen says you should come'); Lord Eddard: 'She must choose freely'; she stays, and asks for the hundred anyway. Night: Sam tells her of a man leaving the storeroom; the sweetsleep jar is a third full | Castle Black | 006 | Present |
+| 298 AC, 10th moon, 29th day | 89 | She tells Aemon of the sweetsleep; Morrec searched before Mormont, nothing found, barred from the maester's stair; the storeroom locked; at noon Jon draws on Morrec in the east shed and cuts him; she heals Morrec; Jon and Morrec to the ice cells; that night she offers Mormont to go south in Jon's place, and he refuses | Castle Black | 007 | Present |
+| 298 AC, 10th moon, 30th day | 90 | Dawn judgment: Morrec twenty lashes; Jon sentenced to the Shadow Tower; she offers before the yard to go south; Jon refuses; Mormont: she goes nowhere; Jon takes twenty lashes and stays; she may not heal him for three days | Castle Black | 007 | Present |
+| 298 AC, 11th moon, 2nd day | 92 | At dawn she heals Jon's back | Castle Black | 007 | Present |
+| 298 AC, 11th moon, 3rd day | 93 | On the step: 'I want to marry you' — 'If I weren't going to kneel in that grove, I'd ask you' | Castle Black | 007 | Present |
+| 298 AC, 11th moon, 6th–15th days | 96–105 | The great snow; Mormont plans to split the three hundred men from King's Landing among the Shadow Tower, Eastwatch and three reopened castles | Castle Black | 007 | Sam |
+| 298 AC, 11th moon, 15th day | 105 | Gerta at the north gate: Mance Rayder asks to speak with her | Castle Black | 007 | Present |
+| 298 AC, 11th moon, 16th day | 106 | Mormont agrees to a parley at the Fist of the First Men; Jon refused leave to go | Castle Black | 007 | Present |
+| 298 AC, 11th moon, 21st day | 111 | She rides north with Benjen and twelve rangers | Castle Black | 007 | Present |
+| 298 AC, 11th moon, 23rd day | 113 | Four dead at dusk on the road north; one was Will of Waymar Royce's ranging | Haunted forest | 007 | Present |
+| 298 AC, 11th moon, 25th day | 115 | The parley at the Fist: Mance Rayder (the singer from Winterfell's kitchen yard); thirty thousand free folk gathered; she promises to ask the Lord Commander to let the children, mothers and old through; Mance's token | The Fist of the First Men | 007 | Present |
+| 298 AC, 11th moon, 27th day | 117 | Four dead on the road home, among them Morrec, who had deserted north with the sweetsleep; Lark and Garth hurt and healed | Haunted forest | 007 | Present |
+| 298 AC, 11th moon, 29th day | 119 | Back at Castle Black; Mormont agrees to take the first free folk children, mothers and old through the Nightfort at the new moon, a score at a time, with chiefs' children as hostages | Castle Black | 007 | Present |
+| 298 AC, 11th moon, 30th day | 120 | She will go to the Nightfort crossings; Mormont sends Jon too, as Benjen's steward | Castle Black | 007 | Present |
