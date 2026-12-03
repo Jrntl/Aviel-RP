@@ -4,7 +4,7 @@
 
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
-**Last chapter played:** Chapter 007 *Through a Gate* (closed 2026-12-03)
+**Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
 **Last checkpoint:** Exchange 0153, 2026-12-03T15:27:40Z
 **Last saved exchange:** 153
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -83,7 +83,7 @@
 
 **Player decisions (OOC after ch. 007, 2026-12-03):** level 6 applied; prepared seven: consecration, prayer of healing, bless, protection from evil and good, aid, find steed, cure wounds. **Find steed** (2024 version): in play she will find 'another door' and a companion that will mean a great deal to her (write it so). **Warding bond rings:** a matched pair of platinum rings, to come in play — Jon may get them or she may find them; they will mean a great deal (after 'I want to marry you'). **Combat checklist (GM, every fight):** Sentinel Shield (initiative advantage), Aura of Protection +4, bless or consecration before contact if seen in time, Divine Smite on the dead, Protection reaction for an adjacent ally, Rebuke the Violent when an ally is hit, Lay on Hands or Healing Hands for the fallen, Radiant Soul when outnumbered, Divine Sense; list what she used in the roll header.
 
-**Ki-rin (player, 2026-12-03):** her find steed is a true ki-rin (`player/ki-rin.md`). GM: at the start of the next play session, record the bond's origin in `secrets/secrets.md` (GM-only) before narrating its first appearance.
+**Ki-rin (player, 2026-12-03):** her find steed is a true ki-rin (`player/ki-rin.md`). GM: the bond's origin is recorded in `secrets/secrets.md` (GM-only).
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 

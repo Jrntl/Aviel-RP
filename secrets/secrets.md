@@ -41,6 +41,15 @@
 - **Clues available:** her insistence on her name; her singing (her mother's gift); Hesperiel's slips (he calls her by the name before she tells it to him; he knows songs Wenna sang).
 - **Status:** the brief leaves her parentage open for play. This is the GM's working answer; if play gives cause, it may change before it is revealed.
 
+### The ki-rin (GM-only; origin of the bond; settled 2026-12-03)
+
+- **Truth:** the ki-rin is **Ormael's companion** — a celestial of the Morninglord's dawn who carried the deva Ormael on his errands for an age. It stood beside Ormael the night Wenna died bearing the child, and heard him name her soul *Aviel*. From that night it loved the child as its own charge. Ormael could not stay; the ki-rin could not walk the mortal world unbidden. So it watched as it could, from the dawn, for twenty-two years, and grieved when Hesperiel carried her soul away at her death and the gods of Faerûn lost sight of her.
+- **How it comes:** her *find steed* is her oath and her father's blood calling across the edge of the world. It is the first call of hers that has ever reached past the old gods' binding to the dawn — the one door they did not bar, because it is hers and not a god's. Its true self remains in the dawn; only its manifestation stands in Westeros.
+- **What it knows:** her father's name and her mother's; that Hesperiel watched over her at Ormael's request and took her soul at her death (it does not know why, or that the old gods hold the loop); her name was spoken over her before birth. It does **not** remember erased loops (the manifestation resets with the world).
+- **What it will tell:** nothing of her father, mother or Hesperiel until it judges she can bear it (its own judgment, out of love); it will not lie to her if she asks a direct question, but it may refuse to answer. It distrusts Hesperiel.
+- **Its name:** it will tell her its own name when she asks (GM to choose in play).
+- **Clues available:** it knows songs her mother sang; it calls her by her name before she gives it; it looks at the sky in the east at dawn; it goes very still at any mention of Hesperiel.
+
 ### Her first death (to surface in fragments)
 
 - **Truth:** in Baldur's Gate, at 22, she died in a Lower City cellar. **Bram Hollis**, a dockhand she had fed in the tavern kitchen for two winters, fell to the murder-worship of Bhaal and took **Pip**, a little girl from her old orphanage, into the cellar. Aviel went down after them alone, her sword sheathed, to talk him out of it (the tenet of Peace). She kept talking while he cut her. Pip ran out and lived. Aviel's last thought was that she was not finished yet.
