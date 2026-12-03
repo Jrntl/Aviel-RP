@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0157, 2026-12-03T18:08:18Z
+- **Last checkpoint:** Exchange 0158, 2026-12-03T18:22:09Z
 - **Gaps:** none
 
 ---
@@ -597,6 +597,160 @@ The girl stood in the snow in the great dead yard with her hands pressed togethe
 <!-- /exchange 0157 -->
 
 <!-- session resumed at 2026-12-03T18:08:04Z | marker-id: resume:aa1b0a10-7c4e-47d8-9276-ff0ccb630493 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0158
+<!-- exchange: 158 | id: 5a2aba56-4d75-465a-9221-8ad1d2992073 | kind: transcribed | label: unverified | sha256: f7d7c01f1b1bfce09a57d62c8976d815308236597db35fc8524147d4e7cd9c24 | time: 2026-12-03T18:09:25Z -->
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**((Rolls, shown openly.**
+- **Clearing the sealed gate:** d6+2 = **four hours**.
+- **The watcher in the trees tonight:** d100 **10**. On 1–40 it **watches only**; on 41–70 it comes to speak with her; on 71–100 it sends the dead.
+- **Is it the Other from the ridge?** d100 93 vs 60%. **No: another of its kind.)**
+
+---
+
+**JON**
+
+They broke through a little before midnight.
+
+He heard it before he saw it. A change in the sound of the picks, from the dull chunk of iron into packed ice and rubble to something hollow, and then a shout from inside the black arch: *Through! We're through!* And then cold air came pouring out of the hole in the Wall. Not the cold of the yard. A different cold, older, coming from the other side of the world.
+
+He had his wax tablet and his stylus. The Old Bear had given them to him himself, in the solar, the night before they left. *Every one of them, Snow. Name, age, clan, whose child. Every one counted in. If I'm to be hanged by the Lords of the North for this, I'll be hanged with a tally in my hand.* Jon stood by the mouth of the gate with the tablet held against his chest and the stylus in his cold fingers, and Ghost at his knee, and waited.
+
+They came through one at a time, out of the dark, through the hole the builders had broken in the old stone. Stooping under the black arch, blinking in the light of the torches the rangers held up on either side.
+
+The first was an old man. Older than the maester, maybe, bent nearly double, with a white beard to his belt and a staff of driftwood. He came out of the dark into the torchlight and stopped, and looked round the great dead yard of the Nightfort with its fallen towers and its snow and its twenty black-cloaked crows with spears. And Jon saw him decide that he was going to die here, and that he did not mind very much.
+
+Then he saw the girl, and stopped deciding anything.
+
+She was standing just inside the gate, in the torchlight, in her grey cloak with her hair loose and her face lit up so that it hurt to look at. She had a pot. Of course she had a pot. She had had Othell's builders set it up on a fire in the lee of the broken gatehouse two hours ago, and had been stirring it ever since, and the whole dead yard smelled of barley and onion and salt beef. She held out a bowl to the old man, steaming, in both hands.
+
+"Hello," she said. "I'm Aviel. I'm the cook. You must be so cold. Here."
+
+The old man looked at the bowl. Then at her. Then, slowly, his face crumpled, and he took the bowl, and sat down on a fallen stone in the snow by the gate, and wept into it.
+
+Jon wrote: *Old man. Clan of the Frozen Shore. Name: Harl. Says he is ninety. Says he does not care to be counted.* Then he crossed out the last part. Then he wrote it in again.
+
+They kept coming.
+
+Women with babies bundled against their chests in furs, white-faced, staring round at the crows. Children: a dozen of them, wide-eyed, silent, holding on to their mothers or each other. Old women. A man with one leg and a crutch who swore at the rangers the whole way across the yard, and swore at the girl too when she gave him a bowl, and then sat down beside old Harl and ate it and did not swear any more. A big red-haired boy of eleven or so with a voice like a bull calf and his father's face. He walked out of the gate with his chin up and his fists clenched, and looked round at the crows as if he meant to fight every one of them.
+
+"Name," said Jon, as the boy came level with him.
+
+The boy looked at him. Up and down. At his black cloak, and his sword, and the white wolf at his knee.
+
+"Dormund," said the boy. "Tormund's son. Of the Giantsbane. And if your king touches one hair on my sister's head when she comes after me, I'll kill him."
+
+"I don't have a king," said Jon. "I have a Lord Commander. He's at Castle Black. And nobody's touching anybody." He wrote: *Dormund, son of Tormund Giantsbane, eleven. Hostage of the Giantsbane hearth.* "Go and get some stew."
+
+The boy looked at the girl at the pot. His fists unclenched a little.
+
+"She's the one," he said. "Isn't she. The morning one. With the gold horse."
+
+"She's the cook," said Jon.
+
+Dormund looked at the pot, and at her, and at the ki-rin. The ki-rin was lying in the snow by the gatehouse wall like a golden hill, its amber eyes half closed, its horn pointed at the gate. Dormund's mouth fell open. He forgot to clench his fists at all. He went to get some stew.
+
+Jon counted them in. Twenty-two. Every one. He wrote down every name, and every clan, and every age when they would tell him, and whose child, and which chief's hearth. His fingers went numb and he kept writing.
+
+---
+
+**LIDA**
+
+She came through the gate near the end, with her daughter against her chest.
+
+She had been waiting four days in the snow at the foot of the Wall, in a hole dug under the old arch with twenty others and a fire that would not stay lit. Four days with the storm screaming over the top of the ice. The children cried in the dark. Old Harl lay with his eyes shut and talked to his dead wife. And every night, at the edge of the trees on the far side of the clearing, there was something standing. Watching. Not coming nearer. Not going away. Pale. So pale it was hard to see against the snow.
+
+And then the golden thing had come out of the storm in the night, out of the sky, enormous and gentle, and lain down at the edge of their fire. It had said, in a voice like a woman's and a bell's, *she's coming. Wait. She's coming.*
+
+They had waited.
+
+Lida stooped under the black arch with her daughter against her chest and came out into torchlight, and a great dead yard full of snow and crows. And there by a fire, with a pot, was the girl.
+
+She knew her at once. She would have known her in a crowd of ten thousand. The hair like the sky over the Milkwater at dawn. The eyes. The small red hands that had held her daughter, dying, in the frozen valley, and filled her with light.
+
+The girl looked up from the pot and saw her. Lida saw her know her.
+
+"*Oh,*" said the girl. Her whole face changed. "Oh, it's you. It's you. The baby. Is she—"
+
+Lida could not speak. She did not try. She walked across the snow to the fire, and unwrapped the furs, and lifted her daughter out of the sling, and held her out.
+
+The girl put down her ladle. She took the baby in her two hands, the way she had in the valley: against her shoulder, one hand under, one flat on the small back. She held her there and looked down into her face. The baby was awake. Pink. Fat-cheeked, now, fatter than Lida had ever let herself hope. She looked up at the girl with her round dark eyes and reached up one small fist and took a handful of that rose-gold hair, and pulled.
+
+The girl laughed. A sound like water breaking out of ice.
+
+Lida stood in the snow of the dead castle with her arms empty and watched a crow girl hold her daughter, and cried for the first time since her man went out of the hut with his axe to meet the cold and did not come back.
+
+"What's her name?" said the girl softly.
+
+Lida had not named her. You did not, among the free folk, until a babe had lived through its first winter. She had not let herself.
+
+She looked at the girl holding her daughter in the torchlight, with the snow coming down soft on both of them, and the golden creature watching from the wall, and decided.
+
+"Morning," said Lida. "Her name is Morning."
+
+---
+
+**AVIEL**
+
+When the last of them was through, and fed, and wrapped in the Watch's blankets in the lee of the old gatehouse, Othell's builders began to fill the gate again. Not with ice and rubble this time. With timber and iron, a great door they had brought on the wagons in pieces from Castle Black, to hang in the black arch where the old stone had been. A door that could be opened again, from the inside, at the next new moon.
+
+She stood in the gate while they worked, at the very mouth of the arch, where the cold came through from the other side. She looked out.
+
+The clearing on the far side of the Wall lay white and silent under the stars. The snow was trampled where the free folk had dug in, and their fire was a black smudge against the foot of the ice. Beyond it, a few hundred paces off, the haunted forest stood black and still.
+
+And at the edge of it, between two great soldier pines, something was standing.
+
+She felt it before she saw it. The way she had felt the pale one on the ridge, loop and loop ago: a stillness, a coldness, like a lake under ice. Faint. Far. Not the same one. She knew that, somehow, the way you know a voice is not your mother's even before you can see who is speaking. It stood between the pines, so pale against the snow that she could only see it by its stillness. It was watching. It had been watching, Lida said, for four days and nights.
+
+Behind her, Aurael had lifted her head. Aviel felt the ki-rin go tense along the whole of her great golden length, the way she had gone tense on the top of the Wall the night the dead came.
+
+*Ask it what it wants,* Mance had said. *Nobody's ever asked. In eight thousand years.*
+
+She took a step forward, out of the arch, into the snow.
+
+"*Child,*" said Aurael, sharp.
+
+"Aviel," said Jon, at the same moment, behind her.
+
+She stopped. She did not go any further. She stood just outside the mouth of the gate, a step into the snow on the far side of the Wall, with the torchlight at her back and the dark in front of her. She opened her mouth, and what came out of it was not the Common Tongue. It was the other sound. The one like ice breaking on a lake in spring.
+
+"*What do you want?*"
+
+Her voice went out across the clearing, small and clear in the cold. The builders in the arch behind her stopped hammering. She heard one of them drop his mallet.
+
+The pale thing between the pines did not move.
+
+It stood there for a long time. She did not know how long. Long enough for the cold to settle on her shoulders, though she did not feel it. Long enough for the stars to move. It did not answer. It did not come nearer. It only looked at her, across the clearing, with its eyes like two blue stars low down between the pines.
+
+Then it turned, slowly, the way snow turns in the wind, and went back into the trees. Not hurrying. Not running. As if it had seen what it came to see, and had nothing more to say.
+
+The dark between the pines was empty.
+
+She stood in the snow a long moment longer. Then she felt a hand on her arm, warm through her sleeve. Jon. He did not pull her back. He just stood there beside her, outside the Wall, in the cold, with his hand on her arm.
+
+"It didn't answer," she said. Very small.
+
+"No," said Jon.
+
+"It heard me, though. I know it heard me."
+
+"I know," said Jon. "I heard you too."
+
+She let him bring her back through the gate. The builders swung the new door shut behind them, and set the great iron bar across it, and the dark on the other side was gone. In the lee of the gatehouse, Lida was asleep sitting up, with Morning in her arms. Old Harl was snoring. Dormund was sitting on a fallen stone by the fire, wide awake, staring at the golden ki-rin with his mouth open. The ki-rin had lain down again by the gate, with her great head on her forelegs and one amber eye open. She was looking at the door.
+
+Aviel went and sat down beside Dormund, because he looked lonely. And the boy, who had been ready to fight every crow in the Nightfort, leaned against her side without a word, and was asleep inside a quarter of an hour.
+
+She sat with him in the firelight, warm, and did not sleep, and listened to the Wall.
+
+<!-- /exchange 0158 -->
+
+<!-- session resumed at 2026-12-03T18:21:29Z | marker-id: resume:1840e65b-956b-4d21-96d4-8d795cc919df | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
