@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0141, 2026-12-03T11:28:58Z
+- **Last checkpoint:** Exchange 0142, 2026-12-03T11:33:44Z
 - **Gaps:** none
 
 ---
@@ -1729,6 +1729,21 @@ Beside him, the girl drew a long breath and let it out. Benjen felt her straight
 <!-- /exchange 0141 -->
 
 <!-- session resumed at 2026-12-03T11:28:07Z | marker-id: resume:f71f0c6f-fefe-4a5a-818f-3c4ee4ebb52a | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0142
+<!-- exchange: 142 | id: 77ab47e7-91d3-4a65-b074-d6c90d0757d7 | kind: ooc | label: captured | sha256: 96a891b5aad91614e1e18bb1abc8db17b5e9b8a4237f9e6125f11365b1aa9196 | time: 2026-12-03T11:29:08Z -->
+
+**Player:**
+
+> ((Mance must have been at the king's welcoming feast on Winterfell. Up to GM how much of her he witnessed))
+
+**GM:**
+
+((OOC: Agreed. In the books, Mance went over the Wall in disguise to see King Robert's feast at Winterfell, and that holds here. I've decided how much of her he saw and how much he heard, and recorded it in the GM-only part of his file, so it's fixed. You'll see it on the hill.
+
+Say **Continue** for the parley at the Fist.))
+
+<!-- /exchange 0142 -->
 
 ---
 
