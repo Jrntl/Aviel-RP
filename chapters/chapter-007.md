@@ -2157,7 +2157,7 @@ Say **Continue** and I'll write her deciding, Jon's side of it, and Mormont's an
 <!-- session resumed at 2026-12-03T13:40:44Z | marker-id: resume:ed7861fb-42be-4fc7-a564-530f16eb6307 | machine restarted (boot id changed); the capture hook kept recording -->
 
 #### Exchange 0148
-<!-- exchange: 148 | id: d4720b5c-4205-44ae-af20-aef499970b93 | kind: transcribed | label: needs-review | sha256: 396935b0393bc638ae84ed8512f8ab5c33a7f0e33587622fdce0ad0a626438e4 | time: 2026-12-03T13:42:07Z -->
+<!-- exchange: 148 | id: d4720b5c-4205-44ae-af20-aef499970b93 | kind: transcribed | label: player-reviewed | sha256: 396935b0393bc638ae84ed8512f8ab5c33a7f0e33587622fdce0ad0a626438e4 | time: 2026-12-03T13:42:07Z -->
 
 > **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
 > - Part 2 below was written after a Stop hook blocked the end of the turn. It is recorded exactly, but may be technical text rather than narration; the player decides.
@@ -2797,3 +2797,4 @@ All agreed by the player on 2026-12-03 ("approve all as recommended"); the exact
 ### Player Reviews
 
 > Append-only. The player's decisions on exchanges marked REVIEW REQUIRED. A review is not proof that missing text was recovered.
+- Exchange 0148 (2026-12-03T15:04:06Z): The text after the Stop hook ('Committed and pushed') was technical OOC, not narration (player, 2026-12-03)
