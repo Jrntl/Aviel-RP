@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0167, 2026-12-03T21:49:16Z
+- **Last checkpoint:** Exchange 0168, 2026-12-03T21:53:31Z
 - **Gaps:** none
 
 ---
@@ -1933,6 +1933,56 @@ Say "Continue" when you're ready, or tell me if you'd rather change any of this 
 <!-- /exchange 0167 -->
 
 <!-- session resumed at 2026-12-03T21:48:34Z | marker-id: resume:00ad6a07-5f7e-4400-95cf-cc8f7e68687b | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0168
+<!-- exchange: 168 | id: 1bf6be7d-508e-4f58-b80a-835d6a6c48a4 | kind: ooc | label: captured | sha256: 628102854d60fa62a4249949c2e19af88487abd63d69c8a5264b826bea724867 | time: 2026-12-03T21:49:28Z -->
+
+**Player:**
+
+> ((I didn't mean to say that is the direction I want it to go. Jon has valid reasons not to go. I am just pointing out more reasons for the other options.
+>
+> Now after reading the whole passage. What are the percentages of Jon taking each option as things stand?))
+
+**GM:**
+
+((OOC: Sorry, I misread that as a choice. I've withdrawn it from the records. "Undecided" is still off the table.
+
+As things stand after 0165, my odds are **Robb 40%, the Wall 35%, Winterfell 25%.** Here's why.
+
+**South to Robb, 40%.** His father's death is what moved this up.
+- For:
+  - Ned's head is on a spike, and Robb's war is now for revenge, not to free anyone.
+  - Jon has no oath to break, and he's proud.
+  - Your point holds: the Wall isn't going anywhere, and he can come back.
+  - The passage ends with him looking south for a long time.
+- Against:
+  - He told her that what he wants most is for her to be safe, and that he won't take her anywhere the Queen can reach. She has said she'd follow him into any war.
+  - Robb told him to stay.
+  - Going alone and leaving her behind isn't really possible: Aurael can fly, and he knows it.
+
+**Swear at the Wall, 35%.**
+- For:
+  - He has seen the dead, and the watcher between the pines.
+  - Robb said "stay", and Aemon's story is fresh in his mind.
+  - The Old Bear said "I want my steward."
+  - She would stay at the Nightfort, safe and keeping her promise to Mance.
+- Against, and these are new since his father died:
+  - Kneeling now means giving up the Stark name while the realm calls his father a traitor.
+  - It would look like giving in to Thorne's "too proud to kneel."
+  - It means giving her up as a wife. He told her that if he weren't going to kneel, he'd ask her.
+
+**Winterfell, 25%.** It's the middle road.
+- For:
+  - He'd serve his family without dragging her into a war.
+  - Bran and Rickon are there without their father or brother.
+  - It's close to the Wall, close to the free folk, and far from the Queen.
+- Against:
+  - Robb didn't ask him to go.
+  - He's a bastard, and taking his trueborn brother's seat without being asked goes against everything he was raised to believe about his place.
+
+You can pick one, have me roll with these odds, or change the odds if you think I've weighed something wrong.))
+
+<!-- /exchange 0168 -->
 
 ---
 
