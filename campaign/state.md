@@ -57,6 +57,20 @@
 
 **Chapter 007 slips and rulings:** all resolved at chapter end (2026-12-03): chapter 007 End-of-Chapter Notes C1–C40, A1–A9, R1–R5, and `world/canon.md`. Milestone level 6 approved; the level-6 changes await the player's confirmation (one more prepared spell).
 
+**Chapter 008 slips (pending the player's ruling; raised OOC after exch. 0159):**
+- S1 (0159, Ned): the Red Keep's godswood is canon (AGOT Eddard XII; Sansa's meetings with Dontos), but its heart tree is a **great oak overgrown with smokeberry vines**, not a weirwood: 'the heart tree… its carved red face… under the weirwood' → the oak. Recommend correct.
+- S2 (0159, Ned): Cersei's 'Robert told me so' → **'Jaime told me so'** (canon: Jaime told her Ned found him on the Iron Throne). Recommend correct.
+- S3 (0159, Ned): 'Take ship for the Free Cities, or Casterly Rock, or wherever you like' → canon **'and not to Casterly Rock'**. Recommend correct.
+- S4 (0159, Ned): 'He had known for a fortnight' (about day 128) contradicts the record (knows about day 145) → **'He was coming to know it.'** Recommend correct.
+- S5 (0159, Ned): Mormont's letter (about day 128) reports 'twenty-two… through the Nightfort', which happened on day 151 → **'a score at a time through the Nightfort at each new moon'**. Recommend correct.
+- S6 (0159, Cersei): the rumour of 'a creature of gold' from Mole's Town: Aurael came on day 122 and no rumour could reach King's Landing by day 151 → strike the sentence. Recommend correct.
+- S7 (0159, Bran): 'The letter came three days after' the first ride: her letter reached Winterfell about day 75, before Mikken finished the saddle → **'Her letter had come while Mikken was still at work on it.'** Recommend correct.
+- S8 (0159, Tyrion, Daenerys): flash-forwards (forbidden): 'It would occur to him later, much later…' and 'It would be a long time yet before anyone did.' → strike. Recommend correct.
+- S9 (0159, Tyrion): he cannot remember 'the smile she had worn the day their mother died bearing him' → **'the smile she had worn at every misfortune of his since they were children'**. Recommend correct.
+- Player flags (OOC after 0159): (P1) godswood → see S1; (P2) Ned warning Cersei though she tried to kill his son → canon Ned (AGOT Eddard XII: he warned her knowing Bran was thrown to hide the incest, for the children's sake); recommend keep; (P3) 'Jaime left a prisoner' → records show Jaime was never held (the prisoner was Sarro, beheaded); asked the player what they meant; (P4) Littlefinger → GM-only plot recorded ('The ladder (no dagger)').
+- Gap closed (GM, off-screen): the council where Robert orders Daenerys killed and Ned resigns (AGOT Eddard VIII) was never tracked; recorded about day 132 with Ned reconciled and still Hand (secrets, canon clock).
+- **Records due before the next narration:** knowledge rows for 0157–0159 (the dead at the Wall day 127; departure day 143; the storm; Aurael's flight; the Nightfort crossing day 151 with 22 free folk incl. old Harl, Dormund son of Tormund, Lida and Morning; the watcher leaving; her 'What do you want?'), timeline to day 151, and the year turn to 299 AC.
+
 **Day 122 dawn:** she cast *find steed* (a 2nd-level slot): Aurael, a ki-rin, came; flew over the Wall into the yard; Mormont lowered his axe; some knelt; Thorne afraid. Invented: Pate, a builder on the Wall.
 
 **Player steering (OOC exch. 0131), standing:** above all, she will not let harm come to Jon, even if she has to put herself in danger.
