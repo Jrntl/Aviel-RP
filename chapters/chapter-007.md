@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0138, 2026-12-03T01:37:55Z
+- **Last checkpoint:** Exchange 0139, 2026-12-03T01:52:33Z
 - **Gaps:** none
 
 ---
@@ -1337,6 +1337,38 @@ Jon stood by the wall of the Lord Commander's solar with his back pressed agains
 <!-- /exchange 0138 -->
 
 <!-- session resumed at 2026-12-03T01:37:46Z | marker-id: resume:07acd716-cce2-43db-b167-d12898455778 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0139
+<!-- exchange: 139 | id: 09eba70f-289d-4743-9e1a-e832853c12c9 | kind: ooc | label: captured | sha256: 38984e895da65b7443a6b77fe7b3b4b9f764967cd4f79c19f9890e086ca0be52 | time: 2026-12-03T01:38:33Z -->
+
+**Player:**
+
+> ((How do the free folk know she spoke with an Other?))
+
+**GM:**
+
+((OOC: **They don't. Good catch.** That's my error, a knowledge bleed.
+
+**What the free folk actually know.** In the valley on day 61, Gerta's band saw several things:
+- she spoke the true tongue with Mother Rook;
+- she healed Lida's baby;
+- she gave them her food.
+
+Benjen told them only *"We saw it. We burned it,"* and that more of it was coming west. Nobody told them about the ridge, about the dead being burned from above, or about the Other. Their message to Mance, as I'd already recorded it, was "a morning-haired woman who speaks the true tongue rides with crows; the crows fed free folk and burned the cold's dead", plus Mother Rook's "made out of the morning, for the long night".
+
+So Gerta saying *"burned the dead from a hill without a blade, and talked to the cold, and the cold let her go"*, and Mance having *"heard she knows what it wants"*, both go beyond what they could know.
+
+**Your options:**
+- **(a) Correct the lines. This is my recommendation.** Gerta says only what she knows: *"…who spoke the true tongue to Mother Rook, and healed Lida's babe with light from her hands, and rides with the crows who burned the cold's dead."* Mance's message becomes: *"He says the cold is coming. And the old woman says she was made for the long night. He'd like to know what she knows of it."* The invitation stands, and so does what it means for her.
+- **(b) Adopt it, with a reason.** Free folk hunters were in the trees near the hollow on day 59. They saw the fire on the ridge, the light, the pale one at the edge of the trees, and the crows riding away alive, and carried that to the Frostfangs. Mance put it together with Gerta's tale. It's plausible, since the free folk are everywhere beyond the Wall. But it's convenient, and it would mean more people than we knew saw the Other let her go.
+
+**A second slip in the same turn:** in Jon's POV, he thinks of the forest *"where something had once bent over her in the dark and asked her what she was."* That only happened in loop 1, which only she remembers. Jon can't know it, so that clause should be **struck**.
+
+Both are logged for the chapter end. Tell me (a) or (b) for the free folk, and say **Continue**.))
+
+<!-- /exchange 0139 -->
+
+<!-- session resumed at 2026-12-03T01:51:53Z | marker-id: resume:78ca32ca-f4c3-4620-88c1-296f91c22543 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

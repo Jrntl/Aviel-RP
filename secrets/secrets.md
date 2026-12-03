@@ -162,6 +162,7 @@
 | About day 85 | Gerta's band reaches the free folk gathering in the Frostfangs; Mother Rook's tale of the morning-haired woman who speaks the true tongue reaches Mance Rayder's people | Beyond the Wall | News in Transit |
 | Day 89 (first light, projected) | Grenn tells Donal Noye of Morrec, the storeroom and the sweetsleep; Mormont's answer to the King (she stays; send the hundred anyway; honey cakes) flies south | Castle Black | The deserter's bargain |
 | About day 78 | Benjen writes to Ned by raven (with Mormont's leave): Jon well, friends, stood between a frightened boy and a beating; of the girl | Benjen → King's Landing | Ned's letter to Jon (day 88) |
+| About day 95 | Mance Rayder, hearing Gerta's and Mother Rook's tale in the Frostfangs, sends Gerta back to the Wall to ask the morning-haired woman to parley (no harm, by the old gods and the new) | Beyond the Wall | News in Transit |
 | Day 1, before dawn | Aviel's soul, carried by Hesperiel, falls into the river of the weirwoods; the old gods bind her and lay her, embodied and with her gear, beneath a heart tree in the wolfswood, about a day's ride from Winterfell | Hesperiel, the old gods; Bloodraven senses it | The source |
 
 ## News in Transit
