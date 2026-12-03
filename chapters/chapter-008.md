@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0166, 2026-12-03T21:35:06Z
+- **Last checkpoint:** Exchange 0167, 2026-12-03T21:49:16Z
 - **Gaps:** none
 
 ---
@@ -1910,6 +1910,29 @@ Next turn he decides for real. These are the three options I see:
 Do you want to choose, or shall I roll? If I roll, I'd weight it by what Jon knows and feels: 40% the Wall (the dead he has seen, Robb's "stay", Aemon's story, the Old Bear), 35% Robb (his father's head on a spike), 25% Winterfell. Either way he keeps his promise and tells the Old Bear to his face first. He also tells her himself, at the Nightfort, before anything else.))
 
 <!-- /exchange 0166 -->
+
+#### Exchange 0167
+<!-- exchange: 167 | id: 990aa054-7f74-400b-b3f9-1d6891171ea3 | kind: ooc | label: captured | sha256: d39483f7757595690f1e52f0b68ff90d70c67b8b97ed91f801261a3b204d3296 | time: 2026-12-03T21:35:17Z -->
+
+**Player:**
+
+> ((But also. The wall is not going anywhere. And maybe all roads will lead back north end game with the war (maybe, we don't know what they want yet, maybe it can be avoided)with the others looming, he could go south and then come back north))
+
+**GM:**
+
+((OOC: Understood. I'll take that as your steer: **Jon goes south to Robb, meaning to come back north.**
+
+Being unsworn matters here. He breaks no oath and isn't a deserter. Going south is a choice he can actually make, and coming back is a promise he can keep. On your next "Continue" I'll write it like this:
+
+- **The Old Bear.** Jon tells Mormont to his face, as he promised: he's going to his brother, and he means to come back when it's done. Mormont reacts as Mormont would, and I won't decide that in advance.
+- **Her.** Jon goes to the Nightfort first and tells her himself, about his father and about his choice. She comes with him, as she said she would. Leaving the free folk, Morning, Harl, the next crossing and her promise to Mance will be written as the conflict it is.
+- **The road.** Robb's host is already marching south from Moat Cailin, so it's weeks of riding to reach him, and the time-skip event rolls apply on the way.
+
+Say "Continue" when you're ready, or tell me if you'd rather change any of this first.))
+
+<!-- /exchange 0167 -->
+
+<!-- session resumed at 2026-12-03T21:48:34Z | marker-id: resume:00ad6a07-5f7e-4400-95cf-cc8f7e68687b | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
