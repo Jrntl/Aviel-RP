@@ -65,3 +65,4 @@
 | 2026-12-03T15:35:22Z | `player/character.md` | 54ff79e082b1 |
 | 2026-12-03T15:48:27Z | `player/character.md` | c8fd2c8b88e6 |
 | 2026-12-03T15:48:30Z | `campaign/state.md` | e128c4814723 |
+| 2026-12-03T17:01:53Z | `player/ki-rin.md` | 1d8f3eb549c4 |
