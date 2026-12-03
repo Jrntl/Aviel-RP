@@ -73,6 +73,8 @@
 
 **The parley (day 106):** Mormont agreed (roll 46): the Fist of the First Men, four days north-west; Benjen and twelve rangers with her; Mance with no more than twelve; leave about day 111. Jon refused leave to go.
 
+**Rolls (exch. 0141):** preparation days 106–111: d100 91 vs 70%, nothing; the ride: d100 38 vs 80%, event: straggling dead (d4 = 3): four dead at dusk on the third day (113) while making camp; seen in time (d20 17); four grabs: three miss, one hits her for 6 (HP 39→33); her sword: hit (radiant and smite, 20 damage, one destroyed; a 1st-level slot spent), then a miss; the rangers burn the rest (d100 63 ≤ 70) with no one else hurt. One of the dead wears the black: Will, of Waymar Royce's ranging (canon prologue).
+
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
 Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard. Spell slots: one 2nd-level spent (*lesser restoration*, night 63); Lay on Hands and the rest as after the long rest of night 62, less what she spent since (none on-page at the Wall).
