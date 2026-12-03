@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0134, 2026-12-03T00:45:28Z
+- **Last checkpoint:** Exchange 0135, 2026-12-03T01:00:39Z
 - **Gaps:** none
 
 ---
@@ -921,6 +921,129 @@ At the far end of the barracks, by the door, two or three men from the door end 
 <!-- /exchange 0134 -->
 
 <!-- session resumed at 2026-12-03T00:44:34Z | marker-id: resume:412ef037-2867-429d-9814-ab3ff748d516 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0135
+<!-- exchange: 135 | id: c6df8ff2-9ad7-4ee5-a0c4-89c3856b4519 | kind: transcribed | label: jsonl-match | sha256: 03308061fa5320363ea53acb4805a361cd32d3f38a8235774d1e7ff42bc7d418 | time: 2026-12-03T00:46:25Z -->
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**JON**
+
+Ser Alliser made no allowances. Jon had not expected any.
+
+He came out into the practice yard on the morning of the fourth day with the others, in his boiled leather and his half-helm, and took his place in the line. He felt the eyes on him. All of them. Ser Alliser came down the line slowly, the way he always did, and stopped in front of Jon, and looked at him for a long time.
+
+Jon looked back. His back did not hurt. That was the strange thing, still. It felt tight and new under his shirt, as if he had been sewn into somebody else's skin, but it did not hurt at all.
+
+Ser Alliser saw it. Jon watched him see it. He watched the thin face take in the way Jon was standing, straight, easy, with nothing held back and nothing favoured, and understand.
+
+"The cook," said Ser Alliser softly.
+
+"On the third day, ser," said Jon. "As the Lord Commander said."
+
+For a moment Ser Alliser's face did nothing. Then he smiled the thin smile, and stepped back, and raised his voice so the whole yard heard.
+
+"Lord Snow has been cured by a miracle," he said. "Let's see if the miracle extends to his sword arm. Rast. Halder. Both of you. At once."
+
+They came at him together. Jon took a beating. He had known he would. But he gave Halder a cut across the knuckles that made him drop his blade, and he put Rast on his back in the mud twice; and the second time, Rast lay there a moment longer than he needed to, looking up at Jon with his peeling face and an expression Jon could not read at all, before he got up.
+
+---
+
+The maester sent for him that evening, after the supper bell.
+
+Jon climbed the tower stair behind Clydas with his heart thudding for no reason he could name. He went past her door, which was shut; she was in the kitchens. Up the last turn to the maester's door. Clydas opened it, and stood aside, and went away down the stair again without a word, and Jon went in alone.
+
+The maester was in his chair by the fire, with his furs round him and his staff across his knees. He looked up when Jon came in. Jon had still not got used to that. For a moon he had come into rooms where Maester Aemon was, and the old man's milky eyes had turned toward his voice and rested somewhere to the left of his face. Now they found him straight away. Pale and clear and very old, they went over him once, from his boots to his hair, and came back to his face and stayed there.
+
+"Sit, Jon Snow," said the maester. "There. Where I can see you."
+
+Jon sat on the stool.
+
+The maester did not say anything for a while. He sat and looked at Jon, and Jon sat and was looked at, and the fire popped, and overhead the ravens shifted and muttered.
+
+"I have wanted to speak to you," said the maester at last, "for some time. Since the day she came back from beyond the Wall and you laughed in the yard. I heard you. Did you know? From this chair, through the shutters. I knew your voice. I had never heard it laugh." He folded his thin hands on his staff. "I thought, then, that I would speak to you when the time came. I didn't know when that would be. I think now it has come. I think the Lord Commander thinks so too, though he would never say it."
+
+"Maester," said Jon carefully. "If this is about the grove—"
+
+"It is about the grove," said the maester. "And about her. And about you. Hear me out. I'm a hundred years old and I've earned the right to be tiresome." He paused. "Do you know who I am, Jon Snow?"
+
+"You're the maester of Castle Black."
+
+"I am. I was something else once." The old man looked at the fire. "My father was Maekar, the First of his Name. My brother Aegon reigned after him. Egg, we called him, when he was small. I was offered the crown before he was. I refused it, and came here, so that no one could use me against him. That was sixty-five years ago." He looked back at Jon. "I am the last of the dragons on the Wall. I think perhaps the last of the dragons anywhere."
+
+Jon stared at him. He had heard it said, by Sam, by the old rangers. He had never quite believed it.
+
+"I tell you so you'll understand that I am not speaking idly," said Maester Aemon. "I have had to choose between duty and love, Jon Snow. More than once. I chose duty every time, and I will not tell you that I was wrong to. But I will tell you that I watched my brother choose the other way. Egg married for love, against all the sense in the world, and he was the happiest king I ever knew, and his love brought him a great deal of grief before the end, and he never once said he regretted it." He was quiet. "I don't know which of us was right. I've had sixty-five years to think about it, and I still don't know."
+
+The fire popped. Jon said nothing.
+
+"You'll kneel in the grove beyond the Wall," said the maester, "within the year. The Lord Commander has said so, before the whole yard. And you'll say the words. *I shall take no wife, hold no lands, father no children.*" He leaned forward a little in his chair. "And she'll be standing in the snow behind you, listening. And afterward she'll be here. In the kitchens. In the hall. On the stair. Every day of your life, Jon Snow, for as long as she stays. Has anyone said that to you plainly?"
+
+"Ser Alliser," said Jon. "This morning."
+
+"Ah," said the maester. Something moved in his face. "Then you've heard it said by the worst man to say it. Hear it now from me, who means you no harm." He held Jon's eyes. "I am not going to tell you not to swear. I'm not going to tell you to swear, either. I'm a maester; I'm supposed to give counsel, and I find I have none worth the name. I can only tell you one thing, which I learned too late, from watching Egg." He paused. "Whatever you choose, choose it whole. With your eyes open, and all of your heart, and once. A man who swears with half a heart breaks both halves. And breaks other people with them."
+
+Jon sat on the stool and looked at the fire for a long time.
+
+"She'd have gone south," he said at last. His voice was rough. "To the queen. For me. She stood in the yard and said it."
+
+"I know. I was on the steps."
+
+"And I stood there and said I'd go to the Shadow Tower for her. Gladly." Jon swallowed. "I meant it, Maester. I meant every word. And it was— it was easy. It was the easiest thing I've ever said." He looked up. "Is that half a heart? Or whole?"
+
+Maester Aemon looked at him for a long moment with his clear old eyes. Then, slowly, he smiled. It was a tired smile, and a sad one, and very kind.
+
+"That," he said, "is a question you'll have to answer in the grove, Jon Snow. Not here. Not to me." He leaned back in his chair. "Go down now. She'll be on the step with her candle by the time you get there. It's your night, I'm told."
+
+---
+
+**CERSEI**
+
+The raven from the Wall came on a hot afternoon, and Robert read it aloud in the Small Hall to anyone who would listen.
+
+Cersei Lannister sat at his right hand at the high table, in green silk with lions worked in gold thread at the cuffs, and watched him read it. He had had it brought straight from the rookery to the table by Pycelle, who stood behind him now, bowing and wheezing. Robert had broken the black wax himself with his thumb and spread the letter out among the dishes, and was already laughing before he had got through the first lines. By the time he reached the end he was laughing so hard he had to put the letter down and wipe his eyes.
+
+"*Honey cakes,*" Robert roared. "Every Midwinter for the rest of my life! *With extra cinnamon!* Gods, she's bargaining with me. The cook's bargaining with the King. She says she's staying, and I'm to send the hundred men anyway, and in exchange she'll—" He was off again, helplessly, slapping the table so that the cups jumped. "Ned! Ned, did you hear that? Extra cinnamon!"
+
+At the far end of the table, Eddard Stark, Hand of the King, smiled very slightly and said nothing.
+
+Cersei smiled too. She had been smiling at Robert for fifteen years. She was very good at it.
+
+*Staying.* At the Wall. At the end of the world, eight hundred leagues from King's Landing, with Benjen Stark and the Old Bear and that grim, brooding bastard of Ned's whom she had watched from the window of the Great Keep, standing in the yard at dawn with the girl's face in his hands. Behind six hundred feet of ice, and a Lord Commander's law, and men who had stood up off their benches for her.
+
+She remembered the girl in her solar at Winterfell, the day after the feast. Unkerchiefed. That hair, and those eyes, and that face. And the way she had looked at Cersei, frankly and shyly at once, with no idea at all who she was looking at. *I'm sorry, Your Grace. I promised someone I'd stay. Until he goes.* And Cersei had smiled at her, and been gracious, and offered her a hundred golden dragons a year, and the girl had said no. And afterward, alone, Cersei had ground one of the sun-shaped honey cakes under her heel into the rushes until there was nothing left of it but crumbs.
+
+*Younger,* Maggy had said, in her tent at Lannisport, with the blood still wet on Cersei's finger. *Younger and more beautiful, who will cast you down and take all that you hold dear.*
+
+She had thought, for a long time, that it was the Tyrell girl. Then she had seen this one in the yard at Winterfell. She had looked at that face and known.
+
+Robert was still laughing. He was telling Renly about the cinnamon. Renly was laughing too, because Renly always laughed when Robert did; it was the only skill he had ever bothered to master.
+
+Cersei folded her hands in her lap and thought about two hundred men.
+
+*His Grace commands that two hundred men be sent to the Wall before the year's end, from the city's dungeons and from such lords as can spare them.* Ned Stark's letter. Ned Stark's doing. He had stood in the council chamber and spoken of his brother's dead men and his brother's Other until even Littlefinger looked tired, and Robert had said *oh, very well, Ned, two hundred, gods be good, stop talking,* and that had been that. The gold cloaks were already going through the black cells under the Red Keep, picking out the ones who would rather freeze on the Wall than hang.
+
+Two hundred men. Thieves and rapers and cutthroats, every one of them, marched north under some Watch recruiter to say their words and never come back. Nobody would count them. Nobody would ask which of them had been promised a pardon, and gold, and a place in a Lannister household when he came home, if he only did one small thing first, on a dark night, at the end of the world.
+
+Nobody ever came home from the Wall. That was what made it so very convenient.
+
+She leaned over and touched Robert's arm, lightly, and he turned to her, still wheezing with laughter, his big face red and wet.
+
+"You must write back to her, my love," said Cersei sweetly. "Tell her the hundred men are coming. Tell her you'll hold her to the cakes."
+
+"I will!" said Robert. "Gods, I will. Pycelle! Paper!"
+
+Cersei smiled at him, and sat back, and thought about which of her men would know a man in the black cells. Ser Meryn, perhaps. Ser Meryn had been very useful once before, at Winterfell, with a maid and a length of rope. He had not asked a single question then.
+
+He would not ask one now.
+
+<!-- /exchange 0135 -->
+
+<!-- session resumed at 2026-12-03T01:00:24Z | marker-id: resume:dfc23605-ac78-4dda-8e59-30a7350e52ec | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
