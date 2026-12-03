@@ -69,6 +69,8 @@
 
 **Day 90:** she offered publicly to go south; Jon refused; Mormont (roll 79): she goes nowhere; Jon twenty lashes, stays, vows at Castle Black; she may not heal his back for three days (until the morning of day 93). Jon's back: badly cut, Clydas and Grenn tend it; poppy from Aemon.
 
+**Player's long-term hopes (OOC exch. 0136), not commitments:** that she might prove to be the 'younger and more beautiful' queen of Cersei's prophecy without meaning to; that she might marry Jon and his parentage come to light; that she might go among the Dothraki before Drogo dies. GM answer pending in that OOC; nothing is scripted; causes must come from play.
+
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
 Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard. Spell slots: one 2nd-level spent (*lesser restoration*, night 63); Lay on Hands and the rest as after the long rest of night 62, less what she spent since (none on-page at the Wall).
