@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0139, 2026-12-03T01:52:33Z
+- **Last checkpoint:** Exchange 0140, 2026-12-03T02:20:06Z
 - **Gaps:** none
 
 ---
@@ -1369,6 +1369,187 @@ Both are logged for the chapter end. Tell me (a) or (b) for the free folk, and s
 <!-- /exchange 0139 -->
 
 <!-- session resumed at 2026-12-03T01:51:53Z | marker-id: resume:78ca32ca-f4c3-4620-88c1-296f91c22543 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0140
+<!-- exchange: 140 | id: d802997a-3745-4b1f-b518-2b2a92e074b9 | kind: transcribed | label: jsonl-match | sha256: 95f9648deaae870d3a846a04e41d6adfec4ae120d64b4bf8ed99e868b0f195e0 | time: 2026-12-03T01:53:51Z -->
+
+**Player:**
+
+> (a), continue, give me more thoughts as well. Jon thinking on Aviel saying she wants to marry him, him taking the black. But also, give me Aviel thinking about what she would do if he takes the black vs if he doesn't. Would she leave? Would she stay and watch from a distance? Could she? And if he doesn't take it, what would that make them?
+>
+> Continue along with the developing plot
+
+**GM:**
+
+**AVIEL**
+
+She did not go down to the step at once. She sat on the edge of her bed in Clydas's old room, with her candle on the floor beside her and Lady Stark's cloak round her shoulders, and thought.
+
+She was not very good at thinking. Cook had always said so, not unkindly: *you're a doer, girl, not a thinker. Thinkers burn the bread.* When she had to think about a hard thing she usually made bread instead, and let her hands think for her. But it was night, and the kitchens were shut, and she had to think about this one with her head. So she sat on the bed and tried.
+
+*If he says the words.*
+
+She knew what the words were. Jon had told her, on the road north, the first time, and a dozen times since. *I shall take no wife, hold no lands, father no children.* No wife. He would kneel in the snow in front of a white tree with a red face, the way she had woken under one, and say it, and then he would never be able to marry anybody. Not ever. Not her.
+
+She would be there. Standing behind him in the snow. The Old Bear had said she could stay as long as she wanted and he was Lord Commander. So she could stay. She could be in the kitchens every morning with the bread, and in the hall, and on the step at night. Jon would be in the yard, and on the Wall, and at the table with the other brothers. She would give him a loaf and a smile like every other man. Every day.
+
+She tried to picture it. Five years of it. Ten. She tried to picture standing at the kitchen door with her basket and watching him cross the yard, and not running to him. Not putting her hand in his on the step. Only watching.
+
+She couldn't picture it. Every time she tried, the picture went wrong in the middle, like dough that would not rise.
+
+*Could you?* she asked herself, the way Cook would have asked. *Could you stand it?*
+
+She did not know. She thought perhaps she could, for a while. She could stand most things for a while. She had stood the twenty lashes. She had stood the three days. She thought she could stand a moon of it, perhaps, or a year. She did not know about ten. She did not know about all her life.
+
+Cook had loved a sailor once. Aviel had only found out by accident, when she was twelve, from Garret by the hearth: a sailor off a cog from Amn, who sailed one spring and never came back. Cook had never married. Cook had never said a word about him. But Cook had been the one who taught Aviel the harbour song, the lamp in the window, and every winter night for as long as Aviel could remember, there had been a candle burning in the tavern's back window over the water till dawn, and Cook had sworn blind it was for the drunks to find their way home.
+
+Aviel sat on her bed with her candle and thought about that candle for a long time.
+
+*Would you leave?*
+
+She thought about the kingsroad. About the King's kitchen in the Red Keep, and the queen who said she should come. About Winterfell, and Bran, and Arya. About going somewhere so far away that she would not have to watch him cross a yard every morning and not run to him.
+
+No. She would not leave. She knew that much, the moment she asked it. She had promised Lady Stark. *I will look after him.* And besides, she didn't want to. That was the plain truth of it, and Cook always said the plain truth was the one you couldn't argue with. She wanted to be where Jon was. Even if it was only across the yard.
+
+*And if he doesn't say the words?*
+
+That was harder. She had never let herself think about that one at all. It felt dangerous to think about, like touching a pot to see if it was hot.
+
+If he didn't, then he wouldn't be a brother. He'd be— she didn't know what he'd be. Lord Eddard's son, but a bastard, with no name but Snow and no lands and nowhere to go. He'd have nothing. She had nothing either. A cook from the other end of the world, with a bag and a sword and a grey cloak that belonged to somebody else. Two people with nothing.
+
+*I want to marry you,* she had said. It had come out of her like a sneeze. And he had said *I'd ask you. Tonight.*
+
+Two people with nothing, together. She turned it over carefully, the way you turn a loaf to see if it's done underneath. It sounded, to her, like everything.
+
+But then she thought of his face in the yard at Winterfell, the first week, when he told her what he wanted. The Wall. The black. The thing he had been sure of since he was ten. *It was the one thing I was sure of,* he'd said on the step tonight. *Then you came out of the wolfswood.* And she thought: if he didn't say the words, it would be because of her. She would be the thing that had broken what he'd always wanted. And every day for the rest of their lives she would wonder whether he was sorry.
+
+She could not ask him not to. She would never ask him not to. She had promised that, too.
+
+She sat there until the candle had burned down to a stub. Then she picked it up, and went down the stair, minding the fourth step, to where he was waiting.
+
+---
+
+**JON**
+
+He had been on the step since the bell, and he had not thought about the wildling king once.
+
+He had meant to. He had stood against the wall of the Old Bear's solar that morning with his hands pressed flat to the stone, watching her face light up, and thought about nothing else all day. Through the practice yard, through dinner, through the long grey afternoon on the Wall stair with a shovel. *Mance Rayder. Beyond the Wall. She'll want to go.*
+
+But the moment he sat down on the cold stone of the step in the dark, with Ghost against his legs and Bedwyck dozing on his stool in the tower door, it was not Mance Rayder he thought of.
+
+It was *I want to marry you.*
+
+He had been carrying it for twelve days. He had not said a word about it to her since, and she had not said a word to him. But it had not gone away. It sat on the step between them every night like the candle. He heard it in his head in the yard, in the hall, in the dark on his pallet: the rush of it, the way it had come out of her before she could stop it, and her face after, scarlet to the hair.
+
+And his own voice. *If I weren't going to kneel in that grove, I'd ask you.*
+
+He had meant it. That was the thing. He had sat on the maester's stool not an hour before and said he didn't know what the whole of his heart was. Then he had come down the stair and sat on this step and she had asked him nothing, and it had come out of him as easily as breathing. And he had known, as he said it, that it was true. That it had been true for a long time. Since the kitchen step at Winterfell, maybe. Since the wolfswood, maybe, when he found her under the tree.
+
+*If I weren't going to kneel.*
+
+But he was. He always had been. He had known what he would do since he was ten years old.
+
+He made himself think it through, the way Father would have. Plainly, without lying to himself.
+
+If he did not kneel, what was he? A bastard. Lord Eddard Stark's bastard, with a wolf and a sword and a name that wasn't a name. No lands. No inheritance. Robb would give him a place at Winterfell, if he asked. Robb would. But Lady Stark would look at him across the hall every day with that cold face, and look at the girl beside him the same way, and he would see the girl see it. A sellsword's life in the Free Cities, then, like a hundred other bastards. A hedge knight's, without the knighthood. What could he give her? A name? *Snow.* She had a better name than that already.
+
+And the Wall. The dead were real. He had heard Uncle Benjen tell it in the solar. Twenty of them sitting round a cold fire pit in a hollow. Three hundred men coming up the kingsroad from the dungeons of King's Landing, because the Wall needed men so badly that a king had to empty his gaols. And he would turn his back on it. For her. Jon Snow, who had wanted nothing in his life but this.
+
+He thought of Father, the night before the court rode south, in the godswood: *You are a Stark. You may not have my name, but you have my blood.* Starks did not break their word. Starks did not walk away from the Wall when the Wall needed them.
+
+And he thought of Ser Alliser, crouched by his pallet: *every day after that, for the rest of your life, you'll watch her across the yard and never touch her again.*
+
+Both of them were true. That was the worst of it. Both of them were true at once, and he could not make either of them stop being true. The maester had said *choose it whole.* He did not see how anyone could choose a thing whole when it was cut in half like that, right down the middle, through the place where his heart was supposed to be.
+
+He heard her on the stair. Her step, light and quick, minding the fourth stair. Her candle came round the curve of the wall.
+
+She sat down beside him without a word, as she always did, and put a cup in his hands. She did not look at him. Her face, in the candlelight, was very quiet.
+
+"You've been thinking," said Jon.
+
+"Yes," she said. "Cook always said I shouldn't. I burn the bread."
+
+He laughed. He could not help it. She smiled a little, at her cup.
+
+Then she said, very low: "Jon. I want to go. To the wildling king. To talk to him."
+
+He had known. He had known since the solar. It did not help.
+
+"I know," he said.
+
+"He says the cold is coming. And it is. The pale one said so, on the ridge." She turned the cup in her hands. "And Mother Rook said they made me for the long night. I don't know who *they* are. I don't know what it means. But if there's a king of all the free folk who wants to know what I know, and the cold's coming for him and for the Wall, both, then—" She stopped. "Then somebody should talk to him. Properly. Before it comes. And he asked for me."
+
+"Mance Rayder broke his oath," said Jon. "The Old Bear says."
+
+"I know." She was quiet. "But that's his oath, Jon. Not mine. I didn't swear to the Wall. I swore peace first. Always." She looked at him at last, and her eyes were wet in the candlelight, and very steady. "And if it works, then maybe nobody has to fight. Not the free folk. Not the Watch." Her voice dropped. "Not you."
+
+Jon looked at her for a long time.
+
+"Then I'm coming with you," he said.
+
+She opened her mouth. Shut it.
+
+"If the Old Bear lets you go," said Jon, "I'm coming. I'll ask him. I'll beg him if I have to. I'll not sit on this step and watch you ride out of the tunnel again, Aviel. Not again. I did it once. I'll not do it twice."
+
+---
+
+**MORMONT**
+
+**((Roll, shown openly. Mormont answers Mance's invitation: d100 **46**. On 1–40 he refuses outright. On 41–80 **he agrees to a parley on the Watch's terms, near the Wall, with Benjen and his rangers**. On 81–100 he lets her go to Mance's camp with an escort.))**
+
+Jeor Mormont did not sleep. He sat up the whole night with his maps.
+
+By dawn he had them spread across his table and weighted down with his cup and his candlestick and the hilt of his dagger. The haunted forest, and the Milkwater, and the Frostfangs going up white along the western edge, all of it marked in his own crabbed hand with forty years of rangers' reports. Where the free folk had been seen. Where they had gone. Where Mance Rayder was said to be gathering them, every last one, from the Frozen Shore to the Antler River. More free folk than anyone had ever seen in one place. Benjen had told him so a year ago, when nobody believed it.
+
+Thirty thousand, the rangers said. Maybe more. Gathering in the Frostfangs, for no reason any man of the Watch had been able to find out, under a king who had once worn the black at this very castle.
+
+*He says the cold is coming. He'd like to know what she knows of it.*
+
+Jeor sat over his maps with his eyes burning and thought about it, turning it over and over the way he had turned over every hard thing in his life.
+
+He could say no. It was what any Lord Commander for eight thousand years would have said. *We don't treat with wildlings. We don't send a girl under our protection beyond the Wall to a deserter's camp on his word.* He could send the wildling woman back through the gate with nothing in her hands, and keep the girl in the kitchens, and wait.
+
+And learn nothing. Nothing about thirty thousand free folk in the Frostfangs. Nothing about why they had come together. Nothing about what Mance Rayder knew of the cold, and of the dead that walked, that Jeor Mormont did not.
+
+When Benjen came up at dawn, and Aemon after him on Clydas's arm, and the girl after that with flour on her hands, Jeor had his answer.
+
+"I'll not send her to his camp," he said. "Not to the Frostfangs, not among thirty thousand wildlings, on any man's word. Least of all Mance Rayder's." He put his thick finger on the map, on a hill a few days' ride north and west of the Wall, marked with a small ring. "But he said wherever she likes. Then she'll like here. The Fist of the First Men. Four days north. An old ringfort on a hill, with a wall of stones round the top, and the trees cleared, and you can see a day's ride in every direction." He looked at the girl. "High ground. By day. Where nothing can come at you from among the trees. You'll have heard of that."
+
+The girl's eyes went wide. Then, slowly, she smiled.
+
+"You'll go with her," said Jeor to Benjen. "You, and twelve of your best. Hake. Othor. Jafer. The ones who were on the ridge. You'll hold the Fist and send the wildling woman ahead to tell Mance Rayder he may come up the hill to speak with you, with no more than twelve of his own, and every one of them in sight. You'll hear what he has to say about the cold. You'll tell him what the Lord Commander of the Night's Watch thinks of oathbreakers, and then you'll listen to him anyway." He turned to the girl. "And you'll talk to him, since it's you he asked for. Properly. Like a person. The way you talked to that thing on the ridge."
+
+"Yes, my lord," she whispered.
+
+"Five days to make ready. The wildling woman goes back through the gate at noon with my answer." He looked down at his maps. "And if the snow closes the forest before you're back, Benjen, you'll winter at the Fist, and I'll curse you every day till spring."
+
+"My lord," said a voice from the door.
+
+Jeor looked up.
+
+The bastard was standing in it. He had not been sent for. He was white to the lips and very straight, with his hands at his sides, the way he had stood at the foot of the steps under the whip.
+
+"Let me go with them," said Jon Snow.
+
+Jeor looked at him a long moment. At his face, and his hands, and his eyes, which were not on Jeor at all. They were on the girl.
+
+"No," said the Lord Commander.
+
+The boy's face did not change. But his hands closed.
+
+"You're not a ranger, Snow. You're a recruit with a fresh-healed back who drew steel in my castle not three weeks gone. You'll stay here, in the yard, under Ser Alliser, with the other recruits, and learn to be a brother." Jeor held the boy's eyes. "And you'll learn to watch her ride out of the tunnel without you. Because if you swear, you'll be doing it for the rest of your life."
+
+The boy stood in the door.
+
+Jeor saw him look at the girl. He saw the girl look back. Neither of them said anything at all. They did not have to. Jeor had been married once, a long time ago, to a woman he had not loved much and who had not loved him at all; and he had never once in his life seen two people look at each other the way those two looked at each other across his solar in the grey light. He looked away.
+
+"Get out, Snow," he said, more gently than he had meant to. "Go to the yard."
+
+The boy went.
+
+<!-- /exchange 0140 -->
+
+<!-- session resumed at 2026-12-03T02:19:31Z | marker-id: resume:8a253533-8db9-4575-926a-d4fdb2fd7da4 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

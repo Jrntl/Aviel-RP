@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
-**Last checkpoint:** Exchange 0139, 2026-12-03T01:52:33Z
-**Last saved exchange:** 139
+**Last checkpoint:** Exchange 0140, 2026-12-03T02:20:06Z
+**Last saved exchange:** 140
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -26,7 +26,7 @@
 - **Year (AC):** 298
 - **Moon / day:** 11th moon, 15th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 105
+- **Campaign day:** 106
 - **Time of day:** afternoon
 
 ## Current Location
@@ -57,7 +57,7 @@
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
-**To raise at chapter 007 end:** (a) exch. 0129, Mormont 'commanded the Night's Watch for twelve years' — canon check (Mormont's election, about 289 AC?). (b) exch. 0129, Noye 'the day at Storm's End when he looked down at his own arm' — canon check (where Noye lost his arm). (c) Othell Yarwyck file made. (d) exch. 0133, Mormont: 'Clydas could not keep his mouth shut about anything' — contradicts his own 'Clydas is a clam' (ch. 005). (e) exch. 0133 reuses the brother's lantern on the Wall, flagged as a repeated image. (g) exch. 0135, Cersei: 'fifteen years' smiling at Robert — married 284, about fourteen; 'eight hundred leagues' and 'six hundred feet of ice' — far less than 800 leagues; the Wall is 700 feet. (h) exch. 0135, Cersei thought the prophecy meant 'the Tyrell girl' for a long time — anachronism in 298 (Margaery comes later); correct. (i) exch. 0135, Thorne sets Rast on Jon in the yard — Rast works Noye's bellows until about day 96; correct (another recruit, e.g. Albett). (j) exch. 0137, Hake: 'the lad's face in the yard four days ago' — day 90 to night 93 is three days. (k) exch. 0138, KNOWLEDGE BLEED (player flagged): Gerta's 'burned the dead from a hill without a blade, and talked to the cold, and the cold let her go' and Mance's 'he's heard she knows what it wants' — the free folk were told only 'We saw it. We burned it' (day 61); nobody told them of the ridge, the method, or the Other. RULED (a) correct: Gerta: '…who spoke the true tongue to Mother Rook, and healed Lida's babe with light from her hands, and rides with the crows who burned the cold's dead'; Mance's message: 'He says the cold is coming. And the old woman says she was made for the long night. He'd like to know what she knows of it.' (l) exch. 0138, KNOWLEDGE BLEED: Jon's 'where something had once bent over her in the dark and asked her what she was' — loop 1 only; Jon cannot know it; strike (ruled). (f) exch. 0134, Benjen's tale of Ned taking twenty and twenty lashes at the Eyrie over a squire's word about Lyanna — not book canon; adopt as campaign invention or strike.
+**To raise at chapter 007 end:** (a) exch. 0129, Mormont 'commanded the Night's Watch for twelve years' — canon check (Mormont's election, about 289 AC?). (b) exch. 0129, Noye 'the day at Storm's End when he looked down at his own arm' — canon check (where Noye lost his arm). (c) Othell Yarwyck file made. (d) exch. 0133, Mormont: 'Clydas could not keep his mouth shut about anything' — contradicts his own 'Clydas is a clam' (ch. 005). (e) exch. 0133 reuses the brother's lantern on the Wall, flagged as a repeated image. (g) exch. 0135, Cersei: 'fifteen years' smiling at Robert — married 284, about fourteen; 'eight hundred leagues' and 'six hundred feet of ice' — far less than 800 leagues; the Wall is 700 feet. (h) exch. 0135, Cersei thought the prophecy meant 'the Tyrell girl' for a long time — anachronism in 298 (Margaery comes later); correct. (i) exch. 0135, Thorne sets Rast on Jon in the yard — Rast works Noye's bellows until about day 96; correct (another recruit, e.g. Albett). (j) exch. 0137, Hake: 'the lad's face in the yard four days ago' — day 90 to night 93 is three days. (k) exch. 0138, KNOWLEDGE BLEED (player flagged): Gerta's 'burned the dead from a hill without a blade, and talked to the cold, and the cold let her go' and Mance's 'he's heard she knows what it wants' — the free folk were told only 'We saw it. We burned it' (day 61); nobody told them of the ridge, the method, or the Other. RULED (a) correct: Gerta: '…who spoke the true tongue to Mother Rook, and healed Lida's babe with light from her hands, and rides with the crows who burned the cold's dead'; Mance's message: 'He says the cold is coming. And the old woman says she was made for the long night. He'd like to know what she knows of it.' (l) exch. 0138, KNOWLEDGE BLEED: Jon's 'where something had once bent over her in the dark and asked her what she was' — loop 1 only; Jon cannot know it; strike (ruled). (m) exch. 0140, Jon recalls Ned in the godswood before the court rode south: 'You are a Stark. You may not have my name, but you have my blood' — check it is on-page in ch. 002; else adopt as off-page. Inventions: Cook's sailor from Amn and the candle in the back window; Mormont's loveless marriage. (f) exch. 0134, Benjen's tale of Ned taking twenty and twenty lashes at the Eyrie over a squire's word about Lyanna — not book canon; adopt as campaign invention or strike.
 
 **Player steering (OOC exch. 0131), standing:** above all, she will not let harm come to Jon, even if she has to put herself in danger.
 
@@ -70,6 +70,8 @@
 **Day 90:** she offered publicly to go south; Jon refused; Mormont (roll 79): she goes nowhere; Jon twenty lashes, stays, vows at Castle Black; she may not heal his back for three days (until the morning of day 93). Jon's back: badly cut, Clydas and Grenn tend it; poppy from Aemon.
 
 **Player's long-term hopes (OOC exch. 0136), not commitments:** that she might prove to be the 'younger and more beautiful' queen of Cersei's prophecy without meaning to; that she might marry Jon and his parentage come to light; that she might go among the Dothraki before Drogo dies. GM answer pending in that OOC; nothing is scripted; causes must come from play.
+
+**The parley (day 106):** Mormont agreed (roll 46): the Fist of the First Men, four days north-west; Benjen and twelve rangers with her; Mance with no more than twelve; leave about day 111. Jon refused leave to go.
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
