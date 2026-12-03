@@ -24,16 +24,16 @@
 ## Current In-World Date
 
 - **Year (AC):** 298 by canon; under 30-day moons day 151 began a new year (label pending ruling at chapter end)
-- **Moon / day:** 1st moon, 12th day (campaign convention: 30-day moons)
+- **Moon / day:** 1st moon, 24th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 162
+- **Campaign day:** 174 (Jon); she is at the Nightfort, last on-page night 162
 - **Time of day:** night
 
 ## Current Location
 
 - **Region:** the Wall
-- **Place:** the Nightfort
-- **Immediate surroundings:** the top of the Wall above the crossing gate; below, the free folk in the Rat Cook's kitchen
+- **Place:** Castle Black (Jon); the Nightfort (Aviel)
+- **Immediate surroundings:** the top of the Wall at Castle Black
 
 ## Present in Scene
 
@@ -76,6 +76,8 @@
 
 **Exch. 0163 (Jon, days 152–160), rolls shown:** event on the ride east 27 vs 50% (d4 4: a rider with news); rider on day 4 of the road (day 156, Black Jack Bulwer); Thorne taunts 91 vs 45% (no; Jon's d20 3 moot); Robb's raven before day 160: 35 vs 50% (yes, day 159); Robb asks Jon to come: 57 vs 40% (no). Invented/fixed: Mormont's orders for the Nightfort (Benjen holds it; free folk in the old kitchens; seven hostages to Castle Black, among them Dormund and Wat). Aemon told Jon who he is (canon AGOT Jon VI speech, moved by the news; Jon unsworn).
 
+**Exch. 0165 rolls, shown:** Jon's choice d100 36 (1–25 south to Robb, she comes; 26–75 stays on the Wall unsworn for now; 76–90 the Wall and his words; 91–100 south alone): **stays, unsworn**. Ride back 100 vs 70%: nothing (Castle Black day 167). Castle Black days 167–174: 12 vs 90%, event; d6 1 Thorne acts; d6 5 provokes Jon openly; Jon's restraint d20 19+1 = 20 vs DC 13: holds (fight rolls made in advance, moot). Ned's fate 54 (1–60 executed; 61–90 sent to the Wall; 91–100 kept): **executed** day 171 (168+d4 3); raven 3 days: Castle Black day 174.
+
 **Exch. 0164 rolls, shown:** Jon's ride west (several days, travel) 76 vs 70%: nothing; three days, arriving dusk day 162. The Nightfort, days 153–162 (busy, plans in motion) 28 vs 70%: event, d6 3, **the watcher returns**: from night 156 (d8 3) it stands every night between the pines (d100 38: watches only). Black Jack Bulwer brought Robert's death on day 157 and stays at the Nightfort.
 
 **Interlude (exch. 0159, 0162; player's request: the canon characters, not Aviel):** omniscient segments, player-only knowledge. 0162 (Littlefinger and others), rolls shown: Robert dies on the hunt 89 vs 85% (no; he kills the boar, d6 3; one more day, d4 1); Cersei strikes again before Ned can speak (14); sweetsleep in his cup at the boar feast kills him in his sleep night 152–153 (15 vs 55%); Sansa does not tell the Queen (88 vs 80%); Ned goes to Slynt, not Littlefinger (80); Ned taken alive and unhurt (42); Jory killed (69 vs 70%); Arya escapes (5 vs 80%). Aviel's own day stays 151 at the Nightfort; the realm is at day 154. Divergences for `world/canon.md` at chapter end: Robert's death altered (no boar wound, no will); Ned unhurt, arrested via Slynt; Jory dies in the throne room; Sansa did not betray her father. The year label (day 151 would be the turn of the year under 30-day moons, while canon puts Robert's death in 298 AC) to raise at chapter end.
@@ -116,7 +118,7 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-**Now (dusk, day 162):** Jon has reached the Nightfort with the letters. He gave them to Benjen, then went up the Wall to tell her: Lord Eddard taken for treason, his men killed, Arya missing, Sansa held, Robb's banners called, and Robb not asking him to come. She knows that Robert is dead (Black Jack brought it on day 157). The watcher has stood between the pines every night since night 156 and has not answered her. She thought of flying to King's Landing on Aurael to ask for Lord Eddard's release; Aurael and Jon said no. She has asked Jon what he wants to do. **The fork:** Jon's choice (go south to Robb unsworn, go back and swear, or stay), and what she does.
+**Now (night, day 174):** Jon stays on the Wall unsworn (his choice, night 162). He told the Old Bear on day 167 and is to go back to the Nightfort with the new-moon supplies about day 178. Today the raven came: Lord Eddard was beheaded at Baelor's Sept on day 171. Thorne taunted Jon in the hall and Jon held. She does not know yet (no raven at the Nightfort; the next rider or Jon will bring it). **The fork:** what Jon does now that his father is dead, and how she learns.
 
 Chapter 008 opens at Castle Black after day 120: about three weeks until the Nightfort party leaves (about day 143) for the first crossing at the new moon (about day 150). She must send word to Mance. Jon goes as Benjen's steward.
 

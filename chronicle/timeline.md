@@ -61,3 +61,4 @@
 | 1st moon, 6th day onward | 156– | The pale watcher back between the pines every night; she asks it each night, from the top of the Wall, what it wants; no answer | The Nightfort | 008 | Present |
 | 1st moon, 7th day | 157 | Black Jack Bulwer brings word: King Robert is dead in his bed after a feast; Joffrey is king | The Nightfort | 008 | Told by Black Jack Bulwer |
 | 1st moon, 12th day | 162 | Jon comes from Castle Black with the letters: Lord Eddard taken for treason, his household men killed; Sansa held; nothing of Arya; Robb has called the banners and does not ask Jon to come | The Nightfort | 008 | Told by Jon; the letters |
+| 1st moon, 12th day | 162 | On the Wall at the Nightfort, Jon answers her: he stays on the Wall, unsworn for now, and will not take her to a war; she stays with the free folk; he leaves for Castle Black on the 13th | The Nightfort | 008 | Present |

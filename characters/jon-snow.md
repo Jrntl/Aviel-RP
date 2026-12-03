@@ -26,7 +26,7 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** Back in Thorne's yard; twenty lashes taken and healed; vows at Castle Black when Mormont judges him fit; going to the Nightfort crossings as Benjen's steward (tallies, stores, an axe; not north of the gate); told her 'If I weren't going to kneel in that grove, I'd ask you'; Aemon: choose whole.
+- **Current agenda:** (day 174) Unsworn by his own choice (night 162, roll 36): stays on the Wall, will not go south nor kneel while his father is in a cell; told the Old Bear to his face (day 167); to go back to the Nightfort with the new-moon supplies (about day 178); keeps the seven hostages with Grenn. Day 174: the raven of his father's execution (day 171); Thorne taunted him in the common hall and he held (d20 20 vs DC 13)
 - **Agenda last updated:** Ch 007 end, day 120
 
 ## Loyalties and Allegiances
@@ -158,3 +158,4 @@ House Stark; Robb above all.
 | 001 | Gave her back her bag but not her sword ('not till my brother says'); shared her bread; told her he is a bastard; she asked if his father is kind | exch. 0002 |
 | 001 | Found her in the grove; took second watch beside her; was by her when she woke | The hunt (exch. 0001) |
 | 001 | Walked at her stirrup into Winterfell; followed her out of the solar unbidden | exch. 0004 |
+| 008 | Took the hostages and the tally to Castle Black; heard of the King's death on the road (day 156) and his father's arrest (day 157); Aemon told him he is a Targaryen; carried the letters to the Nightfort; told her; she said she would follow him to any war; he chose to stay on the Wall, unsworn for now ('I want you safe'); told Mormont; heard of his father's execution (day 174) and held when Thorne taunted him | exch. 0163–0165 |
