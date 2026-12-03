@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
-**Last checkpoint:** Exchange 0132, 2026-12-03T00:13:36Z
-**Last saved exchange:** 132
+**Last checkpoint:** Exchange 0133, 2026-12-03T00:33:27Z
+**Last saved exchange:** 133
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -57,7 +57,7 @@
 
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
-**To raise at chapter 007 end:** (a) exch. 0129, Mormont 'commanded the Night's Watch for twelve years' — canon check (Mormont's election, about 289 AC?). (b) exch. 0129, Noye 'the day at Storm's End when he looked down at his own arm' — canon check (where Noye lost his arm). (c) Othell Yarwyck file made.
+**To raise at chapter 007 end:** (a) exch. 0129, Mormont 'commanded the Night's Watch for twelve years' — canon check (Mormont's election, about 289 AC?). (b) exch. 0129, Noye 'the day at Storm's End when he looked down at his own arm' — canon check (where Noye lost his arm). (c) Othell Yarwyck file made. (d) exch. 0133, Mormont: 'Clydas could not keep his mouth shut about anything' — contradicts his own 'Clydas is a clam' (ch. 005). (e) exch. 0133 reuses the brother's lantern on the Wall, flagged as a repeated image.
 
 **Player steering (OOC exch. 0131), standing:** above all, she will not let harm come to Jon, even if she has to put herself in danger.
 
@@ -66,6 +66,8 @@
 **Night 89:** Jon and Morrec in the ice cells; judgment at dawn day 90 in the yard. She offered Mormont to go south to the King instead, so that Jon stays. Invented: Harmon, an old builder.
 
 **Day 90 dawn:** Morrec flogged (twenty), kept under Othell's watch; Jon sentenced to the Shadow Tower (Ser Denys Mallister) for the winter and longer, leaving in three days with the supply train, vows there. She walked to the foot of the steps.
+
+**Day 90:** she offered publicly to go south; Jon refused; Mormont (roll 79): she goes nowhere; Jon twenty lashes, stays, vows at Castle Black; she may not heal his back for three days (until the morning of day 93). Jon's back: badly cut, Clydas and Grenn tend it; poppy from Aemon.
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 

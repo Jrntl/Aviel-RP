@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0132, 2026-12-03T00:13:36Z
+- **Last checkpoint:** Exchange 0133, 2026-12-03T00:33:27Z
 - **Gaps:** none
 
 ---
@@ -611,6 +611,175 @@ She opened her mouth to speak.
 <!-- /exchange 0132 -->
 
 <!-- session resumed at 2026-12-03T00:13:07Z | marker-id: resume:fde95b1f-2c74-4997-b6e1-c307800084b2 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0133
+<!-- exchange: 133 | id: 0013b29a-bedb-4008-8ef0-386f7a5a1d66 | kind: transcribed | label: captured | sha256: eb5608b59a5d53bbf187cf84b07f4e0e6819e034f1a1d3e69948d7689fd189dd | time: 2026-12-03T00:14:42Z -->
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**((Roll, shown openly. Mormont answers her before the yard: d100 **79**. On 1–40 he holds: Jon goes west and she stays. On 41–80 **he changes Jon's sentence to a punishment at Castle Black, and sends no one south.** On 81–100 he lets her go south and keeps Jon.))**
+
+---
+
+**JON**
+
+"My lord," she said. "Please. Send me instead."
+
+Her voice was small and clear, and it carried. Jon had never heard it carry before. It went out across the silent yard and off the face of the Wall, the way the Old Bear's did, and every man in Castle Black heard it.
+
+"I'm not a brother," she said. "I didn't swear anything. I can go where I like. And the King asked me to come, and he'll send a hundred more men the day I get there, and then nobody here will have anything to fight about any more, because I won't be here." She stood at the foot of the steps with her hands at her sides and her chin up and looked at the Old Bear. "Lord Eddard said I must choose freely. So I choose. I'll go south. And Jon stays."
+
+The yard went so still that Jon heard a raven, far up on the Wall, shake out its feathers.
+
+He did not decide to move. He was simply moving, back across the frozen mud, through the men who had let him pass a moment before and now let him pass again, until he was standing beside her at the foot of the steps. He did not look at her. He could not. If he looked at her he would not be able to do this.
+
+"No," said Jon.
+
+He said it to the Old Bear, loud, as loud as she had spoken.
+
+"No, my lord. I drew. It's mine. I'll go west. I'll go gladly." He heard his own voice shake and made it stop. "Don't send her south. Not for me. Not to that woman. Not for anything."
+
+Beside him he felt her turn. He felt her look at him. He did not look back.
+
+On the steps above them, the Old Bear stood very still with his raven on his shoulder and looked down at the two of them, standing side by side at the bottom of his steps, each offering their own neck for the other's. Jon saw him look. He saw the big grey bearded face do nothing at all for a long time. And then he saw something happen in it that he had never seen before. Something slow, and tired, and almost like grief.
+
+---
+
+**MORMONT**
+
+Jeor Mormont looked down at them and thought: *Gods. Gods help me. Look at them.*
+
+The bastard with frost in his hair and his face white as a sheet, saying *I'll go gladly* in a voice that would not hold. The girl with a man's blood on her cloak, saying *I choose* in front of two hundred men who had all seen what was in the King's letter, because Clydas could not keep his mouth shut about anything. Each one standing there with their hand out, offering everything they had, so that the other one might keep theirs.
+
+He had made his judgment in the dark, in the night, with the candle gone out. He had made it the way a Lord Commander must: *away from her*, for the boy's sake and the Watch's, as Thorne said; and *not broken*, as Aemon said, with a purpose to carry and a heart tree to swear before at the end of it. It had been a good judgment. He had been sure of it, at dawn.
+
+He was not sure of it now.
+
+Because the whole yard had just watched, and he could feel the yard. He had commanded it twelve years. He knew its moods the way a sailor knows the sea. And the yard had not liked the Shadow Tower. He had felt that go through them when he said it. They had stood there and watched the bastard take it without blinking, and they had not liked it at all. And now they had watched the girl walk out of the crowd and offer to go to the queen in his place, and the boy come back across the yard and refuse her, and he could feel what was in them now. It was not the door end's thing. It was the other thing. The thing that had made them laugh in this yard the day she kissed him. The thing that made men stand up off their benches when she came into the hall with bread.
+
+If he sent the boy west now, he would be sending him west against that. And every man in this yard would remember it, for as long as he was Lord Commander.
+
+And the girl was not going south. Not while he lived.
+
+"Hold your tongues," said Jeor Mormont. "The pair of you."
+
+They held them.
+
+"The girl goes nowhere," he said. He said it to the whole yard, loud, so it rang off the ice. "She's under my law and my roof, and I've said so before you all, and I'll not unsay it. She'll not be sent south to buy anything. Not men, not mercy, not anything else. That's my word, and it's the last of it." He looked down at her. "Do you hear me, girl?"
+
+She looked up at him. Her eyes were wet and burning. "Yes, my lord," she whispered.
+
+Then he looked at the boy.
+
+"And you," said Jeor. "You drew steel in my castle on a man of the Watch. That stands. I'll not have it said in this yard that there's one law for Morrec and another for Benjen Stark's nephew." He let that settle. "So you'll have Morrec's law. Twenty lashes. Here. Now. The same whip, the same hand. And then you'll go back to the yard and Ser Alliser's training and the Wall stair, the same as before, and you'll say your words in the grove beyond the Wall like every other man of this castle, when I judge you're fit for it, and not one day before." He paused. "And the Shadow Tower can wait for another fool."
+
+A sound went through the yard. Not a cheer. Something lower than that, and longer, like a breath let out by two hundred men at once.
+
+On the steps beside him, Jeor heard Aemon make a small sound in his chair. He did not look round. Further along, he felt rather than saw Thorne's hands go behind his back again. Slowly. Very tight.
+
+"And girl," said Jeor. He looked down at her, and made his voice hard, because it had to be. "You'll not lay your hands on his back. Not for three days. Not with your light, not with your salves, not with anything. If you do, I'll know. And I'll give him twenty more." He held her eyes. "A punishment that's gone by supper is no punishment. You understand me?"
+
+He watched it go into her. He watched her understand. Her face went whiter than he had thought a face could go.
+
+"Yes, my lord," she said.
+
+---
+
+**JON**
+
+They tied him to the post in the middle of the yard, where Dunne had been tied, where Morrec had been tied not an hour before. They pulled his doublet and his shirt down to his waist. The cold hit his bare back like a hand.
+
+He put his forehead against the post and shut his eyes.
+
+He thought of Father. He thought of Robb, and Bran in his bed at Winterfell with his dead legs, and Arya with her sword. He thought of the Old Bear saying *the Shadow Tower can wait for another fool*, and of the breath that had gone through the yard, and of Ser Alliser's hands closing behind his back. He thought that he had kept his face for the Shadow Tower and he would keep it for this.
+
+And he thought of her, standing at the foot of the steps a moment ago with her chin up, saying *I choose.*
+
+He heard Donal Noye's boots on the frozen mud behind him. He heard the whip shake out, a long soft hiss.
+
+"Count them, lad," said Noye, very low, so that only Jon heard. "Out loud. It helps."
+
+The first stroke landed.
+
+He had thought he knew what it would be. He had watched thirty fall on Dunne, and twenty on Morrec this morning. He had not known anything. It was not like a blow from a practice sword, which was a dull thing, a bruise. It was like a line of fire laid across his back from one shoulder to the other hip, so sharp and so total that for a moment there was no yard, no Wall, no Castle Black, nothing at all but that line of fire. He heard himself make a sound against the post.
+
+"One," said Jon.
+
+The second came down across the first.
+
+"Two."
+
+He counted. He did not scream. He had decided, in the night, in the ice cell, that whatever came he would not scream, and he did not, though by the ninth stroke he could not have said whether the sound coming out of him was a number or something else. He held on to the post. He held on to the numbers. He held on to the thought of Father's face in the yard at Winterfell. By the twelfth stroke he could feel blood running warm down his back and into his breeches, and the cold air on it, and he did not know which was worse.
+
+By the fifteenth, he was not thinking of Father. He was thinking of a small warm hand through a slot in a frozen door.
+
+"Twenty," said Jon. Or tried to. It came out of him as a whisper.
+
+The ropes came off his wrists. His knees went. Somebody caught him under the arms: Grenn, it was Grenn, big and slow and very gentle, and on the other side Pyp, and Sam, white as milk, hovering with his hands out and no idea what to do with them. They got him up. They got his arms over their shoulders.
+
+He lifted his head.
+
+She was standing where the Old Bear had told her to stand, at the edge of the yard by the kitchen door. She had not moved through any of it. Not once. Jon could see that she had not; Hobb was beside her with his three-fingered hand on her arm, and the hand was not holding her back. It did not need to. She was standing perfectly still, with her own hands knotted together in front of her so hard that the knuckles were white, and her face was wet from her eyes to her jaw. She had watched every stroke. She had not looked away once. He knew that as certainly as if he had seen it. The way he had watched every stroke on Dunne, for her.
+
+Her eyes were burning. Gold. Bright enough that men near her had stepped away.
+
+She did not come to him. She did not move. She stood there by the kitchen door with her hands knotted together and her face running with tears and her whole body shaking, and held herself still, and did not come; because the Old Bear had said *twenty more*, and she believed him.
+
+That was the worst of it. Worse than the whip.
+
+They half-carried him across the yard toward the barracks. As they passed the kitchen door he heard her make a sound. Just one. Very small, like something tearing. Then nothing.
+
+---
+
+**AVIEL**
+
+She did not lay her hands on him.
+
+She did not go to the barracks. She did not ask anyone how he was. She went into the kitchens with Hobb and made the bread, every loaf, with her hands shaking so badly she spilled the flour twice, and Hobb said nothing and swept it up for her both times. Then she took the bread out to the hall. A loaf and a smile for every man. She could not do the smile. She did the loaf.
+
+Men stood up when she came in. More of them than ever. Nobody said anything.
+
+At noon she took bread to the forge. Rast was at the bellows. He looked at her when she came in, the way he always did now. Then he looked away, quickly, at the fire, and his jaw went tight. She put his loaf on the bench and went out again without a word.
+
+In the afternoon, Sam found her. She was sitting on the bench at the foot of the maester's tower in the cold, with her hands in her lap and her eyes on the barracks door across the yard. She did not know how long she had been sitting there. Sam sat down beside her, carefully, the way he did everything.
+
+"He's asleep," said Sam. "Grenn's with him. Grenn won't leave. Clydas brought something for the pain, from the maester. Milk of the poppy." He swallowed. "The maester sent Clydas with it himself. He said— Clydas said the maester said that the Lord Commander said nothing about poppy."
+
+Aviel did not say anything.
+
+"It's bad," said Sam, very low. "His back. It's very bad, Aviel. I helped Grenn wash it. I didn't— I've never seen—" He stopped. His round face was crumpling. "But Clydas says it'll mend. He's young and strong, Clydas says. It'll mend clean if it's kept clean. Three days."
+
+"Three days," said Aviel.
+
+She sat on the bench and looked at the barracks door, and held her hands together in her lap, hard, so they would stay there.
+
+She had healed Morrec in five breaths, kneeling in his blood. The man who had stolen the sweetsleep. The man everyone in the solar had looked away from her about. She had put her hands on him without even thinking, because he was bleeding.
+
+And Jon was lying in the barracks with his back open, and she could not.
+
+*You'll not lay your hands on his back. Not for three days.*
+
+She had promised. In front of the whole Watch. *Yes, my lord.*
+
+She sat there until the light went. Sam sat with her the whole time and did not say anything else. When the bell rang for supper she got up, stiffly, and went in, and made the stew, and gave it out. She did not eat any.
+
+That night it should have been Jon on the step. Grenn came instead. He sat down on the bottom step with his sword across his knees and his big face grey with tiredness, and she came down the stair with her candle and sat beside him, the way she always did.
+
+Neither of them said anything for a long time.
+
+"He asked for you," said Grenn at last. "When he woke. Before the poppy took him again." He looked at his hands. "I told him you were doing the bread. He said good. He said—" Grenn stopped. He tried again, slowly, the way he did. "He said tell her she did right. Not to come. Tell her she did right."
+
+Aviel put her face in her hands, there on the step, and cried until she had nothing left. Grenn sat beside her and let her, and kept his sword across his knees, and watched the dark.
+
+High up on the Wall, the lantern of a brother walking his round went along the top, small and steady, and did not stop.
+
+<!-- /exchange 0133 -->
+
+<!-- session resumed at 2026-12-03T00:32:56Z | marker-id: resume:cf0f5e8b-94f1-4974-b68f-d7b7e81dbd1b | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
