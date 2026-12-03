@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0147, 2026-12-03T13:41:13Z
+- **Last checkpoint:** Exchange 0148, 2026-12-03T14:09:25Z
 - **Gaps:** none
 
 ---
@@ -2155,6 +2155,152 @@ Say **Continue** and I'll write her deciding, Jon's side of it, and Mormont's an
 <!-- /exchange 0147 -->
 
 <!-- session resumed at 2026-12-03T13:40:44Z | marker-id: resume:ed7861fb-42be-4fc7-a564-530f16eb6307 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0148
+<!-- exchange: 148 | id: d4720b5c-4205-44ae-af20-aef499970b93 | kind: transcribed | label: needs-review | sha256: 396935b0393bc638ae84ed8512f8ab5c33a7f0e33587622fdce0ad0a626438e4 | time: 2026-12-03T13:42:07Z -->
+
+> **[REVIEW REQUIRED — NOT FULLY VERIFIED]**
+> - Part 2 below was written after a Stop hook blocked the end of the turn. It is recorded exactly, but may be technical text rather than narration; the player decides.
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**AVIEL**
+
+She told Jon first. On the step, that same night, with her candle between them and Ghost across both their feet.
+
+She had not meant to tell him so soon. She had meant to think about it for a while, the way the maester said you should think about a hard root before you cut it. But she sat down beside him, and he gave her a cup, and she looked at it, and it came out of her the way things always did.
+
+"I want to go to the Nightfort," she said. "When the children come through."
+
+Jon did not say anything. She felt him go still beside her.
+
+"They'll be so frightened," she said. "They'll come through a gate in the Wall in the dark, into a castle nobody's lived in for two hundred years, and there'll be brothers there with swords and crossbows who've spent their whole lives being told the free folk are the enemy. And the children won't speak the Common Tongue, some of them. And the mothers will be so tired. And somebody has to cook for them, and hold their hands, and tell them in their own tongue that it's all right." She turned the cup. "And I promised Mance. I promised I'd ask, and I asked, and the Lord Commander said yes. So I have to be there. I have to make sure it's all right. I can't promise a thing and then not go and see if it's true."
+
+She stopped. She had run out of reasons. There was only one thing left, and it was the thing she had been not saying.
+
+"And it's days away," she said. Very small. "And you'll be here."
+
+Jon still did not say anything. She made herself look at him. He was looking at the yard, with his face very still in the candlelight.
+
+"You'll be here," she said again, "with Ser Alliser. And his men. And Morrec's dead, but the ones who talked to Morrec aren't. And I won't be here." She swallowed. "And I promised Lady Stark I'd look after you. And I promised myself I'd never let anyone hurt you. Not ever. Not after the yard. Not after the twenty." Her voice cracked. "And I can't do both, Jon. I can't be at the Nightfort holding the children's hands and here holding yours. I can't be two places. I've tried to think how, all the way across the yard, and I can't."
+
+Jon was quiet for a long time.
+
+"Go," he said.
+
+"You always say that."
+
+"Because it's always right." He turned his head and looked at her. His eyes were dark in the candlelight and very steady. "You'd go anyway. You know you would. You'd go because they're children, and they're frightened, and you promised. That's the whole of you. That's what you are." He was quiet a moment. "I'd not want you any other way. Even if it means you're days off and I'm here on this step with Grenn."
+
+"And Ser Alliser—"
+
+"Ser Alliser's been trying to hurt me since the day I came," said Jon. "He's not managed yet. I'll hold." He almost smiled. "I held on the Wall stair. I held in the yard. I held under the whip. I can hold while you feed some wildling children." Then the almost-smile went away. "But come back, Aviel. Every time. Come back."
+
+"I always come back," she whispered.
+
+"I know." He put his arm round her. "I know you do."
+
+She leaned against him and looked at the candle, and did not feel better at all. She felt torn down the middle like a loaf pulled apart with two hands. But she had told him. And he had said go. And Cook always said a thing told was a thing half-carried.
+
+---
+
+**MORMONT**
+
+**((Roll, shown openly. Does Mormont send Jon with the escort to the Nightfort? d100 **86**. On 1–45 he stays at Castle Black; on 46–100 **he goes**.))**
+
+She asked him the next morning, flour on her hands, standing in front of his table the way she always did. He had known she would. He had known it since the night before, when she came round his table and put her arms round his neck. He had sat up after she left with the little black carving's mark still on his palm and thought: *she'll want to be there. Of course she will. It's the girl's whole nature. And I'll have to say yes, because nobody else at the Wall speaks the free folk's tongue, and the free folk will trust nobody else to tell them they're safe.*
+
+"Yes," he said, before she had finished asking. "You'll go. Benjen will lead it. Twenty of his rangers, and Othell's builders to see the old gate's sound, and stewards for the stores. You'll leave a week before the new moon." He looked at her. "And you'll do what you're good at. Feed them. Tell them in their own tongue that the crows won't eat them. Keep them alive."
+
+She went pink with gladness. Then he watched the gladness go out of her face, slowly, as she thought of the other thing.
+
+He had thought of it too. All night.
+
+He had thought of Thorne, standing in the yard yesterday when the news of Morrec went round, with his lean face perfectly still and his hands behind his back, and every man in the yard looking at him sidelong and then away. He had thought of what Thorne would do with a month of the bastard in his practice yard and the girl days away, and Benjen's rangers gone with her, and nothing in the yard to stand between them but Grenn and a fat boy from Horn Hill. He had thought of the sound the boy's sword had made going into Morrec's arm.
+
+He had thought, too, of what he had told the boy in the door of this very solar a fortnight ago. *You'll learn to watch her ride out of the tunnel without you.* He had meant it. He still meant it. A man who could not bear to watch her go would never keep his oath in the grove, and Jeor Mormont would not have an oathbreaker of Ned Stark's blood on his conscience.
+
+But there was a time for lessons, and a time for sense. And a Lord Commander who sent a sworn brother's nephew back into Alliser Thorne's yard alone for a month, after this, was not teaching him anything. He was only waiting for the next shed.
+
+"And the bastard goes with you," said Jeor.
+
+She stared at him.
+
+"Not for your sake," said Jeor gruffly, before she could say anything. "For mine. I'll want a steady man at the Nightfort who isn't a ranger, to keep the tallies and the stores and count the children in. Somebody who can read and write and hold his tongue, and doesn't spit when he sees a wildling. I've a fat boy who can read, and he'd faint at the first spear." He scowled. "And I'll not leave Snow in Thorne's yard for a month with you and Benjen both gone. I've had one man cut open in my castle this moon. I'll not have a second. He goes as Benjen's steward. He'll keep the tallies and swing an axe when the builders need one, and he'll not set foot north of that gate." He looked at her hard. "And he'll come home when you do, and go back to Thorne's yard, and learn to be a brother. And when I judge him fit, he'll kneel in the grove. Do you understand me, girl?"
+
+"Yes, my lord," she whispered.
+
+She did not come round the table this time. He was almost sorry. She stood there with her floury hands folded and her eyes shining, and then she said *thank you, my lord*, very small, and fled.
+
+Jeor sat back in his chair. His raven looked at him.
+
+"Don't," said Jeor.
+
+"*Corn,*" said the raven.
+
+---
+
+**JON**
+
+He heard it in the practice yard, from Benjen. His uncle came across the frozen mud at the noon break with his hood down and his long face doing nothing at all, and stopped in front of him at the rail.
+
+"You're mine for a moon," said Uncle Benjen. "The Old Bear's orders. Steward to the Nightfort party. Tallies and stores and an axe. You'll not go north of the gate." He paused. "She asked to go. He said yes. Then he said you'd go too."
+
+Jon stood at the rail of the practice yard with his half-helm in his hands and stared at him.
+
+"Why?" he said at last.
+
+"He said, so he'd not have a second man cut open in his castle this moon." Uncle Benjen almost smiled. "I think that was the half of it."
+
+"And the other half?"
+
+His uncle looked at him a long moment.
+
+"The other half," said Uncle Benjen, "you'll have to ask him yourself. When you're a brother. If he'll tell you then."
+
+Across the yard, Ser Alliser had heard. Jon did not need to look to know it. He could feel it, the way you feel the cold come off the Wall at dusk. Ser Alliser was standing by the armoury door with his hands behind his back, and his face did not move at all. Then he turned and went into the armoury and shut the door behind him.
+
+Jon put his half-helm back on, and went back into the yard, and took the beating Ser Alliser's men gave him that afternoon without feeling a single blow.
+
+---
+
+**THORNE**
+
+He wrote the letter that night by a single candle in his cell in the armoury tower, with the shutters closed.
+
+He wrote it slowly, with care, the way he had been taught to write by the septon at his father's keep, a long time ago, before the Rebellion and the Trident and the sack. A knight's hand. He had not written a letter in fifteen years. There had been nobody to write to.
+
+He did not write to the Old Bear's master. Nor the Hand, who was the bastard's father. Nor the King, who was a drunken fool and had been one at the Trident, and was besotted with the cook besides; it was in his letters, Clydas said; the whole castle knew.
+
+He wrote to the one man in King's Landing who would understand exactly what he was being told.
+
+*My lord,* he wrote.
+
+*The Lord Commander of the Night's Watch means to open the Wall to the wildlings. He has said so before witnesses, at the urging of a woman who came out of the wolfswood last summer with no name, no house and no past, who speaks the tongue of the Others and answers them in it, and whom the Others let walk away alive where they have let no man walk away in eight thousand years. She has the King's ear. She has the Hand's protection. She has the Lord Commander's. She is drawing the free folk south, a score at a time, through a gate that has been shut two hundred years.*
+
+*I do not say what she is. A knight does not deal in rumour. I say only what I have seen, and what any man at Castle Black will tell you, if you ask him in the right place.*
+
+*I thought you would wish to know, my lord. Before the realm does.*
+
+He signed it with his name and his old title, the one he had borne before the black: *Ser Alliser Thorne, once of the King's household.* He did not write which king. Then he sealed it with plain wax and no device.
+
+It would not go by raven. The Old Bear's ravens went where the Old Bear sent them. It would go south with the next supply wagon, in the saddlebag of a carter from Mole's Town who owed Ser Alliser a favour and could not read. It would take a moon to reach King's Landing, perhaps two. There was no hurry.
+
+He was a patient man.
+
+He blew out the candle, and sat in the dark for a long time, and listened to the wind come down off the Wall.
+
+**GM — part 2, continuation after a Stop hook (player review required; may be technical text, not narration):**
+
+((OOC: Committed and pushed.))
+
+<!-- /exchange 0148 -->
+
+<!-- session resumed at 2026-12-03T14:08:49Z | marker-id: resume:267494ed-d999-4930-81fb-856f3bbe3eed | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
