@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0156, 2026-12-03T17:52:25Z
+- **Last checkpoint:** Exchange 0157, 2026-12-03T18:08:18Z
 - **Gaps:** none
 
 ---
@@ -454,6 +454,149 @@ Over her shoulder, Aurael's amber eyes found Jon's in the moonlight.
 <!-- /exchange 0156 -->
 
 <!-- session resumed at 2026-12-03T17:51:55Z | marker-id: resume:0dfd31ee-e611-49f5-a5e5-7b5ae462c95c | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0157
+<!-- exchange: 157 | id: e846600e-36f1-46cd-a9da-b523e18c0244 | kind: transcribed | label: unverified | sha256: a8fcf4850d691b60aa12a12ca3ce8ca540b041ab5136f947e662f10f56475bbe | time: 2026-12-03T17:53:48Z -->
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**((Rolls, shown openly.**
+- **Nineteen days at Castle Black (busy, plans in motion):** d100 56 vs 90%. **Something happens.** Which, d6 = 3: **the dead test the Wall.** When: **day 127**. How many: **thirteen.** Her lesson heeded in time: d20 19 vs DC 10, **yes**. The Watch burns them from the top: d100 3. **No brother hurt.**
+- **The ride west to the Nightfort:** d100 68 vs 80%. **Something happens.** Which, d4 = 1: **a storm.** Delay: d4 = **4 days**. They leave day 143 and reach the Nightfort on **day 151**, a day after the new moon.**)**
+
+---
+
+**JON**
+
+The horn came at the black bottom of the night, five days after the ki-rin brought Mance Rayder's answer back over the Wall. Two long blasts. Then three.
+
+*Wildlings.* Then: *the enemy.*
+
+Jon was on the top. It was his night on the Wall, the cold coming off the ice through his boots, the wind in his face, and the haunted forest below him black and silent as it always was. He had been looking at it without seeing it, thinking of her, the way he always did on the Wall at night. Then Pate at the next watchfire went rigid and pointed down, and blew.
+
+There were men at the foot of the Wall.
+
+Not men. Jon saw that at once, even from seven hundred feet up, even in the dark. They came out of the trees on the far side of the cleared ground and walked across the snow toward the north gate, not fast, not slow. A long ragged line, a dozen or more. Their eyes were blue. He could see the eyes. Small and bright and cold, like the Ice Dragon's eye, a dozen pairs of them moving across the white ground in the dark. They came to the iron gate at the mouth of the tunnel and began to beat on it.
+
+He heard it, faintly, all the way up: a sound like fists on a door. Then like something worse than fists.
+
+"*Oil,*" somebody was shouting. Not Jon. Hake, running along the top of the Wall from the stair with his hood off. "*Oil and fire! Above the gate! Same as the girl said! Don't go down! Never go down!*"
+
+And they were ready. That was the thing Jon would think about, afterward, on the long ride west. They were ready. Because every week for six weeks she had stood on a mounting block in the yard with Uncle Benjen at her elbow and told them, plainly, step by step, the way a cook tells her scullions how to gut a fish. *They don't tire. They don't feel. Fire is best. From above. Never go down among them.* And because the Old Bear had listened, and had Othell's builders swing two great iron cauldrons out on the winch arms above the north gate, and keep them full of lamp oil, and keep a brazier burning beside each one day and night, and had laughed at himself for doing it.
+
+Nobody laughed now.
+
+The cauldrons went over. The oil went down the face of the Wall in two long black glistening sheets onto the dead at the gate. Then the burning arrows went down after it, a dozen, two dozen, from every bow on the walk. The foot of the Wall went up in a sheet of orange fire that lit the ice blue and white and gold for a hundred feet up its face, and turned the night to day.
+
+The dead did not scream. They burned, and kept beating on the gate, and burned, and fell. One by one. Jon watched them fall. He counted. Thirteen.
+
+Somebody was beside him on the walk. He knew without looking.
+
+She stood at the edge of the Wall in her grey cloak with her hair loose in the wind and the firelight from below on her face, and her hands pressed together in front of her. She was not looking at the dead. She was looking at the brothers along the walk, the ones with the bows and the ones at the cauldrons, the ones who had laughed at the cauldrons a week ago. She looked at each of them. As if she were counting them too. To be sure they were all still there.
+
+Behind her, lying on the top of the Wall in the wind with its horn pointed at the burning gate, was the ki-rin. Its great golden body was tense as a drawn bow. Its amber eyes burned in the firelight.
+
+"*Let me go down,*" it was saying. Not out loud. Jon heard it in his head; he did not know if anyone else did. "*Child. Let me go down. I could end them.*"
+
+"No," said Aviel. Quietly. Firmly. "No, Aurael. They're doing it. Look. They know how." She did not take her eyes off the brothers. "They don't need us. That's the whole point."
+
+The ki-rin was still for a long moment. Then, slowly, it laid its great head down on its forelegs, and the tension went out of it. It did not say anything else.
+
+When the last of the dead had stopped moving at the foot of the gate, and the fire had burned down to a red glow on the ice, nobody on the Wall said anything for a long time. Then old Dywen, at the far cauldron, with his wooden teeth clacking in the cold, said loudly to nobody: "*Well.* Never go down among them, she said. Damned if I will."
+
+Somebody laughed. Then somebody else. And then a young builder Jon did not know, one of Othell's, standing by the near cauldron with his face black with smoke, turned round on the walk and looked straight at her. He did not say anything. He just put his hand flat on his chest, over his heart, the way Jon had seen her do. And held it there.
+
+She went scarlet, and looked at her feet.
+
+---
+
+**THORNE**
+
+Ser Alliser Thorne had been on the walk too, at the far end, by the stair. He had come up at the first horn with his sword drawn. He stood there through all of it, watching the oil go down and the fire go up and the dead burn and fall, and did not draw his bow.
+
+He had thought, when the horn blew, that it was the beginning of the end. *The dead at the Wall. Within a week of the golden creature. Within a week of the Old Bear opening the Nightfort to wildlings.* He had thought, with a cold clean satisfaction: *there. Let them see now what she's brought on them.*
+
+And then he had watched the Watch burn them all. Thirteen of the dead, by the girl's method, from the girl's cauldrons, on the girl's word, without a single brother hurt. He had watched the builder put his hand on his heart and look at her.
+
+Ser Alliser stood at the top of the stair in the cold and the smoke and understood that something had changed tonight. Not for the Watch; for him. He had lost the yard. He did not know when. He thought perhaps it had been the morning the golden creature came walking up the Wall out of the snow, and he had stood in the door of the armoury and felt his own hands shake. Or perhaps it had been long before that. The morning the bastard stood at the foot of the Old Bear's steps and took twenty lashes without making a sound.
+
+He went down the stair alone, and did not look back at her.
+
+His letter had been gone south a fortnight.
+
+---
+
+**BENJEN**
+
+They left for the Nightfort on the twenty-third morning of the twelfth moon, a week before the new moon: twenty rangers, a dozen of Othell's builders with picks and bars, six stewards with the stores and the tallies, Jon Snow on a garron at Benjen's side with a wax tablet and a stylus in his saddlebag, and the girl. And the ki-rin overhead, a long gold shape riding the wind a hundred feet above the column, so that every man in the column kept looking up at it and stumbling.
+
+Grenn was at the gate to see them off, and Pyp, and the fat Tarly boy, who wept. The Old Bear stood on his steps with his raven. Thorne was not in the yard at all.
+
+It was four days' ride west to the Nightfort, along the inside of the Wall, past Queensgate and Deep Lake. They made the first two in good time. On the third morning, at Deep Lake, the sky in the north went the colour of a bruise, and the wind dropped to nothing. Old Dywen, who had come with them because nobody could make him stay behind, sniffed the air and said *ah,* in a voice Benjen had heard from him three times in fourteen years.
+
+The storm came down at noon.
+
+Benjen had seen bad storms at the Wall. He had never seen one like this. The snow came sideways off the top of the Wall like something poured out of a sack, so thick a man could not see his own hand in front of his face. The wind screamed along the foot of the ice so loud men had to shout into each other's ears. They got the garrons into the ruined stables at Deep Lake, and the men into the one tower that still had a roof, and there they stayed. Four days. Four days, with the wind screaming and the snow piling up to the lower windows, and the stores going down, and the new moon coming.
+
+The girl did not sleep. Benjen watched her not sleep. She sat by the one window of the tower with her hands knotted in her lap, looking out at the white nothing, and when anyone spoke to her she smiled at them and said she was all right, and went back to looking.
+
+On the second night of the storm she came to him by the fire.
+
+"Uncle Benjen," she said. "They'll be there. The twenty. At the new moon. On the other side of the Wall, at the Nightfort gate. Mothers with babies. And old people." Her voice shook. "In this. And we won't. We'll be here."
+
+"They'll be in the same storm, girl," said Benjen gently. "They'll be held up too. They'll shelter. Free folk know storms better than we do."
+
+"And if they don't? If they're there, at the gate, in the snow, waiting, and nobody comes?" She looked at him. "Mance said the forest is full of the dead. Under the snow. Waiting."
+
+Benjen did not have an answer.
+
+Behind her, in the shadows of the tower, where the ki-rin lay curled round the hearth like an enormous golden hound with its horn resting on its forelegs, he saw a pair of amber eyes open.
+
+"*I'll go,*" said Aurael.
+
+The girl turned round.
+
+"*I'll go over the Wall,*" said the ki-rin. Out loud, so all of them heard; every ranger by the fire lifted his head. "*Now. Tonight. Through the storm. I'll find them, and tell them to wait, and tell them you're coming. And come back and tell you they're safe.*" A pause. "*I don't want to leave you. You know I don't. But I'll go, if you ask me.*"
+
+The girl looked at the ki-rin for a long moment.
+
+"Will you be all right?" she whispered. "In the storm? Alone?"
+
+"*I've flown through worse,*" said Aurael. "*In other skies.*"
+
+The girl went to her and put her arms round her neck. Benjen did not hear what she said. Then the ki-rin rose, and went to the tower door, and the wind came screaming in white when Lark dragged it open. It went out into the storm and up, and the white took it before it had cleared the door.
+
+It came back at dawn, white with snow to the eyes, and lay down by the hearth, and steamed.
+
+"*They're there,*" said Aurael. "*At the gate. Twenty-two. They've dug into the snow against the foot of the Wall, under the old gate arch, and built a fire. The children are in the middle, with the mothers round them. They're cold. They're frightened. But they're alive.*" Its amber eyes found the girl's. "*I told them. I told them you're coming. In the Common Tongue and in their own way. They know.*"
+
+The girl sat down very suddenly on the floor of the tower.
+
+"*Child,*" said Aurael softly. "*There's something else.*" The great head turned toward the north wall of the tower, as though it could see through the stone and the ice and the storm to the other side. "*In the trees. Beyond the clearing. I felt it. While I was there.*" It was quiet a moment. "*Something's watching them.*"
+
+---
+
+The storm broke on the fourth night. They rode west at first light over snow up to the garrons' bellies, and came to the Nightfort at dusk on the day after the new moon.
+
+It was the biggest castle on the Wall, and the oldest, and the deadest. Benjen had been there once before, as a young man. It was as he remembered it: a great broken ruin of black stone sprawled along the foot of the Wall, towers fallen in, roofs gone, courtyards choked with snow, the great keep standing roofless against the grey sky like a skull. Nobody had lived there for two hundred years. The Watch told stories about it. Benjen had heard all of them, and never quite believed any.
+
+The gate in the Wall was where the maps said it would be, at the back of the great yard: a black arch in the ice, wide enough for a wagon, filled from top to bottom with stone and ice and rubble, the way the last Lord Commander of the Nightfort had sealed it two hundred years ago when he marched his men away.
+
+On the other side of that, Benjen thought, twenty-two free folk were waiting in the snow.
+
+Othell's builders were already at it with their picks before Benjen had got down off his garron.
+
+The girl stood in the snow in the great dead yard with her hands pressed together and her face turned toward the sealed gate. Jon Snow stood beside her. The ki-rin stood behind them both, huge and gold and very still in the dusk, with its amber eyes on the black arch in the Wall.
+
+"*Hurry,*" said Aurael softly. Benjen did not know whether to the builders, or the night, or the thing in the trees on the other side. "*Hurry.*"
+
+<!-- /exchange 0157 -->
+
+<!-- session resumed at 2026-12-03T18:08:04Z | marker-id: resume:aa1b0a10-7c4e-47d8-9276-ff0ccb630493 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
