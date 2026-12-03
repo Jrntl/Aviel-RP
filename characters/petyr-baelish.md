@@ -6,7 +6,7 @@
 - **Age:** canon (aged-up convention: adult)
 - **Status:** Alive
 - **Current location:** King's Landing
-- **First appeared:** Chapter 008 (POV, exch. 0161; named in 0159)
+- **First appeared:** Chapter 008 (POV, exch. 0162; named in 0159)
 - **Last appeared:** Chapter 008
 
 ## Appearance
@@ -34,11 +34,11 @@ Light, amused, courteous to the point of insult; "my lord"; answers questions wi
 | Kind | What | How / when | Loop |
 |------|------|-----------|------|
 | Knows | Robert read the cook's letter at supper and spoke of Lyanna (day 100); Mormont's letters (the dead; the crossings at her asking); the Sarro affair as the court tells it | Council and court, days 66–128 | 2 |
-| Suspects | The Queen had Robert's cup seen to at the boar feast (night 152) | Watched Lancel and the Queen at the feast, ch. 008, exch. 0161 | 2 |
-| Knows | Ned did not ask him for the gold cloaks; he went to Slynt directly (day 153); Slynt came to him that night | Ch. 008, exch. 0161 | 2 |
+| Suspects | The Queen had Robert's cup seen to at the boar feast (night 152) | Watched Lancel and the Queen at the feast, ch. 008, exch. 0162 | 2 |
+| Knows | Ned did not ask him for the gold cloaks; he went to Slynt directly (day 153); Slynt came to him that night | Ch. 008, exch. 0162 | 2 |
 
 ## History in Campaign
 
 | Chapter | Event | Exchange |
 |---------|-------|----------|
-| 008 | Took Ned to Chataya's on the trail of Robert's bastards and told him to trust no one in the city, himself included (off-page, before day 145, recalled). Sold Ned through Slynt for Harrenhal; held his knife at Ned's throat in the throne room (day 154) | 0161 |
+| 008 | Took Ned to Chataya's on the trail of Robert's bastards and told him to trust no one in the city, himself included (off-page, before day 145, recalled). Sold Ned through Slynt for Harrenhal; held his knife at Ned's throat in the throne room (day 154) | 0162 |

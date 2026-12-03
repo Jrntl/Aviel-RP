@@ -5,7 +5,7 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0161, 2026-12-03T19:57:10Z
+**Last checkpoint:** Exchange 0162, 2026-12-03T19:57:10Z
 **Last saved exchange:** 161
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
@@ -71,7 +71,7 @@
 - Gap closed (GM, off-screen): the council where Robert orders Daenerys killed and Ned resigns (AGOT Eddard VIII) was never tracked; recorded about day 132 with Ned reconciled and still Hand (secrets, canon clock).
 - **Records due before the next narration:** knowledge rows for 0157–0159 (the dead at the Wall day 127; departure day 143; the storm; Aurael's flight; the Nightfort crossing day 151 with 22 free folk incl. old Harl, Dormund son of Tormund, Lida and Morning; the watcher leaving; her 'What do you want?'), timeline to day 151, and the year turn to 299 AC.
 
-**Interlude (exch. 0159, 0161; player's request: the canon characters, not Aviel):** omniscient segments, player-only knowledge. 0161 (Littlefinger and others), rolls shown: Robert dies on the hunt 89 vs 85% (no; he kills the boar, d6 3; one more day, d4 1); Cersei strikes again before Ned can speak (14); sweetsleep in his cup at the boar feast kills him in his sleep night 152–153 (15 vs 55%); Sansa does not tell the Queen (88 vs 80%); Ned goes to Slynt, not Littlefinger (80); Ned taken alive and unhurt (42); Jory killed (69 vs 70%); Arya escapes (5 vs 80%). Aviel's own day stays 151 at the Nightfort; the realm is at day 154. Divergences for `world/canon.md` at chapter end: Robert's death altered (no boar wound, no will); Ned unhurt, arrested via Slynt; Jory dies in the throne room; Sansa did not betray her father. The year label (day 151 would be the turn of the year under 30-day moons, while canon puts Robert's death in 298 AC) to raise at chapter end.
+**Interlude (exch. 0159, 0162; player's request: the canon characters, not Aviel):** omniscient segments, player-only knowledge. 0162 (Littlefinger and others), rolls shown: Robert dies on the hunt 89 vs 85% (no; he kills the boar, d6 3; one more day, d4 1); Cersei strikes again before Ned can speak (14); sweetsleep in his cup at the boar feast kills him in his sleep night 152–153 (15 vs 55%); Sansa does not tell the Queen (88 vs 80%); Ned goes to Slynt, not Littlefinger (80); Ned taken alive and unhurt (42); Jory killed (69 vs 70%); Arya escapes (5 vs 80%). Aviel's own day stays 151 at the Nightfort; the realm is at day 154. Divergences for `world/canon.md` at chapter end: Robert's death altered (no boar wound, no will); Ned unhurt, arrested via Slynt; Jory dies in the throne room; Sansa did not betray her father. The year label (day 151 would be the turn of the year under 30-day moons, while canon puts Robert's death in 298 AC) to raise at chapter end.
 
 **Day 122 dawn:** she cast *find steed* (a 2nd-level slot): Aurael, a ki-rin, came; flew over the Wall into the yard; Mormont lowered his axe; some knelt; Thorne afraid. Invented: Pate, a builder on the Wall.
 
