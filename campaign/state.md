@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0169, 2026-12-03T21:55:46Z
-**Last saved exchange:** 169
+**Last checkpoint:** Exchange 0170, 2026-12-03T22:01:15Z
+**Last saved exchange:** 170
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -105,6 +105,8 @@
 **Her promise to Mance (day 115):** to ask the Lord Commander, properly and as many times as it takes, to let the free folk through — the children, the old and the mothers first. Possession: Mance's mother's carving (a woman with a horn at her lips), a token of safe passage. Mance's request: ask the cold what it wants.
 
 **Rolls (exch. 0146), shown in the narration:** ride home days 116–119: d100 35 vs 80% → event, d4 3 → straggling dead. Castle Black while she was gone: d100 49 vs 80% → event, d6 2 → Morrec deserted (night 113, north over the Wall by rope with one door-end man, Brannet, and the sweetsleep). The dead on the road (day 117, by day, seen in time d20 16): four — Morrec, Brannet and two free folk. Round 1 (her AC 18; rangers AC 13): #1 at her 15, miss; #2 at Lark 21, hit 6; #3 at Garth 21, hit 3; #4 at Lark 13, miss; fire d100 92 (needs ≤75), fails. Round 2: #2 at Lark 21, hit 4 (Lark 3/13); #3 at Garth 10, miss; #1 at her 10, miss; #4 at Othor 6, miss; her sword 8 miss, then 25 hit for 31: #2 (Morrec) destroyed; fire 86, fails. Round 3: #1 at her 9, miss; #3 at Garth 20, hit 5 (Garth 7/15); #4 at Othor 9, miss; fire 64, the rest burn. She healed Lark and Garth with Lay on Hands. On Morrec's body: an oilcloth twist of sweetsleep. Her plea to Mormont (day 119, with Emissary of Peace): Persuasion d20 12 + 7 + 5 = 24 → he takes the first children through now, a few at a time, while he writes south; Thorne not present (d100 71 vs 60%).
+
+**OOC 0170:** the player asked for reader predictions on the south option (the Wall without them, Jon in Robb's war, the Red Wedding, her weight in the war, her deaths). Given as possibilities from causes, not commitments; no GM-only specifics disclosed.
 
 **Player steering (OOC exch. 0169), standing:** if Jon leaves the Wall she goes with him, for certain, whatever he says or does. She loves him; she has never loved before; her love is pure and loyal; she would die for him without hesitation.
 

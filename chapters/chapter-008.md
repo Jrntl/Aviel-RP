@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0169, 2026-12-03T21:55:46Z
+- **Last checkpoint:** Exchange 0170, 2026-12-03T22:01:15Z
 - **Gaps:** none
 
 ---
@@ -2027,6 +2027,27 @@ You can pick one, have me roll with these odds, or change the odds if you think 
 So you can pick a route and a framing, have me roll among the routes, or leave it to Jon. If I roll the route, I'd weight it by his character: 3 and 4 likeliest, since he puts her safety first; 6 less likely; and 1 least likely, since it's the least like him.))
 
 <!-- /exchange 0169 -->
+
+#### Exchange 0170
+<!-- exchange: 170 | id: d2f34cff-c4e7-4169-bfeb-8a15d9a53086 | kind: transcribed | label: captured | sha256: 64d5e778e0bf9394d64293246c43d3ff9ccb7fa49e1d0c18008423b3eeff3b39 | time: 2026-12-03T21:55:56Z -->
+
+**Player:**
+
+> Nah, she would go for sure. She loves this man and she has never loved before, and her type of love is the most pure and loyal one. She would die for him without hesitation
+
+**GM:**
+
+((OOC: Noted, and I've recorded it as a standing rule: if Jon leaves the Wall, she goes with him, whatever he says or does. That means none of the options I listed would keep her behind. It also lines up with what she already told him on the Wall.
+
+That reduces going south to two questions:
+- **How he goes.** He can take her openly, or ride off and have her catch up on Aurael. Either way she ends up at his side. The second way just costs a hard scene first.
+- **The framing.** Whether he goes as the Old Bear's envoy, or with a promise to come back before the year is out. That affects whether the road leads back north.
+
+Jon knows she'd follow; she said so on the Wall. So for him, going south means taking her into the war and within the Queen's reach. That was already in my odds (Robb 40, the Wall 35, Winterfell 25), so they stand. Whichever way he goes, she goes too.
+
+Do you want Jon to go south, or shall I roll with those odds?))
+
+<!-- /exchange 0170 -->
 
 ---
 
