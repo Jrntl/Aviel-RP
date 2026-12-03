@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0146, 2026-12-03T13:32:39Z
+- **Last checkpoint:** Exchange 0147, 2026-12-03T13:41:13Z
 - **Gaps:** none
 
 ---
@@ -2131,6 +2131,30 @@ Jeor Mormont sat very still in his chair with a cook's arms round his neck and h
 <!-- /exchange 0146 -->
 
 <!-- session resumed at 2026-12-03T13:32:17Z | marker-id: resume:4f64801e-7962-486b-9538-3ddd66925585 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0147
+<!-- exchange: 147 | id: a614e4bc-0263-4e29-8c3f-df6268266515 | kind: ooc | label: captured | sha256: 30c50d7ff486fa193ff1ca6f47e915e1ea4e45cb868e927580e62592e86b15f0 | time: 2026-12-03T13:32:57Z -->
+
+**Player:**
+
+> ((She would want to be among the children and the woman to help out. That is very much like her. But that would also mean leaving Jon at Castle Black. Conflicting))
+
+**GM:**
+
+((OOC: Agreed, that's very much her. A crowd of frightened free folk children coming through a dead castle in winter, with nobody to feed them or hold their hands, is exactly where she'd want to be. And it pulls her away from Jon. I've recorded it as steering, and I'll write the conflict from inside her: the pull of the children, the pull of Jon, and no clean answer.
+
+**First, a slip of mine to fix.** I had Mormont put the Nightfort "a day's ride east." In the books it lies **west** of Castle Black, past Queensgate and Deep Lake, and it's several days' ride, not one. I've logged it as a correction. So the distance is real: she couldn't be at the crossings and back on her step the same night.
+
+**How it can go, as I see it:**
+- **She asks to go.** She'd do it straight out, the way she does everything: to Mormont, and to Jon on the step first. Each crossing is a score at the new moon, so she might be away for days at a time, then come back between crossings.
+- **Whether Jon goes too isn't hers to decide.** He's a recruit under Thorne, and he's due to take his vows within the year. Mormont might want a steward or a sword at the Nightfort and choose him, for good reasons or as a test. He might keep Jon at Castle Black precisely to see whether the two of them can bear being apart, the way he said: "you'll learn to watch her ride out without you." Mormont has to weigh it, so I'd roll it.
+- **The conflict still holds either way.** Every time she leaves, she leaves him with Thorne, who has just lost his man and will be angrier for it. She's promised you, in effect, never to let harm come to Jon.
+
+Say **Continue** and I'll write her deciding, Jon's side of it, and Mormont's answer, with the roll shown.))
+
+<!-- /exchange 0147 -->
+
+<!-- session resumed at 2026-12-03T13:40:44Z | marker-id: resume:ed7861fb-42be-4fc7-a564-530f16eb6307 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
