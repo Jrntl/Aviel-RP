@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0162, 2026-12-03T20:28:52Z
+- **Last checkpoint:** Exchange 0163, 2026-12-03T21:03:32Z
 - **Gaps:** none
 
 ---
@@ -1216,6 +1216,309 @@ Tyrion Lannister sat alone in the dark and found he had no stomach for wine. Tha
 <!-- /exchange 0162 -->
 
 <!-- session resumed at 2026-12-03T20:28:41Z | marker-id: resume:43e058a6-f550-4850-ad72-3e7b7babc3ba | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0163
+<!-- exchange: 163 | id: c9d8a244-20b2-4a4a-a319-3accca3731bb | kind: transcribed | label: captured | sha256: f6599b8a72e0c8d5295a92e1fa3e83f8e380aa3b1df22376e1343df8415657a1 | time: 2026-12-03T20:35:32Z -->
+
+**Player:**
+
+> Focus on Jon's POV mostly gor now on until said otherwise.
+>
+> Continue
+
+**GM:**
+
+((Rolls, shown openly:
+
+**The ride east to Castle Black** (four days, inside the Wall)
+- Does something happen? d100 27 vs 50%. **Yes.** What, d4 4: **a rider with news.** On which day of the ride, d4 4: **the last day.**
+
+**At Castle Black**
+- Thorne taunts Jon when the news comes: d100 91 vs 45%. **No.** (I rolled Jon's restraint in advance in case Thorne did, d20 3; it isn't needed.)
+- A raven from Winterfell before day 160: d100 35 vs 50%. **Yes**, on day 159.
+- Does Robb ask Jon to come south? d100 57 vs 40%. **No.**))
+
+---
+
+**JON**
+
+The Nightfort's kitchen was the biggest room Jon had ever stood in that had a roof on it.
+
+It was half under the ground, at the foot of the great keep, a long vault of black stone with hearths along both walls big enough to roast an ox whole, six of them, and a seventh at the far end that you could have driven a wagon into. Two hundred years of cold had got into the stones. Two hundred years of snow had come down the chimneys and lay in drifts across the hearths. When Othell's men dug out the door in the grey morning and the girl walked down the steps with a torch and looked round, Jon heard her catch her breath.
+
+"*Oh,*" she said. "Oh, look at it. Look at the *ovens.*"
+
+By noon there were fires in three of the hearths. By dusk the drifts were swept out into the yard, and there was a pot of barley on every fire and bread rising under cloths on a table as long as a ship. Twenty-two free folk sat along the benches in the warm for the first time in a moon, and steamed. Lida had her sleeves pushed up and her arms floured to the elbow beside the girl at the long table. Two of the old women had taken over a hearth as though they had been born to it, and were quarrelling with each other about salt. Old Harl sat in the chimney corner of the great hearth with his feet to the fire and his eyes shut, and Jon thought he was the most content-looking man he had ever seen.
+
+Then old Dywen, sitting on an upturned bucket with a bowl, clacked his wooden teeth and said: "Course, you know whose kitchen this was."
+
+Jon did know. Every child in Winterfell knew. He shook his head at Dywen, hard. Dywen ignored him.
+
+"The Rat Cook," said Dywen, with relish. "Cook of the Nightfort, in the old days. King of the Andals come to visit, and the Rat Cook killed the king's son, and baked him in a pie with onions and bacon and mushrooms, and served him up to his father in this very hall. And the king liked the taste so well he had a second slice." He clacked. "So the gods turned the cook into a great white rat that can only eat its own young. And he's here yet, they say. Running in the walls. You hear him scratching at night."
+
+The whole kitchen had gone quiet. The free folk children were staring at Dywen with their mouths open. One of the smallest began, very quietly, to cry.
+
+The girl had stopped kneading. She was looking at Dywen with an expression of real horror.
+
+"That's *awful,*" she said. "That's the worst thing I've ever heard. A *pie.*" She looked round the great black vault, at the hearths and the ovens and the long table, as though she were seeing it differently. Then she wiped her hands on her apron, firmly. "Well. Then it needs a good cook in it now. To make up." She went over to the little one who was crying and picked her up, flour and all, and sat her on the table beside the bread. "Do you want to help me? You can press your thumb in the middle of each one. Like this. That's very important. That's so the rat knows they're not for him."
+
+The child stopped crying. Dywen clacked his teeth and said nothing more, and looked, Jon thought, a little ashamed of himself.
+
+Uncle Benjen found him afterward in the yard. The cold had come down hard with the dark, and the stars were out over the Wall.
+
+"You know what the Old Bear wants," said Benjen.
+
+Jon knew. Mormont had told him in the solar, the night before they left: the Nightfort held through the winter as the crossing place, by Benjen with ten rangers and the builders, so that the new door in the Wall could be opened from the inside at every new moon. The free folk to shelter in the old halls, on the Gift, by Robb's leave. And the chiefs' children, the hostages, to Castle Black, to the Lord Commander's own keeping, with the tally. *Every one counted, Snow. Brought to me.*
+
+"Seven," said Jon. "I take them back with ten men, and the tablet."
+
+"Day after tomorrow," said Benjen. He looked at Jon sidelong in the starlight, the way he had a way of doing. "And the girl?"
+
+Jon did not say anything.
+
+"She hasn't asked me," said Benjen. "I think she's going to ask you first."
+
+---
+
+She asked him that night, very late, in the kitchen, when the free folk were all asleep on the benches and along the warm walls, and the fires had burned down red. She came and sat beside him on the bench by the great hearth where he was mending a strap. She sat for a long time without saying anything, her hands knotted in her lap, looking at the fire. She did not look at him. She never looked at him when it was something hard.
+
+"Jon," she said. "I want to stay."
+
+He had known. He had known since the old man sat down in the snow and wept into his bowl. He went on mending the strap.
+
+"Lida doesn't have anybody," she said, all at once, very fast, as though she had been practising it and was afraid she would lose it. "And Harl's chest is bad, I can hear it when he breathes, and there's nobody here who can heal, nobody, Uncle Benjen's men don't even know how to make a poultice, and the little one with the cough, and Morning. And the next ones come at the new moon. Twenty more. And the ones after that. And I promised Mance. I promised I'd ask, and I did ask, and they're here, and if I go away now it's like—" She stopped. "It's like asking for something and then not wanting it when you get it."
+
+"I know," said Jon.
+
+"But you're going back." Her voice went small. "You're going back to Castle Black. With the children. And I won't be there. I won't be where you are." She was looking very hard at the fire. "I don't want to not be where you are. I don't think I've not been where you are since the wolfswood. Not really. Except when I went beyond the Wall, and I *hated* it." She swallowed. "I don't know which one to want. I want both. You can't want both. Can you?"
+
+Jon put down the strap.
+
+He thought of saying *come back with me.* He wanted to say it so badly that he could feel the words in his mouth. *Come back with me. Bake the bread and sit on the step and tell Grenn he's clever and let me walk you to the maester's stair. Let it be like it was.* He thought she would come if he said it. That was the thing. He thought she would get up off the bench and pack her bag and leave the old man and the baby and the twenty-two and come, because he had asked her. And she would never say she minded, and she would mind every day of her life.
+
+"Stay," said Jon.
+
+She turned and looked at him.
+
+"Stay," he said again. His voice came out rougher than he meant it. "They need you. Uncle Benjen needs you. He'll never say so. And somebody has to keep Dywen from telling the children about the Rat Cook every night till they all go mad." He made himself smile. "The Old Bear will send me back at the new moon. With the next supplies. I'll ask him."
+
+"Ask him nicely," she whispered. "It works."
+
+"I'll ask him nicely."
+
+She looked at him a long moment, in the red light. Then she put her head down on his shoulder, the way she had on the tower bench the day she came home from the haunted forest, and stayed there.
+
+"Will you look after them?" she said, after a while, into his cloak. "The seven. At Castle Black. Dormund pretends he's not frightened. He's very frightened. And the little Hornfoot girl won't wear boots, she says her feet are too proud. And Ser Alliser—" She stopped. She did not know how to say what she meant about Ser Alliser; Jon could feel her not knowing. "He's not very kind," she said at last. "To you. I don't want him not being kind to them."
+
+"I'll look after them," said Jon.
+
+"And yourself."
+
+"And myself."
+
+"Promise."
+
+"I promise," said Jon Snow, and she sighed against his shoulder, a long sigh, as though she had put something down. She was asleep in a quarter of an hour. He sat with her in the dark of the Rat Cook's kitchen and did not move until the fires were ashes.
+
+---
+
+They left on the third morning of the new moon, under a white sky. The seven hostages were on garrons with a ranger at each bridle. Dormund was in front, very straight, refusing to look back.
+
+She came out to the gate of the inner yard to see them off, with the little Hornfoot girl on her hip and Lida behind her with Morning. She went down the line of garrons one by one and gave each child something from her apron: a honey cake wrapped in a cloth, still warm. Dormund took his without a word and put it inside his furs. Wat, the boy archer from Gerta's band, who had met her once before in a frozen valley, took his and said gruffly, "You're not coming." It was not a question.
+
+"No," she said. "I'm staying here with your mother's people. But Jon's coming. Jon's going to look after you." She looked up at Jon on his garron. "He promised."
+
+Then she came to Jon last. She stood at his stirrup and looked up at him, and her face was doing too many things at once for him to follow any of them. She stood up on her toes and he leaned down, and she kissed him. Quickly, on the mouth, in front of twenty rangers and twelve builders and twenty-two free folk, and went scarlet to the roots of her hair, and stepped back.
+
+Somebody whooped. It was Dywen.
+
+Behind her, by the gatehouse wall, the great golden shape of the ki-rin lifted its head. Jon heard it in his head, warm and low, the way he did sometimes now. Just for him.
+
+*I'll keep her,* said Aurael. *You keep yourself.*
+
+He rode out of the Nightfort with Ghost running at his garron's flank and did not look back until the road bent along the foot of the Wall. When he did, she was still standing at the gate, very small, with the child on her hip, and one hand up.
+
+---
+
+It was four days to Castle Black. Seven children who did not trust him and did not speak the first day. Ten rangers who did not want to be nursemaids. A wolf the children could not stop looking at.
+
+On the second day the little Hornfoot girl rode up beside him on her garron, barefoot in the stirrups, and asked if Ghost would let her touch him. Ghost let her. On the third day Wat asked him how far a crow could shoot, and was scornful of the answer. On the third night Dormund came and sat beside him at the fire without being asked, and said, after a long time, to the fire: "Your father's a lord. A big one. In the south. The morning one told me."
+
+"He's Lord of Winterfell," said Jon. "And Hand of the King."
+
+"Mine's Tormund Giantsbane," said Dormund, with immense pride. "He killed a giant once. Well. Nearly." He chewed on a strip of meat. "Is yours good at fighting?"
+
+"The best in the North," said Jon. He found he was smiling. "He's in King's Landing now. With the King. My sisters are with him."
+
+Dormund considered this. "Is the King good at fighting?"
+
+"He was," said Jon. "He killed a prince with a hammer on the Trident. My father says he was the strongest man he ever saw." He thought of Robert at Winterfell, huge and red and roaring in the kitchen yard, slapping his knee and asking for more of the honey cakes. "He liked her cakes," he said. "The morning one's. He liked them better than anything."
+
+Dormund nodded seriously. That seemed to settle the King for him.
+
+On the fourth day, an hour short of Queensgate, they met the rider.
+
+He came along the road from the east at a hard gallop, a black shape in the white, throwing up snow. Jon knew him before he could see his face: Black Jack Bulwer, one of the rangers, a hard dour man with a black beard who never rode fast for anything. He reined in when he saw them so hard his garron sat back on its haunches.
+
+"Snow," he said. "Good. Saves me telling it twice." He looked at the children on their garrons, and back at Jon, and his face was strange. "I'm for the Nightfort. For your uncle. Old Bear's orders." He spat into the snow. "The King's dead."
+
+Jon heard it. He did not understand it.
+
+"A raven yesterday," said Bulwer. "From King's Landing. King Robert's dead. In his bed, they say, after a feast. His heart. The boy's king now. Joffrey." He gathered his reins. "That's all I know. That's all the letter said." He looked at Jon a moment longer. "Your father was his Hand."
+
+Then he was gone, west, toward the Nightfort and Benjen and her, a black shape getting smaller in the white.
+
+Jon sat his garron in the road with seven free folk children looking at him and could not think of anything at all. He thought of Robert in the kitchen yard at Winterfell, with his belly and his laugh and his red face, roaring *the one with the cakes!* He thought of his father, standing at Robert's shoulder as he always stood, a pace behind. Of Arya. Of Sansa, betrothed to the boy who was king now.
+
+"Is it bad?" said Dormund, beside him. "The King dead?"
+
+"I don't know," said Jon. It was the truth. He turned his garron east toward Castle Black. "Come on."
+
+---
+
+**SAM**
+
+The second raven came the night Jon got back.
+
+Sam was in the maester's tower when it came, reading to the maester by candlelight, the way he did every night. It was the *Lives of Four Kings* tonight, because the maester had asked for it. The maester could see a little now, since the girl. He could see the shapes of things across a room, and faces if they were near, and the flame of a candle. But he still liked to be read to. He said Sam's voice was restful. Nobody had ever said anything about Sam was restful before.
+
+Clydas brought the letter up from the rookery. The maester held it a hand's breadth from his eyes, the way he read now, and broke the seal. He read it slowly. Sam watched his face. It did not change. But when he had finished, he sat a long time with the letter in his lap, and did not say anything.
+
+"Samwell," he said at last. "Go and find Jon Snow, please. Bring him here."
+
+Sam found him in the old tower by the Lord Commander's, where the seven free folk children had been given a room with a fire and two brothers at the door. Jon was sitting on the floor with his back to the wall, with the littlest of them asleep across his knees and his hand on the white wolf's head. He looked up when Sam came in. His face was grey and tired from the road, and from the other news, the King's.
+
+"The maester," said Sam. "He wants you. There's— a raven came."
+
+He watched Jon understand it. He watched Jon lift the sleeping child off his knees, very carefully, and lay her down by the fire, and tuck her furs round her, and get up.
+
+In the maester's tower Jon stood by the table while the maester read it to him. Sam stood by the door and did not know whether he ought to go. Nobody told him to.
+
+*Eddard Stark, Lord of Winterfell, Hand of the King, has been taken for treason. Upon the death of King Robert he did conspire with the King's brothers to deny the throne to its rightful heir, His Grace King Joffrey, First of His Name. Lord Stark's household men, resisting the King's justice, were put to the sword. He is held in the black cells of the Red Keep, to await the King's pleasure.*
+
+There was more. Sam did not hear the rest. He was watching Jon.
+
+Jon did not say anything at all. He stood very straight by the table with his hands at his sides, and the colour went out of his face, all of it, until it was white as the wolf's. Sam had seen Jon Snow angry, and seen him proud, and seen him take twenty lashes in the yard without a sound. He had never seen him look like this. As though somebody had cut a string inside him.
+
+"His household men," said Jon. His voice was quite calm. "It says his household men. Does it say who?"
+
+"No, child," said the maester gently. "It does not."
+
+"Jory went south with him," said Jon. "Jory Cassel. He's the captain of my father's guard. He taught me to hold a sword." He was quiet. "My sisters. Does it say—"
+
+"It says nothing of your sisters."
+
+Jon nodded. He went on nodding, slowly, as though he had been told something he had expected. Then he turned and walked out of the room and down the stair, and Sam heard his boots go all the way down, and the door at the bottom, and nothing.
+
+Sam looked at the maester. The maester looked back at him, with his clouded eyes that could see a little now.
+
+"Go after him, Samwell," said the old man. "Don't speak to him. Only go."
+
+---
+
+**JON**
+
+Ser Alliser Thorne was in the yard in the morning.
+
+Jon saw him across the frozen mud, by the armoury door, as he came out of the common hall. He had known Thorne would be there. He had lain awake half the night knowing it. *Not only a bastard. A traitor's bastard.* He had heard the words in Thorne's voice so many times between midnight and dawn that he knew exactly how they would sound. He had decided, lying there, what he would do when he heard them. He was not proud of it.
+
+Thorne looked at him across the yard.
+
+He looked a long time. His face did not change. Then he turned and went into the armoury, and shut the door, and said nothing at all.
+
+Jon stood in the yard. He found that his hands were shaking, and that it was worse, somehow, than if Thorne had spoken.
+
+---
+
+He went to the foot of the maester's stair that night because he did not know where else to go. He sat down on the bottom step, in the cold, where he had sat every second night for three moons, keeping watch at the foot of a girl's stair. She was a hundred miles away at the Nightfort. There was nobody up there to keep watch for. He sat anyway.
+
+He had been there an hour when a voice called down the stair.
+
+"Jon Snow. Come up, please. My old legs will not come down."
+
+The maester was in his chair by the fire, with a blanket on his knees and the raven letter on the table beside him, folded. He did not ask Jon to sit. Jon sat anyway, on the stool where the girl used to sit to read.
+
+"You have not yet said your words," said Maester Aemon.
+
+"No, Maester."
+
+"And now your father is in a cell, and your brother will call his banners, and you are thinking that you are not yet a sworn brother of the Night's Watch. That there is no oath to hold you here. That you could take a horse and ride south and nobody could call you a deserter, because you have not deserted anything."
+
+Jon did not answer. He did not have to.
+
+"And there is the girl," said the maester. "At the Nightfort. Who is the reason you have not said your words, I think. Though you would not say so."
+
+"I'll say them," said Jon. It came out too loud. "Before the year's out. I told you."
+
+"You did." The old man was quiet a while. The fire popped. "Let me tell you a thing, Jon. I have told very few men. Lord Commander Mormont knows, and a handful of others, long dead." He turned his face toward the fire. Jon could not tell what he saw in it. "My father was Maekar, the First of his Name, King on the Iron Throne. My brother was Aegon, the Fifth of that name, whom men called the Unlikely. When my father died, they offered the crown to me. I had taken my chain already. I gave it to my brother, and came here, and said my words, and have been here since. More than seventy years."
+
+Jon stared at him.
+
+"I am Aemon Targaryen," said the maester. "When the news came north of what was done to my brother's great-grandson, and his son, and his son's children, I was an old man, and blind, and a thousand leagues away. And I was sworn. I could do nothing. I sat in this chair and did nothing, while my blood was killed." He was quiet. "Love is the bane of honour, Jon Snow. The death of duty. We are not given to choose who we love, only what we do. I chose. I have lived with it every day of my life. So will you, whatever you choose. That is the only thing I can promise you."
+
+"What should I do?" said Jon. His voice cracked on it.
+
+"I will not tell you that," said the maester. "No man can. That is why it is yours." He reached out, and his dry old hand found Jon's and pressed it. "Go and sleep, child, if you can. There will be more ravens. There always are."
+
+---
+
+There was one more raven. It came the next afternoon, from Winterfell, and it was in Robb's hand.
+
+The Old Bear had Jon into the solar to read it, with the raven on the back of his chair muttering *Snow, Snow*, and the fire high, and Mormont himself standing at the window with his back to the room so as not to watch Jon's face. Jon was grateful for it.
+
+*Jon,*
+
+*You'll have heard. Father is taken. The Queen has him in the black cells and Joffrey calls him a traitor. Sansa wrote to me, in her own hand, but they are not her words: she begs me to come to King's Landing and swear fealty to Joffrey. Of Arya, nothing. Nobody will say.*
+
+*I have called the banners. The Greatjon is here, and the Karstarks, and the Umbers. The rest are coming. We march for Moat Cailin when they have all come in, and then south.*
+
+*I won't ask you to break your words. I know you would come if I asked, and that's why I won't. The Wall needs you more than I do. Stay. Tell Uncle Benjen. I am writing to the Lord Commander as well.*
+
+*Look after her.*
+
+*Robb*
+
+Jon read it twice. Then he folded it and held it, and stood looking at the fire.
+
+*I won't ask you to break your words.* He had not said his words. Robb did not know. Robb thought he had knelt in the grove at Castle Black moons ago with the other boys and was a sworn brother of the Night's Watch, a black crow on the Wall for life. And so Robb had not asked him. Robb had written him a kind letter instead, and asked him to look after her, and gone to war without him.
+
+"Your brother writes well," said the Old Bear, at the window, without turning round. "He wrote to me as well. He wants no men from the Wall, he says. Not one. He says the Wall has its own war." He was quiet a moment. "He's right."
+
+"My lord," said Jon.
+
+"You're not sworn, Snow." Mormont turned round at last. His face was hard and old in the firelight, and his eyes were not unkind. "I know it. You know it. Half this castle knows it. A boy who's not said his words and rides off south isn't a deserter. He's only a fool. There's no law I can hang him by." He looked at Jon steadily. "I'll not chain you. I've never kept a man on the Wall in chains, and I'll not start with Eddard Stark's son."
+
+Jon did not say anything.
+
+"I'm sending a rider to your uncle at the Nightfort," said Mormont. "With your brother's letter, and the King's. Black Jack's there already with the first. Benjen should hear the rest from somebody."
+
+"Let me take it, my lord," said Jon.
+
+The Old Bear looked at him a long time.
+
+"Let me take it to him," said Jon. "He's my father's brother. And—" He stopped. He did not say *and she's there.* He did not have to. "And the hostages are settled. Grenn and Pyp can see to them. I promised I'd look after them. I'll ask Grenn to. He'll do it." He swallowed. "I'll come back, my lord. I'll come back and tell you what I mean to do. To your face. I won't ride south from the Nightfort without coming back. I swear it."
+
+"You swear it," said Mormont. "You're not sworn to anything, Snow, and you're swearing things to me." But something moved at the corner of his mouth, under the grey beard. "Go, then. Take the letters. Take the wolf. Leave at first light." He turned back to the window. "And Snow. Tell the girl the bread's not been fit to eat since she left. Tell her Hobb's sulking."
+
+"Corn," said the raven.
+
+---
+
+He rode out at dawn with the letters in his saddlebag and Ghost loping ahead in the snow, west along the foot of the Wall, under a sky as grey as iron. Grenn had been at the gate to see him off, red-eyed, and had gripped his arm and said *I'll watch them. All seven. Go on.* Sam had brought him a heel of bread and a skin of wine and not said anything at all, and that had been the right thing.
+
+Four days to the Nightfort. Three, if he pushed.
+
+He pushed.
+
+He did not know what he would say to his uncle. He did not know what he would say to her. He had been trying for a night and a day to make it into words, and it would not go. *My father is in a cell. My brother is marching. I have not said my words. And I promised you I'd look after seven children at Castle Black, and I promised the Old Bear I'd come back, and I promised Robb nothing, because he didn't ask me.*
+
+The Wall went by on his right hand, mile after mile, white and silent and enormous. Somewhere at the end of it, a girl was baking bread in the Rat Cook's kitchen for twenty-two free folk, with a ki-rin at the door. She did not know yet that the King was dead. She did not know any of it.
+
+Jon put his heels to the garron and rode on into the west.
+
+<!-- /exchange 0163 -->
+
+<!-- session resumed at 2026-12-03T21:03:10Z | marker-id: resume:254fdf4f-e037-432b-aa2c-3924343e3f54 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
