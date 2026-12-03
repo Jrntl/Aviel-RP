@@ -24,15 +24,15 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 11th moon, 15th day (campaign convention: 30-day moons)
+- **Moon / day:** 11th moon, 25th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 106
+- **Campaign day:** 115
 - **Time of day:** afternoon
 
 ## Current Location
 
 - **Region:** the North
-- **Place:** Castle Black
+- **Place:** the Fist of the First Men, beyond the Wall
 - **Immediate surroundings:** the Lord Commander's solar
 
 ## Present in Scene
@@ -74,6 +74,8 @@
 **The parley (day 106):** Mormont agreed (roll 46): the Fist of the First Men, four days north-west; Benjen and twelve rangers with her; Mance with no more than twelve; leave about day 111. Jon refused leave to go.
 
 **Rolls (exch. 0141):** preparation days 106–111: d100 91 vs 70%, nothing; the ride: d100 38 vs 80%, event: straggling dead (d4 = 3): four dead at dusk on the third day (113) while making camp; seen in time (d20 17); four grabs: three miss, one hits her for 6 (HP 39→33); her sword: hit (radiant and smite, 20 damage, one destroyed; a 1st-level slot spent), then a miss; the rangers burn the rest (d100 63 ≤ 70) with no one else hurt. One of the dead wears the black: Will, of Waymar Royce's ranging (canon prologue).
+
+**Day 115:** at the Fist with Benjen and twelve rangers; her arm bruised (HP 33/39; one 1st-level slot spent on a smite, day 113). Mance Rayder coming up the hill with Gerta and ten more. GM decision (player's leave, OOC 0142): Mance was at Winterfell for the feast (canon) and met her; details GM-only in mance-rayder.md.
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
