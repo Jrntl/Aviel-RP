@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0158, 2026-12-03T18:22:09Z
+- **Last checkpoint:** Exchange 0159, 2026-12-03T19:36:28Z
 - **Gaps:** none
 
 ---
@@ -751,6 +751,166 @@ She sat with him in the firelight, warm, and did not sleep, and listened to the 
 <!-- /exchange 0158 -->
 
 <!-- session resumed at 2026-12-03T18:21:29Z | marker-id: resume:1840e65b-956b-4d21-96d4-8d795cc919df | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0159
+<!-- exchange: 159 | id: 61de82b4-8757-44d7-ad20-33f3fdacb9f9 | kind: transcribed | label: captured | sha256: 0194eeef443634e57427ff94ff84d46d53387598947615a67f815bf8f6a3af52 | time: 2026-12-03T18:24:21Z -->
+
+**Player:**
+
+> Alright, for now, let's not focus on Aviel much and instead let's do the original ASOIAF characters and see what is going on with them as Aviel has impacted the canon events
+
+**GM:**
+
+**((Interlude, at your request: canon characters, beyond Aviel's sight. These are true omniscient segments; anything they reveal is player knowledge only. Rolls, shown openly:
+- Does Tyrion suspect Cersei has a man among the three hundred, and act on it? d100 67 vs 40%. **No.**
+- Does Varys know of that man? d100 90 vs 70%. **No.**
+- Robert hears of the free folk crossing: on 1–60 he laughs it off. d100 **20**. **He laughs it off.)**
+
+---
+
+**TYRION**
+
+He gave the King her letter on his first evening in King's Landing, in the Small Hall, at supper, because he could not think of a better way to see Robert Baratheon's face when he read it.
+
+It had been in his saddlebag for six weeks. Down the kingsroad from the Wall with Yoren, past Winterfell, where he had stopped two nights and drawn a saddle for a crippled boy who looked at him with Ned Stark's eyes and asked whether Aviel was well. Through the Neck and the Riverlands, and the long brown misery of the road south of the Trident. He had read it a dozen times. He knew it by heart, every wobbling capital. The letters had been meant for a king, and they marched down the page like a child's toy soldiers.
+
+Robert broke the seal with his thumb. He read it slowly, his lips moving. Tyrion watched him.
+
+*TO THE KING. I AM STAYING. THE WALL NEEDS MEN VERY BADLY. THERE ARE ONLY THREE FOR EVERY MILE. I COUNTED. THE DEAD MAY BE GETTING UP. PLEASE SEND LOTS OF MEN. A THOUSAND IF YOU CAN. I HOPE YOUR KNEE IS BETTER. FROM AVIEL. THE ONE WITH THE CAKES.*
+
+The King of the Seven Kingdoms put his head back and laughed until he wept.
+
+"*I hope your knee is better!*" He pounded the table. "Gods! *The one with the cakes!* Ned, Ned, look at this, look at the letters, she's done the *S* backwards—" He shoved it down the table at the Hand. "She wrote me again, you know. Through the Old Bear. Or he did, for her. Told me no, she's staying, and I'm to send the hundred anyway, and she'll make me cakes every Midwinter till I die." He wiped his eyes. "And this one's older! This one she wrote before! *I hope your knee is better.* She remembered my knee." He was laughing and something else at the same time. "Seven hells. The last person who asked after my knee was Lyanna."
+
+The table went quiet at that. Ned Stark looked at his plate.
+
+At the King's right hand, Cersei smiled.
+
+Tyrion knew that smile. He had known it all his life. It was the smile she had worn the day their mother died bearing him. He drank his wine, and watched her wear it, and thought: *she's still alive, then. The cook. Up there at the end of the world, behind the Old Bear and the ice and the bastard. And my sweet sister still wants her dead.* Then, because he was a Lannister and a realist and very tired, he thought: *and there's nothing on earth I can do about it from here.*
+
+He was right about the first part. He did not think about the three hundred men at all. It did not occur to him. It would occur to him later, much later, and he would think about it a great deal then.
+
+---
+
+**NED**
+
+The Old Bear's letter came to the council a moon later. A wildling king, thirty thousand of them, gathering in the Frostfangs. Twenty-two wildling children and women through the Nightfort under hostage terms, at the girl's asking. *The cook asked me nicely,* Mormont had written, in his crabbed hand, *and I find I have no good argument against her.*
+
+Robert laughed again. He laughed more often than he had at Winterfell, and harder, and more of it was wine. "Wildling brats for honey cakes," he roared. "The Old Bear's gone soft at last. Ha! Let him. Let him take in the whole lot of them, if it keeps them off my roads." And Littlefinger smiled, and Renly laughed because Robert did, and Pycelle murmured about the old law and the Wall. And the matter was dropped, the way Robert dropped all matters he did not want to think about.
+
+Ned did not drop it. He took the letter back to the Tower of the Hand and read it four times by candlelight. He thought of Benjen, who had signed the first one. *The dead walk.* He thought of the Lord Commander of the Night's Watch, a hard old Bear Islander who had never in his life been soft about anything, opening a gate in the Wall to wildlings because the dead were coming behind them. He thought of a girl in his kitchens at Winterfell with flour on her hands, who had said *a thousand men for three hundred miles isn't enough.*
+
+He wrote to Robb that night. *Do not oppose the Lord Commander. Not yet. Let the children through. Watch the Gift. Write to me of everything.*
+
+He did not write the other thing. He could not put it in a letter.
+
+He had known for a fortnight. He had sat in the library of the Red Keep with Jon Arryn's book open in front of him at the page on House Baratheon, and read the colours down through the generations. Black hair, black hair, black hair. Then he had gone to the street of steel and looked at an armourer's apprentice with Robert's eyes and Robert's jaw and Robert's black hair. And to a brothel, to look at a babe at the breast with the same. And he had sat in his solar and thought of the three golden children at the King's table, and the golden knight who stood behind them, and the golden queen.
+
+*The seed is strong.*
+
+And he had thought, too, of something else. Something that had nothing to do with books or bastards. He thought of a night in Winterfell, the library tower burning, and a Myrish sellsword on the floor of his son's room, asleep under a spell from a cook's hand. And the sellsword's confession, in the black cells under the First Keep: a maid in grey silk, with a lion stitched at the cuff, and fifty golden dragons. And the maid found hanging from a beam the next morning, before Ned could ask her a single question.
+
+He had known then. He had not let himself know. He had let Robert rule that the maid acted alone, because he had no proof, and because the court was riding south in four days and he had a daughter betrothed to the Prince, and because a man did not accuse his King's wife of trying to murder a child on the word of a dead sellsword.
+
+He let himself know now.
+
+He met her in the godswood, under the heart tree, at dusk. He told her what he knew. All of it. He watched her face while he told it, and saw nothing in it, nothing at all; she had been schooled since the cradle.
+
+"And Winterfell," said Ned, at the end. "The night of the fire. A man with a knife in my son's room, who'd been told to kill my son and the girl who saved him. A maid of yours who paid him, and hanged herself before morning." He looked at her. "That was you as well."
+
+Cersei Lannister looked at him under the heart tree with her green eyes, and smiled.
+
+"You'll never prove it," she said.
+
+"No," said Ned. "I won't need to." He looked down at her. "When the King returns from his hunt, I mean to tell him the truth. All of it. Be gone by then. You and your children. Take ship for the Free Cities, or Casterly Rock, or wherever you like. Do it for their sake. I'll not have their blood on my hands."
+
+She looked at him a long moment.
+
+"You should have taken the throne for yourself," said Cersei. "It was there for the taking, when Jaime killed Aerys. Robert told me so. That was a mistake, my lord." She turned to go. Then she stopped, and looked back at him over her shoulder in the dusk, and her face was almost kind. "When you play the game of thrones, Lord Stark, you win or you die. There is no middle ground."
+
+She went away under the trees. Ned stood alone under the weirwood and looked at its carved red face, and thought, for some reason, of a girl from another world kneeling in the weeds at the foot of a broken tower with her hands on his son. Whatever else came, she was safe. A thousand leagues away behind the Wall and the Old Bear and his bastard son. He was glad of that, in a way he could not have explained.
+
+---
+
+**CERSEI**
+
+Robert rode out for the kingswood at dawn, roaring for his horse and his spear and his wineskin, with Renly at his side and Lancel at his stirrup with the strongwine. Cersei kissed him goodbye at the gate in the old way and watched him go, a great fat red man on a great black horse. She did not think she would see him alive again. She found she did not feel anything about it at all.
+
+She went back up to her apartments in Maegor's Holdfast and sat by the window, and thought about Ned Stark.
+
+*Be gone by then. You and your children.* The honourable fool. The great grey honourable fool. He had given her a day's grace and a ship to anywhere, as though she were a pickpocket caught in the market. She would remember it, when his head was on a spike over the gate. She would make sure he knew she remembered it.
+
+And the girl.
+
+Cersei had not stopped thinking about the girl. Not once, in four moons. Not at the feasts. Not in Robert's bed, on the rare nights he came. Not in Jaime's. The cook from the wolfswood with hair like the sky at dawn and eyes like new coin, who had looked at her in her solar at Winterfell, shyly, frankly, with no idea at all who she was looking at. *I'm sorry, Your Grace. I promised someone I'd stay. Until he goes.*
+
+*Younger and more beautiful,* Maggy had said, in her tent, with Cersei's blood on her tongue. *Who will cast you down and take all that you hold dear.*
+
+The girl had saved Ned Stark's son. The girl had refused the King's healer's post. The girl had refused the King's kitchen and the King's silk. The girl had asked the King for men, and the King had laughed and wept and sent them. The girl had a creature of gold, now, the rumour said; it had come down the kingsroad from Mole's Town in a merchant's mouth, and Cersei had laughed at it. She had a wildling king eating out of her hand, and the Old Bear opening the Wall at her word. Robert had wept over a letter with the *S* backwards. *The last person who asked after my knee was Lyanna.*
+
+Cersei sat at her window in the morning light and thought: *nobody will ever weep over a letter of mine.*
+
+Two hundred men from the black cells, and Robert's hundred, on the kingsroad north. They would be near the Neck by now, if the snow had not stopped them. And among them a man called Haggo the Weasel, a Flea Bottom knife with three murders to his name. Ser Meryn had found him in the deepest of the black cells, waiting for the rope. He had been promised a pardon, and a purse of fifty dragons, and a place in the household of the Lord of Casterly Rock when he came home. For one small thing, done quietly, on a dark night, at the end of the world.
+
+Nobody came home from the Wall. That was the beauty of it.
+
+Robert would be dead by nightfall, if Lancel did his work. Ned Stark would be in the black cells by morning. Joffrey would be king. And the cook would be at the end of the world, with a knife in the dark coming up the kingsroad toward her one slow step at a time.
+
+Cersei Lannister smiled at her window, and sent for Jaime.
+
+---
+
+**BRAN**
+
+Bran rode every day now.
+
+Tyrion Lannister had drawn the saddle on a scrap of parchment in the Great Hall, the night he stopped at Winterfell on his way south. It had a high back, and straps for his legs. Mikken had made it, grumbling, and Hodor had lifted him up into it the first time, and Bran had sat on Dancer in the yard with the straps round his useless legs and the reins in his hands, and cried. He had not cried when he woke and found his legs dead. He cried then.
+
+The letter came three days after. From her. From the Wall. A page and a half, in big wobbly letters, with *saddle* spelled three different ways. *There was a man at home in the Lower City who lost both his legs to a cart, and he had a saddle made with a back on it and straps, and he rode everywhere after. Faster than anybody. You should get one. And the snow from the top of the Wall is the most beautiful thing I have ever seen. You can see the whole world. You would like it because you like high places. You should still climb. Just differently.*
+
+He kept it under his pillow. He read it every night until the letters wore thin at the folds.
+
+Robb had a letter from the Wall too, from the Old Bear. Bran had heard the Greatjon shouting about it in the solar: *wildlings, south of the Wall, in the Gift, by the gods, the Old Bear's gone mad.* And Lord Karstark saying, cold and slow, that his grandfather had died at the hands of wildlings in the Gift, and he would not have them there again. And Robb, in a voice Bran had not heard him use before, very quiet and very like Father's: *the Lord Commander says the dead are walking. I believe him. My uncle signed it. Let the children through. We'll watch.*
+
+Bran did not care about any of that. He cared about the dreams.
+
+He dreamed every night now. Not of falling. He had stopped dreaming of falling the day he woke. He dreamed of a crow with three eyes, sitting in the branches of a tree so tall its top was lost in the dark, calling his name. And he dreamed of the light.
+
+He had dreamed of the light before, while he slept. When he was falling, falling, for so long, through the dark with nothing to hold on to, and there had been a light under him, rose and gold, so that he was not afraid. He had told Robb, and Robb had written to her.
+
+Now he dreamed of it again. But different.
+
+He dreamed of the Wall, the whole long white length of it under the stars. And at the foot of it, at a black gate in the ice in a great ruined castle he had never seen, a girl with hair like the morning. She stood in the snow with a golden creature at her back, bigger than any horse, horned, shining. She was looking out into a dark forest. And in the forest, between two pines, something pale was looking back at her.
+
+The crow in the tree turned its third eye on Bran, in the dream, and spoke.
+
+*She is a knot,* said the crow. *In the river. Do you see it? The water goes round and round her, and comes back. I have watched it come back twice. I do not know why.*
+
+Bran woke in the dark with his heart pounding, and Summer's head on his dead legs, and her letter under his pillow. He lay there a long time, listening to the wind round the tower, and did not know what any of it meant.
+
+---
+
+**DAENERYS**
+
+Daenerys Targaryen sat her silver mare at the edge of the Dothraki sea with her hand on her belly, and watched the sun go down over a thousand miles of grass.
+
+Her brother was dead. Her sun-and-stars had crowned him in the Western Market of Vaes Dothrak, with a pot of molten gold, and she had watched, and had not wept. He was no dragon, she had told herself afterward. Fire cannot kill a dragon.
+
+Her son kicked under her hand. *The stallion who mounts the world,* the old women of the dosh khaleen had called him, when she ate the stallion's heart. Rhaego, she would name him. After her other brother. The real dragon.
+
+The khalasar would leave Vaes Dothrak soon. East, Drogo said, or south; wherever the grass was. He would not cross the poison water for her brother's crown. He had not yet said he would cross it for her son's. She was learning to be patient.
+
+She looked west, where the sun had gone. Across the Dothraki sea, across the Free Cities, across the narrow sea: Westeros. The land her brother had told her stories of every night of her life. Robert the Usurper on her father's throne. A thousand leagues away.
+
+She did not know anything about a girl with hair like the morning, at the far end of that land, at the foot of a Wall of ice. Nobody had told her. Nobody in all of Essos had heard. It would be a long time yet before anyone did.
+
+The wind came over the grass and moved it like the sea. Daenerys sat her silver and watched the sky go from gold to rose to violet, and thought of dragons, and of fire, and of her son. She did not know why, that evening, the sunset made her want to weep.
+
+<!-- /exchange 0159 -->
+
+<!-- session resumed at 2026-12-03T19:30:29Z | marker-id: resume:f5f2fb95-1bb2-4af8-b1af-7fb53297b9c9 | machine restarted (boot id changed); the capture hook kept recording -->
+
+<!-- context compaction (auto) at 2026-12-03T19:32:21Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-03T19:32:21Z | later exchanges were captured by hook, not copied from context -->
 
 ---
 
