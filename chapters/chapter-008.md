@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0165, 2026-12-03T21:30:45Z
+- **Last checkpoint:** Exchange 0166, 2026-12-03T21:35:06Z
 - **Gaps:** none
 
 ---
@@ -1889,6 +1889,27 @@ There was nothing to see in the dark. Only the Gift, black and empty, and the ki
 Ghost leaned against his leg, warm and heavy. Jon put his hand down into the thick white fur and held on, there at the top of the world, and stood looking south into the dark for a long time.
 
 <!-- /exchange 0165 -->
+
+#### Exchange 0166
+<!-- exchange: 166 | id: e3d4ed2a-74d8-40fa-a678-3fc3e05030bc | kind: ooc | label: captured | sha256: bc0c4713aaad13008db733752856d6f6cc69308789da145dfe8ffa27454ecfc8 | time: 2026-12-03T21:30:57Z -->
+
+**Player:**
+
+> ((I haven't read yet. But I am looking at the rolls. I understand this is a huge decision for Jon. But he must understand that remaining undecided, at the wall, unsworn, is the worst possible option))
+
+**GM:**
+
+((OOC: Agreed, and Jon will see it that way. It also matches what the Old Bear told him in 0165: he can't stay a recruit for ever, and before the year is out he has to say what he is. While his father was alive in a cell, waiting could pass for loyalty. With Ned dead, it doesn't. It just leaves him stuck between the Wall and Robb, unable to help either. I gave the in-between option half the table because I thought he'd hold back while Ned lived. That reason is gone now, so "undecided" won't be one of the outcomes.
+
+Next turn he decides for real. These are the three options I see:
+
+1. **Swear at Castle Black.** He kneels in the grove and gives up his name and any wife, which closes the door on marrying her for good. She stays at the Nightfort and keeps her promise to Mance.
+2. **Ride south to Robb.** He joins Robb's war of vengeance. She goes with him, as she said she would, which takes her away from the free folk and the next crossing and brings her within the Lannisters' reach.
+3. **Go to Winterfell.** He leaves the Watch without going to war and becomes the Stark at Winterfell while Robb is away. Bran and Rickon are there with only Ser Rodrik, Maester Luwin and Theon. She could come too. That still means leaving the free folk, but the Nightfort would be a few weeks' ride away rather than across the realm.
+
+Do you want to choose, or shall I roll? If I roll, I'd weight it by what Jon knows and feels: 40% the Wall (the dead he has seen, Robb's "stay", Aemon's story, the Old Bear), 35% Robb (his father's head on a spike), 25% Winterfell. Either way he keeps his promise and tells the Old Bear to his face first. He also tells her himself, at the Nightfort, before anything else.))
+
+<!-- /exchange 0166 -->
 
 ---
 

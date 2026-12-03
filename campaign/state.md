@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0165, 2026-12-03T21:30:45Z
-**Last saved exchange:** 165
+**Last checkpoint:** Exchange 0166, 2026-12-03T21:35:06Z
+**Last saved exchange:** 166
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -106,7 +106,7 @@
 
 **Rolls (exch. 0146), shown in the narration:** ride home days 116–119: d100 35 vs 80% → event, d4 3 → straggling dead. Castle Black while she was gone: d100 49 vs 80% → event, d6 2 → Morrec deserted (night 113, north over the Wall by rope with one door-end man, Brannet, and the sweetsleep). The dead on the road (day 117, by day, seen in time d20 16): four — Morrec, Brannet and two free folk. Round 1 (her AC 18; rangers AC 13): #1 at her 15, miss; #2 at Lark 21, hit 6; #3 at Garth 21, hit 3; #4 at Lark 13, miss; fire d100 92 (needs ≤75), fails. Round 2: #2 at Lark 21, hit 4 (Lark 3/13); #3 at Garth 10, miss; #1 at her 10, miss; #4 at Othor 6, miss; her sword 8 miss, then 25 hit for 31: #2 (Morrec) destroyed; fire 86, fails. Round 3: #1 at her 9, miss; #3 at Garth 20, hit 5 (Garth 7/15); #4 at Othor 9, miss; fire 64, the rest burn. She healed Lark and Garth with Lay on Hands. On Morrec's body: an oilcloth twist of sweetsleep. Her plea to Mormont (day 119, with Emissary of Peace): Persuasion d20 12 + 7 + 5 = 24 → he takes the first children through now, a few at a time, while he writes south; Thorne not present (d100 71 vs 60%).
 
-**Player steering (OOC after exch. 0165), standing:** Jon must understand that staying at the Wall undecided and unsworn is the worst option; his next decision is a real one (no 'undecided' outcome). Which way: awaiting the player (choose, or roll between the decided options).
+**Player steering (OOC after exch. 0165), standing:** Jon must understand that staying at the Wall undecided and unsworn is the worst option; his next decision is a real one (no 'undecided' outcome). Player's steer (OOC after 0166): the Wall is not going anywhere; all roads may lead back north (the war with the Others still unknown, maybe avoidable); **he goes south and comes back north**. To write: Jon tells the Old Bear to his face that he goes to Robb and means to return; tells her himself at the Nightfort; she comes with him, leaving the free folk (write the conflict).
 
 **Player steering (OOC exch. 0147):** she would want to be among the children and the women at the Nightfort crossings, helping; that means leaving Jon at Castle Black — write the conflict.
 
