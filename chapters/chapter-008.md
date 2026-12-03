@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0159, 2026-12-03T19:36:28Z
+- **Last checkpoint:** Exchange 0160, 2026-12-03T19:46:41Z
 - **Gaps:** none
 
 ---
@@ -911,6 +911,55 @@ The wind came over the grass and moved it like the sea. Daenerys sat her silver 
 <!-- session resumed at 2026-12-03T19:30:29Z | marker-id: resume:f5f2fb95-1bb2-4af8-b1af-7fb53297b9c9 | machine restarted (boot id changed); the capture hook kept recording -->
 
 <!-- context compaction (auto) at 2026-12-03T19:32:21Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-03T19:32:21Z | later exchanges were captured by hook, not copied from context -->
+
+#### Exchange 0160
+<!-- exchange: 160 | id: 49adba12-8cf7-42ab-84a5-6eb945ce8fb7 | kind: ooc | label: captured | sha256: fbb24ba2573c6dc2c9c8d248f8a4fa369905a5db31f964e4deb25b67540cc98a | time: 2026-12-03T19:39:57Z -->
+
+**Player:**
+
+> ((Littlefinger cannot cause chaos by saying the dagger used on the catspaw attack belongs to Tyrion. So what is he up to then?
+>
+> There is no godswood in kings landing
+>
+> Ned would have still approached Cersei and warned her, even while knowing she tried to kill his son?
+>
+> Thisbis actually quite weird, jamie lanniester left a prisoner, and now it is as if nothing happened?))
+
+**GM:**
+
+((OOC.
+
+**1. Littlefinger.** You're right: the dagger lie can't happen here. There's no dagger, and Catelyn never came south; the records have marked that as prevented since chapter 003. His aims haven't changed (chaos, and his own rise), and neither have his tools: the gold cloaks he holds through Janos Slynt, and Lysa. The Sarro affair already gives Ned a grudge against the Lannisters, so Littlefinger doesn't need a dagger to start one. His current plans had never been written down, which was a gap, and they're now in the GM-only notes. If you'd like to see them, I can write a Littlefinger section.
+
+**2. The godswood.** The Red Keep does have one. In the book Ned meets Cersei there (AGOT Eddard XII), and Sansa later meets Dontos there. But you caught a real error: its heart tree is a great oak overgrown with smokeberry vines. It isn't a weirwood and has no carved face, and I wrote a weirwood. I recommend correcting it **(S1)**.
+
+**3. Ned warning Cersei.** That's how Ned acts in the book. In AGOT he confronts her knowing Jaime threw Bran from the tower to hide the incest. He still gives her time to flee, for her children's sake, because he remembers Rhaenys and Aegon. That mercy is what gets him killed. Here he has more against her (Sarro's confession), which makes him angrier but doesn't change who he is. I recommend keeping it. My section didn't make his reason clear enough, though. I'd show it in a later Ned section rather than change the text.
+
+**4. Jaime.** The records say Jaime was never held prisoner:
+- At Winterfell the prisoner was Sarro, the Myrish sellsword.
+- Jaime tried to get into the cells to see him and was turned away.
+- Ser Meryn hanged the queen's maid, and Robert ruled that she had acted alone.
+- Ned beheaded Sarro, and Jaime rode south with the court as a Kingsguard.
+
+Did you mean something else? For example, that the court carries on too calmly after an attempt traced to the queen's maid?
+
+**Other mistakes I found when I re-read 0159.** I recommend correcting all of them:
+- **S2:** Cersei says "Robert told me so". In the book it's **Jaime** who told her that Ned found him on the Iron Throne.
+- **S3:** Ned says "or Casterly Rock, or wherever you like". In the book he says **"and not to Casterly Rock"**.
+- **S4:** "He had known for a fortnight" (about day 128) contradicts the records, which have him working it out by about day 145. It would read **"He was coming to know it."**
+- **S5:** Mormont's letter, which arrives about day 128, reports twenty-two people through the Nightfort. That crossing happened on day 151. It would read **"a score at a time, at each new moon."**
+- **S6:** Cersei hears a rumour of a golden creature. Aurael first appeared on day 122, and no rumour could reach King's Landing by day 151. I'd cut the sentence.
+- **S7:** Her letter to Bran arrived before Mikken had finished the saddle, not three days after Bran first rode in it.
+- **S8:** Two flash-forwards, which our rules don't allow: Tyrion's "It would occur to him later…" and Daenerys's "It would be a long time yet before anyone did." I'd cut both.
+- **S9:** Tyrion can't remember Cersei's smile on the day he was born. It would read **"the smile she had worn at every misfortune of his since they were children."**
+
+**A gap I filled.** The records never covered the council where Robert orders Daenerys killed and Ned resigns as Hand. I've added it as having happened off-screen, in a way that fits 0159: Ned is still Hand when he confronts Cersei. The details could appear in a later section.
+
+Everything above is written down in the records. Please rule on S1–S9 and on point 3 ("approve as recommended" covers them all), and tell me what you meant in point 4. The corrections will go into the chapter notes when the chapter ends, as usual.))
+
+<!-- /exchange 0160 -->
+
+<!-- session resumed at 2026-12-03T19:46:23Z | marker-id: resume:3c714857-cd9d-4efb-8310-f0fbcf7fb877 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
