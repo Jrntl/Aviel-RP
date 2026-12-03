@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0171, 2026-12-03T22:12:23Z
+- **Last checkpoint:** Exchange 0172, 2026-12-03T23:39:02Z
 - **Gaps:** none
 
 ---
@@ -2110,6 +2110,283 @@ Jon's odds are unchanged (Robb 40, the Wall 35, Winterfell 25). You can pick, or
 <!-- /exchange 0171 -->
 
 <!-- session resumed at 2026-12-03T22:11:55Z | marker-id: resume:c2a2ebc3-8691-4dbd-a33e-7d62559664b5 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0172
+<!-- exchange: 172 | id: e774c90e-11de-40e1-ad82-e2d71a11315e | kind: transcribed | label: captured | sha256: d373218a5117085e19c90f08647ff1674d9ca693dae598787ffc418403358cbf | time: 2026-12-03T22:51:00Z -->
+
+**Player:**
+
+> South. They go south. Jon will try to make her stay, and she won't. But before she will try to leave as many things she can resolved. She might even ride down to the other, it hasn't responded from the wall, so she will go to it. She might also want to speak with mancer
+
+**GM:**
+
+((Rolls, shown openly:
+
+**Castle Black**
+- How the Old Bear takes it: d100 **13**. On 1–50 he makes Jon his envoy to Robb; 51–85 he gives plain leave; 86–100 he gives leave coldly. **Envoy.**
+
+**The road west** (several days, with the wagons)
+- Does something happen? d100 80 vs 70%. **No.** Jon reaches the Nightfort on day 179.
+
+**The Nightfort while he was away** (days 163–179: busy, with plans in motion)
+- Does something happen? d100 5 vs 70%. **Yes.** What, d6 1: **free folk come to the door out of turn.**
+- How many, d6+4: **eight.** When, 163 + d12: **day 172.**
+- Does Benjen open the door before the new moon? d100 98 vs 60%. **No.**
+- Does anyone die while they wait? d100 88 vs 20%. **No.**
+
+**The new moon** (day 180)
+- How many cross, 2d6+12: **sixteen**, the eight among them. Any trouble? d100 81 vs 30%. **None.**
+- The watcher, when she walks out to it: d100 **43**. On 1–25 it withdraws; 26–65 it waits and speaks; 66–85 it speaks and tests her; 86–100 it turns hostile. **It waits, and speaks.**))
+
+---
+
+**JON**
+
+He told the Old Bear in the morning, standing in front of his table in the solar, as he had promised to.
+
+He had not slept. He had stood on the Wall till the stars went grey, with Ghost against his leg. And somewhere in the night, between one gust of wind and the next, he had stopped arguing with himself. He did not know when. He only knew that when he came down the stair at dawn it was done, and he felt lighter and worse, both at once.
+
+"South," he said. "To my brother. My lord."
+
+Mormont did not say anything for a long time. The raven walked up and down the back of his chair, muttering.
+
+"For vengeance," said the Old Bear at last.
+
+"For my brother," said Jon. "For my sisters. One of them's in the Queen's keeping and the other's gone, and nobody knows where. And for my father. Yes. For vengeance too. I won't lie to you." He made himself meet the Old Bear's eyes. "And I'll come back, my lord. When it's done. You said before the year's out I'd stand in front of you and tell you what I am. I mean to. I don't know how long it will be. But the Wall's not going anywhere. And neither is what's behind it."
+
+"No," said Mormont. "It isn't." He looked at Jon a while longer from under his grey brows. Then he grunted, and pulled a sheet of parchment toward him, and dipped his quill.
+
+"Then you'll not go as a boy running off to war," he said, writing. "You'll go as my man. The Watch's envoy to Robb Stark, Lord of Winterfell. With my letters." He wrote fast, in his big crabbed hand. "One: the dead walk, and here's who's seen them, and here's how many we've burned. Two: the Night's Watch is the shield that guards the realms of men, and it has three men to the mile, and it needs more, and food, and he'd do well to remember it when he's got twenty thousand eating the North bare on the kingsroad. Three: the free folk in the Gift, at the Nightfort, by his leave, and I want it in writing under his seal, so the Karstarks can stop shouting." He looked up. "You'll put them in his hand. Yourself. And you'll make him read them, Snow, war or no war. And when he's read them, you'll come back and tell me what he said."
+
+Jon could not speak.
+
+"Don't stand there gaping," said the Old Bear. "Take the wagons to the Nightfort for the new moon, as I said. Tell your uncle. Count them in. *Then* go." He blotted the letter and held it out. "And Snow. She'll go with you."
+
+It was not a question. Jon did not pretend it was.
+
+"I'll try to make her stay, my lord."
+
+"Hah," said Mormont. He looked almost amused. "Try. And when you've failed, bring her back with you when you come. This castle's got used to decent bread. I'd not have the men forget the taste of it."
+
+"Corn," said the raven.
+
+---
+
+The wagons were slow. Four days along the foot of the Wall with Dywen's grandson on the box and Ghost ranging ahead, and Mormont's letters in an oilcloth packet inside Jon's doublet against his chest. He felt them there every hour of every day.
+
+He came into the Nightfort's yard at dusk on the fourth day, and she was standing on the top of the Wall.
+
+He saw her from the gate, very small against the evening sky, seven hundred feet up, with the golden shape of the ki-rin lying beside her. She was looking north, as she always was. And then she turned, and saw the wagons in the yard. And the ki-rin rose and came down the face of the Wall in a long golden spiral, with her on its back, faster than anything Jon had ever seen. She was off before it had folded its legs, running across the snow.
+
+He did not get down off the wagon in time. She reached him while he was still climbing down, and stopped, two steps away, and looked at his face.
+
+He had thought for four days how to tell her. He had made a hundred speeches in his head, and none of them would do. In the end he did not have to make any of them. She looked at his face, and she did not know how to read faces, she never had. But something in it, or in the way he was standing, or in the four days of not sleeping, told her anyway.
+
+"Jon," she said. "What's happened?"
+
+He told her. Plainly. The way the Old Bear had told him. The Great Sept of Baelor. The steps. The confession. The boy king. The sword.
+
+She did not say anything at all. She stood in the snow in front of him with her hands at her sides, and the tears ran down her face, and she did not wipe them, and did not make a sound. He had seen her cry before, many times. She cried at everything. She had cried when Othor's broth needed onion. He had never seen her cry like this, silently, as though something in her had broken quite quietly in the middle.
+
+"He let me sit with him," she said at last. Her voice was very small. "With the man. Sarro. The one who came to Bran's room. Before they— Lord Eddard let me sit with him and hold his hand and sing, so he wouldn't be frightened. Nobody else would have let me. He said *sit, then.* He did it himself. With his own sword. Because he said that if you take a man's life you have to look him in the eyes." She swallowed. "Did they let him? Did someone sit with him?"
+
+"I don't know," said Jon.
+
+"Somebody should have." She took a breath that shook all the way through her. "Somebody should have sung."
+
+He put his arms round her then, there in the snow in the yard of the Nightfort with the wagons and Dywen's grandson and twenty rangers watching. She put her face in his cloak and held on, and he felt her shake. But she did not make a sound, and after a long while she stopped shaking, and stood still.
+
+"You're going," she said, into his cloak. "Aren't you. To Robb."
+
+"Yes."
+
+She nodded against him. She did not let go.
+
+---
+
+He tried to make her stay. He had promised the Old Bear he would try, and he had promised himself, on the road. He tried for two days.
+
+He tried in the Rat Cook's kitchen, with the free folk asleep along the walls. *The Queen wants you. You know she does. Tyrion said so. The man with the knife said so. I'm going into the war against her, and I'm taking you straight to her.* She went on kneading the dough and said, *Then I'll be very careful.*
+
+He tried on the walk to the well, in the grey morning. *They need you here. Twenty more at every new moon. Sixteen tomorrow. Who'll heal them? Who'll feed them?* She said, *Uncle Benjen's men can learn bread. I'll show them. Three days. Grenn learned in two.*
+
+He tried in the old yard by the door, with Benjen there, and Benjen did not help him. *You promised Mance.* She went still at that, and he thought for a moment he had her. Then she said, quietly: *I promised to ask. I asked. They're coming. The door's here, and Uncle Benjen's here, and they'll keep coming whether I'm here or not. That's the whole point. That's what the door's for.* She looked at him. *I didn't promise Mance I'd stay for ever. I didn't promise anybody that. Except you. I promised you I'd stay until you go.*
+
+*That was at Winterfell.*
+
+*It still counts.*
+
+He tried last of all on the top of the Wall, on the second night, the night before the new moon. With the stars out and the wind dropped and the pale thing standing between the pines below, still and patient, as it always was. He had no arguments left. So he said the only true thing.
+
+"I don't want you to die," he said. "That's all. I'm going to a war. People die in wars. I don't want it to be you."
+
+She turned and looked at him. Then she said, quite simply, as if she were telling him the bread would be ready by noon:
+
+"I'd die for you, Jon. I don't even have to think about it. I already know." She said it without any drama at all. Then she heard herself say it, and went scarlet to the roots of her hair, and looked at her feet. "So you see," she said to her feet, "there isn't any point in me staying here. If something happened to you in the south and I was here, I'd die anyway. Just slower. And further away."
+
+Jon could not say anything to that. There was nothing to say.
+
+"*She means it,*" said the ki-rin, from where she lay on the ice behind them. "*I've looked. There isn't any part of her that doesn't.*"
+
+"I know," said Jon. "That's what frightens me."
+
+The girl lifted her head. Her face was still scarlet. But she looked at him very straight.
+
+"I'm going to do things first," she said. "Before we go. As many as I can. So I don't leave anything all knotted. The crossing tomorrow. And Lida and Morning. And the bread, for Uncle Benjen's men." She turned and looked down, over the edge of the Wall, at the pale shape between the pines. "And that," she said. "It never answered. I've asked it every night for weeks, from up here, and it never answered. So tomorrow, when the door's open, I'm going to go down there. And ask it to its face."
+
+Jon felt his heart stop.
+
+"And then Mance," she said. "I have to tell Mance. Myself. I owe him that."
+
+---
+
+The crossing went as the first one had, only easier. Sixteen came out of the dark through the timber door, stooping under the black arch, and the eight who had waited eight days at the foot of the Wall came first. They had been fed every one of those eight days by a golden creature flying low over the ice at noon with sacks hanging from her horns. They came through the door looking for the girl, and found her by the pot, and one of them, an old woman, knelt down in the snow at her feet. The girl went scarlet and hauled her up by both hands and put a bowl in them.
+
+Jon counted them in. Sixteen. Name, clan, age, whose child. His fingers went numb and he wrote anyway.
+
+And when the last of them was through, and fed, and wrapped in blankets in the Rat Cook's kitchen, the builders did not swing the door shut.
+
+The girl stood in the black arch, at the very mouth of it, where the cold came through from the other side. She had put down her shield. She had taken off her sword-belt and given it to Jon to hold. She stood in her grey cloak with nothing in her hands, looking out across the clearing at the edge of the haunted forest. The ki-rin stood beside her, huge and gold and utterly still.
+
+"Let me come," said Jon.
+
+"No," she said.
+
+"*Aviel.*"
+
+"No." She did not turn round. Her voice was very gentle. "It's never seen you. It doesn't know you. And you'd have your hand on your sword the whole way, and it would know. It would feel it. Uncle Benjen says Ser Waymar's men died because they drew steel." She turned her head, just a little, toward him. "Please, Jon. I don't want you anywhere near it. That's what I want. You asked me what I wanted, once. That's what I want."
+
+Benjen put his hand on Jon's shoulder and held it there. He did not say anything. He did not have to.
+
+She walked out through the door into the clearing.
+
+Jon stood in the arch and watched her go. A small grey figure in the starlight, with her hair loose and her hands empty, walking across the trampled snow toward the trees. And beside her the ki-rin, pacing slow. Gold, enormous, its horn lowered. The clearing was three hundred paces wide. It took her a long time to cross it. He counted every step.
+
+At the edge of the trees, between the two great soldier pines, the pale thing waited.
+
+---
+
+**AVIEL**
+
+It was taller than she had thought, from the top of the Wall.
+
+Taller than Jon. Taller than anyone. It was thin, the way a winter tree is thin, all long lines and stillness, and so pale that she could see the dark of the pine trunk behind it through the edges of it, almost. It wore armour that was not armour. As she came nearer it moved, though the thing itself did not move: it shifted and ran with colour, the colours of moonlight on water, grey and silver and the green-white of deep ice, so that it was hard to say where the thing ended and the night began. Its face was long and still and beautiful in a way that had nothing to do with people. And its eyes were blue. Not the blue of the dead, those small bright sparks. A deep blue, like looking down through a frozen lake to the bottom.
+
+It had a sword. She could see it, at its side: a long pale blade so thin it almost was not there.
+
+It did not draw it.
+
+She stopped ten paces from it, in the snow. Aurael stopped beside her. She felt the ki-rin's whole body go tight as a bowstring, and felt her not move. The cold came off the pale thing in long slow waves. She felt it on her skin, the way you feel the cold of a well when you lean over the edge. But it did not hurt. Nothing cold ever had.
+
+She pressed her hands together in front of her, because they were shaking.
+
+"Hello," she said. In the Common Tongue, first, out of habit. Then she let the other sound come, the one that was like a frozen river settling in the dark. "*Hello. I'm the one who's been asking. From up there.*" She pointed back at the Wall, a little foolishly. "*You didn't answer. So I came down. I thought maybe it was rude to shout.*"
+
+The pale thing looked at her.
+
+It was quiet for so long that she thought it would not answer this time either. Then it spoke. Its voice was not loud. It was the sound of ice moving on a lake in the deep of winter, when the whole lake shifts at once.
+
+"*You do not burn.*"
+
+"*No,*" she said. "*I don't think so. I don't feel cold either. I never have.*"
+
+"*You are warm.*" It came one step nearer. She heard Aurael's breath go in, sharp. The pale thing did not look at the ki-rin at all. "*Warm like the fire that the warm ones carry. And you stand in the cold, and you do not burn, and the cold does not still you.*" Its head tilted, a very little, the way a bird's does. "*What are you?*"
+
+She thought about it. It was a fair question. Nobody had ever asked her it straight out before.
+
+"*I'm Aviel,*" she said. "*I'm a cook. I came from somewhere else, a long way away. A different place, with different stars. I died there. And then I woke up here, under a tree in the wolfswood. A white tree, with a face.*" She stopped. "*I don't really know what I am. I'm sorry. That's the true answer.*"
+
+The pale thing had gone utterly still at *tree*.
+
+She did not know how she knew it. It had been still before. It was always still. But this was a different stillness, deeper, the way the lake goes when the last of the wind dies. Its blue eyes did not move from her face.
+
+"*The tree-singers,*" it said. And the words came out of it slow and cold and very old, as though they had not been said aloud in a long, long time.
+
+She did not know what that meant. She did not ask. She had come to ask one thing, and she was afraid that if she did not ask it now she would lose her nerve.
+
+"*What do you want?*" she said. "*That's all. I've been asking for weeks. Mance asked me to ask. He said nobody's ever asked, in eight thousand years. So I'm asking. What do you want?*"
+
+The pale thing looked at her a long time.
+
+"*Sleep,*" it said.
+
+She waited.
+
+"*For the land,*" it said. "*The land wants to sleep. Under the white. Long, and deep, and still. And the warm ones will not let it. Every summer they creep north, with their fire and their axes and their noise, and they burn, and the land cannot sleep for the burning. So every winter we come, and we still them, and the land sleeps a little. And every summer they come back.*" It was quiet. "*And there is the wall. That was raised against us. Only against us. By those who called us, and then forgot.*"
+
+"*And the dead?*" she said. Her voice shook. "*The ones in the wood. The ones that come to the gate. They were people. Some of them were children. I've burned them. I've had to.*"
+
+"*They were the warm ones' once,*" said the pale thing. "*Now they are the land's. Returned. As all things are returned.*" Its eyes did not change. "*You burn them. Each one you burn is a wound in the land.*"
+
+She did not know what to say to that. She stood in the snow with her hands pressed together and her eyes stinging, and did not know.
+
+"*Why do you open the wall?*" said the pale thing.
+
+"*Because the people on the other side were frightened,*" she said. "*Of you. Of the dead. They had children. They had nowhere else to go.*" She swallowed. "*I asked. And the Lord Commander said yes.*"
+
+The pale thing considered this. She had the strangest feeling that it was turning her answer over and over, the way she turned a stone in her hand to see all its sides.
+
+"*What is your name,*" it said. "*Again.*"
+
+"*Aviel.*"
+
+It said it back to her. In its own tongue. And her name came out of it changed, made of ice: a long, clear, cold sound, like a bell rung under a frozen lake. She shivered. Not from cold.
+
+"*What's yours?*" she said.
+
+The pale thing did not answer that.
+
+"*Come to the wood when the white comes,*" it said instead. "*Warm one who does not burn. When the snows come down and do not go away. Then we will speak. Of what you can give.*"
+
+She looked up at it.
+
+"*I can't now,*" she said. "*I'm going south. Tomorrow, or soon. With Jon. His father died. They killed him. In the south.*" She did not know why she was telling it that. It did not seem to understand. Its face did not change. "*But I'll come back,*" she said. "*When the white comes. I'll come back to the wood, and I'll listen. I promise.*"
+
+The pale thing looked down at her from its great height with its deep blue eyes.
+
+"*We know what a promise is,*" it said.
+
+Then it turned, the way snow turns in the wind, and went back between the pines into the dark. Not hurrying. And the dark between the trees was empty, and the cold went out of the air like a breath let go.
+
+She stood a long time in the snow. Then she felt Aurael's great warm head come down against her shoulder, very gently.
+
+"*Child,*" said the ki-rin. Her voice was low and strange. "*You gave it your name.*"
+
+"It asked," said Aviel.
+
+---
+
+**JON**
+
+She came back across the clearing as slowly as she had gone out, with the ki-rin beside her. He stood in the arch the whole time, holding her sword-belt in both hands so tightly that the buckle cut into his palm, and Benjen's hand never left his shoulder.
+
+She came in under the black arch and stopped in front of him. Her face was white. Her eyes were very bright.
+
+"It answered," she said. "Jon. It answered."
+
+Benjen took his hand away. The builders swung the timber door shut behind her and set the great iron bar across it. The sound of it boomed down the arch and away into the yard.
+
+"What did it say?" said Jon. His voice came out hoarse.
+
+She told him. All of it. Standing in the black arch with the cold at her back. Sleep. The land. The wall that was raised against them alone. The dead that were the land's. *Come to the wood when the white comes. Then we will speak of what you can give.*
+
+"And I promised," she said. "That I'd come back. When the snows come and don't go away. And listen." She looked at him, and her chin came up, as though she expected him to be angry. "It was a fair thing to promise. I only promised to listen."
+
+Jon did not know what to say. He looked past her at the barred door. He thought of Mance Rayder at the Fist with his lute, saying *nobody's ever asked, in eight thousand years.* And of the Old Bear's letters inside his doublet, against his chest: *the dead walk.*
+
+"And it has your name," said Benjen quietly, behind him.
+
+"It asked," said the girl again. She did not seem to understand why everyone kept saying it. She looked from Benjen to Jon and back, puzzled. Then she shook her head, a little, as if to clear it, and took her sword-belt back out of Jon's hands. She buckled it on, very carefully, the way Uncle Benjen's men had taught her.
+
+"Now Mance," she said.
+
+"Mance is a hundred leagues north," said Jon. "In the Frostfangs. With thirty thousand wildlings and every one of the dead between here and there."
+
+"I know," said Aviel. She looked up at the ki-rin, standing gold and silent in the black arch behind her. "But Aurael can fly."
+
+<!-- /exchange 0172 -->
+
+<!-- session resumed at 2026-12-03T23:38:40Z | marker-id: resume:77d8014b-be21-4f0e-a069-0a853378f8aa | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
