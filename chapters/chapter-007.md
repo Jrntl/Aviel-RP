@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0152, 2026-12-03T15:02:30Z
+- **Last checkpoint:** Exchange 0153, 2026-12-03T15:27:40Z
 - **Gaps:** none
 
 ---
@@ -2549,6 +2549,56 @@ Both reports also show I keep using **flash-forwards** ("he would remember that 
 <!-- /exchange 0152 -->
 
 <!-- session resumed at 2026-12-03T15:02:15Z | marker-id: resume:fef72a65-3026-4b9a-8953-38eb2e1f9296 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0153
+<!-- exchange: 153 | id: 2689a241-fe56-41e2-89a1-f07ffd7a98b2 | kind: transcribed | label: unverified | sha256: c99e36a11fffb265c3c2134b8fe6becaadec3a24d52eea59c040be9a26f0315d | time: 2026-12-03T15:06:39Z -->
+
+**Player:**
+
+> Approve all as recommended, approve title and dossier
+
+**GM:**
+
+((OOC: **Chapter 007, *Through a Gate*:** your rulings are in.
+
+**Applied:**
+- **The End-of-Chapter Notes:**
+  - the rolls;
+  - corrections C1–C40, with the exact texts quoted;
+  - adopted A1–A9;
+  - rulings R1–R5.
+- **`world/canon.md`:** new facts and three divergences:
+  - Mance's parley and the crossings, in place of his attack on the Wall;
+  - the Great Ranging, now in doubt;
+  - Jon's path at the Wall.
+- **The dossier:**
+  - the chapter's knowledge and Mance's token;
+  - her new promises and reputation;
+  - Healing Hands corrected to level 5;
+  - the milestone recorded.
+- **Exchange 0148:** marked as reviewed. The stray "Committed and pushed" line is not narration.
+- **The chronicle and secrets** are updated.
+
+**Still running:** the knowledge rows are being merged into the character records, with new files for Harmon, Brannet, Will, Ser Denys Mallister, Renly, Dalla and Janos Slynt, and for the Fist, the Nightfort and King's Landing. When it finishes I'll check it and close the chapter.
+
+**Level 6: confirm the changes, please.** I'm using average hit points, as for earlier levels:
+- **HP 39 → 46.**
+- **Aura of Protection:** she and any ally within 10 feet add **+4** (her Charisma) to every saving throw while she's conscious.
+- **Lay on Hands 25 → 30.** **Healing Hands 5 → 6.** **Radiant Soul** extra damage → 6.
+- **Spell slots unchanged:** four 1st and two 2nd.
+- **One more prepared spell** (7 instead of 6). Pick one, or say "my pick":
+  - *detect magic* (set aside earlier);
+  - *aid* (2nd level: up to three people gain 5 hit points and 5 more maximum for 8 hours);
+  - *protection from poison*;
+  - *zone of truth*;
+  - *magic weapon*;
+  - *find steed*;
+  - *heroism*;
+  - *command*.
+
+   **My pick is *aid*.** It suits who she is, and the Nightfort full of cold, frightened children.))
+
+<!-- /exchange 0153 -->
 
 ---
 
