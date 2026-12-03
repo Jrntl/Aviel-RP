@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0153, 2026-12-03T15:27:40Z
-**Last saved exchange:** 153
+**Last checkpoint:** Exchange 0154, 2026-12-03T17:19:06Z
+**Last saved exchange:** 154
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,9 +24,9 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 11th moon, 30th day (campaign convention: 30-day moons)
+- **Moon / day:** 12th moon, 2nd day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 120
+- **Campaign day:** 122
 - **Time of day:** afternoon
 
 ## Current Location
@@ -56,6 +56,8 @@
 **New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
 
 **Chapter 007 slips and rulings:** all resolved at chapter end (2026-12-03): chapter 007 End-of-Chapter Notes C1–C40, A1–A9, R1–R5, and `world/canon.md`. Milestone level 6 approved; the level-6 changes await the player's confirmation (one more prepared spell).
+
+**Day 122 dawn:** she cast *find steed* (a 2nd-level slot): Aurael, a ki-rin, came; flew over the Wall into the yard; Mormont lowered his axe; some knelt; Thorne afraid. Invented: Pate, a builder on the Wall.
 
 **Player steering (OOC exch. 0131), standing:** above all, she will not let harm come to Jon, even if she has to put herself in danger.
 

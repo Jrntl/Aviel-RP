@@ -83,6 +83,7 @@
 | Bowen Marsh | bowen-marsh.md | Night's Watch (Lord Steward) | Alive | 006 (mentioned) | 006 (mentioned) | Canon |
 | Mance Rayder | mance-rayder.md | Free folk (King-beyond-the-Wall) | Alive | 007 | 007 | Canon |
 | Tormund | tormund.md | Free folk | Alive | 007 | 007 | Canon |
+| Aurael | aurael.md | Aviel's ki-rin | Alive | 008 | 008 | Original |
 | Othell Yarwyck | othell-yarwyck.md | Night's Watch (First Builder) | Alive | 007 | 007 | Canon |
 | Pycelle | pycelle.md | Grand Maester; small council | Alive | 002 (mentioned) | 007 | Canon |
 | Harmon | harmon.md | Night's Watch (builder) | Alive | 007 | 007 | Original |

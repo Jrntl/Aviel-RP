@@ -53,5 +53,6 @@ Big, slow, loyal (canon)
 | Knows | Day 90: washed Jon's back with Sam; Clydas brought the maester's poppy | Ch. 007, exch. 0133 | 2 |
 | Knows | Night 90 on the step (his own night, by the rota): Jon, waking before the poppy took him, said 'tell her she did right. Not to come' | Ch. 007, exch. 0133 (as corrected, C14–C40) | 2 |
 | Knows | Days 90–92 at Jon's pallet; dawn day 92, the third day, she came and healed his back with her light (the whole barracks lit gold); he held her | Ch. 007, exch. 0134 (day as corrected, C14–C40) | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
