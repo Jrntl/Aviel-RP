@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0137, 2026-12-03T01:25:06Z
+- **Last checkpoint:** Exchange 0138, 2026-12-03T01:37:55Z
 - **Gaps:** none
 
 ---
@@ -1218,6 +1218,125 @@ Jeor read that line a third time. Then he put the letter down on the table, face
 <!-- /exchange 0137 -->
 
 <!-- session resumed at 2026-12-03T01:24:22Z | marker-id: resume:1a164248-58b2-4963-bbdd-4aa58e6793b0 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0138
+<!-- exchange: 138 | id: d66b2c01-0afe-4f1b-a37f-89ff89b4c556 | kind: transcribed | label: jsonl-match | sha256: ce915242002ed73f9bd3709d19158b2ca9ec6ff2e3014cb3dd6a242108f42a26 | time: 2026-12-03T01:26:18Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**((Time skip, about ten days, days 96–106. A busy castle, with several plans in motion: 90%. d100 41: **something happens.** Which, d6 = 5: **a messenger from the free folk comes to the gate.** Morrec's own move: d100 51 vs 50%. **He hesitates.** The day: **day 105.**))**
+
+---
+
+The snow came properly in the second week of the eleventh moon, and did not go away again.
+
+It fell for two days and two nights without stopping, soft and grey and heavy, until the yard was knee-deep and the roofs of the towers wore white caps and the woodpile was a single white hill. The men cleared paths with shovels between the kitchens and the hall and the barracks, and the paths filled in behind them as fast as they dug. On the third morning the sky cleared to a hard pale blue, and the cold came down out of it like a blade, and the Wall turned so white in the sun that nobody could look at it.
+
+Aviel loved it. She went out into the yard the first morning before the bread, while it was still falling, and stood in the middle of it with her face turned up and her mouth open, catching flakes on her tongue, until Hobb came to the kitchen door and shouted at her. She had never seen snow like it. In Baldur's Gate it snowed once a winter, a thin grey slush that turned to mud by noon. This was different. This was the whole world going quiet.
+
+The Lord Commander held a council about the three hundred men. She was not asked to it. She heard about it from Sam, who heard about it from Clydas, who had been there to pour the wine. When the column came up the kingsroad, they would not all come into Castle Black. The Old Bear would split them at the gate: fifty to the Shadow Tower, fifty to Eastwatch, and the rest marched straight on to Greyguard and Stonedoor and the Deep Lake, to open up the old castles again, with rangers and builders to hold them. Only a few would stay at Castle Black. Only the ones Noye and Benjen picked. And until the Old Bear said otherwise, none of them would set foot inside the kitchen, or within a stone's throw of the maester's stair.
+
+"He's opening three castles," said Sam, round-eyed. "Three. The maester says it's the first time in sixty years." He looked at her. "Because of you. Because of the honey cakes."
+
+"It's not because of the cakes," said Aviel, embarrassed. "It's because of the men."
+
+"The men are because of the cakes," said Sam.
+
+She did not have an answer to that, so she gave him a cake.
+
+She taught the rangers in the snow, standing on the mounting block with Uncle Benjen beside her and the flakes settling on her hair. She learned four more High Valyrian names from the maester, and forgot two. She wrote her letters with Sam in the evenings, at the maester's table, and could now write *Bran* and *Winterfell* and *Jon* without looking at the alphabet Tyrion had made her, though *Winterfell* still came out with too many *l*s. She went to the forge every noon with bread. Rast still said nothing. But on the fourth day of the snow, when she slipped on the ice at the forge door and nearly fell, he caught her elbow before she knew he had moved. Then he let go as if she were hot iron, and went back to the bellows without a word.
+
+On Jon's nights she sat with Jon. They did not talk about the grove, or the thing she had said on the step, or the thing he had said back. They did not need to. It sat on the step between them every night, warm, like the candle. Sometimes she caught him looking at her in the candlelight in a way that made her go red and look at her cup. Sometimes he caught her doing the same.
+
+Morrec worked in the east sheds under Othell Yarwyck's eye and slept in the builders' hall and did not come near the maester's stair, or the kitchens, or her. Once, crossing the yard, she saw him in the door of the builders' hall, watching her. She smiled at him and waved, the way she waved at everyone. He did not wave back. He went inside.
+
+---
+
+**BENJEN**
+
+The horn came from the top of the Wall on the tenth morning of the snow, an hour after dawn. One blast, short. Not rangers returning. Not wildlings attacking. Benjen had heard that note perhaps three times in fourteen years.
+
+*Someone at the north gate.*
+
+He was across the yard and into the tunnel before the echo had died, with Hake at his heels and Othor behind him, and two brothers from the gate tower with crossbows. The tunnel ran through the Wall from the yard to the haunted forest, low and dark and bitter cold, its walls sweating ice, with three gates along it, oak and iron. They went through all three. At the last one the gate warden had his eye to the spyhole and his crossbow cocked.
+
+"One," said the gate warden. "A woman. On foot. Spear in the snow, point down. She's been standing there since the horn, and she's not moved."
+
+Benjen put his own eye to the hole.
+
+The cleared ground beyond the Wall lay white and empty in the hard bright morning, all the way to the black edge of the haunted forest a half mile off. And in the middle of it, alone, a hundred paces from the gate, stood a woman in furs and skins, tall and broad, with grey-streaked hair blowing loose and a long spear driven into the snow beside her, point down, the way the free folk planted a spear when they came to talk and not to fight.
+
+He knew her.
+
+He had last seen her in a frozen valley five days' ride north and west, with a starving baby in her arms and a dozen half-dead free folk behind her. He had given her half his oats. He had said to her, when she asked who was letting them live: *Tell him a crow told you to.*
+
+"Open it," said Benjen.
+
+"First Ranger—"
+
+"I know her. Open it. Hake, Othor, with me. You two, on the wall above, with your bows, and if anything comes out of those trees, shoot it."
+
+They walked out across the snow to her, the three of them. She watched them come. She did not move. When they were ten paces off she lifted her chin and looked at Benjen out of a broad weathered face, and he saw that she was thinner than she had been, if that were possible, and that there was a new scar across the back of one hand.
+
+"Crow," said Gerta.
+
+"Gerta," said Benjen. "You're a long way from the Frostfangs."
+
+"Further than you know." Her voice was harsh and low, with the thick vowels of the far north in it. "I told him. Your name, crow. And what you did in the valley. And the other thing." She looked past Benjen at the black mouth of the tunnel behind him. "And about her. The morning-haired one. Who spoke the true tongue to Mother Rook. Who burned the dead from a hill without a blade, and talked to the cold, and the cold let her go."
+
+"Told who?" said Benjen. Although he knew.
+
+Gerta looked at him.
+
+"Mance," she said. "Mance Rayder. The King-beyond-the-Wall." She pulled her spear out of the snow and planted it again, deliberately, point down. "He sent me. He says he'll speak with her. Her, and you, if you like. He swears it by the old gods and the new and the ones under the ice: no harm to her, nor to any crow that comes with her, going or coming. He'll meet her wherever she likes, on this side of the Milkwater or the other." She paused. "He says to tell her the cold is coming. And that he's heard she knows what it wants. And so does he. And he'd like to know if they've been told the same thing."
+
+---
+
+**JON**
+
+He heard it from the window of the Lord Commander's solar, which was the only reason he heard it at all.
+
+He was not supposed to be there. The Old Bear had sent for the girl, and for Uncle Benjen, and for the maester, and for Hake and Othor, who had walked out to the woman in the snow; and then, at the last moment, with his raven on his shoulder and his face like a wall, he had looked across the yard and seen Jon at the rail of the practice yard, and jerked his head. *You too, Snow. Stand by the wall and keep your mouth shut.*
+
+So Jon stood by the wall, and kept his mouth shut, and listened.
+
+The wildling woman stood in the middle of the solar between two brothers with crossbows. She was enormous, and filthy, and she smelled of smoke and grease and hide, and she held herself like a queen. She had told it again for the Old Bear, all of it. Mance Rayder. The cold coming. *He'd like to know if they've been told the same thing.*
+
+The Old Bear had listened without a word. When she finished, he sat very still behind his table with his big hands flat on it, and looked at her the way he looked at a map.
+
+"Mance Rayder," he said at last, slowly, "was a brother of the Night's Watch. He wore the black at this castle for twenty years. He broke his oath and went over the Wall to the wildlings and made himself their king. If he set foot on this side of the Wall, I'd hang him from the top of it." He leaned forward. "And he wants me to send him a girl under my protection. Beyond the Wall. To talk to him. On his word."
+
+"On his word," said Gerta. "By the old gods."
+
+"Mance Rayder's word is a broken oath with a cloak on it."
+
+Gerta did not flinch. "He broke your oath, crow. Not his own." She looked round the solar, at all of them, and her eyes stopped on the girl. "And he didn't send to you. He sent to her."
+
+Every face in the room turned to her.
+
+She was standing by the fire, small, in Lady Stark's grey cloak with the stains not quite washed out of it, with her hands folded in front of her. She had not said a word since she came in. She had not taken her eyes off the wildling woman. And when Jon saw her face, he felt his heart go cold and then very hot, all at once.
+
+It was alight.
+
+Not her eyes. Not the gold. Her face. All of it. The way it had been on the ridge beyond the Wall, Uncle Benjen had said; the way it had been in the yard at Winterfell with Bran in the weeds; the way it was when she talked about the little boy on the slope with no shoes. As if something she had been holding in her two hands for a very long time, very carefully, without knowing what it was, had just turned out to be a door. And the door had opened.
+
+*The cold is coming. He's heard she knows what it wants. And so does he.*
+
+He knew what she was thinking. He knew it as surely as if she had said it. He had sat beside her on the step while she told him: *if it had asked me to promise it something fair, I think I would have. I'd have tried. That's what my oath is for.* Peace first. Always. Before anything else.
+
+Beyond the Wall. To a king of wildlings who had broken his oath to the Watch. Into the haunted forest, with the snow down and the woods closing, where the dead had sat round a fire pit in a hollow with snow on their shoulders, and where something had once bent over her in the dark and asked her what she was.
+
+She was going to want to go.
+
+Jon stood by the wall of the Lord Commander's solar with his back pressed against the cold stone and his hands flat against it, so that nobody would see them shake, and watched her face, and knew it.
+
+<!-- /exchange 0138 -->
+
+<!-- session resumed at 2026-12-03T01:37:46Z | marker-id: resume:07acd716-cce2-43db-b167-d12898455778 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
