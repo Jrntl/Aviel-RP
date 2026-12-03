@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0131, 2026-12-02T23:58:37Z
+- **Last checkpoint:** Exchange 0132, 2026-12-03T00:13:36Z
 - **Gaps:** none
 
 ---
@@ -494,6 +494,123 @@ Jeor Mormont sat behind his table and looked at her for a long, long time.
 <!-- /exchange 0131 -->
 
 <!-- session resumed at 2026-12-02T23:58:09Z | marker-id: resume:b408a475-29a7-40a8-99a3-43f729b8d0f2 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0132
+<!-- exchange: 132 | id: ed672121-8892-4e96-ae9b-afa2d3907050 | kind: transcribed | label: jsonl-match | sha256: b8b7938148a914537f80464fa87a0e5e54383eff1d8ec282c12687136427a810 | time: 2026-12-02T23:59:48Z -->
+
+**Player:**
+
+> Continue, other POVs
+
+**GM:**
+
+**((Rolls, shown openly. Mormont's sentence on Jon: d100 **29**. On 1–30 he is sent to a far castle; 31–80, punished at Castle Black; 81–100, the cells only. **He is sent away.** Is Morrec sent away for the knife? d100 76 vs 70%. **No: he stays, under watch.**))**
+
+---
+
+**MORMONT**
+
+"No," said Jeor Mormont.
+
+He said it gently. He had not known he could still say anything gently; he had not tried in years. The girl stood in front of his table in her bloodied cloak and looked at him, and he watched the word go into her and not be believed.
+
+"My lord—"
+
+"No." He put his hands flat on the table. "Hear me, girl. I had a son once who gave everything he had for a woman who wanted silk. His name, his lands, his honour. It made a thief of him and an exile, and it nearly broke my heart, and it broke his." He looked at her across the guttering candle. "I'll not do the same thing the other way about. I'll not send you down the kingsroad to a woman who wants you dead, and call it mercy for a boy who drew steel in my castle. You'll not buy his place with your neck. Not while I'm Lord Commander. That's not your coin to spend, and it's not mine to take."
+
+"Then what will you do to him?" Her voice had gone very small.
+
+"What I'd do to any man," said Jeor. "In the morning. Before the yard. Go to bed, girl."
+
+She stood there a moment longer. He saw her chin come up, the way it had on the mounting block in the yard, the first day she taught his rangers, when she tried to shout and couldn't. Then she turned and went out, without another word, and he heard her small feet going down his stair, very fast.
+
+He did not go to bed himself. He sat at his table until the candle went out, and then in the dark, with the raven muttering, and thought of Lynesse, and of Jorah, and of a cook from the other end of the world standing in front of him with a man's blood on her skirt, asking to be sent to her death so that a bastard could keep his oath.
+
+---
+
+**SAM**
+
+They brought Morrec out first.
+
+The whole of Castle Black was in the yard. Sam had never seen so many men in one place, not even at Horn Hill on his father's name day. They stood packed in the grey dawn under the Wall, in the cold, with their breath going up in clouds: brothers and builders and stewards and rangers and recruits, shoulder to shoulder, all along the walls and on the steps and the woodpile and the roof of the armoury. Nobody was talking. Sam stood at the back with Grenn on one side of him and Pyp on the other and his bandaged hand in his armpit, and felt his heart going like a drum.
+
+The Lord Commander stood on the steps of his tower with his raven on his shoulder and Maester Aemon in a chair beside him, wrapped in furs, and the First Ranger at his other side. And Ser Alliser, a little apart, with his hands behind his back.
+
+Morrec stood in the middle of the yard with Hake on one side of him and Bedwyck on the other. His left arm was bound up in a sling, over the new pink seam where she had healed him. He did not look at anyone. He stood with his sallow face perfectly still and his eyes on the frozen mud.
+
+"This man drew a knife from his boot on a brother of the Night's Watch," said the Lord Commander. His voice carried off the face of the Wall, the way it always did. "In my castle. Before witnesses. I don't care what was said, or who drew first. A knife in the boot is a knife meant for use." He looked down at Morrec. "Twenty lashes. And from this day you'll sleep in the builders' hall under Othell Yarwyck's eye, and work where he puts you, and not set foot on the maester's stair, nor within a stone's throw of it, while I live. If I hear you've been near it, I'll not ask why."
+
+Donal Noye stepped forward with the whip.
+
+Sam did not watch it. He looked at the ground, at his own boots in the frozen mud, and counted under his breath, and flinched at every stroke as though it fell on him. Beside him, Grenn watched every one. Twenty. When it was over, Morrec was on his knees in the mud with his back open, and his face was still perfectly still. They took him away.
+
+Then they brought Jon.
+
+He came out of the ice cells between two rangers Sam didn't know, and walked across the yard to the foot of the steps. He was grey with cold and there was frost in his hair. He did not look down. He stood in front of the Lord Commander with his hands at his sides and his long Stark face lifted, and Sam thought he had never seen anyone look so alone in his life.
+
+Sam looked for her.
+
+She was there. Of course she was there. She was standing at the edge of the yard by the kitchen door with Hobb, in her grey cloak, with the bloodstains on it gone dark brown. Somebody must have tried to wash them out in the night, and given up. She had her hands pressed together in front of her, very hard. She was looking at Jon. Only at Jon.
+
+"Jon Snow," said the Lord Commander.
+
+"My lord."
+
+"You drew steel in my castle on a man of the Night's Watch, and cut him to the bone. You'd have killed him, if not for the cook." The Old Bear's voice did not change. "Whatever he'd done, or said, or meant to do, that was not yours to judge. It was mine. You took it into your own hands." He paused. "A man who does that once will do it again. I've seen it."
+
+Jon said nothing.
+
+"You'll go west," said the Lord Commander. "To the Shadow Tower. To serve under Ser Denys Mallister for the winter, and longer, if he wants you. You'll leave with the supply train in three days. Ser Denys has rangers there who've never heard a word of what's been taught in this yard about the dead, and you'll carry it to them, every word. And you'll take your vows at the Shadow Tower, before Ser Denys's heart tree, when he judges you ready." He looked down at Jon a long moment. "Not here."
+
+The yard was silent.
+
+Sam heard it go through the men round him like wind through barley. *The Shadow Tower.* He saw Ser Alliser, on the steps, not smile; Ser Alliser's face did nothing at all. But he saw him unclasp his hands from behind his back, slowly, the way a man does when something heavy he has been carrying has been put down for him.
+
+He saw Jon stand there and take it.
+
+He saw Jon's face not change. Not once. Not by a hair. And he thought he had never seen anything braver, or anything that hurt more to watch.
+
+Then he looked at her.
+
+She had not moved. She was standing exactly where she had been, by the kitchen door, with her hands pressed together. But her face had gone white, all of it, to the lips. Her eyes were on Jon, and they had begun, very faintly, in the grey dawn, to glow.
+
+---
+
+**JON**
+
+*The Shadow Tower.*
+
+He heard it. He stood in the yard in front of the Old Bear's steps, with the frost still in his hair from the cell and every man of Castle Black at his back, and heard it, and did not let it reach his face. He had promised himself that much, in the dark, in the night, holding her warm hand through the slot in the door. Whatever came, he would stand in the yard and take it like Father's son.
+
+*For the winter, and longer.* Three hundred miles of ice. A black tower on a mountain at the western end of the world. *You'll take your vows at the Shadow Tower. Not here.*
+
+Not here. Not in the grove beyond the Wall where he had always thought he would kneel. Not with Grenn and Pyp and Sam beside him. Not with Uncle Benjen watching.
+
+Not with her watching.
+
+That was what the Old Bear meant, he understood. That was the mercy in it, and the punishment, both at once. He would keep his oath. He would keep it three hundred miles from her.
+
+"Yes, my lord," said Jon.
+
+He turned, because he was dismissed. He made himself turn slowly, and not look for her, and walk back across the yard toward the barracks with two hundred men watching him, his back straight, his face shut. He made himself do it the way Father would have done it.
+
+He got perhaps ten steps.
+
+Then the men in front of him went quiet in a different way. They began, one by one, to look past him, back toward the tower steps. And Jon, against everything he had told himself in the dark, turned round.
+
+She had come out of the crowd by the kitchen door. She was walking across the frozen yard toward the Lord Commander's steps, alone, small, in her bloodstained grey cloak, with her hands at her sides and her chin up and her eyes burning faintly gold in the dawn. Two hundred men of the Night's Watch parted for her without a word.
+
+She stopped at the foot of the Old Bear's steps, exactly where Jon had been standing, and looked up at him.
+
+Jon could not breathe.
+
+*Don't,* he thought. *Aviel. Don't. Whatever you're going to do—*
+
+She opened her mouth to speak.
+
+<!-- /exchange 0132 -->
+
+<!-- session resumed at 2026-12-03T00:13:07Z | marker-id: resume:fde95b1f-2c74-4997-b6e1-c307800084b2 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

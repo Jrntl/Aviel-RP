@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 007 (in progress); Chapter 006 *A Lamp in the Window* closed
-**Last checkpoint:** Exchange 0131, 2026-12-02T23:58:37Z
-**Last saved exchange:** 131
+**Last checkpoint:** Exchange 0132, 2026-12-03T00:13:36Z
+**Last saved exchange:** 132
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,10 +24,10 @@
 ## Current In-World Date
 
 - **Year (AC):** 298
-- **Moon / day:** 10th moon, 29th day (campaign convention: 30-day moons)
+- **Moon / day:** 10th moon, 30th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 89
-- **Time of day:** noon
+- **Campaign day:** 90
+- **Time of day:** dawn
 
 ## Current Location
 
@@ -64,6 +64,8 @@
 **Day 89 noon:** Jon drew steel on Morrec (rolls: restraint nat 1; steel; hit 8 of 11; Morrec's knife missed; pulled apart after one exchange); she healed Morrec (Lay on Hands, about 8 points); Thorne called for the ice cells; Mormont arriving.
 
 **Night 89:** Jon and Morrec in the ice cells; judgment at dawn day 90 in the yard. She offered Mormont to go south to the King instead, so that Jon stays. Invented: Harmon, an old builder.
+
+**Day 90 dawn:** Morrec flogged (twenty), kept under Othell's watch; Jon sentenced to the Shadow Tower (Ser Denys Mallister) for the winter and longer, leaving in three days with the supply train, vows there. She walked to the foot of the steps.
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 

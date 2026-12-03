@@ -28,6 +28,7 @@
 | Suspects | Day 67, after she healed his hands: 'That was what witches did, wasn't it. Made things whole that shouldn't be. Made you warm when nothing should', though he saw she knew nothing of the wager | Ch. 006, exch. 0112 | 2 |
 | Knows | Days 68–88: she brought bread to the forge every noon; he says nothing; the loaf is always gone; he watches the door at noon | Ch. 006, exch. 0119 | 2 |
 | Knows | Day 89 first light, from the loft: heard Grenn and Sam tell Noye of Morrec, the storeroom and the sweetsleep; Noye: 'don't say a word to anyone… Not to Morrec. Not to Ser Alliser. Or I'll know' | Ch. 007, exch. 0129 | 2 |
+| Knows | Dawn day 90, the yard before the whole Watch: Morrec, for the knife in his boot, twenty lashes (Noye), the builders' hall under Othell, barred from the maester's stair 'within a stone's throw… while I live'; Jon, for drawing steel, sent west to the Shadow Tower to serve Ser Denys Mallister 'for the winter, and longer', leaving with the supply train in three days, to carry the lessons on the dead, and to take his vows there, 'Not here'; Jon: 'Yes, my lord'. Then she walked out of the crowd to the foot of the steps | Ch. 007, exch. 0132 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 
