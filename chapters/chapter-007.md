@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0140, 2026-12-03T02:20:06Z
+- **Last checkpoint:** Exchange 0141, 2026-12-03T11:28:58Z
 - **Gaps:** none
 
 ---
@@ -1550,6 +1550,185 @@ The boy went.
 <!-- /exchange 0140 -->
 
 <!-- session resumed at 2026-12-03T02:19:31Z | marker-id: resume:8a253533-8db9-4575-926a-d4fdb2fd7da4 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0141
+<!-- exchange: 141 | id: 332e7799-3386-41da-b673-d63a183e0198 | kind: transcribed | label: jsonl-match | sha256: c4e37776a8af57a566e73b581dea8bd10c08bf14b781695610d2bacfe3640026 | time: 2026-12-03T02:22:12Z -->
+
+**Player:**
+
+> Continue 
+
+**GM:**
+
+**((Rolls, shown openly.**
+- **Five days of preparation:** d100 91 vs 70%. **Nothing happens.**
+- **The ride to the Fist:** d100 38 vs 80%. **Something happens.** Which, d4 = 3: **stray dead.**
+- **The encounter:**
+  - **The dead:** d4+1 = **four**. When, d2 = 2: **at dusk, while they make camp on the third day.**
+  - **Spotted in time?** d20 17 vs DC 12. **Yes.**
+  - **The dead's grabs:** three miss (8, 1 and 2, +4, vs AC 14). One hits her (14 + 4 = 18) for **6** damage (HP 39 → 33).
+  - **Her sword:** a hit (16 + 6) with a smite and radiant fire, **20** damage, and one of the dead is destroyed. Then a miss (2 + 6).
+  - **The rangers' fire:** d100 63, needing 70 or less. **They burn the rest before anyone else is hurt.)**
+
+---
+
+**JON**
+
+She rode out of the tunnel on the sixth morning, an hour after dawn, with Uncle Benjen at her side and twelve rangers at her back. Jon watched her go from the gate.
+
+The Old Bear had let him. That was the only mercy in it. He had come down to the practice yard at first light with his sword and his half-helm, the way he was told to, and Ser Alliser had looked at him and opened his mouth. Then the Old Bear's voice had come from the steps of the tower, rough and short: *Snow. The gate. You've a quarter hour.* And Ser Alliser had shut his mouth again, and Jon had gone.
+
+The garrons were already in the tunnel when he got there, stamping and blowing in the cold, their breath going up in clouds against the ice walls. Lark was there, and Garth, and Othor, and Hake with his one eye, and the rest, checking girths and lashing oil skins to the packs. Uncle Benjen was talking low to the gate warden. And she was standing a little apart, by her garron's head, in Lady Stark's grey cloak with the hood back and her hair loose, with Ghost sitting at her feet like a white stone.
+
+She saw Jon come in at the yard end of the tunnel. Her face did something he would carry with him all day.
+
+They did not say much. There was not much to say. They had said it on the step every night for five nights, and the nights before that. She was going to the Fist of the First Men to talk to the King-beyond-the-Wall. Uncle Benjen would bring her home. He would be here, in the yard, on the Wall, on the step on his nights, until she came back. All of it had been said. They stood by her garron in the cold tunnel with the rangers pretending not to look at them, and did not say any of it again.
+
+"Promise me," said Jon at last.
+
+"I'll come back," she said at once. "I always come back. You know I do."
+
+"That's not what I was going to ask."
+
+She looked up at him.
+
+"Promise me," said Jon, low, so that only she would hear, "that if it goes wrong. If Mance Rayder's word is no better than the Old Bear says. If anything comes out of those trees. Promise me you'll run. Not talk. Not stand on a hill with your wings out and try to make peace with it. *Run.* Let Uncle Benjen and the others do the fighting. Run, and come home."
+
+She did not answer at once. He watched her think about it, gravely, as she thought about everything.
+
+"I can't promise that," she said. "If they were hurt, and I could help, I couldn't run. You know I couldn't." She put her hand flat on his chest, over his heart, the way she held her hand over her own when she could not say a thing. "But I'll promise I'll try to come back. More than anything. More than talking. More than anything, Jon."
+
+It was not what he had asked. It was what he had known she would say. He put his hand over hers on his chest and held it there.
+
+Then Uncle Benjen said *mount up*, and she took her hand back, and went up into the saddle. The gate warden dragged the last iron gate open, and the white light of the haunted forest came pouring into the tunnel. And she rode out into it with the others, small and grey among the black cloaks, her hair rose and gold in the cold sun. She looked back once, at the edge of the trees. Then the forest took her.
+
+Jon stood in the tunnel mouth until the gate warden coughed and began to drag the gate shut. Ghost sat at his knee and whined, very softly, once.
+
+"I know," Jon told him. "I know."
+
+He went back to the practice yard. Ser Alliser was waiting for him with a smile.
+
+---
+
+**AVIEL**
+
+The forest was quieter than last time. She had not known that could happen.
+
+The snow had done it. It lay over everything, thick and soft and blue-white in the shadows under the trees, and swallowed every sound: the garrons' hooves, the creak of leather, the men's voices when they spoke, which was not often. Branches bowed down under it. Now and then one let go its load with a soft heavy *whump* that made every man in the column put his hand to his sword. Then it was quiet again. Their breath went up. The cold lay on the world like a hand.
+
+She was not cold. She never was. But she rode with her hand on her chest, over her heart, most of the first day, and Uncle Benjen saw her do it and did not ask why.
+
+She was frightened. She had not expected to be. She had sat on the step with Jon every night for five nights and said *I want to go* and meant it, every time, and she still meant it. But the first time she rode into this forest she had died in it. Nobody else remembered. She did. She remembered the hollow, and the dark, and the white face bending over her, and her blood going out of her into the snow. And every time the trees closed in round the column she felt it again, like a hand on the back of her neck.
+
+On the first night, beside the fire, Othor sat down next to her without a word, the way he had on the ride home, big and slow and solid. And she leaned against his shoulder, and was less frightened.
+
+On the second night Lark whistled, very softly, the tune from the bridges in Oldtown. Uncle Benjen let him.
+
+On the third night the dead came.
+
+They were making camp. It was dusk: the bad hour, when the light was going grey and blue and the shadows under the trees went black, and you could not tell a stump from a crouching man. Hake had chosen a rise, a low hump of ground in a clearing with a rock face at its back, because she had said *high ground* in the yard at Castle Black so many times that even Hake said it now without thinking. The garrons were picketed. Garth was cutting brush for the fire. Lark was up on the rock with his bow, on watch.
+
+She felt it before anyone saw anything.
+
+Not the great far-off pressure she had felt on the first ranging, like a voice through a wall: the dead in their hundreds, out in the north. This was close. Small. A wrongness, like a smell of something gone bad in a cellar. She stopped with her hands full of kindling and turned her head toward the trees on the north side of the clearing. And without thinking about it at all, the way she had done it a hundred times in the crypts under the Outer City with Sergeant Brask at her back, she reached for the light inside her and opened it, and looked.
+
+*There.*
+
+"Uncle Benjen," she said. Very quietly. "The trees. On the north side. Four of them. Coming."
+
+At the same moment Lark, up on the rock, said in a high cracked voice: "*Ser Benjen—*"
+
+Then they came out of the trees.
+
+Four. Walking, the way the dead walk: not fast, not slow, with that dreadful steadiness, as if the snow under their feet were no harder to cross than a kitchen floor. Their eyes were blue. Bright blue, burning, in faces gone black and grey with frost. Three of them were free folk: a big man in furs with half his face gone, and a woman, and something that had been a boy once. The fourth wore black. A cloak gone grey and stiff with ice. A ranger's boiled-leather jerkin, split open across the chest.
+
+"*Fire,*" said Uncle Benjen. Not loud. Hard. "Oil. Torches. Now. Garth, Jafer, the skins. Hake, Othor, with me. *High ground.* Nobody goes down there. Girl—"
+
+But she was already moving. Her sword was out. She did not remember drawing it.
+
+They came up the rise at the camp. The big one in furs went for Hake, both hands out; Hake twisted and its fingers closed on air. The woman went for Hake too, and missed again, and Hake's sword took her across the neck and she did not fall. The boy-thing came at Aviel. She stepped aside the way Brask had taught her, and its blackened hands went past her, and it stumbled in the snow.
+
+And the one in black came at her from the other side, and she did not see it until its hand closed on her arm.
+
+It was strong. Stronger than a living man. Its fingers sank into her through her sleeve and her mail like iron, and she felt the bones of her arm grind. The pain went up into her shoulder white and sharp. Its face was a foot from hers. Blue eyes burning. Its mouth hanging open.
+
+She felt the cold in its grip. It did not touch her. It never did.
+
+She brought her sword round with her other hand, two-handed, the way Brask had taught her, and opened the light all the way.
+
+It came out of her down the blade like a river. Rose and gold, roaring. The sword went into the dead man's chest where the jerkin was split and the light went in after it. And the thing came apart. Not like a man cut down. Like a candle when you hold it in the fire: it burned from inside, all at once, the light going through it and out of its eyes and its mouth and the split in its chest, and the blue in its eyes went out, and it fell in pieces in the snow at her feet and lay there smoking.
+
+Its hand let go of her arm.
+
+She swung at the boy-thing as it came up off the snow, and missed. Her arm was not working right. It hurt where the dead man's fingers had been.
+
+Then the fire came.
+
+Garth and Jafer had the oil skins open. They threw them, and the oil went over the big one in furs and the woman, black and glistening. Then Othor's torch went in, and Hake's, and the two of them went up with a sound like a great breath drawn in, and burned. They did not fall at once. They came on, burning, with their arms out, a step and then another. Then they fell. Lark, on the rock above, put an arrow wrapped in burning rag through the boy-thing's chest. It went up like dry kindling, and lay down in the snow, and burned, and did not get up.
+
+Then it was quiet.
+
+She stood in the trampled snow at the edge of the camp with her sword hanging from her hand and her arm throbbing, breathing hard, and looked at the four fires burning in the dusk. The smell of them was terrible. She knew that smell. She had smelled it in the crypts.
+
+Nobody was hurt. She counted them. She counted them twice. Benjen, Hake, Othor, Jafer, Garth, Lark, all of them, and the others. Nobody.
+
+"Girl," said Uncle Benjen. He was beside her. She had not heard him come. "Your arm."
+
+"It's only bruised," she said. "I think. It doesn't matter." She looked down at the thing at her feet, the one in black, the one she had burned with her light. The cloak had come away from it. There was not much left. "Uncle Benjen. That one was a brother."
+
+---
+
+**BENJEN**
+
+He knew the face. What was left of it.
+
+He knelt in the snow by the smoking thing at her feet, with the light going and the fires burning behind him, and turned its head with his gloved hand. Some of the face was still there. The jaw, a long jaw with a scar along it. The nose, which had been broken once and set badly. He knew that nose. He had sat across a fire from it a hundred nights.
+
+"Will," said Benjen.
+
+The girl looked at him.
+
+"Will," said Benjen again. He did not know why he said it twice. "One of Waymar Royce's. A ranger. Gared's partner, and Royce's tracker." He let the head go, gently. It rolled back into the snow. "They went out together, the three of them, half a year ago. Royce came back to us in a hollow with twenty others. Gared came back south of the Wall, a deserter with his wits gone, and Ned Stark took his head. And Will…" He looked down at what was left. "Will didn't come back at all. Until now."
+
+The girl knelt down in the snow beside him. She did not say anything. She put her hand on what was left of the dead man's chest, very lightly, the way Benjen had once seen her put her hand on a sleeping child's head.
+
+"I'm sorry," she whispered. To Will. "I'm sorry I had to."
+
+Benjen knelt in the snow and looked at her, and could not think of one thing to say.
+
+They burned Will properly that night, on a pyre of brush and broken pine, with Benjen standing over it and the rangers round it in a half-ring with their hoods down. The girl sang something in her own tongue, low and plain, while it burned. Nobody stopped her. Nobody wanted to.
+
+---
+
+They came up the Fist of the First Men on the fourth afternoon, in thin cold sunlight.
+
+It was as the Old Bear had said: a great bald hill standing up out of the forest like a fist out of a sleeve, with the trees cleared back from it on every side, and an old wall of tumbled grey stones running round its crown, older than the Wall, older than anything. From the top a man could see a day's ride in every direction. The haunted forest going away south toward the Wall, which stood along the edge of the world, a thin white line. West, the Frostfangs, white-toothed, enormous, filling half the sky. North, the land falling away in long white folds toward the Milkwater.
+
+Benjen set the men to the wall at once, two to a gap, with bows and oil, and the garrons in the middle. Then he went up to the highest point of the ring with the girl beside him, and looked north and west.
+
+There was smoke on the far hills.
+
+Not one fire. Many. Dozens of thin grey threads going up into the cold air from the folds of the land toward the Milkwater, and more beyond them, and more beyond those, further than he could count, as far as the white shoulders of the Frostfangs, like the breath of some enormous beast lying asleep in the snow.
+
+"Gods," said Hake quietly, beside him.
+
+And coming up out of the nearest fold of land below the Fist, along the edge of the trees, on foot, in the open, so that every man on the hill could see them and count them: a small party. Twelve, Benjen counted. Twelve exactly. In furs and skins and boiled leather, with spears and axes, walking steadily up toward the hill. At their head a big broad woman with grey-streaked hair, carrying a spear reversed. Gerta.
+
+And beside her, a man in a cloak that had once been black.
+
+It was old and torn and patched with red silk, faded almost to pink, in long ragged strips sewn across the black. He was a middling man, middling height, lean, with brown hair going grey. He walked easily up the slope through the snow, the way a man walks who has walked a great many miles. He carried no weapon that Benjen could see. As he came closer he lifted his head and looked up the hill. Straight at Benjen. And then past him, at the small figure in the grey cloak at his side.
+
+He smiled.
+
+Benjen knew him. Of course he knew him. He had ranged with him for ten years, before.
+
+"Mance," he said.
+
+Beside him, the girl drew a long breath and let it out. Benjen felt her straighten. He felt her put her hand, flat, over her heart.
+
+<!-- /exchange 0141 -->
+
+<!-- session resumed at 2026-12-03T11:28:07Z | marker-id: resume:f71f0c6f-fefe-4a5a-818f-3c4ee4ebb52a | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
