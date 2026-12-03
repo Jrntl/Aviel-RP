@@ -190,6 +190,7 @@
 | The Others' nature and grievance (partly) | Ch. 004, exch. 0077 (aftermath of loop 1) | An Other's point of view | **The player only**, not the PC |
 | The Others' grievance: the wall, the forgotten wrong, the dead 'are the land's' | Ch. 004, exch. 0085 (loop 2) | The Still One told her | **The PC** (and Benjen's rangers, through her account) |
 
+- **Player only, not the PC (omniscient POV, ch. 007, exch. 0129, 0134):** Thorne's patience and his tools (the two hundred from the dungeons; men 'put where a master-at-arms wanted'); Morrec still has the powder hidden, and Thorne once let him understand that 'her friends beyond the Wall' would pay for her; since she healed him, Morrec no longer knows what he means to do.
 - **Player only, not the PC (GM disclosure, ch. 006):** OOC 0118 (her tale reaching the free folk's gathering in the Frostfangs), 0120 (Cersei pushed Robert to summon her), 0122 (the method of Thorne's plan: a drugged girl carried north of the Wall at night by men with nothing to lose). The plan is not changed to defeat this; she still believes Morrec cannot sleep.
 
 ## Invented Names (GM-only, binding) [persists]

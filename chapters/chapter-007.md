@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0133, 2026-12-03T00:33:27Z
+- **Last checkpoint:** Exchange 0134, 2026-12-03T00:45:28Z
 - **Gaps:** none
 
 ---
@@ -780,6 +780,147 @@ High up on the Wall, the lantern of a brother walking his round went along the t
 <!-- /exchange 0133 -->
 
 <!-- session resumed at 2026-12-03T00:32:56Z | marker-id: resume:cf0f5e8b-94f1-4974-b68f-d7b7e81dbd1b | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0134
+<!-- exchange: 134 | id: f9e229dc-8725-4568-b066-01563b258532 | kind: transcribed | label: captured | sha256: c934c53f2aca15b04bac7575e39d81371eb28e935df52a8fdeb20de156e2977a | time: 2026-12-03T00:34:21Z -->
+
+**Player:**
+
+> Continue, Jon POV and others
+
+**GM:**
+
+**JON**
+
+He lay on his face on the straw for two days and learned what his back was.
+
+He had never thought about it before. It was a back. It was behind him. Now it was the whole of him. Every breath moved it. Every time his heart beat, it beat there too, a slow red throb from his shoulders to his belt, as if the whip were still falling, only very far away and very patiently. When he slept, which was not often, the poppy took him somewhere thick and grey and soft, and he dreamed of the ice cell, and of a warm hand coming through a hole in the door. When he woke, the back was waiting.
+
+Grenn did not leave. Jon learned that on the first morning, coming up out of the poppy to find Grenn sitting on the straw beside him with his knees drawn up and his sword across them, the way he sat on the step. He was still there at noon. He was still there when the light went. On the second morning Jon woke and Grenn was asleep sitting up, with his chin on his chest, and Pyp had taken his place with a basin of water and a cloth, doing his best not to make a joke about anything.
+
+"Clydas says it's clean," said Pyp. "Clean as a whistle. Clean as a septon's conscience. Cleaner." He wrung out the cloth. His big ears had gone red. "Sorry. I'm not supposed to. Grenn said."
+
+"Make the jokes," said Jon into the straw. "Please."
+
+So Pyp made the jokes. He did Ser Alliser, and the Old Bear, and Hobb shouting at the onion boy. He did Sam, which made Sam, sitting on the next pallet with a book, go pink and laugh in spite of himself. He did not do her. Jon noticed that. Not once.
+
+Sam read to him in the afternoons, when the yard was empty. The maester had lent him books for it, Sam said; the maester had said that a man lying on his face had nothing to do but listen, and so he might as well listen to something worth hearing. So Sam read him the *Jade Compendium*, and a history of the Shadow Tower, and something about the building of the Wall, in his high careful voice, stumbling on the long words. Jon did not hear much of it. He heard enough.
+
+Uncle Benjen came on the second evening. He sat on the edge of the next pallet in the dim barracks with his long face very still, and looked at Jon's back for a while without saying anything.
+
+"Your father took twenty, once," he said at last. "Did he ever tell you?"
+
+Jon turned his head on the straw. "No."
+
+"No. He wouldn't have." Uncle Benjen almost smiled. "At the Eyrie. Jon Arryn's master-at-arms, when Ned was fifteen. He struck a squire of the Vale who'd said something about our sister. Lyanna. I never knew what. Ned never said, and Robert only laughed when I asked him." He was quiet a moment. "Jon Arryn gave him twenty and made him beg the squire's pardon in the yard. Ned took the twenty. He wouldn't beg. So Jon Arryn gave him twenty more, the next day." Another pause. "He still wouldn't."
+
+Jon looked at him.
+
+"I'm not saying you were right," said Uncle Benjen. "You weren't. A man who draws on his own brother in his own castle is a danger to everyone in it, and the Old Bear would have been within his rights to hang you, Ned's son or not." He stood up. He looked down at Jon on the straw. "But I'll tell you this, since nobody else will. She'd have gone, Jon. South. To Cersei Lannister. For you. She meant every word."
+
+"I know," said Jon.
+
+"Aye," said Uncle Benjen. "I thought you might." He put his hand on Jon's head, briefly, the way he used to at Winterfell when Jon was small. Then he went out.
+
+---
+
+Ser Alliser came on the third morning, early, before the bell.
+
+Jon heard him before he saw him. Boots on the barracks floor, unhurried, coming down the long room between the pallets. The men still abed went quiet as he passed. He stopped by Jon's pallet. Jon did not turn his head. He lay on his face and looked at the straw and waited.
+
+"Lord Snow," said Ser Alliser.
+
+"Ser."
+
+"Tomorrow you're mine again. In the yard." The voice was dry and pleasant. "With your back as it is, I expect you'll find it hard going. I'll make allowances." A pause. "None."
+
+Jon said nothing.
+
+"You were lucky," said Ser Alliser softly. He crouched down beside the pallet. Jon could smell him: leather, and oiled steel, and something sour underneath. "The Old Bear is a sentimental old man, and the yard is a sentimental beast, and the cook cried very prettily in the right place. It won't happen twice." He leaned closer. "You'll go to the grove one day soon, Lord Snow, and kneel down in front of your old gods, and say the words. *I shall take no wife.* And she'll be standing there behind you, listening. And every day after that, for the rest of your life, you'll watch her across the yard and never touch her again." He stood up. "That's the Shadow Tower too, boy. You'll just have it here."
+
+He went away down the long room. The door banged behind him.
+
+Jon lay on his face on the straw and did not move for a long time.
+
+---
+
+**MORREC**
+
+The builders' hall stank of tar and wet pine and the forty men who slept in it, and Othell Yarwyck slept across the door.
+
+Morrec lay on his belly on his pallet, in the corner furthest from the fire, where Othell had put him, and felt his back. Twenty. He had had worse, in Oldtown, in the cells under the Hightower, when he was fifteen and they caught him with a lord's seal he had carved out of a turnip. He had laughed at the gaoler then. He did not laugh now. It was not the twenty. It was his arm.
+
+His arm did not hurt at all.
+
+That was what he could not stop thinking about, lying there in the dark. The bastard's sword had gone into it to the bone; he had felt the bone; he had looked down and seen his own blood come out of him in a sheet. And then she had been kneeling over him in the sawdust with her floury hands on it, and the light had come, and the arm had closed up under her fingers like a mouth closing, and now it did not hurt. There was a long pink seam from his shoulder to his ribs, and he could lift a log with it. He had tried, the first day, while Othell watched. It worked. It worked as if nothing had ever happened to it.
+
+She had healed him. Knowing what he was. She had stood in the solar that morning and heard every word, and asked the whole room *who was it for?*, and then she had come running into the shed and gone down on her knees in his blood and put her hands on him.
+
+He did not know what that meant. That was the thing that kept him awake. He had known a great many people in his life, and he had always known what they meant. A gaoler meant money. A judge meant a bribe or a rope. A knight like Ser Alliser meant a door he would leave open and pretend not to have seen. A girl meant—
+
+He did not know what she meant. And it frightened him more than the bastard's sword had.
+
+He lay in the dark and thought about the place where the powder was. Nobody had found it. Nobody would. He had made his living for nine years in Oldtown hiding things where men looked straight at them and saw nothing, and he had not lost the trick of it. It was still there. Two-thirds of a jar. Enough, the old maester had said, for twenty men.
+
+Ser Alliser had not spoken to him since the shed. Not a word. Not a look. Ser Alliser walked past the east sheds now as though Morrec were a woodpile.
+
+Morrec understood that. It was what knights did.
+
+The woods would close soon. A month, Othell said; maybe less. After that, no man went north who wanted to live. He had meant to be gone before then. He had meant to go, and take with him the thing that Ser Alliser had once, very carefully, without ever quite saying it, let him understand that her friends beyond the Wall would pay for.
+
+He lay on his belly in the dark and felt his healed arm, and did not know any more what he meant to do. That was new. He did not like it.
+
+---
+
+**JON**
+
+She came on the morning of the third day, as soon as it was light.
+
+He heard her before he saw her. He was awake. He had been awake since before dawn, lying on his face on the straw, listening. He knew her step on the barracks floor the way he knew Ghost's: light and quick and a little uneven, because her boots had been made for someone else. He heard it come in at the door and stop. He heard the men at the near end go quiet, the way men always went quiet when she came into a room. Then the step came on, down the long room, between the pallets, faster, and stopped beside him.
+
+He turned his head.
+
+She was standing over him in her grey cloak, washed now, though the stains had not all come out. She had not braided her hair at all. It was all round her, down to her hips, rose and gold in the grey light from the shutters, the way it had been the first morning in the wolfswood when he found her under the tree. Her face was white and thin. She looked as if she had not slept in three days. He thought she probably had not.
+
+She did not say anything. She knelt down on the straw beside him. She looked at his back.
+
+He saw her face when she looked. He would remember that for a long time.
+
+"It's the third day," she said. Her voice was very small and very steady. "I counted. From dawn. The Lord Commander said three days. It's the third day."
+
+"It is," said Jon.
+
+"May I?"
+
+He looked up at her from the straw. At her face, and her eyes, which were wet, and her small red cook's hands held out in front of her, a little way off his back, shaking. Not touching. Waiting.
+
+"Yes," said Jon. "Please."
+
+She put her hands on him.
+
+They were warm. They were so warm. It went into the raw cut skin of his back like water into dry ground, and he heard himself make a sound into the straw that he could not stop. Then the light came. He could not see it; he was lying on his face. But he saw it go up the barracks walls, rose and gold, filling the long dim room from end to end. He saw the men at the near end turn their heads. He felt it go into him, through his back and down into him, everywhere, like a hot bath in winter, like sun on stone. He felt the cuts close. Every one of them. He felt them close under her hands, one after another, twenty lines of fire going out like candles, until there was nothing on his back but her two warm hands and a strange tight newness, like skin after a burn has healed.
+
+She did not take her hands away.
+
+She knelt there on the straw beside him with her hands flat on his back and her head bowed, and he felt her shaking. He felt something warm fall on his shoulder, and then another, and understood what it was.
+
+He got up on one elbow. It did not hurt. Nothing hurt. He turned over, and sat up, and she was kneeling there on the straw in front of him with her hands still held out where his back had been, and her face running with tears, and her eyes burning so bright that the whole near end of the barracks was lit gold with them.
+
+"You did right," said Jon. His voice cracked. "Not to come. You did right."
+
+"I hated it," said Aviel. "I hated it so much, Jon. I stood there and I— every one, I counted every one, and I couldn't— and then for three days I couldn't—" She could not finish. "I hated it more than anything I've ever done in my whole life."
+
+"I know," said Jon. "I know."
+
+He put his arms round her, there on the straw, in front of every man in the barracks who was awake to see it, and held on. She came. All of her, all at once, the way she had come across the yard to him the day she came back from the haunted forest. She put her face in his neck and cried, and he held her and let her, with his new back aching faintly and strangely under his shirt, and did not care who saw.
+
+Across the long room, on the next pallet, Sam had put down his book and was staring at them with his round face shining. Grenn had woken up. Pyp, with the basin of water still in his hands, for once in his life had not a single thing to say.
+
+At the far end of the barracks, by the door, two or three men from the door end lay in their blankets with their faces to the wall, and did not look round at all.
+
+<!-- /exchange 0134 -->
+
+<!-- session resumed at 2026-12-03T00:44:34Z | marker-id: resume:412ef037-2867-429d-9814-ab3ff748d516 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
