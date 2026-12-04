@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0173, 2026-12-04T00:03:11Z
+- **Last checkpoint:** Exchange 0175, 2026-12-04T00:04:53Z
 - **Gaps:** none
 
 ---
@@ -2426,6 +2426,27 @@ I recommend correcting S11–S13 as above; "approve as recommended" covers all t
 <!-- /exchange 0173 -->
 
 <!-- session resumed at 2026-12-04T00:02:51Z | marker-id: resume:ea6dafb8-e1a1-4753-8824-be6f79038b8f | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0174
+<!-- exchange: 174 | id: 5621a507-75fa-4ce7-ae00-e03bc1792745 | kind: transcribed | label: captured | sha256: 744e5e89357fabece02f72670c8f530e262c23d405726d7d7453ca6036b89dc0 | time: 2026-12-04T00:03:17Z -->
+
+**Player:**
+
+> Approve as recommended
+
+**GM:**
+
+((OOC: Recorded. S11–S13 will be corrected as recommended, and the corrections go into the chapter's end notes when the chapter closes.
+
+One slip is still waiting for a ruling: **S10**. The event chance I gave for the ride east in 0163 was wrong (50% instead of 70%), but the roll succeeded either way, so I recommend adopting it as it stands. You can rule on it now or at the end of the chapter.
+
+Say "Continue" when you're ready, and I'll go on to Mance.))
+
+<!-- /exchange 0174 -->
+
+#### Exchange 0175 — control command, not transcribed
+<!-- exchange: 175 | id: c2532062-d0e4-4af8-a406-c8adae9e58a4 | kind: control | label: captured | sha256: | time: 2026-12-04T00:03:50Z -->
+<!-- /exchange 0175 -->
 
 ---
 
