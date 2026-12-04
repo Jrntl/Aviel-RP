@@ -95,7 +95,7 @@
 
 **Campaign ages (never book ages)** [`world/canon.md` age roster]. Aviel 22 · Jon 21 · Robb 21 · Theon 21 · Sansa 18 · Arya 15 · **Bran 14** · **Rickon 9** · Joffrey 18 · Myrcella 14 · Tommen 13 · Daenerys 18 · Catelyn about 35 · Cersei and Jaime about 32 · Tyrion about 24–25 · Aemon about 100 · Lark 17 · Dormund 11. **No recorded age** (state none; record one if needed): Ser Rodrik, Luwin, Hodor, Old Nan, Osha, Mormont, Grenn, Pyp, Sam; Benjen "thirties".
 
-**Spans and service.** Ned and Catelyn married 15 years; Jon at Winterfell about 14 years; Theon a ward 9 years (since 289); Cersei married about 14 years. Aemon 65 years at the Wall (blind from 35 until night 63–64); Mormont Lord Commander 11 years; Thorne 15; Hobb 20; Clydas about 20; Benjen took the black at 17 (Ned 14, Benjen 10 when their mother died).
+**Spans and service.** Ned and Catelyn married 15 years; **Jon at Winterfell about 14 years (never 'all his life')**; Theon a ward 9 years (since 289); Cersei married about 14 years. Aemon 65 years at the Wall (blind from 35 until night 63–64); Mormont Lord Commander 11 years; Thorne 15; Hobb 20; Clydas about 20; Benjen took the black at 17 (Ned 14, Benjen 10 when their mother died).
 
 **Her body and nature** [`player/character.md`]. 155 cm; petite but a woman; extreme, soft, angelic beauty (a focal point, never muted); wild pink-gold curls to her hips that no braid holds; molten-gold eyes that brighten when she is moved; small warm hands with sword calluses. **Rain, snow and wind wet and reach her like anyone; she never feels cold** (immune to cold and fire; **she does not know fire cannot burn her**). Her clothes and gear can burn, soak or freeze. She warms people only by touch. She senses the dead only as a great mass; her sense of an Other is faint and cannot tell one from another. **She does not read faces or subtext.** Jon's wooden direwolf is in her bag, wrapped in cloth; the grey cloak is Catelyn's, hem pinned up.
 
@@ -200,5 +200,9 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
   - H8 (0191): 'his face had gone white under its freckles' → **'his face had gone white'**.
   - H9 (0191): 'Hobb says they'll go back to how they were' → **adopted**: Hobb said it at Castle Black before day 187.
   - H10 (0191): 'the only crossing for fifty leagues' → **'the only bridge over the Green Fork for a long way'** (inside T1's replaced paragraph).
+- **PENDING player ruling (found by the GM before exch. 0196; raised OOC in 0196):** Jon has been at Winterfell about fourteen years (C1, ch. 001; ages shifted, canon dates kept).
+  - H11 (0191): 'He had smelled it every day of his life until the day he rode north' (as corrected H1) → **'He had smelled it every day for fourteen years, until the day he rode north'**.
+  - H12 (0191): 'Jon had sat at the end of the high table all his life until the king came' → **'Jon had sat at the end of the high table every night until the king came'**.
+  - H13 (0191): 'the one by the stair that had been his since he was too small to see over the sill' → **'the one by the stair that had been his since he was a boy'**.
 - Reference fix for the ch. 009 end proposal: `world/rules.md` → Pace and accuracy and its Change Log row cite 'exch. 0189' for the player's ruling; it was exch. 0190 (0189 is the agent hand-back).
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.
