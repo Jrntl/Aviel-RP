@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0192, 2026-12-04T15:55:35Z
-**Last saved exchange:** 192
+**Last checkpoint:** Exchange 0193, 2026-12-04T16:03:57Z
+**Last saved exchange:** 193
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -53,6 +53,8 @@
 **POV steer (player, before exch. 0163), standing until the player says otherwise:** focus mostly on Jon's POV.
 
 **Player decisions on pace and accuracy (OOC exch. 0187–0188; made binding exch. 0190; 2026-12-04):** (1) a continuity sheet built from a survey of every correction so far, read before every turn (to be added below as **Continuity Sheet**); (2) per-turn bookkeeping stays as it is (lighter bookkeeping risks stale records); (3) play stays in this one session; (4) shorter chapters, about **8–12 narrative turns**, with a short OOC stats footer at the end of every narration (chapter, narrative turn number, target, in-world day); OOC-only exchanges are not counted (ch. 009: 0184 = turn 1, 0185 = turn 2); (5) turn length unchanged (4,000–6,000 words): shortening would save time but not clearly improve quality or accuracy. To be written into `world/rules.md` by proposal at the chapter end.
+
+**Player steering (OOC exch. 0194), standing:** Jon's promise (on-page, exch. 0184) is never to father a bastard; it rules out only intercourse, not other intimacy. Neither he nor she has thought of this yet. At some point **Jon will realize** that they can do much more than kiss. When is his, from his character, at a moment that fits; what he does about it is a fork rolled openly, like his other moves. She does not start it (she is naive and shy); she answers true to herself. Sexual content stays literary per `world/rules.md` → Content Boundaries; everything short of that in full sensual detail (Narrative Preferences). Supersedes the GM's earlier estimate (OOC 0183) that more than kisses outside marriage was unlikely; his other brakes (honour, Mormont, Aemon's 'Love is the bane of honour', grief, no privacy) still weigh.
 
 **Player steering (exch. 0184, 'Begin, leave it to Jon'), standing:** the romance's moves are left to Jon. In ordinary moments she does not start things (she is too shy); Jon's moves are his own, from his character, rolled openly at forks (GM answer, OOC exch. 0183: kisses likely; a proposal a real fork, about one in three before Robb's host; more than kisses outside marriage unlikely).
 
@@ -103,6 +105,8 @@
 **Distances.** Mole's Town 1 mile south of Castle Black · Queenscrown the second day south · the ford 2 days north of Winterfell · Castle Black ↔ Winterfell 10 days for two riders, 13 with Benjen's party · the weeping grove about a day west of Winterfell · the Wall 700 feet high, 300 miles long; the stair incidents 200 feet up · Shadow Tower half the Wall west · the Nightfort some days west · the Fist 4 days north-west · Gerta's valley 2 days from the Wall · the south: "hundreds of leagues" · Winterfell to the Twins about 20 days with good horses, 4–5 more to Riverrun (Luwin).
 
 **Who knew her.** Lord Eddard knew her well (days 1–40: the deserter, the pups, the cooking; 'You saved my son's life. Twice'; his letter to Jon, day 88: '*Benjen writes of the girl also. I would not have either of you hurt*'). Robb, Bran, Rickon ('the witch'), Rodrik, Luwin, Gage, Hodor, Old Nan knew her from days 1–40; Osha met her day 197.
+
+**Romance (standing).** Jon makes the moves; she does not start things in ordinary moments ('leave it to Jon', 0184). Jon's promise to himself: never to father a bastard (0184); it covers only that (player, 0194). His kisses: day 36 kitchen step (first), 55 the gate, 189 Queenscrown, 194 under the pines in the rain, 197 her temple at the crypt stair.
 
 **The war (as ruled).** Robb crossed at the Twins about day 189 with **courtesies only** (Olyvar squires; two Frey grandsons to be fostered at Winterfell; the Frey levies march); Walder offered marriages for Robb and Arya and Lady Catelyn declined both; Walder took it as a slight. **No marriage pact.** Robb wrote: 'send him on to me at Riverrun'. Shaggydog was born grey and is black now.
 

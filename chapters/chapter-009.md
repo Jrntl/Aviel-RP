@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0192, 2026-12-04T15:55:35Z
+- **Last checkpoint:** Exchange 0193, 2026-12-04T16:03:57Z
 - **Gaps:** none
 
 ---
@@ -1542,6 +1542,53 @@ All of this is logged as pending in `campaign/state.md` → GM Notes, and the Tw
 <!-- /exchange 0192 -->
 
 <!-- session resumed at 2026-12-04T15:52:59Z | marker-id: resume:b4099812-4bf3-4010-a058-3682e0520f3e | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0193
+<!-- exchange: 193 | id: c1e9a935-4ea7-48a3-8680-4eb121ff8062 | kind: ooc | label: captured | sha256: 7f5bfda8e9c3973f9925dabf73ecda370c5383e5836a545c097a66130b0ff9c3 | time: 2026-12-04T15:55:51Z -->
+
+**Player:**
+
+> ((Jon saying that he would have like for eddard to meet aviel is wrong
+>
+> -----
+>
+> Correct with courtesy only. Which the Freys might still find as a slight (oh my daughters are not good enough for the lord of winterfell? It that it?) Or something along those lines.
+>
+> ----
+>
+> Correct all as recommended))
+
+**GM:**
+
+((OOC))
+
+Done. Everything is corrected in the records, committed and pushed.
+
+**Your flag (J1): you're right.** Lord Eddard knew her well. She was at Winterfell under his roof for days 1–40, and she saved Bran twice. He knelt and told her, "*You saved my son's life. Twice… I'll not forget it.*" His letter to Jon also mentioned her: "*Benjen writes of the girl also. I would not have either of you hurt.*" So Jon's "I wanted you to meet her" makes no sense. Here is the corrected reading, drawn from that letter:
+
+> "Father," Jon said to the stone. His voice came out rough. "It's Aviel. You know her. She saved Bran." He swallowed. "*I would not have either of you hurt,* you wrote me. Nobody's hurt. I wanted to tell you that myself."
+
+That wording is mine; change it if you'd like different words. I've also added a "Who knew her" line to the Continuity Sheet, so this mistake shouldn't happen again.
+
+**The Twins (T1): corrected to courtesies only, as you ruled.**
+- **The offer.** Lord Walder offered one of his daughters or granddaughters for Robb after the war, and his son Elmar for Arya. Lady Catelyn thanked him and declined both.
+- **The crossing.** He gave it because his oath to Riverrun bound him to. In courtesy, Olyvar squires for Robb, two Frey grandsons will be fostered at Winterfell, and the Frey levies march with Robb's host.
+- **The slight.** Walder took the refusal badly. The letter reads: *"He asked my lady whether his daughters were not good enough for the Lord of Winterfell."*
+- **No marriage pact.** The Red Wedding's precondition is gone. A Frey grudge takes its place, and it's now tracked among the hidden consequences.
+
+The corrected letter passage, including Jon's reaction ("Old men remembered."), is logged word for word for the chapter's end notes.
+
+**H1–H10: corrected as recommended.** H7 (Shaggydog, born grey and black now) and H9 (Hobb's remark) are adopted as facts.
+
+**Also recorded:**
+- Knowledge rows for turn 3 for Jon, Bran, Rickon, Rodrik, Luwin, Gage, Hodor, Old Nan and Osha, already written with the corrections.
+- A new Continuity Sheet entry for the war as ruled, and Luwin's distances.
+
+The chapter is at turn 3 of about 8–12, on the night of day 197. Next is day 198 at Winterfell, then south. Say when.
+
+<!-- /exchange 0193 -->
+
+<!-- session resumed at 2026-12-04T16:02:45Z | marker-id: resume:f00d4937-2757-423b-9238-72f02a2c0143 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

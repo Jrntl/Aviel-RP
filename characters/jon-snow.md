@@ -27,6 +27,7 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
 - **Current agenda:** (day 186) Unsworn. The Watch's envoy to Robb Stark with the Old Bear's three letters (the dead; men and food; the Lord of Winterfell's consent under seal for the free folk in the Gift); leaves Castle Black south at dawn day 187 with her, Aurael and Ghost; means to put the letters in Robb's hand, then come back, stand before Mormont, and tell Benjen what he is.
+- **Standing (player steer, OOC exch. 0194):** his promise never to father a bastard (exch. 0184) rules out only intercourse; he has not yet thought past kissing, but at some point he will realize they can do much more. Timing his own; acting on it a fork rolled openly.
 - **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
