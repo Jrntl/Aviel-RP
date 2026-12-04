@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0172, 2026-12-03T23:39:02Z
+- **Last checkpoint:** Exchange 0173, 2026-12-04T00:03:11Z
 - **Gaps:** none
 
 ---
@@ -2387,6 +2387,45 @@ Jon did not know what to say. He looked past her at the barred door. He thought 
 <!-- /exchange 0172 -->
 
 <!-- session resumed at 2026-12-03T23:38:40Z | marker-id: resume:77d8014b-be21-4f0e-a069-0a853378f8aa | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0173
+<!-- exchange: 173 | id: f511ffd0-8f5d-435a-8081-4262a1f0d3bb | kind: ooc | label: captured | sha256: f196866062f82a9191b6c22c4a90801bf7f5cee6ad904fa24d7519957fe245b0 | time: 2026-12-03T23:48:11Z -->
+
+**Player:**
+
+> ((Aviel doesn't know she doesn't burn yet, there hasn't been a reason or opportunity for her to discover that
+>
+> -----
+>
+> Aviel also told her name to the first other she encountered
+>
+> -----
+> Aviel would be against war 100% makes me wonder if she would think on way to stop it without breaking her oath. One of the tenants do say that she can and, I believe, SHOULD kill for the greater good and if there is no other option. If there is a particular person or group who are causing war and she has tried all other avenues. I can see her being a cold killer while having tears down her face))
+
+**GM:**
+
+((OOC: All three noted and recorded.
+
+**1. Burning.** You're right. She has never been put to fire, so she can't know. I've logged it as **S11**. Her answer to "You do not burn" would become:
+
+> "*Burn?*" She did not understand it. The pale one in the hollow had said that too, the time she died. "*I'm not on fire,*" she said. "*I don't feel the cold, though. I never have.*"
+
+**2. Her name.** Also right. She told the Still One "I'm Aviel, I'm a cook" at the hollow (0085), with Benjen at her shoulder, and it repeated her name. While checking that scene I found a second slip in the same passage. Here are both:
+- **S13 (your catch).** Benjen saw the first time, so his line shouldn't treat it as new. "And it has your name" would become **"That's two of them with your name now."** Aurael's "You gave it your name" can stay, because she wasn't there for the first.
+- **S12 (my own slip).** "Nobody had ever asked her it straight out before" is wrong: the Other at her loop-1 death asked "What are you?", and she asked the Still One the same. It would become **"The pale one in the hollow had asked her that too, as she died. She still did not have a good answer."**
+
+I've also fixed my GM notes to say the Others already had her name.
+
+**3. War.** Agreed, and the subclass text backs you up. The Oath of Redemption says its paladins "slay their enemies only when such a deed will clearly save other lives." Violence is the last resort, not something she can never use. I've recorded this as a standing rule:
+- She is wholly against the war and will look for any way to stop it that doesn't break her oath: parley, pleading, offering herself.
+- If a particular person or group is driving the war and every other avenue has failed, she can kill, and do it coldly, weeping as she does it.
+- Who that person or group is has to come from what she learns in the story, never from book knowledge. She doesn't read people, so she'll depend on what others tell her and on what she sees, and she could be wrong.
+
+I recommend correcting S11–S13 as above; "approve as recommended" covers all three. Then say "Continue" and I'll go on to Mance.))
+
+<!-- /exchange 0173 -->
+
+<!-- session resumed at 2026-12-04T00:02:51Z | marker-id: resume:ea6dafb8-e1a1-4753-8824-be6f79038b8f | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

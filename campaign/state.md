@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0172, 2026-12-03T23:39:02Z
-**Last saved exchange:** 172
+**Last checkpoint:** Exchange 0173, 2026-12-04T00:03:11Z
+**Last saved exchange:** 173
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -59,7 +59,7 @@
 
 **Chapter 007 slips and rulings:** all resolved at chapter end (2026-12-03): chapter 007 End-of-Chapter Notes C1–C40, A1–A9, R1–R5, and `world/canon.md`. Milestone level 6 approved; the level-6 changes await the player's confirmation (one more prepared spell).
 
-**Chapter 008 slips (raised OOC after exch. 0159; ruled by the player OOC 2026-12-03: S1–S9 correct as recommended; P2 keep; P3 closed, the player was thinking of another game and no change is needed). Apply at chapter end:**
+**Chapter 008 slips (raised OOC after exch. 0159; ruled by the player OOC 2026-12-03: S1–S9 correct as recommended; P2 keep; P3 closed, the player was thinking of another game and no change is needed; 2026-12-04: S11–S13 correct as recommended; S10 pending). Apply at chapter end:**
 - S1 (0159, Ned): the Red Keep's godswood is canon (AGOT Eddard XII; Sansa's meetings with Dontos), but its heart tree is a **great oak overgrown with smokeberry vines**, not a weirwood: 'the heart tree… its carved red face… under the weirwood' → the oak. Recommend correct.
 - S2 (0159, Ned): Cersei's 'Robert told me so' → **'Jaime told me so'** (canon: Jaime told her Ned found him on the Iron Throne). Recommend correct.
 - S3 (0159, Ned): 'Take ship for the Free Cities, or Casterly Rock, or wherever you like' → canon **'and not to Casterly Rock'**. Recommend correct.
