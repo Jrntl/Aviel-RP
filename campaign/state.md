@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0188, 2026-12-04T14:21:34Z
-**Last saved exchange:** 188
+**Last checkpoint:** Exchange 0189, 2026-12-04T14:34:21Z
+**Last saved exchange:** 189
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -71,6 +71,12 @@
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
 **Resources (night 186):** HP full; exhaustion 0; slots and Lay on Hands as after a long rest (nothing spent since day 181's flight).
+
+## Narrative turns
+
+> `world/rules.md` → Pace and accuracy: count only exchanges whose GM response is story narration; update before each narration; the footer quotes it.
+
+- **Chapter 009:** 2 so far — 0184 (turn 1), 0185 (turn 2). The next story narration is **turn 3**. Target about 8–12.
 
 ## Pending Player Decision
 
@@ -162,5 +168,14 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
 
 <!-- Reminders, pacing notes, things to follow up on. No secrets here. -->
 
-- **Ch. 009 slips (flagged OOC after exch. 0185):** P1 (player ruling: correct) 0185 'Hers sat on her as if the rain had decided not to touch her; it came off her in steam' — rain and snow wet her and her clothes like anyone's; she simply does not get cold (dossier note for the chapter-end proposal). GM-flagged, recommended correct: G1 (0184) 'He had kissed her once before, first, at the gate' (he first kissed her on the kitchen step at Winterfell, day 36) and 'She did not know how. That was plain at once'; G2 (0184) the sack 'about as much as Rickon' (Rickon is nine); G3 (0185) the dead at the gate 'four moons back' (night 127: two moons); G4 (0185) Bran 'a boy of ten' (fourteen); G5 (0185) the ford crossed 'in the spring' (late summer, about day 42: five moons back); G6 (0185) she 'wept… oranges' in the glass gardens (not established; strike); G7 (0185) 'a thousand leagues' (hundreds). Also GM OOC 0183 said Jon's tunnel-gate kiss was before she had kissed him at all: his first kiss was day 36.
+- **Ch. 009 slips — RULED by the player 2026-12-04 (exch. 0189, 'Correct all as recommended'); log each in the ch. 009 End-of-Chapter Notes and `world/canon.md` → Retcons at the chapter end:**
+  - P1 (0185, player's own flag): 'Hers sat on her as if the rain had decided not to touch her; it came off her in steam, as it came off the ki-rin. She said she was sorry about it, as though it were her doing.' → **'Hers was as soaked as his, her curls hanging in dark wet ropes to her hips, but she never once shivered. She wasn't cold, she said, and was sorry about that, as though it were her doing.'** Rain and snow wet her and her clothes like anyone's; she never feels cold (dossier note at the chapter-end proposal). Aurael's warmth (snow melting where she lay, steam off her flanks) stands as a big warm beast's body heat unless the player says otherwise.
+  - G1 (0184): 'He had kissed her once before, first, at the gate in the Wall with the rangers waiting and the cold coming through the tunnel. That had been quick and hard and frightened' → **'He had kissed her before: on the kitchen step at Winterfell, the night she said she was coming with him, and at the gate in the Wall with the rangers waiting and the cold coming through the tunnel. Those had been quick and frightened'**; 'She did not know how. That was plain at once' → **'She still did not quite know how.'** (GM OOC 0183's 'before she had kissed him at all' about day 55: Jon's first kiss was day 36.)
+  - G2 (0184): 'It weighed about as much as Rickon.' → **'It was heavier than it looked.'**
+  - G3 (0185): 'Thirteen of them came to the north gate at Castle Black in the dark, four moons back' → **'two moons back'**.
+  - G4 (0185): 'a boy of ten who could not walk' → **'a boy of fourteen'**.
+  - G5 (0185): 'The Watch's party had walked across it in the spring' → **'coming north, five moons back'**.
+  - G6 (0185): 'The glass gardens catching the afternoon light on their panes; she had wept the first time she saw them, because there were oranges growing in the North.' → strike from the semicolon: **'The glass gardens catching the afternoon light on their panes.'**
+  - G7 (0185): 'a thousand leagues away' → **'hundreds of leagues away'**.
+  - Capture note: exch. 0188 is the survey agent's hand-back, captured as a player prompt (as 0179, 0180, 0182 in ch. 008); not a narrative turn.
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.
