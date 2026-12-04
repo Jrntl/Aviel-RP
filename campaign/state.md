@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0185, 2026-12-04T13:51:17Z
-**Last saved exchange:** 185
+**Last checkpoint:** Exchange 0187, 2026-12-04T14:12:38Z
+**Last saved exchange:** 187
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -51,6 +51,8 @@
 **Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
 **POV steer (player, before exch. 0163), standing until the player says otherwise:** focus mostly on Jon's POV.
+
+**Player decisions on pace and accuracy (OOC after exch. 0185, 2026-12-04):** (1) a continuity sheet built from a survey of every correction so far, read before every turn (to be added below as **Continuity Sheet**); (2) per-turn bookkeeping stays as it is (lighter bookkeeping risks stale records); (3) play stays in this one session; (4) shorter chapters, about **8–12 narrative turns**, with a short OOC stats footer at the end of every narration (chapter, narrative turn number, target, in-world day); OOC-only exchanges are not counted (ch. 009: 0184 = turn 1, 0185 = turn 2); (5) turn length unchanged (4,000–6,000 words): shortening would save time but not clearly improve quality or accuracy. To be written into `world/rules.md` by proposal at the chapter end.
 
 **Player steering (exch. 0184, 'Begin, leave it to Jon'), standing:** the romance's moves are left to Jon. In ordinary moments she does not start things (she is too shy); Jon's moves are his own, from his character, rolled openly at forks (GM answer, OOC exch. 0183: kisses likely; a proposal a real fork, about one in three before Robb's host; more than kisses outside marriage unlikely).
 

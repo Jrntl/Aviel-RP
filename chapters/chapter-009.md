@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0185, 2026-12-04T13:51:17Z
+- **Last checkpoint:** Exchange 0187, 2026-12-04T14:12:38Z
 - **Gaps:** none
 
 ---
@@ -719,6 +719,123 @@ He put his heels to the garron and rode down to it.
 <!-- /exchange 0185 -->
 
 <!-- session resumed at 2026-12-04T13:50:00Z | marker-id: resume:128a43c5-ce79-42c5-8f90-1abed59fe152 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0186
+<!-- exchange: 186 | id: 422d1569-4eea-422d-ac34-d25756a118b9 | kind: ooc | label: captured | sha256: a74669db6d86e5337ba6fe1e6162ae125d5ded9d30d137b965874cf259f2e436 | time: 2026-12-04T13:54:11Z -->
+
+**Player:**
+
+> ((Not correct. Water touches her and everything, her clothes get wet too. She simply does not get cold
+>
+> The wilding woman the Robb spared should be there as well, correct?
+>
+> Also, the end goal os for them to leave Winterfelland go after Robb. I wouldn'tthink they would stay there the whole time
+>
+> On another note: there should always be a Stark in Winterfell. Idk if you have anything regardingthe theories on the crypts))
+
+**GM:**
+
+((OOC))
+
+**1. The rain: you're right.** Rain and snow soak her and her clothes like anyone's; she just doesn't feel cold. The line in 0185 ("as if the rain had decided not to touch her… it came off her in steam") is logged as a correction. A suggested replacement: *"Hers was as soaked as his, her curls hanging in dark wet ropes to her hips, but she never once shivered. She wasn't cold, she said, and was sorry about that, as though it were her doing."* I'll put the trait itself into her character file in the end-of-chapter update, for your approval.
+
+Aurael is different, so check this one. I had snow melting where she lay and steam rising off her. I meant that as the body heat of a huge warm animal, since her record says she is "warm as Aviel is warm," not as magic. If you'd rather I drop it, say so and it goes.
+
+**2. Osha: yes, she should be there.** The records didn't cover it, so I checked whether the book's conditions held here:
+- Bran was riding on Tyrion's saddle from about day 71.
+- A wildling band, with some Watch deserters, was fleeing south from the cold.
+- Robb was still at Winterfell.
+
+All three held, so the wolfswood ambush happened off-screen as in the book, about day 85. Robb spared Osha, and she now works in Winterfell's kitchens in irons. Those are Gage's kitchens, Aviel's old ones, so they'll meet. It's now in the records.
+
+**3. Winterfell is a stop, not a destination.** Agreed. Jon's job is to put the letters in Robb's hand. At Winterfell they'll see Bran and Rickon, Ser Rodrik and Maester Luwin, rest the horses, and get the latest ravens on where Robb's host is. Then they ride south toward Moat Cailin and the Neck. I'll keep it to about two nights unless you steer otherwise or something holds them.
+
+**4. A Stark in Winterfell, and the crypts.**
+- **The Stark in Winterfell:** with Robb gone, it's Bran, with Rickon. Ser Rodrik is castellan and Luwin advises. That matches the book ("There must always be a Stark in Winterfell," Robb to Bran) and Conwy's description.
+- **What's in the crypts in the books:**
+  - the Kings of Winter on their stone thrones, with iron swords across their knees to keep their spirits in;
+  - Lord Rickard, Brandon, and Lyanna's statue;
+  - the older, colder lower levels, the deepest partly collapsed.
+
+  In the book, the night Ned died, Bran and Rickon both dreamed he was down there. Whether that happened here isn't settled yet. Bran's dreams in this campaign have gone differently (a golden light at a black gate), so I'll check his and Rickon's records before writing it.
+- **The theories** (proof of Jon's parentage in Lyanna's tomb, secrets in the lower levels, Winterfell needing a Stark for more than custom): nothing is settled in the records. Jon's parentage follows the table's policy, the strongest book evidence. It gets answered privately only when play needs it. Nothing beyond book canon exists down there until someone goes to look. Jon might well want to go: it's where his father's place will be. That's his choice, and you can steer it if you want her with him.
+
+**5. Other slips I found re-reading the last two turns.** I recommend correcting all of these. They're logged as pending until you rule.
+- **0184, the kiss:** "He had kissed her once before, first, at the gate in the Wall" is wrong. His first kiss was on the kitchen step at Winterfell on day 36 ("Was I doing it wrong?"). Suggested fix: *"He had kissed her before: on the kitchen step at Winterfell, the night she said she was coming with him, and at the gate in the Wall with the rangers waiting."* Also change "She did not know how. That was plain at once" to *"She still did not quite know how."* My earlier OOC answer had the same mistake: Jon's first move was on day 36, not day 55.
+- **0184, the bread sack:** "about as much as Rickon" doesn't work, because Rickon is nine. Fix: *"It was heavier than it looked."*
+- **0185, the dead at the gate:** "four moons back" should be *"two moons back"* (it was night 127).
+- **0185, Bran:** "a boy of ten" should be *"a boy of fourteen"* (his campaign age).
+- **0185, the ford:** "in the spring" should be *"coming north, five moons back"* (late summer, around day 42).
+- **0185, the glass gardens:** "she had wept… oranges growing in the North" was never shown on-page. Strike the clause.
+- **0185, the distance:** "a thousand leagues away" should be *"hundreds of leagues away."*
+
+I've also brought the records up through Winterfell coming into sight on day 197. That includes Conwy, the grey-hooded "Hal," and the cured man in the wagon.
+
+Ready to ride down to the gate when you are. One rule for the reply: if you want these rulings recorded as yours, give them on their own line, e.g. "Correct all as recommended".
+
+<!-- /exchange 0186 -->
+
+<!-- session resumed at 2026-12-04T14:01:27Z | marker-id: resume:2a52633e-82a3-4a3d-bc4a-85e3cc3d0bda | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0187
+<!-- exchange: 187 | id: 37f8e977-5260-40ba-bf2c-08f858ac9868 | kind: ooc | label: captured | sha256: 4d4732aebca1c3c09c420591d58228e6a43364b1eb5b329d3a2d51fb4448aa8a | time: 2026-12-04T14:02:20Z -->
+
+**Player:**
+
+> ((I have noticed an drastic increase in the time for each response. Narration and end chapter (the previous one took 2hrs) and the same little mistakes keep appearing. Is it
+>
+> 1. Because the first few chapter were not on "extra effort" and so the end chapter are weaker
+> 2. There is something else going on in the background that can be foxed to get quicker responses))
+
+**GM:**
+
+((OOC))
+
+**Mostly option 2.** Option 1 isn't really the cause.
+
+**On option 1.** I can't see what effort setting earlier sessions ran on. But effort changes how long I think before each reply: more effort makes replies slower, not faster. And the slips don't come from weak early chapters. Chapter 008's 42 slips were all introduced during chapter 008's own turns. They pile up because the campaign's records keep growing and I end up writing details from memory instead of checking them.
+
+**Why each turn is slow:**
+- **Turn length.** The house rule is 4,000–6,000 words a turn, and writing that much simply takes time.
+- **I've been doing more bookkeeping than the rules need.** Before each turn I read several large files. After it I update about ten: state, secrets, timeline, NPC knowledge tables, relationships, locations, indexes. The rules only ask for `save` each turn, a fuller checkpoint every 3–5 exchanges, and NPC knowledge at chapter end. That chapter-end knowledge pass redoes most of the per-turn NPC updates anyway, so that work gets done twice.
+- **This session is very long.** It has been compacted and the worker has restarted several times. Every turn now processes a huge context, and after each restart I re-read files.
+
+**Why chapter end took two hours.** That procedure:
+- re-reads the whole chapter;
+- builds knowledge rows for about 45 NPCs;
+- checks every line for slips;
+- writes the notes, the canon file, the character-file proposal, the summaries and the PR.
+
+Chapter 008 was very long, so all of that was too. The background agents I used for it were slow, and their hand-backs got captured as if they were your messages.
+
+**Why the same mistakes repeat.** They fall into a few patterns:
+- **Campaign ages vs book ages:** Bran is 14 here; I wrote 10 from the books.
+- **Elapsed time:** "four moons" when it was two.
+- **Relationship firsts:** his first kiss was day 36, not day 55.
+- **Small invented flashbacks:** she never wept over oranges in the glass gardens.
+- **Embellishments that drift into powers:** the rain "not touching her."
+
+Each fact is buried in a different long file, so I check the obvious ones and miss the rest.
+
+**What I'd change:**
+1. **A one-page continuity sheet in `campaign/state.md`.** It would hold:
+   - campaign ages of everyone likely on-page;
+   - the day numbers of key events, for working out elapsed time;
+   - relationship firsts;
+   - facts about her body (gets wet, never cold);
+   - established distances.
+
+   I'd read it before every turn. It's fast and aimed at exactly the repeat errors.
+2. **Lighter bookkeeping per turn.** Each turn: roll and save. Every 3–5 exchanges or at a scene change: state plus any new names, places or facts I've introduced. NPC knowledge, agendas and secrets wait for chapter end, as the rules already allow.
+3. **One chapter per session.** At chapter end: pause, you merge the PR, then start a fresh session and type PLAY. A short context is noticeably faster.
+4. **Shorter chapters.** Ending a chapter after roughly 8–12 exchanges keeps the end-of-chapter check to minutes, not hours.
+5. **Turn length (your call).** Dropping from 4,000–6,000 to about 2,500–4,000 words would cut each turn's time roughly in half. This changes `world/rules.md`, so it needs a proposal for you to approve.
+
+I can start 1 and 2 now, and 3 at this chapter's end, without changing any rules. Tell me which you want, and whether to shorten turns.
+
+You still have the seven slip rulings from my last message pending ("Correct all as recommended" settles them).
+
+<!-- /exchange 0187 -->
 
 ---
 
