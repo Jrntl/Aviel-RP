@@ -69,3 +69,4 @@
 | 2026-12-03T17:01:55Z | `world/rules.md` | fe186c26dc72 |
 | 2026-12-03T17:01:57Z | `player/character.md` | ea262a2e9808 |
 | 2026-12-03T17:01:59Z | `campaign/state.md` | 03565cd66e6a |
+| 2026-12-04T03:29:23Z | `chapters/chapter-008.md` | d7bfb7dc9605 |

@@ -3312,11 +3312,125 @@ The check agent's report arrived as a message, so it was saved in your place as 
 
 ## End-of-Chapter Notes
 
-- **Where play stopped:**
-- **Files updated:** <!-- state, character, relationships, timeline, canon clock, etc. -->
+- **Chapter title:** *Come When the White Comes* (agreed by the player 2026-12-04).
+- **Where play stopped:** loop 2, night of day 186 (299 AC, 2nd moon, 6th day, by the campaign's reckoning), Castle Black, the kitchen step behind Hobb's kitchens. She and Jon leave south at dawn day 187: Jon as the Watch's envoy to Robb with the Old Bear's letters, Aurael and Ghost with them. Anchor-05 (day 89) is still current; the next turning point is set GM-side.
+- **Rolls (all shown openly in each exchange's roll header):** day 122, *find steed* (no roll); 0157: nineteen days at Castle Black 56 vs 90%, d6 3, the dead test the Wall (day 127, thirteen); 0158–0159 crossings and interludes as shown; interlude 0162: Robert dies on the hunt 89 vs 85% (no; d6 3, d4 1), Cersei strikes again 14, sweetsleep 15 vs 55% (dies night 152–153), Sansa does not tell the Queen 88 vs 80%, Ned goes to Slynt 80, Ned taken unhurt 42, Jory killed 69 vs 70%, Arya escapes 5 vs 80%; 0163: ride east 27 vs 70% (header said 50%, S10), d4 4 rider (day 156, Bulwer), Thorne 91 vs 45% (no), Robb's raven 35 vs 50% (day 159), Robb asks Jon 57 vs 40% (no); 0164: ride west 76 vs 70% (nothing; dusk day 162), the Nightfort days 153–162 28 (header 70%, should be 90%, N29), d6 3 the watcher returns (night 156, d8 3; d100 38 watches only); 0165: Jon's choice 36 (stays, unsworn), ride back 100 vs 70% (nothing, day 167), Castle Black 12 vs 90% (d6 1, d6 5: Thorne provokes; Jon d20 19+1 vs DC 13, holds), Ned's fate 54 (executed day 171), raven 3 days (day 174); 0172: Mormont 13 (envoy), ride with the wagons 80 vs 70% (nothing; dusk day 178, N27), the Nightfort 5 (d6 1: free folk out of turn; band of eight day 172), Benjen opens out of turn 98 vs 60% (no), a death while waiting 88 vs 20% (none), crossing 16 (2d6+12), incident 81 vs 30% (none), the watcher 43 (waits and speaks); 0176: the flight 40 vs 60% (d6 2: Others seen), Mance 26 (accepts and asks), goodbyes 86 vs 80% (header said 70%, days 182–186, N28; nothing).
+- **Files updated:** state, chapter summaries, timeline, characters (backfill: about 45 files, new files for Dormund and the Nightfort watcher), relationships, index, secrets (plots, off-screen, news, revealed secrets, invented names, anchors), canon clock, world/canon.md, player/character.md.
+- **Capture note (player ruling, 2026-12-04, option a):** exchanges 0179, 0180 and 0182 were prompted by the GM's own check and merge agents reporting back, not by the player: their "Player" text is a subagent report. Exchange 0181's closing text after a Stop hook ("Committed and pushed.") is technical, not narration. Saved as captured; nothing removed.
 
 ### Corrections and Retcons
 
 > Append-only. Each entry refers to `world/canon.md` → Retcons or Continuity Errors. The transcript text above is never changed.
 
--
+All agreed by the player: S1–S9 and P1–P4 (2026-12-03); S11–S13, S10 and S14 (2026-12-04); N1–N42 (2026-12-04, "Approve as recommended"). Exact texts in Detail A and B below.
+
+**Corrected:**
+
+- **C1–C9 (S1–S9, 0159):** the Red Keep's heart tree is an oak; 'Jaime told me so'; 'and not to Casterly Rock'; 'He was coming to know it'; 'a score at a time'; no gold-creature rumour in King's Landing; Bran's letter came while Mikken worked; two flash-forwards struck; Tyrion's 'every misfortune' smile.
+- **C10–C12 (S11–S13, 0172):** she does not know she cannot burn; the pale one in the hollow had asked her too; 'That's two of them with your name now.'
+- **C13 (S14, 0176):** the Gift is the Watch's; Mance asks the North's peace, not land.
+- **C14–C39 (N1–N26, chapter-end check):** Jory not at the Tower of Joy; Aemon reminds Jon (sixty-five years; his brother's grandson); the queen's cake; Aurael's horn; Joffrey's age; 'two moons ago'; Robert as a boy; 'when Jon Arryn died'; 'Three days ago'; Gerta named Wat, five other chiefs; Thorne's letter a week gone; the lion on her breast; Ned had the numbers in writing; the song about the gate; Benjen seventeen; ten rangers; 'Aurael said'; Robert at the feast; Bran's 'grave look'; the Greatjon with his Umbers; she cannot tell one Other from another (no new ability); 'Tomorrow'; fifteen free folk and the King's death known; 'Eight days', 'In the morning'; three hard days to the Nightfort; four days after Mance's answer.
+- **C40–C44 (N30–N34):** Bulwer 'since Jon had known him'; the Others half a league off, no breath clause; banned images replaced; two flash-forwards struck or changed; four look-backs changed.
+- **C45–C46 (N36–N37):** Arya's '*Fear cuts deeper than swords*'; free folk name a babe at two years.
+- **C47 (N42, correct parts):** 0155 matches 0156's letter; 'My sister is not kind'; Winterfell's 'cells'; 'to the hollow'.
+- **C48 (N27, part):** Jon's 'More tomorrow.'
+
+**Adopted:**
+
+- A1 (S10, 0163): the ride east's header chance (50% for 70%); the roll succeeds either way.
+- A2 (N27): Jon reached the Nightfort at dusk day 178 (the narration); records corrected.
+- A3 (N28): the closing dates follow the text: Castle Black at dusk day 186, south at dawn day 187; the goodbyes span days 182–186 (80%; the 86 fails either way).
+- A4 (N29): the Nightfort headers in 0164 and 0172 (70% for 90%); both rolls succeed either way.
+- A5 (N35): repeats within the chapter, added to the avoid-list.
+- A6 (N38): Lady killed at the Trident, Nymeria driven off, Mycah killed by the Hound (book canon, off-screen).
+- A7 (N39): Jon's 'You told me yourself, three of the chiefs wouldn't give a child': she had it from the free folk who crossed (see Rulings, R5).
+- A8 (N40): Benjen told her his reading that Ser Waymar's men died because they drew steel.
+- A9 (N41): Mormont's 'I want my steward' (claiming Jon back from Benjen).
+- A10 (N42, adopt parts): the order of the Street of Steel and the brothel (0159, 0162); Robert's hands loose, then folded; 'Haggo the Weasel' (a common name).
+
+**Rulings:**
+
+- R1 (P2): Ned warning Cersei though she had tried to kill his son stays (book canon: for the children's sake).
+- R2 (P3): closed; the player was thinking of another game (Jaime was never held here).
+- R3 (year): the campaign keeps its own reckoning: 299 AC from day 151 (30-day moons); the books date these events to 298 AC (`world/canon.md`).
+- R4 (capture): option (a), see the capture note above.
+- R5 (N39 channel): N39 as amended by the player (2026-12-04): she had which chiefs refused from Lida, who was at the council fire (0156), and the free folk who crossed on day 151. The first premise, that Aurael heard the council, was wrong: 0156 has Aurael asleep by the river, watched by the skinchanger's shadowcat.
+- R6 (style): flash-forwards and look-backs stay forbidden; the avoid-list now adds N35's repeats to the earlier lists (dogs, gut a fish, and the rest).
+
+#### Detail (exact texts)
+
+> #### Detail A — the slips logged in play (S1–S14, P1–P4)
+>
+> - S1 (0159, Ned): the Red Keep's godswood is canon (AGOT Eddard XII; Sansa's meetings with Dontos), but its heart tree is a **great oak overgrown with smokeberry vines**, not a weirwood: 'the heart tree… its carved red face… under the weirwood' → the oak. Recommend correct.
+> - S2 (0159, Ned): Cersei's 'Robert told me so' → **'Jaime told me so'** (canon: Jaime told her Ned found him on the Iron Throne). Recommend correct.
+> - S3 (0159, Ned): 'Take ship for the Free Cities, or Casterly Rock, or wherever you like' → canon **'and not to Casterly Rock'**. Recommend correct.
+> - S4 (0159, Ned): 'He had known for a fortnight' (about day 128) contradicts the record (knows about day 145) → **'He was coming to know it.'** Recommend correct.
+> - S5 (0159, Ned): Mormont's letter (about day 128) reports 'twenty-two… through the Nightfort', which happened on day 151 → **'a score at a time through the Nightfort at each new moon'**. Recommend correct.
+> - S6 (0159, Cersei): the rumour of 'a creature of gold' from Mole's Town: Aurael came on day 122 and no rumour could reach King's Landing by day 151 → strike the sentence. Recommend correct.
+> - S7 (0159, Bran): 'The letter came three days after' the first ride: her letter reached Winterfell about day 75, before Mikken finished the saddle → **'Her letter had come while Mikken was still at work on it.'** Recommend correct.
+> - S8 (0159, Tyrion, Daenerys): flash-forwards (forbidden): 'It would occur to him later, much later…' and 'It would be a long time yet before anyone did.' → strike. Recommend correct.
+> - S9 (0159, Tyrion): he cannot remember 'the smile she had worn the day their mother died bearing him' → **'the smile she had worn at every misfortune of his since they were children'**. Recommend correct.
+> - Player flags (OOC after 0159): (P1) godswood → see S1; (P2) Ned warning Cersei though she tried to kill his son → canon Ned (AGOT Eddard XII: he warned her knowing Bran was thrown to hide the incest, for the children's sake); recommend keep; (P3) 'Jaime left a prisoner' → records show Jaime was never held (the prisoner was Sarro, beheaded); asked the player what they meant; (P4) Littlefinger → GM-only plot recorded ('The ladder (no dagger)').
+> - S10 (0163, header): the ride east's event chance was stated as 50%; the table (several days, travel) gives 70%. The roll (27) succeeds either way, so nothing changes. Recommend adopt (a header slip only).
+> - S11 (0172, Aviel; player-flagged): to the Other's 'You do not burn' she answers '*No… I don't think so*' — knowledge bleed: she has never been tested by fire and does not know. → "*Burn?* She did not understand it. The pale one in the hollow had said that too, the time she died. *I'm not on fire,* she said. *I don't feel the cold, though. I never have.*" Recommend correct.
+> - S12 (0172, Aviel): 'Nobody had ever asked her it straight out before' — the Other asked her 'What are you?' as she died in loop 1, and she asked the Still One the same (0085). → **'The pale one in the hollow had asked her that too, as she died. She still did not have a good answer.'** Recommend correct.
+> - S13 (0172; player-flagged): she had already given her name to the Still One at the hollow (ch. 004, exch. 0085), with Benjen beside her. Aurael's 'You gave it your name' stands (she was not there). Benjen's 'And it has your name' → **'That's two of them with your name now.'** Recommend correct.
+> - S14 (0176, Mance; player-flagged OOC after 0176; ruled correct 2026-12-04): 'you'll be standing next to the man who owns the Gift. And the New Gift, and every acre of empty land between the Wall and Last Hearth…' — canon slip: Brandon's Gift and the New Gift belong to the Night's Watch (the Lord Commander holds them), and Mance, a sworn ranger for years, would know it. Recommend correct: Mance says the Gift is the Watch's and the Old Bear can let them stand on it, but a crow's leave won't stop the Umbers, the Karstarks or the mountain clans riding north to burn them out, and all of them answer to the Stark boy; 'if the North gives them ground to stand on' → 'if the North lets them stand there'. Her promise stands (speak for the free folk to Robb: the North's peace for free folk in the Gift). Mormont's 'by his leave… under his seal, so the Karstarks can stop shouting' (0175), Jon's 'on the Gift, by Robb's leave' (0163) and Robb's 'will not oppose' answer stay as politics, not ownership (recommend no change).
+
+> #### Detail B — the chapter-end check (N1–N42), ruled by the player 2026-12-04 ("Approve as recommended")
+>
+> Correct unless marked adopt. Quotes are the transcript's words → the corrected reading.
+>
+> **A. Repeats of corrections already agreed**
+> - N1 (0162): Jory "who had ridden with him to the Tower of Joy and back" (repeats ch. 001 C3) → **"who had ridden south with him in the war and back"**.
+> - N2 (0163): Aemon tells Jon who he is as if for the first time; he told him in ch. 007 (0135). Also "More than seventy years" (ch. 005 C31: sixty-five) and "my brother's great-grandson, and his son, and his son's children" (Aerys was his brother's grandson). → The paragraph after "You did." reads: **"I told you once who my father was, and who my brother was, and that I gave my brother the crown and came here. Sixty-five years I have been here."** (the sentences "Let me tell you a thing… long dead." and "My father was Maekar… More than seventy years." are replaced; "He turned his face toward the fire. Jon could not tell what he saw in it." stands). Strike "Jon stared at him." The next paragraph opens: **"When the news came north," said the maester, "of what was done to my brother's grandson, and his son, and the little children, I was an old man…"** (strike "I am Aemon Targaryen").
+> - N3 (0164): "The queen sent me a cake once, with her own hands" (repeats ch. 006 C8) → **"The queen was nice to me once. When I took her the cakes."**
+>
+> **B. Contradicts the records**
+> - N4 (0172): "sacks hanging from her horns" → **"her horn"** (Aurael has one horn).
+> - N5 (0162): Tyrion's "Joffrey is thirteen, and spiteful" (campaign age 18) → **"Joffrey is spiteful, and green, and the last person in the Seven Kingdoms who ought to decide anything."**
+> - N6 (0162): "the King's supper three moons ago" (about day 100; now day 154) → **"two moons ago"**.
+> - N7 (0162): Robert "taught him at Storm's End forty years ago" (he is about 36) → **"at Storm's End when he was a boy"**.
+> - N8 (0162): Littlefinger "He had thought, last spring," (a nine-year summer, ch. 003 C8) → **"He had thought, when Jon Arryn died,"**.
+> - N9 (0165): "Four days ago." (Ned died day 171; the raven came day 174) → **"Three days ago."**
+> - N10 (0156): "Gerta said yes for her band and for Lida's girl. Four other chiefs…" (seven clans, seven hostages; Gerta's hostage is Wat) → **"Gerta said yes for her band, and named the boy Wat. Five other chiefs…"**
+> - N11 (0157): Thorne's "letter had been gone south a fortnight" (written night 120; now night 127) → **"a week"**.
+> - N12 (0159): the maid's lion "stitched at the cuff" (Sarro: "on her breast", ch. 002) → **"on her breast"**.
+> - N13 (0159): Ned remembers her saying the Watch's numbers; she wrote them to him (letter of about day 100) → **"who had written…"**.
+> - N14 (0162): Sansa's "the song about the little lantern" → **"the song about the gate"** ('Wait for Me at the Gate', ch. 002); strike *"your father loves you more than anything in the world. I can see it."* (never said on-page; she does not read faces).
+> - N15 (0164): Benjen "had been nineteen" when he took the black → **"seventeen"**.
+> - N16 (0172): "twenty rangers watching" → **"ten rangers"**.
+> - N17 (0157): Aviel's "Mance said the forest is full of the dead" (Aurael saw it) → **"Aurael said…"**.
+> - N18 (0163): Jon's "Robert in the kitchen yard at Winterfell… roaring *the one with the cakes!*" (that was King's Landing, 0159; Jon was not there) → **"He thought of Robert at the feast at Winterfell, with his belly and his laugh and his red face."**
+> - N19 (0159): Bran "with Ned Stark's eyes" (Bran has Tully blue eyes) → **"with Ned Stark's grave look"**.
+> - N20 (0163; echoes 0164, 0165): "the Greatjon… and the Umbers" → **"the Greatjon with his Umbers, and the Karstarks"** (and the echoes to match).
+> - N21 (0158): "Not the same one. She knew that, somehow…" (ch. 004 ruling b: a faint sense only, no detail) → **"She could not tell whether it was the same one."** "loop and loop ago" → **"a long while ago"**. No new ability.
+>
+> **C. Dates and counts**
+> - N22 (0163): Benjen's "Day after tomorrow" (night 152; they leave day 153) → **"Tomorrow."**
+> - N23 (end of 0163; 0164): "twenty-two free folk… She did not know yet that the King was dead." → **"fifteen free folk… She would know by now that the King was dead. She did not know the rest."**; in 0164 "the twenty-two" → **"the fifteen"**.
+> - N24 (0165): Mormont's "Eleven days" (day 167) → **"Eight days"**; Jon's "In four days he would go back with the wagons" (day 174) → **"In the morning he would go back with the wagons"** (they left day 175).
+> - N25 (0157): by the text's own counts they reached the Nightfort on day 149 → the last stretch reads **"They rode west at first light over snow up to the garrons' bellies, three hard days of it, and came…"** (arrival day 151 stands).
+> - N26 (0157): "five days after the ki-rin brought Mance Rayder's answer back" → **"four days after"**.
+> - N27 (0172): header day 179 vs narration day 178 for Jon's arrival at the Nightfort → **adopt the narration** (dusk day 178); records corrected. Jon's "Sixteen tomorrow" (before the count) → **"More tomorrow."**
+> - N28 (0176): the text has them leave the Nightfort day 183, reach Castle Black at dusk day 186 and go south at dawn day 187 → **records follow the text** (the chapter ends night 186). The roll header "days 182–188" reads 182–186: several days, travel 70% + 10% plans = 80%; the 86 fails either way → **adopt**.
+> - N29 (0164, 0172 headers): "the Nightfort while he was away" at 70% should be 90% (a week or more, busy, plans) → **adopt** (both rolls succeed either way).
+> - N30 (0176): Bulwer "had not smiled in Jon's hearing in a year" → **"since Jon had known him"**.
+> - N31 (0176): the Others "on a hill two leagues off… and had no breath smoking from them in the cold" → **"half a league off"**; strike the breath clause.
+>
+> **D. Style**
+> - N32 (banned images): 0157 "the way a cook tells her scullions how to gut a fish" → **"the way Cook used to tell her how to joint a hen"**; 0155 "like a great golden hound" → **"like a great golden stag at rest"**; 0157 "like an enormous golden hound" → **"lay curled round the hearth with its long legs tucked under it"**.
+> - N33 (flash-forwards): 0157 "That was the thing Jon would think about, afterward, on the long ride west." → **strike**; 0164 "a thing about himself that Jon would keep till he died" → **"that Jon had promised to keep"**.
+> - N34 (look-backs): 0156 "Afterward Mance thought…" → **"Mance thought it the strangest part of the whole day."**; 0164 "He thought, afterward, that she must have seen" → **"He thought she must have seen"**; 0164 "He did not remember much of it after." → **"He did not take much of it in."**; 0176 "That was the thing he kept thinking about afterward." → **strike**.
+> - N35 (repeats within the chapter) → **adopt**, added to the avoid-list: "light as a cat"; "drawn bow / bowstring"; "the way snow turns in the wind"; "the colour of a bruise"; "asleep in a quarter of an hour"; "did not look back until the road bent"; "scarlet to the roots of her hair"; "small red hands"; "hands pressed together" (about seven times); "He did not have to." (about five times).
+>
+> **E. Book canon**
+> - N36 (0162): Arya's "*Not today*" (the show's line) → **"*Fear cuts deeper than swords.*"**
+> - N37 (0158): free folk name a babe only "until it had lived through its first winter" (books: two years) → **"two years"**.
+> - N38 (0162): Sansa's "Lady, whom she had lost" → **adopt** book canon off-screen: at the Trident on the road south, Lady was killed, Nymeria driven off, and the butcher's boy Mycah killed by the Hound.
+>
+> **F. Adopt, no text change**
+> - N39 (0176): Jon's "You told me yourself, three of the chiefs wouldn't give a child" → **adopt**: as amended by the player (2026-12-04), Lida (at the council fire, 0156) and the crossers told her; Aurael slept by the river during the council.
+> - N40 (0172): her "Uncle Benjen says Ser Waymar's men died because they drew steel" → **adopt**: Benjen told her (his own reading of the ranging).
+> - N41 (0165): Mormont's "I want my steward" → **adopt**: the Old Bear claiming Jon back from Benjen.
+> - N42 (small): **correct** 0155's quotation of Mormont's letter to match 0156; **correct** 0164 "My sister isn't kind" → **"My sister is not kind"** (Tyrion's recorded words); **correct** 0159 Winterfell's "the black cells under the First Keep" → **"the cells under the First Keep"**; **correct** 0176 "into the hollow" → **"to the hollow"**; **adopt** the order of the Street of Steel and the brothel (0159 vs 0162); **adopt** Robert's hands "loose" at dawn, "folded" once laid out (0162); **adopt** "Haggo the Weasel" (shares a name with Drogo's bloodrider).
