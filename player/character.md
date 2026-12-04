@@ -71,8 +71,8 @@
 
 ## Goals and Motivations
 
-- **Long-term:**
-- **Short-term:** ride with Benjen's ranging and find the boy lord, and put the dead down if they rise; come back to Jon, as she swore; men for the Wall (her letter to the King).
+- **Long-term:** to marry Jon (she told him so, day 93); to stop the war if she can, without breaking her oath.
+- **Short-term:** go south with Jon to Robb and keep him from harm (her promises to Lady Catelyn and to Benjen); speak for the free folk to Robb (her promise to Mance); come back north to listen when the white comes (her promise to the watcher).
 
 <!-- Left blank: established in play. -->
 
@@ -178,6 +178,9 @@ Hers alone, sworn to no god or order. Tenets:
 | 006 (ruling R2, 2026-12-02) | Gaining *regenerate* or the like | She stays a full paladin: no multiclass, no story boon for regrowth | Player ruling |
 | 005 (adopted A6, 2026-12-02) | Her warmth felt at a distance | Some people say they feel her warmth from across a yard or at twenty paces; that is their own impression. Her warming works only by contact | Ruling A6 |
 | 002 | Spending all her power | A faint gilt shine shows on her face and her eyes go dull until she rests (cosmetic) | Ruling R3 |
+| 008 (exch. 0158; ruling N21, 2026-12-04) | Sensing which Other | Her sense of an Other (ruling b) cannot tell one from another | Chapter-end ruling N21 |
+| 008 (exch. 0158, 0165) | Speaking the Others' tongue unaddressed | With cause she calls to an Other in its own tongue without being spoken to first ('What do you want?', from night 151) | Exch. 0158, 0165 |
+| 008 (exch. 0172, 0176) | Aurael's reach | Aurael carries her over the Wall, and from the Nightfort to Mance's camp on the Milkwater and back between dawn and sunset; she carried food and wood over the Wall in sacks | Exch. 0172, 0176 |
 
 ### Open Questions
 
@@ -208,8 +211,8 @@ Hers alone, sworn to no god or order. Tenets:
 
 ## Condition
 
-- **Health / injuries:** unhurt (day 120).
-- **Exhaustion / hunger / other:** exhaustion 0 (rested nightly since day 64).
+- **Health / injuries:** unhurt (day 186).
+- **Exhaustion / hunger / other:** exhaustion 0 (rested).
 - **Lasting effects:** the memory of dying in the hollow (loop 1), and of the roots closing on her heart.
 
 ## Possessions
@@ -233,6 +236,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Wooden direwolf | Small, sitting with its tail round its feet; carved by Jon over three evenings; kept in the pouch on her belt |
 | Grey cloak | Lady Catelyn's, close-woven grey wool lined with grey squirrel, deep hood; too long, hem pinned up (lent to Grenn for night 64, returned) |
 | Whetstone | Hake's gift, for her sword (he showed her how to use it) |
+| Hobb's knife | A little iron kitchen knife with a bone handle worn smooth by thirty years of his hand (gift of Three-Finger Hobb, day 186) |
 | Mance's token | His mother's carving: a small black figure of a woman with a horn at her lips, on a leather thong; free folk will let her pass and feed her; give word to anyone in furs and say his name |
 | Robb's letter | The raven letter of day 65 telling of Bran's waking ('tell her thank you'); Benjen gave it her to keep |
 | Faded blue kerchief | Covers her hair |
@@ -244,7 +248,7 @@ Hers alone, sworn to no god or order. Tenets:
 | Survival gear | Bedroll, tinderbox, waterskin, mess kit, a knife. **Torches and both skins of lamp oil spent** burning the dead (loop 2, day 59); a few torches left |
 
 - **Coin:** a small purse of Faerûnian coin, strange to any Westerosi eye.
-- **Mounts / animals:** a small grey mare from Winterfell's stables, given by Lord Eddard (day 40); left at Castle Black. Rides a Watch garron on the ranging
+- **Mounts / animals:** **Aurael**, her ki-rin (*find steed*, from dawn day 122; `player/ki-rin.md`). The small grey mare from Winterfell's stables (Lord Eddard's gift, day 40) is at Castle Black.
 - **Property / holdings:** none
 
 ## Knowledge
@@ -271,6 +275,8 @@ Hers alone, sworn to no god or order. Tenets:
 - **Castle Black (chapter 006):** Grenn and Jon take turns on her stair, night about. The Old Bear: she may stay as long as she wants and he is Lord Commander; when Jon has said his words, he will be held to them. She teaches the rangers weekly (Benjen beside her). Morrec, a builder from the door end, asked her before the yard what she promised the Others; Benjen answered for her. Grenn warned her not to say she would make peace with the Others: the men need them to be the enemy, and Morrec was asking 'whose you are'. Rast was put on the ice twelve days for a wager about her stair (Jon told her); she healed his hands. Thorne told Jon the barracks say she is the Others' (Jon told her); on day 81 Thorne baited Jon about her before the yard and Jon held (Grenn told her). Bran woke on day 65, his legs dead, and asked for 'the lady with the light' (Robb's letter); her new light cannot mend what is cut, so not his back; she wrote to him. Samwell Tarly came about day 75 (Horn Hill; his father's choice; he can read anything); he reads to the maester and teaches her letters. The maester's storeroom holds sweetsleep ('a pinch… three pinches stops his heart'); on day 88 the jar was a third full; Sam saw Morrec leave the storeroom with something in his sleeve, and Morrec threatened him.
 - **The King's offer (chapter 006, day 88):** two hundred men are coming to the Wall before the year's end. The King offered her a kitchen in the Red Keep, silk, his protection and a hundred more men if she came south ('The queen says you should come'); Lord Eddard wrote that King's Landing is not Winterfell, that some there remember her name, and that she must choose freely. Mormont showed her his map of the Wall's forts on her first night (Greyguard and Stonedoor stand empty).
 - **Castle Black and beyond (chapter 007):** two-thirds of the sweetsleep could stop twenty hearts (Aemon); Morrec was searched and nothing found, then barred from the maester's stair; Jon drew on him in the east shed and she healed Morrec; Jon was sentenced to the Shadow Tower, then, after she offered herself south and he refused her, given twenty lashes instead, and she might not heal him for three days. Jon: 'If I weren't going to kneel in that grove, I'd ask you' (after her 'I want to marry you'). Mance Rayder, the King-beyond-the-Wall, is the singer from Winterfell's kitchen yard; at the Fist he told of thirty thousand free folk and more fleeing the dead, which come back at night for their kin; she told him the Other's words; he asked her to ask the cold what it wants. On the road home Morrec came at them risen: he had deserted north with the sweetsleep; she burned him. Mormont agreed to take the free folk's children, mothers and old through the Nightfort (west, some days' ride; the gate sealed, to be opened) at the new moon, a score at a time, with children of the chiefs' hearths as hostages; she will go, and Jon as Benjen's steward. Tyrion once warned her and Jon by a fire on the road north: 'my sister is not kind.' Will, of Waymar Royce's ranging, rose and she burned him.
+- **The Nightfort (chapter 008):** on day 122 she prayed for a steed and Aurael came over the Wall: a ki-rin, gold and one-horned, who speaks in the mind and flies. Aurael carried the Old Bear's terms to Mance and his answer back (day 123). Thirteen dead came to the north gate (night 127); the Watch burned them from the Wall with her cauldrons, no brother hurt. Benjen's party rode west (day 143); four days of storm at Deep Lake. At the Nightfort the builders opened the old gate (day 151) and twenty-two came through (old Harl, about ninety; Lida and her daughter, whom Lida named Morning; Dormund, Tormund's son). A pale one watched from the pines and did not answer her *What do you want?*; she could not tell whether it was the one from the hollow. Seven chiefs' children went to Castle Black as hostages with Jon (day 153); from the free folk who crossed she learned that three chiefs would not give a child (Styr of the Thenns, Harma, the skinchanger). Black Jack Bulwer brought word (about day 159) that King Robert died in his bed after a feast and Joffrey is king; Jon (day 162) brought word that Lord Eddard was taken for treason and his household men killed, Sansa held, nothing of Arya, and that Robb has called his banners. Jon stayed on the Wall unsworn (day 162). Eight free folk came to the door out of turn (day 172); she had Aurael fly them food and wood over the Wall. On day 178 Jon brought word that Lord Eddard was beheaded on the steps of Baelor's Sept (day 171), and that he goes south to Robb as the Old Bear's envoy with letters (the dead; men and food; the free folk in the Gift); she goes with him. Sixteen crossed at the second new moon (night 180). That night the watcher answered her: the land wants to sleep; the warm ones burn and will not let it; the dead are the land's, returned; *'Come to the wood when the white comes… then we will speak of what you can give'*; *'You do not burn'*; *'We know what a promise is.'* Benjen told her Ser Waymar's men died because they drew steel. On day 181 she flew to Mance: three Others on dead horses watch his host from a hill half a league off, and one looked up at her; Mance keeps the crossings; the Gift is the Watch's, but only the North can let the free folk live there; *'Don't go alone… Come to me first.'* Aemon: *'What is given freely comes back.'* Ser Alliser's hands shake in the mornings.
+- **Beliefs that may be mistaken (ch. 008):** she does not know what *'You do not burn'* means; she believes the pale ones keep their word (*'We know what a promise is'*); she does not know whether Robb is a king now.
 - **Her death and her arrival:** what she remembers of her death in Faerûn, and of anything after it, surfaces in fragments in play. Surfaced so far (ch. 003): Cutjack Dunne's face coming up out of the stream was the face of a man she knew by name and had fed for two winters, in the cellar; she cannot remember the rest. Earlier: the pain, then cold; the smell of wet stone and rot in a cellar; a child's voice going up the stairs; a light; falling through endless white branches with red leaves and carved eyes, held by something warm.
 - **Return by Death:** she does not know of it until her first death.
 
@@ -282,16 +288,20 @@ Hers alone, sworn to no god or order. Tenets:
 | Lord Eddard Stark | Deep gratitude | Saved his son twice and his wife |
 | Lady Catelyn Stark | Trust, gratitude | She saved Bran and Catelyn herself; the cloak: 'Look after him' |
 | Samwell Tarly | Devoted | The honey cake; the maester's reading |
-| Mance Rayder and the free folk | Hopeful trust | The Fist; Lida's babe; Mother Rook |
+| Mance Rayder and the free folk | Trust | The Fist; Lida's babe; the crossings kept; she came to tell him herself (day 181) |
 | Lark, Garth | Owe her their lives | The dead on the road (day 117) |
 | The yard at Castle Black | Divided | Jon's sentence; the wildlings |
 | Rast | Unsettled, silent | She healed his hands; bread every noon |
 | The door end of the barracks (Morrec and Thorne's men) | Hostile ('whose she is') | The Other's tongue; Jon |
-| Castle Black | Reverence ('the Maiden'); some unease (wings, the Other's tongue) | The ranging home whole; Aemon's eyes; her stew |
-| Lord Commander Mormont | Fatherly; trusts her | Her offer to go south for Jon; the crossings |
-| Maester Aemon | Devoted | She gave him back his sight |
-| Benjen Stark and his rangers | 'You brought us home. All of us' | The ridge; nobody died |
+| Castle Black | Reverence ('the Maiden'); some unease (wings, the Other's tongue); the whole castle came out to say goodbye (day 186) | The ranging home whole; Aemon's eyes; her stew |
+| Lord Commander Mormont | Fatherly; trusts her ('Bring him back, girl') | Her offer to go south for Jon; the crossings |
+| Maester Aemon | Devoted ('Thank you for my eyes') | She gave him back his sight |
+| Benjen Stark and his rangers | 'You brought us home. All of us'; 'Look after him' | The ridge; the Nightfort; bread for his rangers |
 | Gerta's band (free folk) | Grateful, awed ('daughter of the morning') | Food, the baby, the true tongue |
+| Tormund | 'Sister' | News of his son (day 181) |
+| Lida and the free folk at the Nightfort | Devoted | The crossings; Morning |
+| Three-Finger Hobb | Gruff fondness | His knife (day 186) |
+| The Nightfort watcher (an Other) | It answered her; it has her name | Her asking, night after night (night 180) |
 | Ser Alliser Thorne | Contempt | |
 | The recruits and Benjen's rangers | Warm, protective | |
 | Cutjack Dunne | Grudge | She threw him in a stream; he was flogged for her |
@@ -326,12 +336,17 @@ Hers alone, sworn to no god or order. Tenets:
 - **To Mormont:** to teach the rangers; to do the bread.
 - **Her letter to the King:** "I AM STAYING"; asked for a thousand men for the Wall.
 - **The king's offer:** a raven to him, not the queen, if she changes her mind.
+- **To the Nightfort watcher (night 180):** to come back to the wood when the white comes and listen ('Only to listen'); she gave it her name.
+- **To Mance Rayder (day 181):** to tell Robb Stark about the free folk and ask, as many times as it takes, the North's peace for them in the Gift ('I'll tell him… I promise. I'll ask nicely'). Asked not to go to the wood alone: 'I'll try… I can't promise.'
+- **To Benjen Stark (day 182):** to look after Jon ('I promise… I'll keep it. Both times'), renewing her promise to Lady Catelyn.
+- **Kept (chapter 008):** her promise to Mance to ask (the crossings, nights 151 and 180; she told him herself, day 181). Her teaching and the bread end with the Old Bear's leave to go ('Go on. Get out').
 - **Guest under Lord Eddard's roof:** his word that no one in Winterfell lays a hand on her.
 
 ## Character Development Log
 
 | Chapter | Change |
 |---------|--------|
+| 008 | Called Aurael; stood the crossings with the free folk; asked the cold every night until it answered, and promised to listen, giving it her name; would not stay when Jon went south; flew alone to Mance to tell him herself; said goodbye to everyone (Thorne in her head) |
 | 007 | Offered herself south for Jon, twice; obeyed and did not heal him for three days; told him she wants to marry him; went to parley with a wildling king, and burned the man she had healed; won the first crossings for the free folk |
 | 006 | Made friends of Grenn and Sam; began to teach the Watch; told Grenn and Jon, and no one else, that she would make peace with the Others; learned her new light cannot mend what is cut; chose the Wall over the King's kitchen |
 | 005 | Came home; forgot to be shy and kissed Jon before the whole Watch, then was shyer than ever; could not tell him how she knew; gave Aemon back his sight; first wondered whether she is making Jon's vows harder (her promise to Lady Catelyn) |
