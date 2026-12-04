@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0184, 2026-12-04T13:15:25Z
+- **Last checkpoint:** Exchange 0185, 2026-12-04T13:51:17Z
 - **Gaps:** none
 
 ---
@@ -437,6 +437,288 @@ He pulled his hood up over his head, put his hands into his sleeves, stepped bac
 <!-- /exchange 0184 -->
 
 <!-- session resumed at 2026-12-04T13:12:22Z | marker-id: resume:83e41a9e-41b9-46a0-a9bb-38736b5e9681 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0185
+<!-- exchange: 185 | id: 928e484e-6f2b-428f-8c9d-4a56ce6a0436 | kind: transcribed | label: unverified | sha256: 57abcf2da632418fc990e4b46d15c1cf3b42ecb5f1a18ed6440e981525b2aca6 | time: 2026-12-04T13:20:42Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+((Rolls, shown openly:
+
+**Conwy**, the wandering crow leading the column. He passed through Winterfell and heard there that the Old Bear opened the Wall to wildlings on a girl's word.
+- How he takes them: d100 **100**. On 1–40 he is gruff but helpful; 41–80 wary of her and the ki-rin; 81–100 hostile. **Hostile.**
+- Will he let her lay hands on his coughing man? Hostile, so 30%: d100 **91**. **No.**
+
+**A man in a grey hood**
+- Aurael's passive Insight 19 against his Deception, d20 **3** + 5 = 8. **She marks him.**
+- Jon's Insight, d20 **6** + 4 = 10 against 8. **Jon sees something in him.**
+
+**Haggo** (his POV below)
+- How close he comes: d100 **75**. On 1–50 he keeps back; 51–100 he comes close. **Close.**
+- What he does next: d100 **44**. On 1–40 he slips away that night to follow her; 41–70 he goes north with the column and waits; 71–100 something bolder. **North, and waits.**
+
+**Days 192–197: the kingsroad to Winterfell** (several days, travelling: 70% + 10% = 80%)
+- Does something happen? d100 **32**. **Yes.** What, d6 **1**: **weather: two days of heavy rain, and a ford in flood.**
+
+**Jon, the road to Winterfell** (his own choice): d100 **43**. On 1–60 he keeps her close and kisses her, asking nothing; 61–90 he resolves to ask her at Winterfell's heart tree; 91–100 he asks her on the road. **Nothing asked.**
+
+**Used:** Lay on Hands, 5 points, to cure a disease (the pool is restored by the next long rest).))
+
+---
+
+**JON**
+
+He saw the column first, which was a rare thing; her eyes were better than his.
+
+It lay across the kingsroad on the rise a mile ahead: a long dark smear against the snowmelt glitter, stopped. Wagons. Mules. Men, hundreds of them, more than Jon had seen in one place since the King's tail of knights and carts came down the hill into Winterfell. His hand went to his sword before he had thought about it. Then he saw a rider at the head on a rawboned horse, in black, and a few more black cloaks scattered down the length of it. The rest were in every colour of dirt, and he understood.
+
+*The King commands two hundred men for the Wall, before the year's end, from the dungeons and the lords.* Father's letter to the Old Bear, read aloud in Mormont's solar on day 88, with her standing there pink to the ears.
+
+She understood at the same moment. She sat up so straight on the ki-rin's back that the gold beast checked under her.
+
+"Jon. *Jon.* It's the men." Her eyes had gone bright as lamps. "From the King. He sent them. Look how many, there's more than two hundred, there's—he sent the other hundred too. I asked him to and he *did*." Then her face changed. The light went out of it like a candle pinched. "And now he can't see them get there."
+
+"No," said Jon. "He can't."
+
+They rode down into the valley, through the bright standing water, and up the far side toward the rise. The column did not move to meet them. As they came nearer Jon could see why. The men at its head had seen the ki-rin, all of them, and were staring with the white-eyed stare of horses that smell a fire. Some had stepped back off the road into the ditch. A few had gone down on their knees in the mud. Down the line hands were moving: the sign of the star, the sign against evil, whatever sign a man had learned in whatever gutter he came from. One fellow had both hands over his face and was peering between the fingers.
+
+The rider at the head came on alone.
+
+He reined in twenty yards off. He was a long grey leather strap of a man in rusty black, with a ranger's squint and a face like an old boot. His horse was the ugliest Jon had ever seen. He looked at the ki-rin for a long moment, at the great gold body steaming faintly in the sun, the single horn, the amber eyes looking calmly back at him, and his hand made the sign of the star without his seeming to know it. Then he looked at Jon.
+
+"Name yourself."
+
+"Jon Snow, of the Night's Watch. I ride for the Lord Commander, with his letters for my brother, the Lord of Winterfell."
+
+"Snow." The squint went over him: the black, the garron, the white wolf standing silent at its heels. "Ned Stark's bastard. They told me at Winterfell he'd gone to the Wall." He spat into the road. "Didn't tell me he'd said his words."
+
+Jon felt the heat come up his neck. "I haven't."
+
+"Then you're no brother of mine, whatever colour you've put on. A crow who rides south in black with no words said is a deserter that hasn't run yet." The man's voice had a scrape in it, like a gate that wanted oil. "My name's Conwy. I've brought men to the Wall for sixteen years. I've hanged three who thought they'd leave it."
+
+Jon reached into his doublet without haste and drew out the oilcloth packet. He turned it so the black wax faced the man, with the Lord Commander's seal pressed into it.
+
+"The Old Bear's seal," he said. "I'm to put these in my brother's hand. Then I go back to the Wall and stand in front of the Lord Commander, before the year's out. I swore it to him. If you want to hang me for it, you'll have to ride back to Castle Black and ask him first."
+
+Conwy looked at the seal for longer than he needed to. Then his eyes went past it, past Jon, up to the girl on the gold beast's back.
+
+"I know what the Old Bear's been sealing," he said. "Heard it at Winterfell, where the lords are shouting about it. Wildlings through the Nightfort. A score a moon. On the say-so of some girl." His mouth thinned. "That'll be the girl."
+
+She had been sitting very still all this while, as she did in front of lords. Now she went pink, ducked her head, and said, to the ki-rin's mane, "Good morning."
+
+Conwy stared at her.
+
+"Are you the men?" she asked shyly. "From the King? He wrote he'd send two hundred. And I asked him for the other hundred. In a letter." She looked down the column, and her voice went small. "I know he's dead. I'm sorry. He was nice about my letter."
+
+"Keep away from my men," Conwy said.
+
+She blinked at him.
+
+"I've walked them from King's Landing," Conwy said, "and I'll walk them to the Wall, and I'll not have them looking at that"—his chin jerked at the ki-rin—"and thinking the Seven have sent them a sign. Half of them are on their knees already. Keep it away from them. And keep yourself away."
+
+"She's done nothing to you," said Jon.
+
+"Nor will she."
+
+Jon's hand had gone to his sword again. He made himself take it off and lay it on his thigh. Ghost had not moved, but every white hair along his back was standing.
+
+"Then hear one thing before we go," Jon said, flatly, "because you should know what you're walking them to. The dead walk beyond the Wall. Not in Old Nan's stories. I've seen them. Thirteen of them came to the north gate at Castle Black in the dark, four moons back, and we burned them from the Wall-top with oil. The Lord Commander's written it to the King and to my brother and to every lord who'll read. It's in these." He touched the packet. "That's where your three hundred are going."
+
+He said it loud enough for the front of the column to hear, and the front of the column heard it. He watched it go back down the line, man to man, the way the stop had gone: a stir, a muttering, a face turning to the face behind it. Someone laughed, high, and broke off.
+
+Conwy's eyes had gone hard as nailheads. "Lies to frighten scum."
+
+"Ask at Castle Black," said Jon. "Ask anyone there." He let a breath go. "You came by Winterfell. Is my brother there?"
+
+For a moment he thought Conwy would not answer. Then the man said, grudgingly, as though each word cost him a copper: "Your brother went south a moon gone, with half the North at his back. He passed us on the road below Winterfell. We stood in the ditch for half a day in the rain while he went by. A boy with a wolf the size of a pony. His lady mother was riding at his side." He gathered his reins. "There's an old knight holding the castle, and a maester, and a crippled boy they carry about in a basket on a halfwit's back. That's your Winterfell."
+
+*His lady mother was riding at his side.*
+
+Lady Stark was not at Winterfell.
+
+Something in Jon's chest that he had been carrying since the Wall gave way all at once, and for a moment what he felt was relief, plain and shameful. No grey eyes at the gate. No *you* in that voice. Behind it came the shame, then Bran. *A crippled boy they carry about in a basket.* Bran, who had climbed every wall in Winterfell. Jon had known his legs were dead; Robb had written it. He had not known about the basket.
+
+"Thank you," he said, because Father would have said it.
+
+Conwy only grunted.
+
+*The man with the grey hood.*
+
+The voice came into Jon's head quiet and grave, with the bell at the bottom of it. He did not turn round; he had learned not to.
+
+*Behind the first wagon. Third man from the wheel. Every man on this road has looked at me since I came over that hill. That one has not looked at me once. He has looked only at her.*
+
+Jon let his eyes go down the line the way a man's eyes go when he is tired of a conversation. Behind the first wagon. Third from the wheel. A small man, narrow in the shoulder, with a grey hood up and his hands in his sleeves, head down like all the rest. Nothing to see. A thief from some southern gutter, cold and sorry for himself.
+
+Jon touched his heels to the garron and walked it over.
+
+The men near the wagon edged away from Ghost. The small man did not edge away fast enough, or did not try. Jon reined in over him.
+
+"You. Look up."
+
+The man looked up. A narrow pale face; a long nose; small even teeth; light eyes. He might have been twenty-five or forty. "M'lord?"
+
+"What's your name?"
+
+"Hal, m'lord." A Flea Bottom voice, soft and quick. "Just Hal."
+
+His face said nothing. That was the thing. All round him men's faces were full of the ki-rin: fear, wonder, a kind of greedy holy terror. This man's face was empty as a washed bowl. And his eyes, for the half-moment before they dropped, had been calm. Not frightened. Not dazzled. Measuring. Jon had seen eyes like that in the yard at Castle Black, on men Thorne set to watch other men. He had seen them on Morrec.
+
+The eyes went to the mud. "Somethin' wrong, m'lord?"
+
+"No," said Jon, after a moment. There was nothing he could say. *You didn't look at the beast.* He turned the garron back to Conwy and lowered his voice.
+
+"That one. Grey hood. Watch him."
+
+"I watch all of them," said Conwy. "I've no need of a bastard to tell me which." He jerked his head south. "Get on. You've had your say. You're frightening my men worse than the road has."
+
+She had been fishing in the bread sack all this while. She came out with the last two loaves from Castle Black, gone hard after five days, and held one out to Conwy, leaning down off the ki-rin's shoulder.
+
+"Would your men like some? It's only a little. I know it isn't enough for everybody. But somebody could have it."
+
+"Keep your witch-bread," said Conwy.
+
+She looked at the loaf, puzzled. "It isn't witch-bread," she said. "It's Hobb's flour."
+
+Somebody in the front of the column snorted, quickly smothered.
+
+From the third wagon, under a sheet of oiled canvas, a man was coughing, and had been since they rode up: a deep, wet, tearing cough, a cough with blood at the bottom of it. Jon had heard it without hearing it. She had heard it. She turned her head toward it the way she turned toward any sick thing, as Maester Aemon turned toward a voice, and her whole face went still and careful.
+
+"Who's that?" she asked. "In the wagon. His chest is bad. It's very bad. I could—"
+
+"You'll not lay hands on my men," Conwy said. "Not you. Not that. Get on your road."
+
+She looked at him. Then she looked at Jon. Jon shook his head, very slightly. Three hundred men, and the dozen at the back in chains, and Conwy's hand on his sword now and not on his reins. She saw Jon's hand on his own hilt. Her face, which hid nothing, went from Conwy's hand to Jon's and back. She drew her loaf back, closed her mouth, and was quiet.
+
+They rode on south, down the length of the column, because that was where the road went.
+
+It took a long time. Men shrank from the ki-rin and stared up at the girl on its back, their mouths open. One made the sign of the star at her and then, uncertainly, bowed. She smiled at every one of them she could see. At the tail, behind the last wagon, the dozen walked in their chains, filthy and bearded, the worst of them. Before Jon could stop her she had broken both loaves in half and leaned down and put the pieces into the nearest hands. One of them said something foul to her, low, the kind of thing the door end of the barracks used to say. Ghost turned his head toward him, and the man shut his mouth on the rest of it.
+
+As they passed the third wagon a hand came out from under the oiled canvas. A thin hand, a thief's hand, grey at the nails, groping for the wagon's edge as the cough took the man again. She leaned down out of the saddle and laid her own hand over it, quickly, the way you'd put your hand on a child's forehead in passing. Only for a breath.
+
+Jon saw the light. It was not much in that bright morning: a warmth of rose and gold, gone almost before it came. Under the canvas the coughing stopped. There was a long breath in, and another, and no cough after it. A face came out from under the canvas, a thin grey-bearded man's face, staring after her.
+
+Then they were past the column, and the road ran on south, empty, and the column was behind them.
+
+She rode for a while without saying anything. Then she said, earnestly, a little anxious, the way she had said it about Thorne: "He said not to lay hands on them. I only laid one."
+
+Jon laughed.
+
+It came out of him so hard that the garron flattened its ears and Ghost looked up at him. He laughed until his eyes ran, there in the road with three hundred convicts and a crow who wanted to hang him a quarter-mile behind. She watched him, uncertain at first, and then began to giggle herself without knowing what at, which made it worse.
+
+When it had passed he wiped his face and looked back once. The column had started to move again, a long dark line crawling north over the rise toward the Wall and the dead and the Old Bear. He could not pick out a grey hood from here. He found he was looking for one anyway.
+
+*He looked only at her,* the ki-rin had said.
+
+"Aurael," he said aloud. "The one in the grey hood. Would you know him again?"
+
+The great gold head turned on its long neck, and an amber eye regarded him.
+
+*I would know him anywhere,* said the voice in his head.
+
+---
+
+**HAGGO**
+
+Conwy doubled the watch that night and chained four men who had gone on their knees to the beast, for the look of the thing, he said. A man on his knees was a man thinking about something other than walking.
+
+Haggo lay in his blanket by the second fire and did not sleep.
+
+Cotter was sitting up by the first fire, eating. Cotter had been a cutpurse in the Street of Sisters and had been coughing up his lungs since the Neck. Everybody had known he'd be in a ditch inside a week; men had already been arguing over his boots. Now he was sitting up by the fire eating a heel of hard bread, breathing like a bellows and laughing at nothing. Men kept coming up to look at him. Some of them touched him, his shoulder or his sleeve, and went away again quickly with their faces strange. Down at the end of the line one of the chained men was telling the others that he had eaten bread from her own hand and it had tasted of honey, which was a lie, Haggo would have wagered, but the others were listening as though it were scripture.
+
+*A saint,* somebody said by the first fire, low, as though afraid Conwy would hear. *She's a bloody saint.*
+
+That was a problem. A cook was a cook; nobody would ever ask after a cook. A saint, now. Kill a saint, and three hundred men would remember they had seen her.
+
+The other problem had a gold horn.
+
+He had felt it look at him. He had not looked up. Twenty years in Flea Bottom taught you never to look up at the thing that was looking at you. But he had felt it, like the sun on the back of his neck, the whole time Conwy was talking. And then the bastard had come over on his shaggy horse with the wolf at his heels, looked down into Haggo's face, and asked his name. Haggo had given the first name in his mouth and kept his own face as empty as he knew how. He was good at that; it had kept his neck out of a rope three times. But the bastard had looked a long while. Then he had gone back to Conwy and said something low, and Conwy had looked down the line, straight at Haggo's grey hood, for the first time in eighty-seven days.
+
+And now the watch was doubled.
+
+Follow her, then? On foot, in the dark, with Conwy's men walking the lines and a wolf and a flying beast at the other end of the road? He would be on a rope by the Umbers' country, or in a ditch with his throat out, or worse, if the gold thing was what they said. He had not lived through Flea Bottom by chasing anything. He had lived by waiting until it came to him.
+
+*I go back to the Wall and stand in front of the Lord Commander, before the year's out. I swore it to him.* The bastard had said that, loud and proud, for the whole front of the column to hear. And the girl had looked at him with her face shining like a sept window.
+
+Wherever that boy went, Haggo thought, she went. And the boy was going back to the Wall.
+
+Nobody came home from the Wall. But she would come back to it.
+
+Haggo turned over in his blanket, put his back to the fire and his hand on the place in his jerkin where the knife lay flat against his ribs, and went to sleep.
+
+---
+
+**JON**
+
+The rain came on the third day south of the column and did not stop for two.
+
+It was a warm rain at first, then a cold one, coming in grey sheets off the wolfswood to the west until the kingsroad was a brown river between two green ones and every stream they crossed was up to the garron's knees. Jon's cloak was wet through by noon of the first day and never dried after. Hers sat on her as if the rain had decided not to touch her; it came off her in steam, as it came off the ki-rin. She said she was sorry about it, as though it were her doing.
+
+They sheltered the first afternoon under a stand of soldier pines while the worst of it went over, the ki-rin standing over them like a roof. Water ran off the gold of her flanks in little falls. The girl sat on a root against Jon's side with Lady Stark's cloak over both their heads, and for a long while said nothing. That was not like her.
+
+"Jon," she said finally.
+
+"Aye."
+
+"At the inn." She went pink, which in that grey light was the only warm thing anywhere. "You said I was the only thing that was ever yours first."
+
+"I did."
+
+"You said *was*." She frowned at her knees, working at it the way she worked at everything, one step and then the next. "*Was ever.* Like before. Am I still? Today?"
+
+He looked at her. Rain dripped off the edge of the cloak between them.
+
+"You're still," said Jon.
+
+"Oh," she said. Then she leaned her head against his shoulder, as if that settled it, and it did. When he turned his face and kissed her hair, she made a small pleased sound and burrowed in closer. When he tipped her chin up and kissed her mouth, slow, with the rain loud on the pines above them, she kissed him back and did not hide her face afterward. She only looked at him, with her eyes gone so gold and bright that they lit the rain on his face. He thought it was the first time she had not hidden. He thought he would like to know what had changed. He did not ask. He kissed her again instead.
+
+The ford was on the second day.
+
+The river was nothing on a dry day, Jon remembered: a wide stony stream running east across the kingsroad two days north of Winterfell, with the road going down into it over flat stones and up the far side. The Watch's party had walked across it in the spring with the water at their ankles. Now it was a brown bull of a river, half again as wide, running fast and loud with whole trees turning in it. The road went down into it and vanished.
+
+Jon sat the garron at the edge and looked at it, and knew the garron would not live through it.
+
+*There is a simpler way,* said the ki-rin in his head. She knelt in the mud beside him. *Come up.*
+
+He had never been on her back. He had not been asked, nor thought to ask. It seemed a thing between the two of them, not his. But the girl was holding out her hand to him from in front, with her face full of an anxious hope he did not understand until he was up behind her. He was astride the warm gold breadth of the creature with his arms round the girl's waist, his saddlebags and the Old Bear's letters wedged between them. Then he felt the great muscles gather under him.
+
+"You have to hold on," she told him, over her shoulder. "Really hold on. The first time I didn't and I nearly—"
+
+The ground went away.
+
+It did not go far. A few dozen feet; a long bound, more leap than flight. But it was the first time in Jon's life the earth had let go of him, and for the space of that bound his whole body went to his stomach, his arms locked round her, and he could not breathe. The river went by underneath, brown and huge and roaring, a whole pine rolling over in it like a sleeper in a bed. Wind tore at his face. Her hair whipped back into his eyes, pink and gold, and all round them the rain was full of light. He heard her laughing, high and delighted, the way a child laughs on a swing. Then the far bank came up under them and the ki-rin came down on it as lightly as a deer and folded her legs, and Jon slid off into the mud on his knees and stayed there.
+
+She slid down beside him, anxious. "Are you hurt?"
+
+"No," said Jon. He found he was laughing again, helplessly, on his knees in the mud of the kingsroad. "No. Gods. *Gods.* Is it always like that?"
+
+"Usually it's higher," she said, and then, seeing his face: "But that was nice. That was the nicest one. Because you were there."
+
+The ki-rin went back for the garron. Jon watched her wade into the flood and stand, braced against it like a rock with the brown water piling up white against her chest, while the terrified garron was coaxed and half-dragged across on a rope from her teeth. Ghost swam it beside them, a white head in the brown, and came out on the near side and shook himself over everyone.
+
+---
+
+Two days later, a little after noon, they came out of the trees on the last long rise, and Winterfell lay below them.
+
+Jon had seen it from this hill a hundred times, coming home from hunts with Robb and Theon, and from the other side of it once, leaving. He had thought he knew what it would do to him. He had been wrong. The great grey walls, inner and outer, with the moat between. The towers: the Great Keep, the Bell Tower, the First Keep with its gargoyles, and the broken tower where Bran had fallen, stumped and black against the sky. The glass gardens catching the afternoon light on their panes; she had wept the first time she saw them, because there were oranges growing in the North. Above the godswood, the white breath of the hot springs, steaming up through the trees as if the castle were alive and breathing slow in the cold. And over the gatehouse, small and grey on white, the direwolf of Stark, stirring in the wind.
+
+Father was not in it. Robb was not in it. Lady Stark was not in it. Arya and Sansa were a thousand leagues away, one in a cage and one in nobody knew what. And somewhere inside those walls was a boy of ten who could not walk, carried about in a basket.
+
+Beside him she had gone very quiet. He looked across. She was gazing down at the grey walls with her lips parted, her eyes enormous and bright and wet, the wind lifting the whole wild weight of her hair off her shoulders and spreading it on the air like a banner of its own.
+
+"It's still there," she said softly. "I thought maybe it wouldn't be. With everything. But it's still there."
+
+On the gatehouse below, a speck of a man had seen them. Seen the ki-rin, more likely, gold on the hillside in the afternoon sun, as every soul for a league round could see her. A horn blew on the walls, long and low, and was answered from inside. Jon saw tiny figures running along the battlements, and the great gate under the direwolf banner beginning to open.
+
+He put his heels to the garron and rode down to it.
+
+<!-- /exchange 0185 -->
+
+<!-- session resumed at 2026-12-04T13:50:00Z | marker-id: resume:128a43c5-ce79-42c5-8f90-1abed59fe152 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
