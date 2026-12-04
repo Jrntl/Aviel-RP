@@ -72,3 +72,4 @@
 | 2026-12-04T03:29:23Z | `chapters/chapter-008.md` | d7bfb7dc9605 |
 | 2026-12-04T03:29:43Z | `world/canon.md` | 82281f58678c |
 | 2026-12-04T03:29:54Z | `player/character.md` | 373082eebd75 |
+| 2026-12-04T14:32:16Z | `world/rules.md` | f159cb7507bf |

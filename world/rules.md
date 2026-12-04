@@ -155,6 +155,14 @@
 - **Pacing:** every turn moves **at least one relationship and at least one plot thread** forward. The world acts on its own; no stretches where nothing happens.
 - **The PC's appearance is a focal point** in every turn in which she is seen, as recorded in `player/character.md`, never muted or toned down.
 
+### Pace and accuracy (decided 2026-12-04, player, chapter 009, OOC after exch. 0185 and exch. 0189)
+
+- **Continuity sheet before every turn:** before writing any narration, read `campaign/state.md` → **Continuity Sheet** and check every time span, date, age, quote of an earlier line, distance, relationship milestone and fact about her body in the turn against it, or against the file it cites. Never write these from memory. Count days for every "ago"; never round to "a fortnight" or "a moon". The sheet was built from a survey of every correction made in chapters 001–009; the GM keeps it current at every checkpoint (new key days, milestones, distances, ages) and adds each chapter's recurring slips to it when the chapter closes.
+- **Turn footer on every narration:** every narration ends with a one-line OOC footer, inside the final block: `((Chapter NNN · turn N of about 8–12 · day D, Mth moon, Dth day))`. *N* counts only narrative turns in the current chapter: exchanges whose GM response is story narration. OOC exchanges, table commands and agent hand-backs are not counted. The running count and its exchange numbers are kept in `campaign/state.md` → **Narrative turns**, updated before each narration.
+- **Chapter length:** about 8–12 narrative turns. When the count nears that range, the GM suggests a closing beat OOC in the footer.
+- **Unchanged by choice:** per-turn bookkeeping stays as it is, since lighter bookkeeping risks stale records; turn length stays 4,000–6,000 words, since shortening would save time without improving quality or accuracy.
+- **Not session memory:** these rules live here, in `CLAUDE.md` §11 and in the play skill, so that any new session applies them without relying on an earlier conversation.
+
 ### Romance (decided 2026-11-30)
 
 - Romance is the heart of the campaign, otome-style, with ASOIAF characters; dark, obsessive and possessive characters are especially wanted. The plot keeps moving too (Pacing).
@@ -235,3 +243,4 @@
 | 2026-11-30 | Magic: radiant energy is especially effective against the undead (wights), not against the Others; wights count as undead for her Divine Smite and Divine Sense (Magic and the Supernatural → Notes). | Player (OOC, chapter 001, exchanges 0006–0007) |
 | 2026-11-30 | Return by Death: aftermath turns after each death, exploring the erased timeline before her new cycle (Return by Death → Aftermath of a death). | Player (OOC, chapter 002, exchange 0031) |
 | 2026-12-01 | Other House Rules: feats by training (Healer with Aemon); milestone log. | Player (ch. 003) |
+| 2026-12-04 | Narrative Preferences → Pace and accuracy: the continuity sheet is read before every turn; every narration ends with the turn footer (narrative turn count); chapters run about 8–12 narrative turns; bookkeeping and turn length unchanged. | Player (ch. 009, OOC after exch. 0185; exch. 0189) |
