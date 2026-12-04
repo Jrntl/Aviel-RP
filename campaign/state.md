@@ -2,11 +2,11 @@
 
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
-**Campaign status:** PAUSED between chapters — chapter 008 closed; chapter 009 next
+**Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0182, 2026-12-04T03:44:43Z
-**Last saved exchange:** 182
+**Last checkpoint:** Exchange 0183, 2026-12-04T11:16:20Z
+**Last saved exchange:** 183
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -50,6 +50,8 @@
 **Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
 **POV steer (player, before exch. 0163), standing until the player says otherwise:** focus mostly on Jon's POV.
+
+**Player steering (exch. 0184, 'Begin, leave it to Jon'), standing:** the romance's moves are left to Jon. In ordinary moments she does not start things (she is too shy); Jon's moves are his own, from his character, rolled openly at forks (GM answer, OOC exch. 0183: kisses likely; a proposal a real fork, about one in three before Robb's host; more than kisses outside marriage unlikely).
 
 **Player steering (OOC exch. 0131), standing:** above all, she will not let harm come to Jon, even if she has to put herself in danger.
 
@@ -131,3 +133,5 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
 ## GM Notes
 
 <!-- Reminders, pacing notes, things to follow up on. No secrets here. -->
+
+- Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.
