@@ -3,10 +3,10 @@
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
-**Last updated:** 2026-12-04
+**Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0183, 2026-12-04T11:16:20Z
-**Last saved exchange:** 183
+**Last checkpoint:** Exchange 0184, 2026-12-04T13:15:25Z
+**Last saved exchange:** 184
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,28 +24,30 @@
 ## Current In-World Date
 
 - **Year (AC):** 299 by the campaign's reckoning (30-day moons; the year turned on day 151). The books date these events to 298 AC; the player kept the campaign's reckoning (2026-12-04), noted in `world/canon.md`
-- **Moon / day:** 2nd moon, 6th day (campaign convention: 30-day moons)
+- **Moon / day:** 2nd moon, 12th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 186
-- **Time of day:** night, the eve of departure
+- **Campaign day:** 192
+- **Time of day:** morning, sun after the storm
 
 ## Current Location
 
-- **Region:** the Wall
-- **Place:** Castle Black
-- **Immediate surroundings:** the kitchen step behind Hobb's kitchens
+- **Region:** the North, the kingsroad south of the Gift (the Umbers' country ahead)
+- **Place:** the kingsroad, about five days' ride south of Castle Black
+- **Immediate surroundings:** a long shallow valley bright with meltwater; a rise in the road to the south, a wooded hill behind them
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Castle Black, night 186; unhurt; rested | Leaving south at dawn day 187 with Jon, Aurael and Ghost |
-| Jon Snow | Castle Black | The Watch's envoy to Robb, with the Old Bear's letters; Ghost across their feet |
-| Aurael | In the yard, folded in the snow | Goes south with them |
+| Aviel | On Aurael, riding south; unhurt; rested | Holding Jon's hand across the gap most days since Queenscrown |
+| Jon Snow | On his garron, beside her | The Watch's envoy to Robb, the Old Bear's letters in his doublet; kissed her at Queenscrown (night 189) |
+| Aurael | Carrying her | |
+| Ghost | At the garron's heels | Restless the night of 191, nose to the south |
+| The three hundred (Conwy) | Coming north up the kingsroad, stopped on the rise a mile off | Not yet met; recruits for the Wall |
 
 ## Current Situation
 
-**Loop 2. Chapter 008 *Come When the White Comes* closed at night 186** (title agreed 2026-12-04). Everything in the north is settled as far as she can settle it: the Nightfort door is Benjen's to keep (thirty-eight through; next new moon about day 210); the watcher answered her on night 180 and she promised to come back and listen 'when the white comes'; Mance (day 181) keeps the crossings and asked her to speak for the free folk to the Stark; she said goodbye to everyone. At dawn day 187 she and Jon ride south, Jon as the Watch's envoy to Robb (letters: the dead; men and food; the Lord of Winterfell's consent under seal for the free folk in the Gift, which is the Watch's), with Aurael and Ghost. Only she remembers loop 1. **Anchor-06 is due on her waking, dawn day 187** (run `campaign.py anchor anchor-06` at the start of chapter 009, after the first `save`; GM-only).
+**Loop 2. Chapter 009 (untitled) opened at dawn day 187.** Anchor-06 set on her waking (after exch. 0183; GM-only). Exch. 0184: they left Castle Black at dawn (Hobb, Grenn and Dormund at a window; she waved at Thorne on the armoury steps and he went inside; the raven cried 'Snow'); Mole's Town (a mile south: bread to the children and the women; a broken-nosed man in the tavern door looked her over, Ghost stared him down); the empty Gift (she would give Lida a holdfast; she asked if Robb could ask the Queen 'nicely' for Sansa; Jon: 'They cut off my father's head… Send her honey cakes?'; she: 'She was nice to me once'; he rode ahead, then came back). Night 187 in a roofless holdfast: Jon lay down behind her and put his arm over her; she held his hand to her heart; nothing said (roll 48). Day 188 Queenscrown; a summer storm held them at the empty inn days 188–190 (roll 7); she said 'Eddard Stark' aloud over bread for him; night 189 he kissed her and told her 'You're the only thing in the world that was ever mine first'; she: 'I'm not a thing… I'm a person… But yes' (roll 82; no proposal). Days 190–191 south through the melt; she holds his hand; the Gift ends. Morning day 192: the three hundred under Conwy stopped on a rise a mile ahead, coming north.
 
 **Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
@@ -71,7 +73,7 @@
 
 ## Pending Player Decision
 
-**Now:** chapter 008 is closed. Chapter 009 opens at dawn day 187 at Castle Black: the road south. The player steers.
+**Now:** day 192, morning: the three hundred on the road ahead. The player steers.
 
 ## Thread Register
 
@@ -91,7 +93,7 @@
 | Arya and Needle; she promised to write through Jon | 002 | active | Arya | 008 | Jon's letters: nothing of Arya since her father's arrest |
 | Theon's grudge | 002 | dormant | Theon | 002 | Theon is Robb's ward (she knows), so he will be with Robb's host |
 | Mance Rayder and the free folk: the Nightfort crossings (children, mothers, old; chiefs' children as hostages) | 007 | active | Mance, Mormont, Benjen, Lida | 008 | Thirty-eight through (nights 151, 180); Benjen keeps the door, Mance the crossings; next new moon about day 210 |
-| 'I want to marry you' — 'If I weren't going to kneel… I'd ask you' | 007 | active | Jon | 008 | He has not knelt; they go south together |
+| 'I want to marry you' — 'If I weren't going to kneel… I'd ask you' | 007 | active | Jon | 009 | He has not knelt. Night 189 at Queenscrown he kissed her and said 'You're the only thing in the world that was ever mine first'; she: 'But yes'. Not a proposal |
 | Sam Tarly: friend; reads to Aemon and teaches her letters | 006 | dormant | Sam, Aemon | 008 | Goodbye on the maester's stair |
 | Rast: she healed his hands; bread every noon | 006 | dormant | Rast, Noye | 006 | She leaves |
 | The rangers' lessons (weekly, with Benjen) | 006 | dormant | Benjen, the rangers | 008 | She taught Benjen's rangers bread at the Nightfort (day 182) |
@@ -100,7 +102,7 @@
 | Mormont's letters of the dead and an Other, to Winterfell and the King's own hand, with her name under his | 005 | active | Mormont, Robert, Robb | 005 | Flew at first light day 64 |
 | Gerta's band and Mother Rook (the true tongue) | 005 | dormant | Gerta, Lida, Wat | 008 | Lida and Morning crossed (day 151); Wat a hostage at Castle Black; Mother Rook dead |
 | Grenn, Othor, Lark and the ranging men: friendships (player steering, exch. 0101) | 005 | dormant | Grenn, Othor, Lark, Hake, Jafer, Mallador, Garth | 008 | Goodbyes at Castle Black (day 186); Grenn sees to the seven children |
-| The road south: Jon, the Watch's envoy to Robb, with the Old Bear's letters; she goes with him | 008 | active | Jon, Aurael, Robb, Mormont, Benjen | 008 | Leave at dawn day 187; Benjen: 'Look after him' (she promised); Mormont: 'Bring him back, girl' |
+| The road south: Jon, the Watch's envoy to Robb, with the Old Bear's letters; she goes with him | 008 | active | Jon, Aurael, Robb, Mormont, Benjen | 009 | Left dawn day 187; Mole's Town; Queenscrown (storm, days 188–190); day 192 the three hundred on the road ahead; Winterfell next |
 | Lord Eddard's death; Robb's war; Sansa held; Arya missing | 008 | active | Robb, Sansa, Arya, Joffrey, Cersei | 008 | Lord Eddard beheaded at Baelor's Sept, day 171; Robb called the banners and marches |
 | Mance's request: speak for the free folk to Robb (the North's peace for free folk in the Gift; they will stand against the cold beside the North) | 008 | active | Mance, Robb | 008 | 'I'll ask nicely. As many times as it takes' |
 | The watcher at the Nightfort: 'Come to the wood when the white comes… then we will speak of what you can give' | 008 | active | the Nightfort watcher | 008 | She promised to listen and gave it her name; 'You do not burn' (she does not understand it); Mance: don't go alone |

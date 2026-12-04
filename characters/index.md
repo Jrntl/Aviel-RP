@@ -97,3 +97,5 @@
 | Petyr Baelish | petyr-baelish.md | Small council (master of coin) | Alive | 008 | 008 | Canon |
 | Dormund | dormund.md | Free folk (Tormund's son; hostage at Castle Black) | Alive | 008 | 008 | Canon (minor) |
 | The Nightfort Watcher (GM-only) | the-nightfort-watcher.md | the Others | Alive | 008 | 008 | Original |
+| Conwy | conwy.md | Night's Watch (wandering crow) | Alive | 009 | 009 | Canon (minor) |
+| Haggo the Weasel (GM-only) | haggo-the-weasel.md | the three hundred; the Queen's man | Alive | 008 | 009 | Original |

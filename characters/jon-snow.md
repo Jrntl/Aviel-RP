@@ -5,9 +5,9 @@
 - **Canon or original:** Canon
 - **Age:** 21 (campaign age, `world/canon.md`)
 - **Status:** Alive
-- **Current location:** Castle Black (unsworn recruit; the Watch's envoy to Robb Stark, riding south with her at dawn on day 187)
+- **Current location:** the kingsroad, about five days' ride south of Castle Black (morning day 192), riding south with her to Winterfell and Robb
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 008
+- **Last appeared:** Chapter 009
 
 ## Appearance
 
@@ -170,6 +170,13 @@ House Stark; Robb above all.
 | Knows | Day 182: she taught Benjen's ten rangers to bake bread and said her farewells to Harl and to Lida and Morning. Benjen asked her 'Look after him'; she: 'I promise. Lady Catelyn asked me that too… I'll keep it. Both times.' Benjen to Jon: 'Come back and tell me what you are'; Jon: 'I will'. They left the Nightfort on the morning of day 183 | Ch. 008, exch. 0176 (days 182–183) | 2 |
 | Knows | Dusk day 186, Castle Black (N28): word had gone ahead that she goes south in the morning; he watched her say goodbye to everyone (Othor knelt and wept; Hobb gave her his own bone-handled knife; Noye laid his hand on her head; Pyp's speech; Grenn to Jon: 'you look after her'; Dormund: 'Tell my father I'm not frightened'; Aemon: 'Thank you for my eyes'). Mormont: 'Bring him back, girl'; to Jon: 'You'll put them in your brother's hand. And then you'll come and stand in front of me' | Ch. 008, exch. 0176 (day 186), saw and heard it | 2 |
 | Knows | Night 186, the kitchen step: she said goodbye to Thorne aloud to Jon, not to Thorne's face ('I hope your hands stop shaking'); she has seen his hands shake in the yard in the mornings. They go south at dawn on day 187 | Ch. 008, exch. 0176 (night 186), from her own mouth | 2 |
+| Knows | Dawn day 187, Castle Black: she baked the bread for the road (Hobb: 'Take the bloody sack off her, Snow'); she waved at Thorne on the armoury steps and he went inside ('I said goodbye to him in my head… But then he was there'); the raven cried 'Snow' | Ch. 009, exch. 0184 | 2 |
+| Knows | Day 187, Mole's Town: she gave bread to the children and the women ('Is it true, then? The gold one flies?' — 'Aurael does. I only sit on her'); a broken-nosed man in the tavern door looked her over until Ghost stared him down. South of Mole's Town Mormont's law no longer protects her | Ch. 009, exch. 0184 | 2 |
+| Knows | Day 187, the Gift: she wants a holdfast for Lida ('There's so much room'); she asked whether Robb could ask the Queen nicely for Sansa so nobody need fight; he: 'They cut off my father's head… What would you have him do? Send her honey cakes?'; she: 'it doesn't put his head back… She was nice to me once. When I took her the cakes.' He rode ahead; she said sorry for making him sad; he said she said nothing wrong | Ch. 009, exch. 0184 | 2 |
+| Knows | Night 187, a roofless holdfast: he lay down behind her and put his arm over her; she woke (her eyes' light on the flagstones), held his hand to her heart; nothing said; Aurael looked at him and closed her eye. In the morning neither spoke of it | Ch. 009, exch. 0184 | 2 |
+| Knows | Days 188–190, Queenscrown: told her Old Nan's story of Good Queen Alysanne; a summer storm held them at the empty inn; he told her of Winterfell, the godswood, Robb, Arya, Father cleaning Ice; she: 'Cook said, when somebody dies, you should eat something warm and say their name out loud' — 'Eddard Stark.' Aurael to him: 'Go inside, wolf. She is waiting with the fire' | Ch. 009, exch. 0184 | 2 |
+| Knows | Night 189, Queenscrown inn: he kissed her (roll 82); then: 'Everything I ever had was somebody else's first… I found you… You're the only thing in the world that was ever mine first.' She: 'I'm not a thing. I'm a person' — 'I know you're a person' — 'But yes.' He did not ask her to marry him; he stopped at kisses | Ch. 009, exch. 0184 | 2 |
+| Believes | Lady Catelyn is at Winterfell ruling it for Robb. **False** (she rides with Robb, roll 48) | His assumption, day 191 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 
@@ -194,3 +201,4 @@ House Stark; Robb above all.
 | 001 | Walked at her stirrup into Winterfell; followed her out of the solar unbidden | exch. 0004 |
 | 008 | Took the hostages and the tally to Castle Black; heard of the King's death on the road (day 156) and his father's arrest (day 157); Aemon reminded him who he is and counselled him ('Love is the bane of honour'; as corrected, N2); carried the letters to the Nightfort; told her; she said she would follow him to any war; he chose to stay on the Wall, unsworn for now ('I want you safe'); told Mormont; heard of his father's execution (day 174) and held when Thorne taunted him | exch. 0163–0165 |
 | 008 | On the Wall when the dead were burned at the gate (night 127); went west as Benjen's steward and counted the first crossing (twenty-two, night 151); on his father's death chose to go south to Robb as the Watch's envoy, swearing to Mormont to come back (day 175); saw the second crossing and her parley with the watcher (night 180); takes her south at dawn on day 187 | exch. 0157–0158, 0172–0176 |
+| 009 | Rode south with her from Castle Black (dawn day 187); quarrelled with her over asking the Queen 'nicely'; held her the first night; at Queenscrown spoke of his father at last and kissed her: 'the only thing in the world that was ever mine first' | His own choices (rolls 48, 82); the player left the romance's moves to him (exch. 0184) |

@@ -14,3 +14,4 @@
 | The Fist of the First Men | the-fist-of-the-first-men.md | beyond the Wall | — | Yes | 007 |
 | The Nightfort | the-nightfort.md | the Wall | Night's Watch (abandoned) | No | 007 |
 | King's Landing | kings-landing.md | the Crownlands | the Crown | No | 002 (mentioned); 007 on-page |
+| Queenscrown | queenscrown.md | the Gift | Night's Watch (abandoned) | No | 009 |
