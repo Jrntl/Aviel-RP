@@ -73,3 +73,4 @@
 | 2026-12-04T03:29:43Z | `world/canon.md` | 82281f58678c |
 | 2026-12-04T03:29:54Z | `player/character.md` | 373082eebd75 |
 | 2026-12-04T14:32:16Z | `world/rules.md` | f159cb7507bf |
+| 2026-12-04T16:13:33Z | `world/rules.md` | 3ac7051538f1 |
