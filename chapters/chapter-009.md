@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0213, 2026-12-04T22:21:55Z
+- **Last checkpoint:** Exchange 0214, 2026-12-04T22:30:06Z
 - **Gaps:** none
 
 ---
@@ -4107,6 +4107,41 @@ Then she took a breath. He saw her take it, a big one, her shoulders going up an
 <!-- /exchange 0213 -->
 
 <!-- session resumed at 2026-12-04T22:20:40Z | marker-id: resume:c9a3dbe0-6e40-43c6-8b3b-3714a95850ce | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0214
+<!-- exchange: 214 | id: caaba3a8-13b5-4527-8c45-e1dbb417a383 | kind: ooc | label: captured | sha256: 383f58515063c2eb99af1fea5036c88105137cc8e23beb4d1d9af22aaacab032 | time: 2026-12-04T22:22:09Z -->
+
+**Player:**
+
+> ((Water doesn't steam because of her body temp. That would make her at least 100C°. Which would burn Jon))
+
+**GM:**
+
+((You're right, and it doesn't fit the night either. It was warm and close, so nothing at body heat would steam. I've logged the fix as **H31**.
+
+- **The fix:** "She lay down against him under the wet cloak, which steamed a little where her warmth reached it." becomes **"She lay down against him under the wet cloak."**
+- **New Continuity Sheet note** (once you rule): her body runs very warm, but not hot. It never makes water steam and never burns anyone.
+
+I re-read turn 7 against the records and found seven more slips of my own:
+
+- **H32:** "Ser Rodrik thought the lords would want him to be…" Ser Rodrik never said that on the page. → **"Robb had said nothing of it in his letter."**
+- **H33:** "the alder hollow four nights ago". It was night 205, and this is night 208. → **"three nights ago"**.
+- **H34:** In turn 6 Jon took off his **jerkin**, but turn 7 calls it his doublet in three places. → **"jerkin"** each time. His father's letter now rides inside his jerkin.
+- **H35:** "He had never once lied to her." That's a claim about their whole past that I didn't check. → **"He thought about lying to her. He was not going to, not on a hump of dry ground…"**
+- **H36:** "the night he found her under the heart tree". He found her on the hunt, by day. → **"the day he found her"**.
+- **H37:** "Before the whole Watch". Thorne's remark was made in the practice yard on day 81, before the recruits and brothers. → **"Before everyone."**
+- **H38:** "She had hummed in Cook's kitchen every morning of her life". That's too sweeping. → **"She had hummed every morning in Cook's kitchen."** There are also some new details to record or strike:
+  - the little ones crowding into one bed in the orphanage's fever winter;
+  - the heron that stole a fish off a fishwife's stall in Baldur's Gate;
+  - a rowing song with a chorus;
+  - her habit of rubbing a fire's ashes into the moss;
+  - Old Nan's "three towers left standing" at Moat Cailin, which is canon.
+
+  I recommend recording all five.
+
+Turn 7 is saved, and the records are up to date. Day 208 at night, they are on the thorn-tree hump, and she has just drawn breath to answer Jon. Correct as recommended?))
+
+<!-- /exchange 0214 -->
 
 ---
 
