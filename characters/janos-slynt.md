@@ -10,8 +10,8 @@
 
 ## Motivations
 
-- **Current agenda:** Per book canon; his gold cloaks are choosing the men for the Wall from the black cells under the Red Keep.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186, GM) Lord of Harrenhal by Cersei's promise; commands the gold cloaks; holds Thorne's letter about the wildlings and the girl (use at his leisure).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

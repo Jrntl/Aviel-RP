@@ -10,8 +10,8 @@
 
 ## Motivations
 
-- **Current agenda:** Carried Mormont's answer back to Mance (day 106).
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) With Mance's host; her band's people come through the door a score at a time; her hostage Wat is at Castle Black.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

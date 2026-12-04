@@ -23,8 +23,8 @@ Southern courtesy; sharp when afraid.
 
 ## Motivations
 
-- **Current agenda:** Preparing for the royal visit; watching the girl and Jon; will press Ned about her.
-- **Agenda last updated:** Ch 001 end, day 4
+- **Current agenda:** (day 186, GM) Rode south with Robb's host (roll 48: 1–60 with Robb) to counsel him and win back her daughters; her father lies sick at Riverrun.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

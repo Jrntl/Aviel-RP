@@ -14,7 +14,8 @@ Three fingers on one hand; his mutton (canon)
 
 ## Motivations
 
-- **Current agenda:** per book canon.
+- **Current agenda:** (day 186) His kitchens without her ('the bread will be shite again by the end of the week'); gave her his bone-handled knife.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

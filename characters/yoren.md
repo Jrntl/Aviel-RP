@@ -17,7 +17,8 @@ Curt, coarse, spits.
 
 ## Motivations
 
-- **Current agenda:** ride south with Tyrion Lannister to find new recruits (canon); left Castle Black day 58, before the ranging returned.
+- **Current agenda:** (day 186, GM) Taking his recruits and Arya north on the kingsroad (canon) to the Wall: the Neck about day 205–215, Winterfell about day 225; may cross the road of Jon and her going south.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

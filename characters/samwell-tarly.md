@@ -18,8 +18,8 @@ Book Sam: frightened, bookish, kind, self-confessed craven.
 
 ## Motivations
 
-- **Current agenda:** Vindicated by the Old Bear; reads to Aemon; teaches her letters.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Reads to Aemon; friend to Grenn and Pyp; misses her; letters with the free folk children if asked.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

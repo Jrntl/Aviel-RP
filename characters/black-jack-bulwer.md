@@ -4,6 +4,8 @@
 - **Affiliation:** Night's Watch, Benjen Stark's escort north
 - **Status:** Alive
 - **Current location:** the Nightfort (with Benjen, from about day 159)
+- **Current agenda:** (day 186) At the Nightfort with Benjen; can bake bread now.
+- **Agenda last updated:** Ch 008 end, day 186
 - **First appeared:** Chapter 003
 - **Last appeared:** Chapter 008
 

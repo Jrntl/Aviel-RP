@@ -5,6 +5,8 @@
 - **Canon or original:** Canon
 - **Status:** Alive
 - **Current location:** beyond the Wall, with Mance's host on the Milkwater (day 181)
+- **Current agenda:** (day 186) With Mance on the Milkwater, with child (canon).
+- **Agenda last updated:** Ch 008 end, day 186
 - **First appeared:** Chapter 007 (mentioned, exch. 0143)
 - **Last appeared:** Chapter 008
 

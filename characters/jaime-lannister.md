@@ -22,8 +22,8 @@ Mocking, lazy grace.
 
 ## Motivations
 
-- **Current agenda:** Silenced Ryman; torn over Cersei's unspoken wish to be rid of the girl; fears Bran's waking.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** (day 186, GM) Lord Commander of the Kingsguard in King's Landing; wants the field; likely to ride to his father's host.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

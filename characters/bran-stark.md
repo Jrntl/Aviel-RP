@@ -23,8 +23,8 @@ Per book canon.
 
 ## Motivations
 
-- **Current agenda:** Ordinary life at Winterfell.
-- **Agenda last updated:** Ch 001, day 2
+- **Current agenda:** (day 186, GM) Lord in Winterfell in Robb's name, with Ser Rodrik as castellan and Maester Luwin; Rickon; rides Tyrion's saddle; dreams of a golden light at a black gate.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

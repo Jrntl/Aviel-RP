@@ -26,8 +26,8 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Wants:** a place and a name of his own; Father's regard.
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
-- **Current agenda:** (day 174) Unsworn by his own choice (night 162, roll 36): stays on the Wall, will not go south nor kneel while his father is in a cell; told the Old Bear to his face (day 167); to go back to the Nightfort with the new-moon supplies (about day 178); keeps the seven hostages with Grenn. Day 174: the raven of his father's execution (day 171); Thorne taunted him in the common hall and he held (d20 20 vs DC 13)
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Unsworn. The Watch's envoy to Robb Stark with the Old Bear's three letters (the dead; men and food; the Lord of Winterfell's consent under seal for the free folk in the Gift); leaves Castle Black south at dawn day 187 with her, Aurael and Ghost; means to put the letters in Robb's hand, then come back, stand before Mormont, and tell Benjen what he is.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

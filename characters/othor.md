@@ -13,8 +13,8 @@ Ranger of the Night's Watch in Benjen's party (canon; in the books dies and rise
 
 ## Motivations
 
-- **Current agenda:** The Nightfort party.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Castle Black; the ranging men.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

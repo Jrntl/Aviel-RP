@@ -13,8 +13,8 @@ Big ears, quick tongue (canon)
 
 ## Motivations
 
-- **Current agenda:** Mimicry and jokes; Jon's friend; uneasy at the door end's talk.
-- **Agenda last updated:** Ch 005 end, day 64
+- **Current agenda:** (day 186) Mimicry and jokes; Jon's friend; gave her a farewell speech in five voices.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

@@ -22,8 +22,8 @@ Cool, cutting.
 
 ## Motivations
 
-- **Current agenda:** Have Ser Meryn choose a man from the black cells to go north among the two hundred and kill her at the Wall.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186, GM) Queen Regent for Joffrey; Ned dead against her counsel (Joffrey's whim); holds Sansa; hunts Arya; her killer Haggo marches north with the three hundred to the Wall; awaits her father's host.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

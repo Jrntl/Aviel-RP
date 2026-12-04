@@ -23,8 +23,8 @@ Per book canon.
 
 ## Motivations
 
-- **Current agenda:** Ordinary life at Winterfell.
-- **Agenda last updated:** Ch 001, day 2
+- **Current agenda:** (day 186, GM) Held in Maegor's Holdfast, betrothed still to Joffrey; saw her father beheaded.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

@@ -4,6 +4,8 @@
 - **Canon or original:** Original
 - **Status:** Alive
 - **Current location:** the Nightfort (crossed night 151)
+- **Current agenda:** (day 186) At the Nightfort with Morning, among the crossers sheltering in the old halls.
+- **Agenda last updated:** Ch 008 end, day 186
 - **First appeared:** Chapter 005
 - **Last appeared:** Chapter 008
 - **Campaign facts:** her man died in the village with Gerta's when the cold came, nine days before day 61; she carried the baby west through the snow for nine days with no milk left. The baby is a girl (ch. 005, exch. 0091)

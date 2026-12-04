@@ -26,8 +26,8 @@ Light, amused, courteous to the point of insult; "my lord"; answers questions wi
 - **Wants:** to rise (Harrenhal, then more); Catelyn, or her likeness.
 - **Fears:** being seen for what he is.
 - **Long-term goal:** chaos he can climb.
-- **Current agenda:** (day 154) Ned went around him to Janos Slynt; Slynt came to him, and he sold the gold cloaks to Cersei through Slynt for Harrenhal. Watches the girl at the Wall as a piece the King wept over and the Queen hates. GM-only detail: `secrets/secrets.md` → The ladder (no dagger).
-- **Agenda last updated:** Ch 008, day 154
+- **Current agenda:** (day 186, GM) Master of coin, promised Harrenhal; plays Cersei against the Starks; watches Sansa; the girl at the Wall is a piece the King wept over and the Queen hates.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

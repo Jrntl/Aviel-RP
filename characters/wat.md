@@ -4,6 +4,8 @@
 - **Canon or original:** Original
 - **Status:** Alive
 - **Current location:** Castle Black, a hostage in the old tower (from day 157)
+- **Current agenda:** (day 186) A hostage at Castle Black, in the old tower.
+- **Agenda last updated:** Ch 008 end, day 186
 - **First appeared:** Chapter 005
 - **Last appeared:** Chapter 008
 

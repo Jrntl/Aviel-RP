@@ -13,8 +13,8 @@ Taller than any man; thin as a winter tree, all long lines and stillness, so pal
 
 ## Motivations
 
-- **Current agenda:**
-- **Agenda last updated:**
+- **Current agenda:** (day 186, GM-only) Waits in the haunted forest north of the Nightfort; told her the land wants to sleep and to come to the wood 'when the white comes'; 'we know what a promise is'.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

@@ -14,8 +14,8 @@ Big, old, bald, bearded; a talking raven on his shoulder (canon)
 
 ## Motivations
 
-- **Current agenda:** The Nightfort crossings at the new moon (a score at a time, chiefs' children as hostages); letters to the Hand, the Warden and the northern lords; three hundred men from King's Landing to split among the castles; watch Thorne; judge Jon fit for his vows in time.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Without his envoy: keeps the crossings and the seven hostages; awaits the three hundred from King's Landing to split among the castles; sent a raven ahead to Winterfell for Robb that his envoy comes (roll 55, GM); watches Thorne; readies the Wall against the dead (the cauldrons).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

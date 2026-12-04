@@ -23,8 +23,8 @@ Wry, direct.
 
 ## Motivations
 
-- **Current agenda:** Lead the Nightfort party (twenty rangers, Othell's builders, stewards, her, Jon as his steward); hold the crossings; watch the forest.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Holds the Nightfort door with ten rangers (Bulwer, Dywen among them) and Othell's builders; the next crossing at the new moon, about day 210; watches the pale watcher between the pines; promised her he keeps the door; asked her to look after Jon, and Jon to come back.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

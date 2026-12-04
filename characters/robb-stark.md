@@ -24,8 +24,8 @@ Plain Northern speech; takes on his father's formality when he commands.
 ## Motivations
 
 - **Wants:** his father's approval ('the nod'); to lead well.
-- **Current agenda:** Raising his direwolf pup; readying for the court.
-- **Agenda last updated:** Ch 001 end, day 4
+- **Current agenda:** (day 186, GM) Lord of Winterfell, marching south to avenge his father and free his sisters; heard of Ned's death about day 175 near Moat Cailin; through the Neck toward the Twins (Walder Frey's crossing to be bargained; canon terms likely) to join the Tullys at Riverrun; Catelyn rides with him (roll 48); Theon at his side; the Greatjon and Karstark angry at wildlings in the Gift; Mormont's raven says an envoy comes. Not yet proclaimed King.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

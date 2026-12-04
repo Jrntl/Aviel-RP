@@ -22,7 +22,8 @@ Speaks aloud in any tongue and in the mind (telepathy 120 ft); calls her 'child'
 
 ## Motivations
 
-- **Current agenda:** keep her; learn this world; judge the people round her (it likes 'the one with the wolf').
+- **Current agenda:** (day 186) Keep her; south with her and Jon at dawn day 187; judge the people round her (likes 'the one with the wolf').
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

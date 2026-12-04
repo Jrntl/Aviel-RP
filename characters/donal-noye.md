@@ -14,8 +14,8 @@ One-armed, broad (canon)
 
 ## Motivations
 
-- **Current agenda:** Kept Rast at his bellows past day 96 (ch. 007, A4); with Benjen, picks which of the three hundred stay at Castle Black; Grenn's reports.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) His forge; with Benjen away, picks which of the three hundred stay at Castle Black; Grenn's reports.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

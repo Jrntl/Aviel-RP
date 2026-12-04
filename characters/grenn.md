@@ -14,8 +14,8 @@ Big, slow, loyal (canon)
 
 ## Motivations
 
-- **Current agenda:** Turns on the stair while Jon is away; Sam's friend.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Sees to the seven free folk children in the old tower; Dormund follows him and teaches him Old Tongue curses; told Jon 'you look after her'.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

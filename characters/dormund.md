@@ -27,8 +27,8 @@ Speaks of his father 'with immense pride'. Calls her 'the morning one'.
 - **Wants:**
 - **Fears:**
 - **Long-term goal:**
-- **Current agenda:**
-- **Agenda last updated:**
+- **Current agenda:** (day 186) A hostage at Castle Black; follows Grenn; 'Tell my father I'm not frightened.'
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

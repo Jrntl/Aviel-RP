@@ -22,8 +22,8 @@ Wry, self-mocking, quick.
 
 ## Motivations
 
-- **Current agenda:** Protect her secret; misdirected Cersei to Theon; means to seek out Jon Snow; visit the Wall.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** (day 186, GM) In King's Landing (unlike canon); saw Ned beheaded; told Cersei to her face she poisoned Robert; waits on his father's word (canon: Tywin will name him acting Hand).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

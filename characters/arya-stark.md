@@ -23,8 +23,8 @@ Per book canon.
 
 ## Motivations
 
-- **Current agenda:** Ordinary life at Winterfell.
-- **Agenda last updated:** Ch 001, day 2
+- **Current agenda:** (day 186, GM) As 'Arry', with Yoren's recruits on the kingsroad north since day 171 (canon); in the Riverlands near the crossroads by day 186; no Lannister raiders abroad yet (no Gregor raids: no Tyrion seized).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

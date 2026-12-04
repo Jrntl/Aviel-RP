@@ -22,8 +22,8 @@ Petulant.
 
 ## Motivations
 
-- **Current agenda:** Courting Sansa at the feast.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** (day 186, GM) King; had Ned's head; cruel to Sansa; wants war with the Starks.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

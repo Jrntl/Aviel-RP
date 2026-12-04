@@ -14,8 +14,8 @@ Lean, hard, sour (canon)
 
 ## Motivations
 
-- **Current agenda:** Morrec is dead and his scheme with him; Jon held under the whip and stays; he writes south to a man at court of the wildlings and the woman who speaks the Others' tongue; patient for the three hundred.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Jon gone south and the girl with him: his letter south is in Slynt's hands; patient for the three hundred and the men among them he can use; turns his contempt on the free folk hostages and the Nightfort door. His hands shake in the mornings (she has seen it; GM: cause unsettled).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 

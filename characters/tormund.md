@@ -5,6 +5,8 @@
 - **Canon or original:** Canon
 - **Status:** Alive
 - **Current location:** beyond the Wall, with Mance
+- **Current agenda:** (day 186) With Mance's host on the Milkwater; proud of Dormund's blacked crow's eye; 'Sister'.
+- **Agenda last updated:** Ch 008 end, day 186
 - **First appeared:** Chapter 007
 - **Last appeared:** Chapter 008
 
