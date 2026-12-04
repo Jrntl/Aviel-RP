@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0210, 2026-12-04T21:05:52Z
+- **Last checkpoint:** Exchange 0211, 2026-12-04T21:08:56Z
 - **Gaps:** none
 
 ---
@@ -3624,6 +3624,37 @@ It also adds these:
 <!-- /exchange 0210 -->
 
 <!-- session resumed at 2026-12-04T21:05:44Z | marker-id: resume:9edddf74-3822-4b28-a87c-6df738ae83a2 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0211
+<!-- exchange: 211 | id: 858a1def-6092-4946-9e3f-308105548f9b | kind: transcribed | label: captured | sha256: bb47490a3f3f64fd77936c7e22414f535649aa1565b67b9a0ed7bb277e382f5e | time: 2026-12-04T21:06:47Z -->
+
+**Player:**
+
+> Yes, approve the dossier wording
+
+**GM:**
+
+((Your approved wording is now in her dossier, and the change is committed and pushed.
+
+- **Voice note,** after the "Desire and intimacy" bullet:
+  - with Jon, once she has decided;
+  - fairness, at times;
+  - reading Jon, narrowly;
+  - his promise is hers;
+  - trust, and letting him lead, in intimacy and outside it;
+  - not a couple, in her mind.
+- **Background, chapter 009:**
+  - the spice merchant's copper;
+  - the young lord with gold rings, and the Cook's ladle;
+  - the stable-boy and the scullery maid in the hay;
+  - that she had never lain with anyone before night 205.
+- **Development Log, 009:** a row for night 205.
+
+The only additions to the wording you saw are exchange numbers, citing where each line comes from.
+
+**Still needed:** the ending of your scene, pasted as a message, from "His free hand stroked slowly along her hip" to "…entirely his". Until then, those lines exist only as a file path in the transcript. After that, the next story narration is turn 7. It picks up with them lying curled together on the moss by the low fire.))
+
+<!-- /exchange 0211 -->
 
 ---
 
