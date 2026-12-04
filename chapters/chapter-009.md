@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0211, 2026-12-04T21:08:56Z
+- **Last checkpoint:** Exchange 0212, 2026-12-04T21:15:29Z
 - **Gaps:** none
 
 ---
@@ -3655,6 +3655,76 @@ The only additions to the wording you saw are exchange numbers, citing where eac
 **Still needed:** the ending of your scene, pasted as a message, from "His free hand stroked slowly along her hip" to "…entirely his". Until then, those lines exist only as a file path in the transcript. After that, the next story narration is turn 7. It picks up with them lying curled together on the moss by the low fire.))
 
 <!-- /exchange 0211 -->
+
+#### Exchange 0212
+<!-- exchange: 212 | id: 3c1b54f4-4899-4711-bce2-3ffd5485da24 | kind: transcribed | label: captured | sha256: 74581b57961b3df3c68fe4564897a24954356097a145510a22423fa8a4dd8f87 | time: 2026-12-04T21:09:05Z -->
+
+**Player:**
+
+> <pasted_content id="eb91">
+> document:
+> His free hand stroked slowly along her hip, soothing, while he tried to find words through the haze.
+>
+> “Aviel,” he managed, voice hoarse and wrecked. “I— gods. I didn’t— are you—?”
+>
+> He could not finish. She was still pulsing around his finger, still trembling, still tasting him with that quiet wonder, and the enormity of what they had just done to each other left him dazed and aching and fiercely, tenderly hers.
+>
+> The silence stretched a beat too long. She did not answer, did not even shift, and a spike of worry cut through the haze. Jon eased his finger out of her at once, careful but quick, afraid he had hurt her or pushed too far.
+>
+> The loss pulled a loud, clear moan from her—raw and unhidden, shuddering through her whole boneless body. She was so sensitive that the simple slide of his finger leaving her sent another sharp ripple of pleasure-pain up her spine; so pliant that she only trembled harder and stayed exactly where she was, draped over him, cheek against his thigh, mouth still near his softening cock. No tension returned to her limbs. She simply lay there, open and wrecked, and the sound she made was sweet and helpless.
+>
+> “More,” she whispered, voice small and tame and utterly certain. “Please. Jon. More. I’m— it feels so good. Don’t stop touching me.”
+>
+> The plea, soft as it was, hit him like a strike. Amazement flooded him, bright and stunned. She was still pulsing faintly where his finger had been, still shaking, still asking for more even after coming apart so completely, and she had not moved an inch from the vulnerable sprawl across his body. Even spent, even dazed, he felt the coil of desire tighten low in his belly again—warm and insistent, not yet enough to harden him, but unmistakable. He wanted to give her everything she was asking for. He wanted to keep tasting her, keep feeling those soft aftershocks, keep hearing that sweet, pliant voice say please.
+>
+> His hands stroked slowly over her hips and the curve of her back, soothing and hungry at once. He pressed another open-mouthed kiss to her trembling thigh, breathing her in.
+>
+> “I’ve got you,” he said, low and rough with wonder. “Tell me where. Tell me how. I’ll give you more.”
+>
+> She remained boneless atop him, trusting and open, waiting.
+>
+> She did not know. The question floated somewhere outside the warm, heavy cloud of pleasure that had settled over her mind, and there was no room left in it for shyness or decisions. She only knew she wanted more of the feeling. With a soft, restless sound she shifted—still boneless, still draped along him—and pressed herself down against his mouth, grinding slow and instinctive against his lips and chin. A dazed, bright grin curved her mouth where it rested near his thigh. She whimpered, small and sweet and completely unguarded.
+>
+> “I don’t know,” she breathed, the words slurred with pleasure. “I don’t— just please. Keep going. Please, Jon. Don’t stop.”
+>
+> He loved it. The open, clouded way she offered herself, the grin he could feel in the shape of her body, the helpless whimper, the way she had simply pressed her slick, sensitive folds to his mouth and asked him to continue—all of it struck a dominant chord deep in his chest and set it ringing. A low, rough sound of pure satisfaction left him. His hands tightened on her hips, firm and sure, and he held her there, exactly where she had put herself.
+>
+> “Perfect,” he murmured against her, the praise dark and warm and possessive. “Just like that. Stay right here on my mouth. I’ve got you.”
+>
+> He did not wait for more instruction. The dominant urge had him fully now: he gripped her thighs to keep her spread and grounded against his face, and set to work with focused, hungry purpose, licking and sucking at her oversensitive flesh while she trembled and whimpered above him, mindless and grinning and utterly his.
+>
+> His hands slid from her hips to the soft curves of her ass, palms spreading wide. He gripped her there, firm and sure, and parted her completely—holding her open so nothing was hidden from his mouth. The new angle let him lick into her fully, broad strokes of his tongue delving through her folds and over her entrance, tasting every fresh rush of slickness as he devoured her without pause. His mind was as clouded as hers: nothing existed beyond the heat and sweetness of her against his lips, the way she trembled and pressed down, the sheer pleasure of having her spread and ready and utterly given over to him. A low, continuous sound of hunger vibrated from his throat into her skin.
+>
+> She came undone a second time like that. The steady, relentless attention of his mouth, the way his hands kept her spread wide, the cool night wind slipping over every newly exposed inch—it built fast and crashed harder. Her whole body seized, then shook apart above him; a sharp, helpless cry left her as the climax rolled through in long, pulsing waves. She stayed pressed to his face, boneless and gasping, hips twitching through the aftershocks.
+>
+> In the openness of it the wind touched her elsewhere too. Her asshole, bare and sensitive from how thoroughly he held her apart, fluttered helplessly at nothing each time a breeze moved across it. The tiny, involuntary clenches were delicate and raw. Jon felt them under his thumbs and saw them in the firelight, and the sight struck him as intensely sexual and achingly adorable at once—vulnerable, unguarded, entirely hers and now entirely his to witness. He groaned against her, the sound rough with affection and fresh want, and kept licking her through the tremors, hands still spreading her wide, mind lost in the taste and the soft, fluttering proof of how completely she had let go.
+>
+> She whimpered his name, sweet and wrecked, still grinning dazedly where her face rested against his thigh.
+>
+> He gave her one last, long lick—slow and thorough, flat of his tongue dragging from her entrance up through her folds in a single unhurried stroke that gathered the last of her taste. It was as much for himself as for her: a final claim, a final savor, the flavor of her climax and her trust sinking into him while she shivered and sighed above him. Then he eased his hands from her, gentle now, and shifted.
+>
+> Carefully he gathered her up, turning her in his arms until she was no longer sprawled reverse along his body but curled against his chest, boneless and trembling. He drew her in close, one arm under her shoulders, the other banded around her waist, and pressed his face into her hair. She came willingly, still soft and open and dazed, tucking herself against him with a small, contented sound. The fire had burned low. The stream ran on. He held her through the fine aftershocks, stroking her back in long, soothing passes, breathing her in while his own heartbeat slowed.
+>
+> “I’ve got you,” he murmured against her temple, voice rough and quiet and full. “I’ve got you.”
+>
+> She nodded against his throat, too spent for more words, and let him keep her there in the warm dark, safe and wanted and entirely his.
+> </pasted_content id="eb91">
+
+**GM:**
+
+((Got it. I checked the pasted ending against your uploaded file, and it matches word for word: 1,221 words, from "His free hand stroked slowly along her hip" to "…entirely his".
+
+The whole scene is now on record as your own input. Exchange 0206 holds the first part, ending at "His f", and this exchange (0212) holds the rest. The save happens automatically on the next turn, and everything else is already committed and pushed.
+
+Say **Continue** whenever you're ready. Turn 7 picks up in the alder hollow on night 205:
+- They lie curled on the moss, half-dressed, by the low fire, on a warm night.
+- His question is still unfinished, and he hasn't spoken his guilt.
+- The promise held.
+- Neither of them has said "I love you".
+- Aurael is a little way off, and Ghost is nearby.
+- Her eyes will glow again, and her shyness will return once she is herself.))
+
+<!-- /exchange 0212 -->
 
 ---
 

@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0212: the rest of the player text)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0211, 2026-12-04T21:08:56Z
-**Last saved exchange:** 211
+**Last checkpoint:** Exchange 0212, 2026-12-04T21:15:29Z
+**Last saved exchange:** 212
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -84,7 +84,7 @@
 
 > `world/rules.md` → Pace and accuracy: count only exchanges whose GM response is story narration; update before each narration; the footer quotes it.
 
-- **Chapter 009:** 6 — 0184 (turn 1), 0185 (turn 2), 0191 (turn 3), 0196 (turn 4), 0199 (turn 5), 0203 (turn 6). The next story narration is **turn 7**. Target about 8–12.
+- **Chapter 009:** 7 — 0184 (turn 1), 0185 (turn 2), 0191 (turn 3), 0196 (turn 4), 0199 (turn 5), 0203 (turn 6; with the player's text in 0206 and 0212), 0213 (turn 7). The next story narration is **turn 8**. Target about 8–12.
 
 ## Pending Player Decision
 
