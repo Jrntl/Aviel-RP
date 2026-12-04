@@ -24,24 +24,23 @@
 ## Current In-World Date
 
 - **Year (AC):** 298 by canon; under 30-day moons day 151 began a new year (label pending ruling at chapter end)
-- **Moon / day:** 2nd moon, 1st day (new moon) (campaign convention: 30-day moons)
+- **Moon / day:** 2nd moon, 9th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 180
-- **Time of day:** deep night
+- **Campaign day:** 188
+- **Time of day:** night, the eve of departure
 
 ## Current Location
 
 - **Region:** the Wall
-- **Place:** the Nightfort
-- **Immediate surroundings:** the open door in the Wall; the clearing beyond; the pines
+- **Place:** Castle Black
+- **Immediate surroundings:** the kitchen step by Hobb's kitchens
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | The Nightfort door, night 180, back from the parley; unhurt | Knows Ned is dead; will go south with Jon; wants to see Mance first |
-| Jon Snow | At the door | Unsworn; the Watch's envoy to Robb with Mormont's letters; asked her to stay and lost |
-| Benjen, Aurael, Ghost, rangers; sixteen new free folk | The Nightfort | |
+| Aviel | Castle Black, night 188; unhurt; rested | Leaving south at dawn with Jon and Aurael |
+| Jon Snow | Castle Black | The Watch's envoy to Robb, with the Old Bear's letters; Ghost |
 
 ## Current Situation
 
@@ -82,6 +81,8 @@
 **Exch. 0165 rolls, shown:** Jon's choice d100 36 (1–25 south to Robb, she comes; 26–75 stays on the Wall unsworn for now; 76–90 the Wall and his words; 91–100 south alone): **stays, unsworn**. Ride back 100 vs 70%: nothing (Castle Black day 167). Castle Black days 167–174: 12 vs 90%, event; d6 1 Thorne acts; d6 5 provokes Jon openly; Jon's restraint d20 19+1 = 20 vs DC 13: holds (fight rolls made in advance, moot). Ned's fate 54 (1–60 executed; 61–90 sent to the Wall; 91–100 kept): **executed** day 171 (168+d4 3); raven 3 days: Castle Black day 174.
 
 **Exch. 0172 rolls, shown:** Mormont 13 (envoy); ride with the wagons 80 vs 70% (nothing; Nightfort day 179); the Nightfort days 163–179 5 vs 70% (event, d6 1: free folk out of turn); Benjen opens out of turn 98 vs 60% (no); band of 8 (d6+4), day 172 (163+d12); a death while waiting 88 vs 20% (none); crossing 16 (2d6+12), incident 81 vs 30% (none); the watcher 43 (1–25 withdraws; 26–65 waits and speaks; 66–85 speaks and tests; 86–100 hostile): speaks.
+
+**Exch. 0176 rolls, shown:** the flight to Mance and back (a full day, danger) 40 vs 60%: event, d6 2 (Others seen): three on dead horses above the Milkwater; Mance 26 (accepts; asks her to speak for the free folk); goodbyes days 182–188 86 vs 70%: nothing of consequence.
 
 **Exch. 0164 rolls, shown:** Jon's ride west (several days, travel) 76 vs 70%: nothing; three days, arriving dusk day 162. The Nightfort, days 153–162 (busy, plans in motion) 28 vs 70%: event, d6 3, **the watcher returns**: from night 156 (d8 3) it stands every night between the pines (d100 38: watches only). Black Jack Bulwer brought Robert's death on day 157 and stays at the Nightfort.
 
@@ -131,8 +132,8 @@ Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event.
 
 ## Pending Player Decision
 
-**Now (night 180):** they go south (player's choice, OOC 0172). Jon is the Watch's envoy to Robb (Mormont, day 175) and tried to make her stay; she will not. Before leaving she is settling what she can: the second crossing is done (sixteen); she has parleyed with the watcher and promised to come back 'when the white comes' to listen; next she wants to speak with Mance (Aurael can fly her north to his camp). Then goodbyes (Lida and Morning, Benjen, Castle Black: Mormont, Aemon, Sam, Grenn, Dormund and the seven) and the road south.
-**Promises to record at chapter end (dossier proposal):** to the watcher, to come back when the white comes and listen; she gave it her name.
+**Now (night 188):** everything in the north is settled as far as she can settle it: the watcher answered and she promised to come back when the white comes; Mance (day 181) keeps the crossings with Benjen and asks her to speak for the free folk to the Stark; goodbyes said at the Nightfort and Castle Black. They leave south at dawn day 189. **The player will end the chapter here** (OOC 0174: end it right before they leave).
+**Promises to record at chapter end (dossier proposal):** to the watcher, to come back when the white comes and listen; she gave it her name. To Mance (day 181): to speak for the free folk to Robb Stark (land in the Gift; they will stand against the cold). To Benjen: to look after Jon.
 
 Chapter 008 opens at Castle Black after day 120: about three weeks until the Nightfort party leaves (about day 143) for the first crossing at the new moon (about day 150). She must send word to Mance. Jon goes as Benjen's steward.
 

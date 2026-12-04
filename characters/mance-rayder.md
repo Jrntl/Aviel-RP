@@ -15,7 +15,7 @@ Middling height, lean, brown hair going grey; a black cloak patched with faded r
 
 ## Motivations
 
-- **Current agenda:** Bring the free folk south of the Wall before the cold; the first score through the Nightfort at the new moon, if her word comes; wants to know what the cold wants.
+- **Current agenda:** (day 181) Keeps the Nightfort crossings with Benjen now she goes south; asked her to speak for the free folk to Robb Stark (the Gift); knows from her that three Others on dead horses watch his host from the ridges above the Milkwater, and what the Nightfort watcher said ('sleep'; 'come when the white comes'); searches the Frostfangs for the Horn of Winter (canon, GM-only)
 - **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge
