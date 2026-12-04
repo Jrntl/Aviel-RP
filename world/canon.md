@@ -111,6 +111,21 @@
 | The Nightfort crossings: a score at a time at the new moon (about day 150), children, mothers and old, no fighting men; each clan sends a child of its chief's hearth (hostages); the sealed gate to be opened by Othell's builders; Benjen leads, with her and Jon (Benjen's steward) | Ch. 007 (0146, 0148; C12) | `locations/the-nightfort.md` |
 | Mance's token: his mother's carving, a small black figure of a woman with a horn at her lips, on a thong; free folk will let its bearer pass | Ch. 007 (0143) | |
 | Will, Waymar Royce's tracker, rose and was burned on the road north (day 113) | Ch. 007 (0141) | |
+| Aurael, a ki-rin, came to her prayer (*find steed*) at dawn day 122 over the Wall into Castle Black's yard: gold, one-horned, speaks in the mind, flies; she carried Mormont's terms to Mance and his answer back (day 123) | Ch. 008 (0154–0156) | `player/ki-rin.md` |
+| Castle Black's north gate has cauldrons on winch arms on the Wall-top: oil and fire poured on the dead from above (her method); thirteen dead burned that way, no brother hurt (night 127) | Ch. 008 (0157) | |
+| The Nightfort: Othell's builders opened the old sealed gate and closed it with a new timber door and iron bar; the old stair fell in two hundred years ago and the winch rotted; the kitchen is a vault with seven hearths | Ch. 008 (0158, 0163, 0164) | |
+| The Nightfort crossings: twenty-two crossed night 151 (old Harl, Lida and her daughter Morning, Dormund son of Tormund), sixteen night 180 (thirty-eight in all); seven chiefs' children are hostages at Castle Black (Dormund, Wat, five of the small clans); Benjen holds the Nightfort with ten rangers and the builders; the next crossing at each new moon | Ch. 008 (0156, 0158, 0163, 0172; N10, N23) | |
+| The Gift and the New Gift belong to the Night's Watch (book canon); Mormont asks the Lord of Winterfell's consent under seal for the free folk in the Gift as politics ('so the Karstarks can stop shouting'), not as owner's leave | Ch. 008 (0163, 0172, 0176; S14) | |
+| Jon goes south as the Watch's envoy to Robb (day 175, Mormont), with three letters: the dead; a plea for men and food; the free folk in the Gift. He means to come back and stand before Mormont | Ch. 008 (0172) | |
+| The Nightfort watcher (an Other) spoke to her on night 180: the land wants to sleep; the warm ones burn and will not let it; the dead are the land's, returned; 'Come to the wood when the white comes… then we will speak of what you can give'; 'You do not burn'; 'We know what a promise is'. She promised to listen and gave it her name | Ch. 008 (0172; S11–S13) | |
+| Three Others on dead horses watched Mance's host on the Milkwater from a hill half a league off (day 181); one looked up at her | Ch. 008 (0176; N31) | |
+| Lord Rickard Karstark's grandfather died at wildling hands in the Gift (his own telling) | Ch. 008 (0159) | |
+| Free folk do not name a babe until it has lived two years (book canon); Lida named her daughter Morning at the crossing | Ch. 008 (0158; N37) | |
+| Lady was killed at the Trident on the road south at the Queen's demand, Nymeria driven off, and the butcher's boy Mycah killed by the Hound (book canon, off-screen) | Ch. 008 (0162; N38) | |
+| Benjen took the black at seventeen; he was ten and Ned fourteen when their mother died | Ch. 008 (0164; N15) | |
+| Three-Finger Hobb gave her his little iron knife with a bone handle (day 186) | Ch. 008 (0176) | |
+| Ser Alliser Thorne's hands shake in the mornings in the yard (her observation; cause unknown) | Ch. 008 (0176) | |
+| Calendar: the campaign reckons 30-day moons from day 1 (298 AC, 8th moon, 1st day); the year turned on day 151 (299 AC, 1st moon, 1st day). The books date Robert's death and Ned's execution to 298 AC; here they fall in 299 AC. The age roster is unchanged | Ruling 2026-12-04 (ch. 008 end, R3) | |
 
 ## Divergences from Book Canon
 
@@ -132,6 +147,13 @@
 | Mance Rayder and the free folk | Mance gathers the free folk and attacks the Wall (ASOS) | Mance parleys with her and Benjen at the Fist (day 115); the first free folk children cross at the Nightfort under hostage terms | Her parley and her plea to Mormont | 007 |
 | The Great Ranging | Mormont leads three hundred to the Fist after the wights attack Castle Black | At risk: its causes were prevented; Mormont sends a parley instead | Benjen lived; no wights at Castle Black | 007 |
 | Jon at the Wall | Jon swears with Sam and becomes Mormont's steward | Jon flogged for drawing on Morrec (day 90); goes to the Nightfort as Benjen's steward before his vows | The Morrec affair | 007 |
+| Robert's death | Gored by the boar on the hunt; dies after naming Ned Protector by will | Kills the boar unhurt (day 151); dies in his sleep after the boar feast (night 152–153) of sweetsleep in his strongwine (Cersei; Lancel poured); no will | Interlude rolls (0162) | 008 |
+| The council on Daenerys | Ned resigns the Hand; Jaime attacks him in the street; Robert restores him | Ned resigns (about day 132) and is reconciled the next morning; no street fight | No Tyrion seized, so no Jaime attack | 008 |
+| Ned's arrest; Jory's death | Ned shows Robert's will; Littlefinger turns the gold cloaks; Jory died earlier in the street at Jaime's hands; Ned's leg broken | Ned goes to Janos Slynt directly with no will (day 154); the gold cloaks turn; Jory and the household men die in the throne room; Ned taken unhurt; Sansa did not tell the Queen; Arya escapes | Interlude rolls (0162) | 008 |
+| Tyrion at Ned's execution | Tyrion is in the Vale and the mountains, a captive | Tyrion is in King's Landing (came south from the Wall, day 58) and witnesses Ned's death (day 171); it falls in canon form | No Tyrion seized | 008 |
+| Jon's vows | Jon swears in the weirwood grove and becomes Mormont's steward; after Ned's death he tries to desert and is brought back | Jon stays unsworn; after Ned's death he goes south openly as the Watch's envoy to Robb (day 175), meaning to come back; she goes with him | Jon's choices (rolls 36, 13; player steering) | 008 |
+| An Other speaks | The Others do not parley with the living | The Nightfort watcher answered her questions and asked her to come back 'when the white comes' (night 180) | Her asking, night after night; the Still One (ch. 004) | 008 |
+| Mance's host and the Wall | Mance gathers the free folk and attacks the Wall (ASOS) | A score a moon crosses at the Nightfort (thirty-eight by night 180); Mance keeps the crossings; three Others watch his host | Her parley and promise; Mormont's leave | 008 |
 
 <!-- Cause: Session Zero / earned in play / adopted error (see Continuity Errors). -->
 
@@ -179,6 +201,16 @@
 | Grenn knew Thorne's council words through Clydas and Sam. | ch. 007 (0131) | — | 2026-12-03 | Adopted | A6 |
 | Thorne knew "a score at a time" because the Nightfort preparations were common knowledge by day 120. | ch. 007 (0148) | — | 2026-12-03 | Adopted | A7 |
 | her "nobody can hurt Jon to get at me" stands: she repeats what three people told her of the queen. | ch. 007 (0131, item 23) | — | 2026-12-03 | Adopted | A8 |
+| The ride east's header chance was stated as 50% (table 70%); the roll succeeds either way. | ch. 008 (S10, 0163) | — | 2026-12-04 | Adopted | A1 |
+| Jon reached the Nightfort at dusk day 178 (the narration; the header said 179). | ch. 008 (N27, 0172) | — | 2026-12-04 | Adopted | A2 |
+| The closing dates follow the text: Castle Black at dusk day 186, south at dawn day 187; goodbyes days 182–186 (80%; the 86 fails either way). | ch. 008 (N28, 0176) | — | 2026-12-04 | Adopted | A3 |
+| The Nightfort headers used 70% for 90%; both rolls succeed either way. | ch. 008 (N29, 0164, 0172) | — | 2026-12-04 | Adopted | A4 |
+| Repeated images within the chapter stand and go on the avoid-list. | ch. 008 (N35, ch. 008) | — | 2026-12-04 | Adopted | A5 |
+| Lady killed at the Trident, Nymeria driven off, Mycah killed by the Hound (book canon, off-screen). | ch. 008 (N38, 0162) | — | 2026-12-04 | Adopted | A6 |
+| Jon's 'You told me yourself, three of the chiefs wouldn't give a child': she had it from Lida, who was at the council fire, and the free folk who crossed (R5; Aurael slept by the river). | ch. 008 (N39, 0176) | — | 2026-12-04 | Adopted | A7 |
+| Benjen told her his reading that Ser Waymar's men died because they drew steel. | ch. 008 (N40, 0172) | — | 2026-12-04 | Adopted | A8 |
+| Mormont's 'I want my steward': the Old Bear claiming Jon back from Benjen. | ch. 008 (N41, 0165) | — | 2026-12-04 | Adopted | A9 |
+| The order of the Street of Steel and the brothel; Robert's hands loose, then folded; 'Haggo the Weasel' (a common name). | ch. 008 (N42, 0159, 0162) | — | 2026-12-04 | Adopted | A10 |
 
 ## Retcons
 
@@ -317,6 +349,14 @@
 | 2026-12-03 | 007 | C12 (o, 0146): the Nightfort lies **some days' ride west**; its old gate was sealed with stone, and Othell's builders will open it (item 14). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
 | 2026-12-03 | 007 | C13 (p, 0148): the free folk speak the Common Tongue (language lines corrected). | Chapter-end check; player ruled correct (detail in ch. 007 notes) |
 | 2026-12-03 | 007 | Knowledge bleed corrected: Benjen 'heard' how she healed Morrec; Cersei's thoughts lose Mormont's law and the men standing | Chapter-end check |
+| 2026-12-04 | 008 | C1–C9 (S1–S9, 0159): the Red Keep's heart tree is an oak; 'Jaime told me so'; 'and not to Casterly Rock'; 'He was coming to know it'; 'a score at a time'; no gold-creature rumour; Bran's letter came while Mikken worked; two flash-forwards struck; Tyrion's 'every misfortune' smile. | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
+| 2026-12-04 | 008 | C10–C12 (S11–S13, 0172): she does not know she cannot burn ('*Burn?* She did not understand it…'); 'The pale one in the hollow had asked her that too, as she died'; Benjen's **'That's two of them with your name now.'** | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
+| 2026-12-04 | 008 | C13 (S14, 0176): Mance: **the Gift is the Watch's**; the Old Bear can let them stand on it, but the Umbers, the Karstarks and the mountain clans answer to the Stark; 'if the North lets them stand there'. | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
+| 2026-12-04 | 008 | C14–C16 (N1–N3): Jory 'had ridden south with him in the war'; Aemon reminds Jon of his parentage (told in ch. 007), **sixty-five years**, 'my brother's grandson, and his son, and the little children'; 'The queen was nice to me once. When I took her the cakes.' | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
+| 2026-12-04 | 008 | C17–C34 (N4–N21): Aurael's **horn**; Joffrey's age struck; 'two moons ago'; Robert taught 'when he was a boy'; 'when Jon Arryn died'; 'Three days ago'; Gerta named **Wat**, **five** other chiefs; Thorne's letter 'a week'; the lion 'on her breast'; Ned 'had written'; 'the song about the gate' (strike the quoted words); Benjen **seventeen**; **ten** rangers; 'Aurael said'; Robert 'at the feast at Winterfell'; Bran's 'grave look'; 'the Greatjon with his Umbers, and the Karstarks'; 'She could not tell whether it was the same one.' | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
+| 2026-12-04 | 008 | C35–C39 (N22–N26): 'Tomorrow'; **fifteen** free folk, the King's death known; 'Eight days' and 'In the morning'; three hard days to the Nightfort; 'four days after'. | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
+| 2026-12-04 | 008 | C40–C44 (N30–N34): Bulwer 'since Jon had known him'; the Others **half a league off**, no breath clause; banned images replaced; flash-forwards and look-backs struck or changed. | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
+| 2026-12-04 | 008 | C45–C48 (N36, N37, N42, N27): '*Fear cuts deeper than swords*'; free folk name a babe at **two years**; 0155 matches 0156's letter; 'My sister is not kind'; Winterfell's 'cells'; 'to the hollow'; Jon's 'More tomorrow.' | Chapter-end check and slips in play; player ruled correct (detail in ch. 008 notes) |
 
 ## Unresolved Canon Questions
 

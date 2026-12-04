@@ -70,3 +70,4 @@
 | 2026-12-03T17:01:57Z | `player/character.md` | ea262a2e9808 |
 | 2026-12-03T17:01:59Z | `campaign/state.md` | 03565cd66e6a |
 | 2026-12-04T03:29:23Z | `chapters/chapter-008.md` | d7bfb7dc9605 |
+| 2026-12-04T03:29:43Z | `world/canon.md` | 82281f58678c |
