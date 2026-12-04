@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0214, 2026-12-04T22:30:06Z
+- **Last checkpoint:** Exchange 0215, 2026-12-04T23:02:09Z
 - **Gaps:** none
 
 ---
@@ -4142,6 +4142,51 @@ I re-read turn 7 against the records and found seven more slips of my own:
 Turn 7 is saved, and the records are up to date. Day 208 at night, they are on the thorn-tree hump, and she has just drawn breath to answer Jon. Correct as recommended?))
 
 <!-- /exchange 0214 -->
+
+#### Exchange 0215
+<!-- exchange: 215 | id: 00e93546-1d22-4cae-9eff-40d06fb482f6 | kind: ooc | label: captured | sha256: 7bd9654efba627464fd42ef1f2acc4782d56114017c38ac87432f925fe46c533 | time: 2026-12-04T22:30:22Z -->
+
+**Player:**
+
+> ((Would Jon also think of Aviel's honor? She is no whore and they haven't consummated the whole act, but the have done more than somply kissing. Honor and her maidenhood would 100% cross Jon's mind
+>
+> -----
+>
+> She would also say that Jon saying he doesn'thave anything is incorrectbecause he has her, fully
+>
+> Plus what you were going to make her say already
+>
+> -----
+>
+> Correct all as recommended
+>
+> -----
+>
+> What did Thorne say? I do not remember))
+
+**GM:**
+
+((**What Thorne said.** There were three times, all on the page:
+
+1. **Day 53, the day they arrived at Castle Black,** in front of the whole castle: *"Benjen Stark brings us a whore."*
+2. **The same day, after Dunne's flogging,** Thorne said this in Jon's ear: *"The Old Bear's given the bastard his own whore… Don't fret; I'll see you earn her."* Jon told her that night at the foot of Aemon's tower, when she asked why he'd nearly drawn: *"Because he said it about you."*
+3. **Day 81, the practice yard,** before the recruits and the brothers, Thorne baited Jon about the Others' tongue: *"whether she speaks it in bed, Lord Snow… Does she whisper to you in that tongue?"* Jon took his hand off his hilt and offered to walk Thorne to the Lord Commander if he had a charge to bring. Jon never told her; Grenn did, the next night. Jon means this one on the thorn-tree hump ("Grenn told me"). Behind it stands what Thorne said on day 53.
+
+**Her honour.** Yes, and it should already be in Jon's head. He's Ned Stark's son. She has no house, no name and no father to stand behind her, so what is said of her honour is all she has. They haven't done the one thing, so she's still a maiden in the eyes of the world. But a man who knew what they did do wouldn't call her one, and Jon knows it. That's the heart of "I'll not make him right".
+
+**When it comes in.** I'll bring it out in turn 8, when he answers her: in his own thoughts and in what he says. Jon's record now carries it as standing. If you'd rather it were already in his speech in turn 7, say so and I'll log a retcon.
+
+**Her answer** in turn 8 will include your steer: he's wrong to say he has nothing, because he has her, fully. The rest is in her own words: it was never a trade, and Thorne doesn't get to decide what she is.
+
+**Corrections H31–H38 are all applied as recommended.** The Continuity Sheet now says her warmth never makes water steam or burns anyone. Jon's letter from his father rides inside his jerkin. The new past details go into her dossier proposal at the chapter end.
+
+Everything is saved. Say **Continue** for turn 8.))
+
+<!-- /exchange 0215 -->
+
+<!-- session resumed at 2026-12-04T22:40:46Z | marker-id: resume:850d3a83-966e-4ac5-847b-b1cda45f628b | machine restarted (boot id changed); the capture hook kept recording -->
+
+<!-- context compaction (auto) at 2026-12-04T22:43:46Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T22:43:46Z | later exchanges were captured by hook, not copied from context -->
 
 ---
 
