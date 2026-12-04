@@ -15,7 +15,7 @@ Middling height, lean, brown hair going grey; a black cloak patched with faded r
 
 ## Motivations
 
-- **Current agenda:** (day 181) Keeps the Nightfort crossings with Benjen now she goes south; asked her to speak for the free folk to Robb Stark (the Gift); knows from her that three Others on dead horses watch his host from the ridges above the Milkwater, and what the Nightfort watcher said ('sleep'; 'come when the white comes'); searches the Frostfangs for the Horn of Winter (canon, GM-only)
+- **Current agenda:** (day 181) Keeps the Nightfort crossings with Benjen now she goes south; asked her to speak for the free folk to Robb Stark (the Gift is the Watch's, and the Old Bear can let them stand on it; what he needs from the Stark is the North's peace — the Umbers, Karstarks and mountain clans not riding to burn them out; S14); knows from her that three Others on dead horses watch his host from the ridges above the Milkwater, and what the Nightfort watcher said ('sleep'; 'come when the white comes'); searches the Frostfangs for the Horn of Winter (canon, GM-only)
 - **Agenda last updated:** Ch 007 end, day 120
 
 ## Knowledge

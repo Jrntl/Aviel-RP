@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0176, 2026-12-04T01:12:46Z
+- **Last checkpoint:** Exchange 0177, 2026-12-04T01:22:51Z
 - **Gaps:** none
 
 ---
@@ -2667,6 +2667,45 @@ She did not say anything else. Neither did he. They sat on the kitchen step at C
 <!-- session resumed at 2026-12-04T01:09:38Z | marker-id: resume:a0930a19-b63f-4279-b4ae-29bf67d572f9 | machine restarted (boot id changed); the capture hook kept recording -->
 
 <!-- context compaction (auto) at 2026-12-04T01:11:14Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T01:11:14Z | later exchanges were captured by hook, not copied from context -->
+
+#### Exchange 0177
+<!-- exchange: 177 | id: d9a2bd93-df84-4a07-b6d2-65a0acec361e | kind: ooc | label: captured | sha256: e1c48652ac9ba07cd584a4a6af94c97cb15368c27ae010156e450c15e74daf13 | time: 2026-12-04T01:13:00Z -->
+
+**Player:**
+
+> ((The Night's Watch answers to the Lord Commander and not to Robb. The gift and the new gift are under the lord commander then.
+>
+> I might be wrong))
+
+**GM:**
+
+((You're right. In the books, the Gift belongs to the Night's Watch:
+
+- **Brandon's Gift** is the strip of land south of the Wall, twenty-five leagues deep, that Brandon the Builder gave the Watch to feed and keep itself.
+- **The New Gift** is another twenty-five leagues. The Lord of Winterfell gave it to the Watch from his own land in King Jaehaerys's reign, at Queen Alysanne's asking.
+
+Both are the Watch's, and the Lord Commander holds them. Robb doesn't own them. Mance was a ranger of the Watch for years, so he would know that, and his line can't be put down as his own mistake. It's my slip. I've logged it as **S14**, pending your ruling.
+
+**What I recommend: correct it.** Replace Mance's paragraph in 0176 with:
+
+> "There's a thing you can do for me, then," he said. "In the south. The Gift's the Watch's. I wore the black long enough to know it, and the Old Bear can let us stand on it if he's a mind to. But a crow's leave is a scrap of parchment. It won't stop the Umbers or the Karstarks or the mountain clans coming north with fire and steel to burn us out of it, and every one of them answers to the Stark boy." He leaned forward. "Tell him about us. About the door. About Harl and the baby and the bread. Tell him the free folk will stand against the cold beside the North, if the North lets them stand there. Not in the south, not in his war; we don't kneel. But here. At the Wall. Against what's coming." He held her eyes. "He'll not listen to me. He might listen to you."
+
+Her promise doesn't change. She still speaks for the free folk to Robb, but what she asks for is now the North's peace, not land. I think that's a better story anyway. The Old Bear can settle them on paper. Only the North can let them live there.
+
+**What I'd keep as it is:** a few earlier passages mention Robb's leave:
+
+- 0175: Mormont wants "by his leave… under his seal, so the Karstarks can stop shouting."
+- 0163: Jon remembers the free folk sheltering "on the Gift, by Robb's leave."
+- Robb's earlier answer that he "will not oppose" children in the Gift.
+- Ned's letter to Robb: "Do not oppose the Lord Commander."
+
+I read all of these as politics, not ownership. The Watch lives on the North's food and recruits. Mormont wants the Lord of Winterfell's seal so the lords who are shouting, Karstark and the Greatjon, won't ride against wildlings south of the Wall. That doesn't need any change. If you'd rather those lines say outright that the land is the Watch's, tell me and I'll draft wording for them too.
+
+Exchange 0176 is saved and pushed. The chapter is ready to end once you've ruled on S10 (the travel-roll header, where I recommend adopting it) and S14.))
+
+<!-- /exchange 0177 -->
+
+<!-- session resumed at 2026-12-04T01:22:05Z | marker-id: resume:c1d02c5e-c465-4d7c-be80-b91f5af05977 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
