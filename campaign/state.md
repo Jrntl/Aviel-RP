@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0191, 2026-12-04T15:20:56Z
-**Last saved exchange:** 191
+**Last checkpoint:** Exchange 0192, 2026-12-04T15:55:35Z
+**Last saved exchange:** 192
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -100,7 +100,11 @@
 
 **Quotes most often misquoted.** Catelyn: "*Look after him*" — "*I will, my lady. I promise*" · Tyrion: "*My sister is not kind*" · "*The queen was nice to me once. When I took her the cakes.*" · Brask took her into the crypts under the Outer City **twice** · old **Garret** (not Garrick).
 
-**Distances.** Mole's Town 1 mile south of Castle Black · Queenscrown the second day south · the ford 2 days north of Winterfell · Castle Black ↔ Winterfell 10 days for two riders, 13 with Benjen's party · the weeping grove about a day west of Winterfell · the Wall 700 feet high, 300 miles long; the stair incidents 200 feet up · Shadow Tower half the Wall west · the Nightfort some days west · the Fist 4 days north-west · Gerta's valley 2 days from the Wall · the south: "hundreds of leagues".
+**Distances.** Mole's Town 1 mile south of Castle Black · Queenscrown the second day south · the ford 2 days north of Winterfell · Castle Black ↔ Winterfell 10 days for two riders, 13 with Benjen's party · the weeping grove about a day west of Winterfell · the Wall 700 feet high, 300 miles long; the stair incidents 200 feet up · Shadow Tower half the Wall west · the Nightfort some days west · the Fist 4 days north-west · Gerta's valley 2 days from the Wall · the south: "hundreds of leagues" · Winterfell to the Twins about 20 days with good horses, 4–5 more to Riverrun (Luwin).
+
+**Who knew her.** Lord Eddard knew her well (days 1–40: the deserter, the pups, the cooking; 'You saved my son's life. Twice'; his letter to Jon, day 88: '*Benjen writes of the girl also. I would not have either of you hurt*'). Robb, Bran, Rickon ('the witch'), Rodrik, Luwin, Gage, Hodor, Old Nan knew her from days 1–40; Osha met her day 197.
+
+**The war (as ruled).** Robb crossed at the Twins about day 189 with **courtesies only** (Olyvar squires; two Frey grandsons to be fostered at Winterfell; the Frey levies march); Walder offered marriages for Robb and Arya and Lady Catelyn declined both; Walder took it as a slight. **No marriage pact.** Robb wrote: 'send him on to me at Riverrun'. Shaggydog was born grey and is black now.
 
 **Canon traps.** Jory rode south with Ned in the war (not at the Tower of Joy) · Catelyn found Jon already in the nursery · Jon sat at the end of the high table until the royal visit (not "below the salt") · "the cells under the First Keep" at Winterfell; "the ice cells" at Castle Black · no show lines ("Not today", "you have my blood").
 
@@ -178,17 +182,18 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
   - G6 (0185): 'The glass gardens catching the afternoon light on their panes; she had wept the first time she saw them, because there were oranges growing in the North.' → strike from the semicolon: **'The glass gardens catching the afternoon light on their panes.'**
   - G7 (0185): 'a thousand leagues away' → **'hundreds of leagues away'**.
   - Capture note: exch. 0189 is the survey agent's hand-back, captured as a player prompt (as 0179, 0180, 0182 in ch. 008); not a narrative turn.
-- **PENDING player ruling (raised OOC after exch. 0191, player's question 'I thought the Twins were not as necessary'):**
-  - **T1 (exch. 0191 and the GM records):** the Frey crossing was applied on canon terms (Robb's marriage to a Frey; Arya to Elmar; Olyvar squires; two grandsons fostered at Winterfell) without re-checking its cause. Canon's price came from Robb's desperation (Riverrun besieged, Edmure taken, Tywin's host on the kingsroad); none of that exists here (GM OOC, ch. 008: 'Without the siege… Robb may never need the Twins, so the pact might never form'). The road still runs by the Twins (Riverrun is across the Green Fork; Walder is Hoster Tully's bannerman), but Walder's leverage is small. GM recommends **correct**: re-decide the price with an open roll on a table set before rolling (1–55 courtesies only: Olyvar squires, the grandsons fostered, levies march, no marriages; 56–85 Arya's match only; 86–100 the canon pair), then correct the letter passage in 0191 and the records. Alternative: adopt. Until ruled, the Twins rows in `secrets/` and the canon clock are **pending** and nothing builds on them.
+- **Ch. 009 slips, second set — RULED by the player 2026-12-04 (OOC exch. 0193: 'Correct with courtesy only… Correct all as recommended'); log each in the ch. 009 End-of-Chapter Notes and `world/canon.md` → Retcons at the chapter end:**
+  - **T1 (0191, the Frey crossing; player's question OOC 0192):** canon terms were applied without their cause (no siege, no Lannister host pressing Robb). **Corrected, player's choice: courtesies only, and the Freys take it as a slight.** Walder offered a daughter or granddaughter for Robb after the war and Elmar for Arya; Lady Catelyn thanked him and declined both; the crossing was given as his oath to Riverrun bound him, with Olyvar to squire for Robb, two grandsons fostered at Winterfell and the Frey levies marching; Walder took it ill ('whether his daughters were not good enough for the Lord of Winterfell'). No marriage pact. Text: 'and the old man had made him wait and then made him pay. Lady Catelyn had gone across alone to bargain. The price was this: … He might choose which.' → **'and the old man had made him wait. Lady Catelyn had gone across alone to treat with him. Lord Walder had offered a great deal: one of his daughters or granddaughters for Robb when the war was won, Robb to choose which, and his son Elmar for Arya when she was found. Lady Catelyn had thanked him and declined both. In the end the old man had given the crossing, as his oath to Riverrun bound him to, with courtesies: Olyvar Frey to squire for Robb, two of Lord Walder's grandsons to be sent to Winterfell for fostering, the Frey levies to march with the host. *Lord Walder took it ill,* the maester had written. *He asked my lady whether his daughters were not good enough for the Lord of Winterfell.*'** And the next paragraph ('*Arya,* Jon thought. *Arya will put Needle through him.* … Jon did not laugh.') → **'*Arya,* Jon thought, *would have put Needle through any Frey they found for her.* He was fiercely glad no one had promised her. Then he thought of an old man on a bridge asking that question, and of the answer he had been given, and he was less glad. Old men remembered.'** (This also settles H4 and H10 in that passage.)
+  - **J1 (0191, player's flag):** Jon to his father's stone: 'This is Aviel. I'd have brought her to you. I wanted you to meet her." He swallowed. "I wanted you to see her."' was wrong: Lord Eddard knew her well (days 1–40; she saved Bran twice; his letter to Jon, day 88: 'Benjen writes of the girl also. I would not have either of you hurt'). → **'"Father," Jon said to the stone. His voice came out rough. "It's Aviel. You know her. She saved Bran." He swallowed. "*I would not have either of you hurt,* you wrote me. Nobody's hurt. I wanted to tell you that myself."'** (GM reading; the player may change the words.)
   - H1 (0191): 'until two hundred days ago' → **'until the day he rode north'** (day 40 to 197 is 157 days).
-  - H2 (0191): 'Nine days ago' (Luwin) and 'Nine days.' (Jon) → **'Six days ago'** / **'Six days.'** (the raven came about day 190–191; the crossing was about day 189).
-  - H3 (0191): 'Robb's letter had told him, and Conwy had told him, sneering' → **'Conwy had told him, sneering'** (Robb's day-65 letter mentioned no basket).
-  - H4 (0191): 'who had kissed the miller's daughter in the hayloft at thirteen and boasted of it for a year' → strike (an invented past event).
-  - H5 (0191): 'He was nine now. Jon had to remind himself; he had been eight when Jon rode north.' → **'He was nine.'** (no name day recorded between days 40 and 197).
-  - H6 (0191): 'I put you inside my shirt' → **'inside my cloak'** (ch. 001, exch. 0011: 'The pup slept inside her cloak all the way home').
-  - H7 (0191): Shaggydog 'black' — on-page all five pups were grey at birth (ch. 001). GM recommends **adopt**: his coat darkened to black as he grew (canon's black wolf).
-  - H8 (0191): 'his face had gone white under its freckles' → strike 'under its freckles' (no record of freckles).
-  - H9 (0191): her line 'Hobb says they'll go back to how they were' is an off-page remark not in the records. GM recommends **adopt** (Hobb said it at Castle Black before day 187).
-  - H10 (0191): 'the only crossing for fifty leagues' (an unchecked distance) → **'the only bridge over the Green Fork for a long way'**.
+  - H2 (0191): '"Nine days ago."' (Luwin) and '"Nine days."' (Jon) → **'Six days ago'** / **'Six days.'** (the raven came about day 191).
+  - H3 (0191): 'Robb's letter had told him, and Conwy had told him, sneering' → **'Conwy had told him, sneering'**.
+  - H4 (0191): the miller's daughter clause → struck (inside T1's replaced paragraph).
+  - H5 (0191): 'He was nine now. Jon had to remind himself; he had been eight when Jon rode north.' → **'He was nine.'**
+  - H6 (0191): 'I put you inside my shirt' → **'I put you inside my cloak'**.
+  - H7 (0191): Shaggydog 'black' (born grey, ch. 001) → **adopted**: his coat darkened to black as he grew.
+  - H8 (0191): 'his face had gone white under its freckles' → **'his face had gone white'**.
+  - H9 (0191): 'Hobb says they'll go back to how they were' → **adopted**: Hobb said it at Castle Black before day 187.
+  - H10 (0191): 'the only crossing for fifty leagues' → **'the only bridge over the Green Fork for a long way'** (inside T1's replaced paragraph).
 - Reference fix for the ch. 009 end proposal: `world/rules.md` → Pace and accuracy and its Change Log row cite 'exch. 0189' for the player's ruling; it was exch. 0190 (0189 is the agent hand-back).
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.

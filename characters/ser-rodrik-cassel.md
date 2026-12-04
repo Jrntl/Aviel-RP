@@ -22,6 +22,8 @@ Book canon: gruff, loyal, white whiskers; Jory's uncle.
 | Knows | Lord Eddard put her sword in his armoury; he is to show it to her when she asks | Ch. 001, exch. 0004 | 1 |
 | Knows | At the holdfast: saw her kneel to the deserter and sing as Ice fell; at the stream she found the pups ('She was dead before they were weaned') | Ch. 001, exch. 0009, 0011, day 4 | 1 |
 | Knows | Broke up Jon and Theon's fight (day 15); banned both three days; did not ask the cause | Ch. 002, exch. 0017 | 1 |
+| Knows | Mormont's raven (about day 176): Jon comes south as the Watch's envoy | Off-screen, about day 176 | 2 |
+| Knows | Day 197: the ki-rin (his horse reared; he held it); she says the creature is sorry; Jon's news in Luwin's turret (thirteen dead burned at the gate; Mance's host; the crossings; the Old Bear's letters); Robb's letter: horses and send Jon on | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
 
 ## Relationship to the PC
 

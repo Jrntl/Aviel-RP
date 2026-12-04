@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** Winterfell
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 008
+- **Last appeared:** Chapter 009
 
 ## Appearance
 
@@ -54,6 +54,10 @@ House Stark (and per book canon).
 | Knows | Her letter came while Mikken was still at work on the saddle (S7; confirms the row above): a page and a half in big wobbly letters, 'saddle' spelled three ways; the man in the Lower City who lost both legs to a cart and rode everywhere in a saddle with a back and straps, 'Faster than anybody. You should get one'; the snow from the top of the Wall, 'You should still climb. Just differently.' He keeps it under his pillow | Ch. 008, exch. 0159 (as corrected, S7) | 2 |
 | Knows (overheard) | Mormont's letter to Robb: the Greatjon shouting in the solar about wildlings in the Gift; Lord Karstark's grandfather died at wildlings' hands in the Gift; Robb: 'I believe him. My uncle signed it. Let the children through. We'll watch' | Ch. 008, exch. 0159 | 2 |
 | Knows (dream; its meaning unknown to him) | A crow with three eyes in a tree too tall to see the top of, calling his name; the Wall under the stars; at a black gate in a ruined castle on the Wall, a girl with hair like the morning and a horned golden creature at her back, looking into a dark forest where something pale between two pines looked back. The crow: 'She is a knot. In the river… The water goes round and round her, and comes back. I have watched it come back twice. I do not know why' | Ch. 008, exch. 0159 | 2 |
+| Knows | Day 197: Jon home with her and Aurael; Aurael is the horned gold creature of his dream at the black gate | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | She: 'I'm sorry. I didn't have enough… it still isn't enough for backs'; she spelled 'saddle' three ways ('Was it three?'); she was glad he rides | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Jon's news in Luwin's turret: thirteen dead burned at Castle Black's gate with cauldrons of oil; Mance Rayder's host on the Milkwater; children, mothers and old through the Nightfort; the Old Bear's three letters for Robb (the dead; men and food; consent under seal for the free folk in the Gift); Robb's letter and the Frey courtesies | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Told Jon and her the crow's words at supper; she did not know what they meant ('Is it a bad thing?') | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

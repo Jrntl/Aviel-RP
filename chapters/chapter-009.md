@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0191, 2026-12-04T15:20:56Z
+- **Last checkpoint:** Exchange 0192, 2026-12-04T15:55:35Z
 - **Gaps:** none
 
 ---
@@ -1491,6 +1491,57 @@ At the foot of the stair, without stopping, without thinking, he bent his head a
 <!-- /exchange 0191 -->
 
 <!-- session resumed at 2026-12-04T15:20:31Z | marker-id: resume:fe69cdb0-e4fc-451a-9df7-b0937e088cdb | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0192
+<!-- exchange: 192 | id: 1fb5ca0c-7d15-4c61-928a-c66b405b067d | kind: ooc | label: captured | sha256: 835d83713bcf11da4157b485aaa33cc44fe28f617766a462b18433fb67d34ca9 | time: 2026-12-04T15:23:55Z -->
+
+**Player:**
+
+> ((Wait I thought the twins were not as necessary because Tywin didn't have a chance to prepare for war, and so the riverlands are fine))
+
+**GM:**
+
+((OOC))
+
+You're right, and that was my mistake.
+
+**Why the books' price doesn't fit here.** In the books, Walder Frey could ask so much because Robb was desperate. Jaime was besieging Riverrun, Edmure was a prisoner, and Tywin's army was on the kingsroad, so Robb had to cross fast at any cost. None of that exists in this campaign. I said so myself in chapter 008's OOC: without the siege, "Robb may never need the Twins, so the pact might never form." Then I marked the crossing "canon terms likely" in my records, and in this turn I used those terms in full without checking whether the cause still held. That breaks the rule that canon events happen only when their causes are present.
+
+**What still holds.** Riverrun is across the Green Fork, and the Twins are the only bridge near the Neck, so Robb going that way is still natural. But Walder is Hoster Tully's sworn bannerman, and nothing is pressing Robb. Robb could refuse and cross further south at the cost of some days, and Walder knows it. So Walder has little leverage, and Robb agreeing to a marriage pact for himself is unlikely. (What the Lannisters are doing right now stays GM-only.)
+
+**T1: your choice.**
+- **A. Correct it with a roll (I recommend this).** Robb still crosses at the Twins, but the price is decided again with an open d100. The table is set before the roll:
+  - **1–55:** courtesies only. Olyvar Frey squires for Robb, two Frey grandsons are fostered at Winterfell, the Frey levies march with Robb, and there are no marriages.
+  - **56–85:** Arya's match only (to a Frey son, once she is found).
+  - **86–100:** the books' terms after all, out of Walder's greed and Catelyn's haste.
+
+  After the roll I'd correct the letter passage in exchange 0191 to match, both the price and Jon's reaction to it.
+- **B. Correct it by choosing directly**, for example no pact at all.
+- **C. Adopt it:** keep the books' terms, recorded as coming from an error. I don't recommend this.
+
+**Ten more slips in that turn (H1–H10).** I found these while checking the records:
+- **H1:** "until two hundred days ago". It's 157 days since he rode north on day 40. Read **"until the day he rode north."**
+- **H2:** "Nine days ago" / "Nine days". The raven came about day 190–191, so read **"Six days ago" / "Six days."**
+- **H3:** Robb's letter didn't mention the basket; only Conwy did. Strike "Robb's letter had told him, and".
+- **H4:** Robb and the miller's daughter in the hayloft was a past event I made up without checking. Strike it.
+- **H5:** "he had been eight when Jon rode north". No name day is recorded since then. Read **"He was nine."**
+- **H6:** "inside my shirt". In chapter 001 the pup slept inside her **cloak**.
+- **H7:** Shaggydog "black". All five pups were grey at birth in chapter 001. I suggest **adopting** it: his coat darkened as he grew, as in the books.
+- **H8:** Bran's "freckles" appear nowhere in the records. Strike them.
+- **H9:** "Hobb says they'll go back to how they were" is a remark that was never on-page. I suggest **adopting** it as something Hobb said before they left.
+- **H10:** "the only crossing for fifty leagues" is a distance I didn't check. Read **"the only bridge over the Green Fork for a long way."**
+
+All of this is logged as pending in `campaign/state.md` → GM Notes, and the Twins entries in the secret records are marked pending, so nothing builds on them until you rule. I also recorded the turn's new details: a record for Osha, the Old Bear's raven to Winterfell, Luwin's distances, and the crypt and the unfinished block for Lord Eddard.
+
+"Correct all as recommended" settles everything, and I'd make the T1 roll openly at the start of the next turn. Or tell me which ones to change. This OOC exchange doesn't count toward the chapter; the next narration is turn 4.
+
+**GM — part 2, continuation after a Stop hook (player review required; may be technical text, not narration):**
+
+((I've committed and pushed the record updates. Nothing else has changed, and T1 and H1–H10 are still waiting for your ruling.))
+
+<!-- /exchange 0192 -->
+
+<!-- session resumed at 2026-12-04T15:52:59Z | marker-id: resume:b4099812-4bf3-4010-a058-3682e0520f3e | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
