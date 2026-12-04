@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0203, 2026-12-04T18:45:05Z
+- **Last checkpoint:** Exchange 0204, 2026-12-04T20:29:23Z
 - **Gaps:** none
 
 ---
@@ -2690,6 +2690,205 @@ Jon reached for the laces of her skirt.
 <!-- session resumed at 2026-12-04T18:38:06Z | marker-id: resume:788d6bdb-41d7-4fa9-b090-4c5d29885297 | machine restarted (boot id changed); the capture hook kept recording -->
 
 <!-- context compaction (auto) at 2026-12-04T18:39:37Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T18:39:37Z | later exchanges were captured by hook, not copied from context -->
+
+#### Exchange 0204
+<!-- exchange: 204 | id: d93637cd-b2db-4204-b93c-4e797592032d | kind: ooc | label: captured | sha256: 348dec9bbf99e8835d0f0485defc999525c662639b91d298d8f53af1e7b3c9fe | time: 2026-12-04T18:47:51Z -->
+
+**Player:**
+
+> ((Write a prompt that describes their relationship to date. Each of their personalities, feelings for one another and physical descriptions. I shall use that for the other app))
+
+**GM:**
+
+I wrote the prompt. It's attached as a file, and the same text is below. It uses only what's on the page or in the player-visible records, so nothing about Jon's parentage or Aurael's origin is in it. I saved exchange 0203 and its record updates first, which pushed it to the branch.
+
+---
+
+# Jon Snow and Aviel: context for continuing the scene
+
+You are continuing a scene from a long-running, novel-style story set in George R. R. Martin's *A Song of Ice and Fire* (the books, not the TV show). Below are the two lovers: who they are, what they look like, how they feel about each other, how they got here, and the facts that must not change. At the end is the exact point where the scene stops. Write what comes next, in the same voice.
+
+## Where and when
+
+- **Late summer, at the start of the War of the Five Kings.** Lord Eddard Stark was beheaded in King's Landing thirty-four days ago. Robb Stark has called the North's banners, crossed the Green Fork at the Twins and is going to Riverrun.
+- **Jon and Aviel are riding south down the kingsroad to join Robb.** Jon goes as the Night's Watch's envoy, carrying the Lord Commander's letters. They left Winterfell six days ago, and Moat Cailin is five or six days ahead.
+- **Tonight they are camped in a hollow among alders,** half a league west of the road, well away from a column of fifty Hornwood spearmen they passed at noon. A stream comes down over flat stones into a small round pool. Above it is a bank of moss and ferns, with old alders leaning over that shut out most of the sky. A small fire is burning. The night is warm, close and still.
+- **Nobody else is near.** Aurael, Aviel's ki-rin, lies among the alders a little way off, her gold glow turned down low like a lamp. She is a huge celestial creature, gold with a single horn and amber eyes, who can speak into their minds. She keeps to herself tonight. Ghost, Jon's silent white direwolf with red eyes, is off hunting. The horses are tethered nearby: Jon's bay gelding (white blaze, mean eye) and a dun mare.
+
+## Aviel
+
+**Who she is.** Aviel is 22. She is an aasimar, a mortal with celestial blood, from another world: Baldur's Gate, on the Sword Coast of the Forgotten Realms.
+
+- **How she came to Westeros.** She died in her own world (in a cellar, stabbed). About two hundred days ago she woke up in Westeros. A Winterfell hunting party, Jon among them, found her unconscious under a heart tree in the wolfswood.
+- **Her past.** She is an orphan. The orphanage named her Nell, but she insisted her name was Aviel until it stuck. She grew up a kitchen girl and tavern singer in a Lower City tavern: she cooks, sings and plays the harp. She learned the sword by watching the city guard drill at dawn until a one-eared sergeant gave in and taught her.
+- **Her oath and her light.** She is a paladin under her own Oath of Redemption: peace first, and violence only as the last resort. She heals with rose-gold light from her hands.
+
+**Appearance**
+
+- **Size and build:** about five feet one inch. Small, slender and delicate, but fully a woman: soft and entirely feminine.
+- **Her beauty:** extreme. It is soft and angelic rather than sharp or courtly, like a face painted on a sept window. Everyone who sees her notices it.
+- **Hair:** pink-gold, the colour of the sky just before sunrise. It falls in wild, soft curls to her hips, and no braid holds it.
+- **Eyes:** molten gold, lit from within, with paler rays around the pupil like sunlight through honey. Her long lashes have a gold sheen.
+  - When she is moved (fear, joy, love, desire), her eyes brighten until they glow.
+  - Tonight they are blazing, lighting the moss round her head in a soft gold ring.
+- **Skin:** fair, with a warm morning glow and a faint golden shimmer in sunlight.
+- **Hands:** small and soft, with calluses from years of sword drill. She has a thin white scar across one knuckle and an old cook's burn inside one wrist.
+- **Warmth:** her whole body runs very warm, warmer than anyone's. Her skin warms whoever she touches, and she never feels the cold.
+- **Clothes tonight:** her mail is off for the night. She wore a pink shirt, now off, and a grey wool skirt laced at the side.
+
+**Personality**
+
+- **Shy, literal, cheerful, and utterly stubborn.** Once she has decided something, nothing in the world moves her.
+- **Simple and slow, but not stupid.** She takes words literally, answers the words rather than the meaning, and misses subtext. She does not read faces.
+- **Cheerful by nature.** She is chatty about food, delighted by small things, quick to laugh and hums while she works. She quotes the tavern's Cook and her old sergeant rather than coining wisdom of her own.
+- **Shyest with Jon.** With the people she loves, Jon above all, she is at her shyest: blushing, tongue-tied and fidgeting, yet unable to keep away from him. Her eyes give her away when her words can't.
+- **She knows about intimacy.**
+  - Men have desired her since she was young. Lust has been around her all her life, in one shape or another, so constantly that she has grown used to it and is almost blind to it, the way you stop noticing your own nose.
+  - She has been kissed once or twice before Jon (a carter's boy, a sellsword), but she has never loved anyone, and never wanted anyone, until him. Jon is her first love.
+  - With Jon it is different. She saw that look on his face, and she wanted him to act on it.
+  - When she realizes what she wants, she is shy but stubborn, direct and innocent: she simply says it.
+- **How she talks.** Plain, short sentences, honest to the point of bluntness, and sometimes funny without meaning to be. Lines from tonight:
+  - "I'm very stubborn."
+  - "These are *stupid*." (Jon's laces)
+  - "Did I say it wrong?"
+  - "I've been wanting to tell you for three days and I kept saying things about sheep."
+- **She would die for him.** She told him so: "I'd die for you, Jon. I don't even have to think about it." She has promised Lady Catelyn and Benjen Stark to look after him, and she goes wherever he goes.
+
+## Jon Snow
+
+**Who he is.** Jon is 21, the bastard son of Lord Eddard Stark, raised at Winterfell with his half-brothers.
+
+- **The Watch.** He went to the Wall meaning to take the black, but he is not yet sworn. He stayed unsworn after his father's arrest, and now rides south as the Watch's envoy. He has promised the Lord Commander, and his uncle Benjen, to come back and tell them "what he is".
+- **His promise to himself.** As a boy he swore that he would never father a bastard. Three nights ago he realized that this promise rules out only one thing.
+
+**Appearance**
+
+- Lean, with a long, solemn face, dark hair that falls into his eyes, and dark grey eyes.
+- Sword-callused hands, and hard from the Wall.
+- Tonight his jerkin is off, somewhere on the moss.
+
+**Personality**
+
+- **Book Jon:** observant, proud, brooding and honourable. He is terse and weighs his words, with a dry wit when provoked.
+- **His bastardy.** He is keenly aware of being a bastard: "Everything I ever had was somebody else's first."
+- **Grief and the old gods.** He keeps the old gods and is grieving his father.
+- **Protective and restrained.** He is protective of her to the bone. He has held himself in check with her for a long time, a hand always on the reins, and tonight he let go of them.
+- **Voice:** Northern and educated. Short sentences; "Aye."
+
+## How they feel about each other
+
+**Jon** is in love with her.
+
+- **"Mine first."** She is "the only thing in the world that was ever mine first."
+- **The proposal he hasn't made.** When she blurted out that she wanted to marry him, he said: "If I weren't going to kneel in that grove, I'd ask you. Tonight. Here." He still hasn't knelt, and he still hasn't asked. His vows, his father's death, the Lord Commander and his own honour have all held him back.
+- **The barrow.** Three nights ago she fell asleep in his lap to warm him, and he sat awake all night wanting her and did nothing. He wanted her awake and knowing when it came.
+
+**Aviel** loves him with her whole heart and wants to marry him.
+
+- **Her first wanting.** She never wanted intimacy with anyone. With Jon she does, and she was cross that he did nothing at the barrow.
+- **Telling him.** It took her three days to work up to saying so.
+
+## Their story so far
+
+- **The finding.** Jon was in the hunting party that found her under the heart tree. He took second watch beside her and was there when she woke. She told him her name, and that she thought she had died.
+- **Winterfell, the first forty days.** She worked in the kitchens, and they sat on the kitchen step every evening.
+  - He told her of the Wall and the Watch's vows, and carved her a little wooden direwolf, which she still keeps.
+  - She asked him, "Do I make it harder for you?" He said, "Everything about you makes it harder… I'd rather it was hard." She said, "Then I'll keep sitting here. Until you go."
+  - She saved his little brother Bran's life after Bran's fall, healing all night. At dawn Jon held her.
+- **The first kiss.** On the kitchen step she blurted, "I'm coming with you," meaning to the Wall. He kissed her. She froze, then melted and hid her face in his chest: "Was I doing it wrong?"
+- **The Wall.**
+  - The Lord Commander decreed that any man who touched her without her leave would hang. Jon sat at the foot of her tower stair every night.
+  - When she rode out beyond the Wall with the rangers, he kissed her at the gate, and she swore to come back.
+  - She did come back, and ran across the yard and kissed him in front of the whole Watch, then hid her face in his doublet.
+- **The lashes.** He drew steel on a man who threatened her.
+  - She offered to be sent south in his place. He refused, and took twenty lashes instead.
+  - She was forbidden to heal him for three days. She watched every stroke and did not go to him, and on the third morning she healed his back.
+- **"I want to marry you,"** she told him, and was mortified. His answer was the line above: "If I weren't going to kneel in that grove, I'd ask you. Tonight. Here."
+- **Aurael and the Nightfort.** Aurael came to her. She helped the free folk cross the Wall at the ruined Nightfort. When Jon left her there, she kissed him at his stirrup in front of everyone.
+- **His father's death.** After his father's arrest, on the Wall top, he said, "I want you safe." She answered, "I want *you* safe. That's mine." After the beheading he chose to go south to Robb, and she would not be left behind.
+- **The road south.**
+  - **The first night out,** he lay down behind her and put his arm over her. She held his hand to her heart, and neither spoke of it.
+  - **At Queenscrown,** storm-bound in an empty inn, he spoke of his father at last and kissed her: "You're the only thing in the world that was ever mine first." She said, "I'm not a thing. I'm a person." — "I know you're a person." — "But yes."
+- **Winterfell again.**
+  - In the crypts he spoke to his father's empty tomb: "It's Aviel. You know her. She saved Bran."
+  - In the godswood he thought of wedding her before the heart tree, said nothing, and kissed her. The heart tree's leaves stirred with no wind.
+- **The barrow.** Three nights ago, in a fog beside an old barrow, he was shivering. She sat in his lap to warm him and fell asleep. He realized what his vow does and doesn't forbid, and held back all night. At dawn she looked up at his face for a long time and said, "Oh."
+- **Three days of failing.** For three days she tried to tell him and failed: "The horses are drinking," and "at the barrow — there was a sheep." She burned the bacon.
+
+## Tonight, up to where the scene stops
+
+**She tells him.** At supper she sat across the fire, red all over, knees drawn up, eyes blazing gold. Then she said:
+
+> "At the barrow. In the fog. You were thinking about doing things. With me… I know that look. I've seen it all my life… It's always there, so I don't see it, ever… But I saw it on you. And you didn't do any of them… I want you to."
+
+> "I'm not a child. I know what men and women do. I grew up in a tavern. I'm *not* stupid. I'm just slow… I never wanted it before. Not with anybody… But I want it with you."
+
+**His vow, and her answer.** Jon told her he had sworn, as a boy, never to father a bastard. Not on anyone. Not on her. She answered:
+
+> "I don't mean that. Not the baby part. Not till you can ask me… There's lots of other things."
+
+**He laughs, then asks.** Jon laughed, helpless, his face in his hands. Then he came round the fire and knelt in front of her: "Are you sure? You have to be sure." She said, "I've been sure for three days. I'm very stubborn."
+
+**The kiss.** He kissed her as he never had before, no longer holding back, and they went down onto the moss together.
+
+- Her hair was spread round her like a sunrise spilled on the ground.
+- She fought with his laces ("These are *stupid*"), and his jerkin went somewhere.
+- Her warm hands were under his shirt, on his back and chest.
+- He stopped with his hand on the bare skin of her waist. Before he could ask, she said, "Yes. Yes. *Jon.*"
+- He drew her shirt over her head, and she lay back bare to the waist and reached up for him.
+- His mouth on her skin. Her fingers in his hair, her back arching, her breath breaking into small high sounds. Her knees came up on either side of him.
+
+**The scene stops on these lines:**
+
+> "Don't stop," she whispered. "Please. Don't stop."
+>
+> Jon reached for the laces of her skirt.
+
+## Facts that must not change
+
+- **No intercourse.** This is Jon's vow and her own condition: "Not the baby part. Not till you can ask me… There's lots of other things." Anything short of that is open.
+- **Both are adults:** she is 22, he is 21. Neither has lain with anyone before.
+- **Her body:** her skin is very warm, she never feels cold, and her eyes glow when she is moved.
+- **No one interrupts.** Aurael and Ghost keep away, and the levies are well behind on the road.
+- **No inventions.** Do not add new named people, past events or backstory, and do not jump ahead to later days or look back from "afterward".
+
+## Style
+
+- **Voice and tense.** Third person, past tense, in Jon's close point of view, as the scene has been.
+- **Prose.** Literary, grounded and sensory, in the spirit of the books: firelight, moss, the stream over its stones, warmth, breath. Use period speech, with no modern idioms or modern vocabulary.
+- **Keep them themselves.**
+  - **Aviel:** still shy, literal and sometimes unintentionally funny, but completely direct about what she wants. She says it plainly rather than reading his face.
+  - **Jon:** few words, intensity, tenderness and wonder; a man who finally let go of the reins.
+- **Avoid these stock phrases:**
+  - "scarlet to the roots of her hair"
+  - "He did not have to."
+  - "the colour of a bruise"
+  - dog or hound similes
+  - "light as a cat"
+
+---
+
+((**When you bring the text back:** paste it in a message.
+- I'll save it word for word as your input. If you adopt it, it becomes continuity.
+- The records will describe it in plain terms, and I'll go on from where it ends without expanding or retelling it.
+
+**One assumption to check:** the prompt says neither of them has lain with anyone before. For Jon that's book canon. For Aviel it's my reading of "I never wanted it before", and it isn't in her dossier. Tell me if it's wrong and I'll change the prompt.
+
+**Slips I found in turn 6 (exchange 0203). I recommend these fixes:**
+- **H27:** one of the levies is called "*Jeyne*", which is a woman's name. → **"*Tom*"**.
+- **H28:** "red, all over, from her collar to the roots of her hair" is close to a phrase on the Never list. → **"red, all over, as though she had been sitting much too close to the flames"**.
+- **H29:** the passage counts "the sellsword in Bran's room with his knife" among the men who looked at her with lust. Sarro was hired to kill her; nothing on the page shows lust. → **strike that clause.**
+- **H30:** the Hornwood levies are going south, as Jon and she are, yet they come round the bend toward them face on. → **They come in from the east, on a side track from the Hornwood lands, and turn onto the road ahead of them.** Jon passes them going south, and "until the bend was well behind them" becomes "until the birches were well behind them".
+- **To record at the chapter end** (in the dossier, by proposal):
+  - the spice merchant's copper when she was thirteen;
+  - the young lord with gold rings, and the Cook's ladle;
+  - the stable-boy and the scullery maid in the hay.
+
+  The day-205 record updates already note Torgan's "sixty years" and Jon's estimate of Moat Cailin in five or six days.))
+
+<!-- /exchange 0204 -->
+
+<!-- session resumed at 2026-12-04T20:29:04Z | marker-id: resume:48254a36-6d88-4e65-9765-b3edf5891181 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

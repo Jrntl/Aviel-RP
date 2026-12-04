@@ -3,10 +3,10 @@
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
-**Last updated:** 2026-12-04 (exch. 0203 checkpoint)
+**Last updated:** 2026-12-04 (exch. 0205: fifth set ruled)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0203, 2026-12-04T18:45:05Z
-**Last saved exchange:** 203
+**Last checkpoint:** Exchange 0204, 2026-12-04T20:29:23Z
+**Last saved exchange:** 204
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -221,5 +221,11 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
   - H24 (0199): 'the first in a day and a half' (the wind) → **'the first since the fog came'**.
   - H25 (0199): 'and then the tunnel at dawn, days earlier, with Jon's hand on her arm' → **'and then the tunnel under the Wall at dawn, days earlier, riding, with Jon's kiss from the gate still warm on her mouth'** (ch. 004, exch. 0081).
   - H26 (0199): 'It was the first real cold since the Wall.' (the rain of days 194–195 was cold) → **'It was colder than the rain had been.'**
+- **Ch. 009 slips, fifth set — RULED by the player 2026-12-04 (exch. 0205, 'Correct all as recommended'; raised OOC in exch. 0204); log in the ch. 009 End-of-Chapter Notes and `world/canon.md` → Retcons at the chapter end:**
+  - H27 (0203): '"*Jeyne*," hissed the man beside him.' → **'"*Tom*," hissed the man beside him.'** (Jeyne is a woman's name.)
+  - H28 (0203): 'And she was red. Not pink: red, all over, from her collar to the roots of her hair, as though she had been sitting much too close to the flames.' → **'And she was red. Not pink: red, all over, as though she had been sitting much too close to the flames.'** (near the Never-list tic.)
+  - H29 (0203): 'It had been on the faces of the sellsword in Bran's room with his knife, and on Thorne's men in the barracks yard' → **'It had been on the faces of Thorne's men in the barracks yard'** (Sarro was hired to kill her; no lust on-page.)
+  - H30 (0203): the Hornwood levies, going south, met them face on. → **They came in from the east on a side track from the Hornwood lands and turned onto the kingsroad ahead; Jon passed them going south.** Text: 'a cart creaking, and somebody singing badly, round a bend where the road went down through a stand of birch.' → **'a cart creaking, and somebody singing badly, on a side track that came in from the east below a stand of birch.'**; 'They came round the bend in a long straggle.' → **'They came out onto the road ahead in a long straggle, turning south.'**; 'until the bend was well behind them' → **'until the birches were well behind them'**.
+  - Dossier at the ch. 009 end proposal (established in play, exch. 0203): at thirteen, a fat spice merchant came to the tavern every tenday and tried to give her a copper to sit on his knee; a young lord with gold rings came into the kitchen by mistake and stood looking at her until the Cook threw a ladle at him; she once had to step over the stable-boy and the second scullery maid in the hay to get to the eggs. Also for explicit approval then: she has never lain with anyone (GM reading of 'I never wanted it before'; stated in the exch. 0204 prompt; the player did not object).
 - Reference fix for the ch. 009 end proposal: `world/rules.md` → Pace and accuracy and its Change Log row cite 'exch. 0189' for the player's ruling; it was exch. 0190 (0189 is the agent hand-back).
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.
