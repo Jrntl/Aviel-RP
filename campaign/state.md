@@ -5,7 +5,7 @@
 **Campaign status:** PAUSED between chapters — chapter 008 closed; chapter 009 next
 **Last updated:** 2026-12-04
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0182, 2026-12-04T03:25:06Z
+**Last checkpoint:** Exchange 0182, 2026-12-04T03:44:43Z
 **Last saved exchange:** 182
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 

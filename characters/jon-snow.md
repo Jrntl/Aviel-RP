@@ -177,8 +177,8 @@ House Stark; Robb above all.
 
 ## Relationship to the PC
 
-- **Attitude:** Protective, unsettled, curious
-- **Basis:** He found her first and went to her without waiting; sat by her litter on watch
+- **Attitude:** In love (as `relationships.md`); protective ('I want you safe', night 162); 'If I weren't going to kneel in that grove, I'd ask you' (night 93); unsworn, taking her south with him (dawn day 187)
+- **Basis:** He found her first and went to her without waiting; he kissed her at the tunnel gate (day 55); her kiss before the Watch (day 63); night 93 on the step; he drew steel for her and took twenty lashes (ch. 007); her kiss at his stirrup (day 153)
 - **How they met:** Found her under the heart tree, day 1
 
 ## Secrets (GM-only)

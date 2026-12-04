@@ -10,8 +10,8 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** <!-- scene, exchange count, real-world date -->
-- **Gaps:** <!-- none / list each gap note below by scene -->
+- **Last checkpoint:** Exchange 0182, 2026-12-04T03:44:43Z
+- **Gaps:** none
 
 ---
 
@@ -51,6 +51,8 @@ If exchanges were not preserved, the entry carries a gap note — never a recons
 If local capture state was lost (CLAUDE.md §8, Recovery), `campaign.py recover` adds a
 [POSSIBLE GAP — NOT VERBATIM] note after the last saved exchange instead.
 -->
+
+<!-- context compaction (auto) at 2026-12-04T03:43:41Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T03:43:41Z | later exchanges were captured by hook, not copied from context -->
 
 ---
 
