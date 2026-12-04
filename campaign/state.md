@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0210: X1 rulings; not-a-couple steer)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0209, 2026-12-04T20:56:49Z
-**Last saved exchange:** 209
+**Last checkpoint:** Exchange 0210, 2026-12-04T21:05:52Z
+**Last saved exchange:** 210
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.

@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0209, 2026-12-04T20:56:49Z
+- **Last checkpoint:** Exchange 0210, 2026-12-04T21:05:52Z
 - **Gaps:** none
 
 ---
@@ -3559,6 +3559,71 @@ Exchange 0207 is the agent's report, captured as a player message, as 0189 was. 
 Exchange 0209 is this second agent's report, captured as a player message. It isn't a narrative turn, so the next story narration is still turn 7.))
 
 <!-- /exchange 0209 -->
+
+#### Exchange 0210
+<!-- exchange: 210 | id: c3a5e629-6f49-4e76-a2e6-d053ad9ddc93 | kind: transcribed | label: captured | sha256: 9c1941a40ed9579db33e7b0e188b2a65414883b7dfc163626ceff8fa46404bdc | time: 2026-12-04T20:57:06Z -->
+
+**Player:**
+
+> Do not assume they are a couple. Jon has not asked. No "I love you"s have been said. Aviel would not think of them as a couple yet, with her innocence and naivety, or simplicity, she wouldn't assume they are a couple now. I am not sure if Jon would. He might
+>
+> -----
+> 1. Yes
+> 2. Yes, but conditional and situational 
+> 3. Yes
+> 4. Yes
+> 5. Yes, she feel safe and completely trusts Jon. This will reflect evsn outside of intimacy. She might be a bit more submissive towards him, letting him lead at times. Maybe surprising herself and him
+> 6. Yes
+>
+> -----
+>
+> Jon's record: yes
+> Her side: yes + letting him lead during and outside of intimacy 
+> His side: yes + possessiveness will show even when not in private sometimes 
+>
+> ------
+>
+> Continuity ruling, correct and adopt as recommended
+
+**GM:**
+
+((Recorded, and saved. **Not a couple** is now a standing steer. Jon hasn't asked her, and neither of them has said "I love you". Aviel doesn't think of them as a couple. Whether Jon does is his own business and stays open ("He might"). I've removed the couple wording from Jon's record and from the relationship map.
+
+**Already written into the records:**
+- **Jon's record:**
+  - An old scar along his ribs, origin not on the page.
+  - In private he asks first; he leads on her word; he stops at once if she goes quiet; he is tender afterwards.
+  - Possessive ("They're mine" / "They're yours"), and it sometimes shows in public too.
+  - Quiet by nature, vocal when she asks.
+  - His promise line now says what he found on night 205.
+  - A history row for night 205.
+  - He doesn't know whether she minded that he gave no warning.
+- **Relationship map, her side:** she trusts him completely, and she lets him lead in intimacy and at times outside it.
+- **Relationship map, his side:** tender, protective, possessive in private and sometimes in public. Whether he counts them a couple is open.
+- **The continuity rulings (E1–E16, N1):** all logged as recommended, including "small and utterly certain" at line 249. Your stray line to the writer is struck.
+
+**Her dossier.** This is the final wording, with your changes. Say yes and I'll propose it; then approve the permission prompt that follows. It goes into the Voice note, after the Desire bullet:
+
+> - **With Jon, once she has decided** (from night 205): her shyness and stubbornness work together. She blushes and stammers, then says plainly what she wants ("Don't make me say it nicer. I'm not good at that").
+> - **Fairness, at times:** in some moments she will not be the only one undone, and wants to give back what she is given ("It's not fair if it's only me"). This depends on the moment; it isn't a rule.
+> - **Reading Jon, narrowly:** she learns Jon by touch, as she learns a kitchen. Close to him she can feel his wanting and his struggle to hold back. This does not extend to anyone else, or to reading faces.
+> - **His promise is hers:** she guards Jon's promise as her own. The line is intercourse: "not till you can ask me".
+> - **Trust, and letting him lead:** she feels safe with Jon and trusts him completely, in intimacy and outside it. Having chosen him, she can choose to stop deciding and yield to him. Past the point of deciding, she still asks plainly for more; asked where or how, she says she doesn't know and lets him lead. Outside intimacy, too, she may at times be a little more yielding with him and let him lead, which surprises her and him. Her cheer stays with her.
+> - **Not a couple, in her mind:** with her innocence and simplicity, she doesn't assume they are a couple. He has not asked her, and neither of them has said "I love you".
+
+It also adds these:
+- **Development Log, 009:** on night 205 she was intimate with Jon short of intercourse, her first time with anyone. She asked for each step ("I'm so happy it's you"), and it ended with him holding her.
+- **Background:** she had never lain with anyone before night 205.
+- **Background, from turn 6:**
+  - the spice merchant's copper when she was thirteen;
+  - the young lord with gold rings, and the Cook's ladle;
+  - the stable-boy and the scullery maid in the hay.
+
+**Still needed:** please paste the ending as a message, from "His free hand stroked slowly along her hip" to "…entirely his". The upload is recorded only as its file path, so until you paste it, those lines aren't saved word for word as your input.))
+
+<!-- /exchange 0210 -->
+
+<!-- session resumed at 2026-12-04T21:05:44Z | marker-id: resume:9edddf74-3822-4b28-a87c-6df738ae83a2 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
