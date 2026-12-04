@@ -3,10 +3,10 @@
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
-**Last updated:** 2026-12-04 (exch. 0208: complete player text)
+**Last updated:** 2026-12-04 (exch. 0210: X1 rulings; not-a-couple steer)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0208, 2026-12-04T20:45:22Z
-**Last saved exchange:** 208
+**Last checkpoint:** Exchange 0209, 2026-12-04T20:56:49Z
+**Last saved exchange:** 209
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -53,6 +53,8 @@
 **POV steer (player, before exch. 0163), standing until the player says otherwise:** focus mostly on Jon's POV.
 
 **Player decisions on pace and accuracy (OOC exch. 0187–0188; made binding exch. 0190; 2026-12-04):** (1) a continuity sheet built from a survey of every correction so far, read before every turn (to be added below as **Continuity Sheet**); (2) per-turn bookkeeping stays as it is (lighter bookkeeping risks stale records); (3) play stays in this one session; (4) shorter chapters, about **8–12 narrative turns**, with a short OOC stats footer at the end of every narration (chapter, narrative turn number, target, in-world day); OOC-only exchanges are not counted (ch. 009: 0184 = turn 1, 0185 = turn 2); (5) turn length unchanged (4,000–6,000 words): shortening would save time but not clearly improve quality or accuracy. To be written into `world/rules.md` by proposal at the chapter end.
+
+**Player steering (exch. 0210), standing: not a couple.** Do not assume they are a couple after night 205. Jon has not asked her, and neither has said 'I love you'. With her innocence, naivety and simplicity, Aviel does not assume they are a couple. Whether Jon does is his own and open (player: 'He might'). Also standing from the same message: she feels safe with Jon and trusts him completely, and this shows outside intimacy too; she may be a little more yielding toward him and let him lead at times, surprising herself and him. Jon's possessiveness will sometimes show outside private moments.
 
 **Player characterization of the PC (OOC exch. 0200), standing; dossier text staged for the chapter-end proposal:** she knows about intimacy. She is extremely beautiful and men have desired her since she was young; she is naive and slow, but not stupid, and has desires of her own. She has told Jon she wants to marry him, and he said that but for the Night's Watch he would ask her. It is not a thought that crosses her mind often; **when she realizes her own desire she is shy, but stubborn, direct and innocent, as always.** She does not read faces well. **Lust has always been there around her, in one shape or another, so constant that she has grown used to it and is almost blind to it** (like the brain ignoring the nose; player, OOC 0201: she does not *read* it). With Jon it is different, because of who he is, what he means to her and what she would like to do with him: on him she can notice something of it. She may have stray thoughts like 'I wish he would do whatever he is thinking and not doing.' This refines the 'leave it to Jon' steer: Jon still makes the first moves and she does not start things in ordinary moments, but once she has realized her desire she says what she wants. Her dawn 'Oh' (exch. 0199) is read as her seeing some of it in his face. Dossier text approved by the player and applied (exch. 0202).
 
@@ -110,7 +112,7 @@
 
 **Who knew her.** Lord Eddard knew her well (days 1–40: the deserter, the pups, the cooking; 'You saved my son's life. Twice'; his letter to Jon, day 88: '*Benjen writes of the girl also. I would not have either of you hurt*'). Robb, Bran, Rickon ('the witch'), Rodrik, Luwin, Gage, Hodor, Old Nan knew her from days 1–40; Osha met her day 197.
 
-**Romance (standing).** Jon makes the moves; she does not start things in ordinary moments ('leave it to Jon', 0184). Jon's promise to himself: never to father a bastard (0184); it covers only that (player, 0194). His kisses: day 36 kitchen step (first), 55 the gate, 189 Queenscrown, 194 under the pines in the rain, 197 her temple at the crypt stair, 198 the heart tree. **Night 205, the alder hollow:** she told him 'I want you to' and 'Not the baby part. Not till you can ask me'; he gave way. **A sexual encounter:** narrate as much as the literary limit allows, then stop the turn there; the player steers or brings text (`world/rules.md` → Content Boundaries, OOC 0195).
+**Romance (standing).** Jon makes the moves; she does not start things in ordinary moments ('leave it to Jon', 0184). Jon's promise to himself: never to father a bastard (0184); it covers only that (player, 0194). His kisses: day 36 kitchen step (first), 55 the gate, 189 Queenscrown, 194 under the pines in the rain, 197 her temple at the crypt stair, 198 the heart tree. **Night 205, the alder hollow:** she told him 'I want you to' and 'Not the baby part. Not till you can ask me'; he gave way; intimate short of intercourse, the first time for both (player text, exch. 0206); it ended with him holding her. **Not a couple** (player, 0210): no proposal, no 'I love you' from either; she does not think of them as a couple; Jon's view open. **A sexual encounter:** narrate as much as the literary limit allows, then stop the turn there; the player steers or brings text (`world/rules.md` → Content Boundaries, OOC 0195).
 
 **The war (as ruled).** Robb crossed at the Twins about day 189 with **courtesies only** (Olyvar squires; two Frey grandsons to be fostered at Winterfell; the Frey levies march); Walder offered marriages for Robb and Arya and Lady Catelyn declined both; Walder took it as a slight. **No marriage pact.** Robb wrote: 'send him on to me at Riverrun'. Shaggydog was born grey and is black now.
 
@@ -231,5 +233,24 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
   - **Complete text (exch. 0208):** the player uploaded the complete version as a file. Its lines 1–238 match 0206 word for word; it goes on past 'breathing hard.' (from 'His free hand stroked slowly along her hip…' to '…safe and wanted and entirely his.'), so E7 is answered. In plain terms the new part adds: she asked for more and he gave it; she reached release a second time; then he gathered her against his chest and held her ('I've got you'); she was too spent for words. The capture records the upload only as a file path, and the file goes with the container, so the remainder is not yet saved verbatim: the player was asked to paste it as a message (`world/rules.md` → Player-supplied explicit text). The GM does not copy it in. A second agent is analysing the new part.
 - Capture note: exch. 0207 is the analysis agent's hand-back (Aviel and Jon in the player's text), captured as a player prompt like 0189; not a narrative turn. Its rulings E1–E17 and record lines D await the player (raised OOC in 0207).
 - Capture note: exch. 0209 is the second analysis agent's hand-back (lines 239–283 of the complete text), captured as a player prompt like 0189 and 0207; not a narrative turn. Its findings and the revised record lines and rulings were raised OOC in 0209.
+- **X1 rulings — RULED by the player 2026-12-04 (exch. 0210, 'correct and adopt as recommended'); log in the ch. 009 End-of-Chapter Notes and `world/canon.md` → Retcons at the chapter end.** Line numbers refer to the complete player text (the 0206 paste, plus its remainder still to be pasted):
+  - E1: her 'breeches' (lines 77, 167) → **read as her grey wool skirt, unlaced at the side and pushed up.**
+  - E2: 'the old scar along his ribs' (23) → **adopted:** an old scar, origin not on the page (Jon's Appearance).
+  - E3: Ghost 'beyond the alders' (21) → **adopted:** he came back from hunting and kept his distance.
+  - E4: gooseflesh and 'night air' (23, 59, 79), 'light night wind' (197), 'cool night wind' (271), the breeze (273) → **read as the night air: a faint stir of air on a warm, close night, never cool to her;** her shivers are sensation, not cold.
+  - E5: line 111, 'Do you want her to notice the hunger…' (addressed to the writer) → **struck.**
+  - E6: beats written twice (50/52, 72/74, 102–110 and 113–122, 206/208) → **adopted** as one continuous passage.
+  - E7: the 0206 paste ended mid-sentence ('His f') → **answered** by the complete text (lines 239–283).
+  - E8: she understands his struggle (119) → **adopted, narrowly:** with Jon only, close to him, mostly through touch; she still does not read faces (dossier line 3).
+  - E9: 'He could not warn her' (229) against 'I'm going to—' (213) → **adopted:** no warning she could act on.
+  - E10: 'She had no name for what was coming' (221) → **adopted:** no name for the feeling itself.
+  - E11: 'tame', 'dominant', 'utterly/entirely his', 'a final claim' (179–193, 249, 263–267, 277, 283) → **adopted as the register of that night, not carried forward;** and at 249 **'small and tame and utterly certain' → 'small and utterly certain'.**
+  - E12: point of view moving between them → **adopted;** the GM's narration returns to one point of view under a heading.
+  - E13: her glowing eyes never shown → **adopted;** the GM shows them when narration resumes.
+  - E14: a new detail of her figure (27, 269) → **adopted** in the text; not added to the dossier.
+  - E15: 'to the roots of her hair' and other stock or modern words → **adopted verbatim;** the GM does not echo them.
+  - E16: the stream 'beyond the alders' (65) → **adopted.**
+  - N1: his hands from her thighs to 'slid from her hips' (263–269) → **adopted.** N3: Aurael unmentioned; she lay a little way off.
+- **Dossier text approved by the player in content (exch. 0210); final wording shown to the player in 0210 for a yes before `propose`/`apply`:** see the six night-205 lines (with the player's changes to line 2, conditional and situational, and line 5, trust and yielding outside intimacy too) and the not-a-couple line. To go in the same proposal: the turn-6 past details (fifth set) and that she had never lain with anyone before night 205 (confirmed by her own words in 0206).
 - Reference fix for the ch. 009 end proposal: `world/rules.md` → Pace and accuracy and its Change Log row cite 'exch. 0189' for the player's ruling; it was exch. 0190 (0189 is the agent hand-back).
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.

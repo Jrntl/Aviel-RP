@@ -11,11 +11,17 @@
 
 ## Appearance
 
-Lean, long solemn face, dark hair, dark grey eyes (book canon).
+Lean, long solemn face, dark hair, dark grey eyes (book canon). An old scar along his ribs, origin not on the page (player text, exch. 0206; adopted, ruling E2, exch. 0210).
 
 ## Personality
 
 Book Jon: observant, proud, brooding, sharp-tongued, ambitious, keenly aware of his bastardy and of Lady Catelyn's coldness; keeps the old gods.
+
+**With her, from night 205 (player text, exch. 0206; approved by the player, exch. 0210):**
+- In private he asks first and needs to hear her yes ('I need to hear it'); when she cannot say how, he leads on her word; he stops at once if she goes silent, afraid he has hurt her; tender afterwards ('I've got you').
+- Possessive in love ('They're mine'), and he answers in kind ('They're yours'); with her leave he can command ('Stay'). The possessiveness sometimes shows outside private moments too (player, exch. 0210).
+- Quiet by nature; vocal when she asks him to be.
+- The narration's 'dominant' and 'tame' in the player's text belong to that night, not to his everyday voice (ruling E11).
 
 ## Voice and Mannerisms
 
@@ -27,7 +33,7 @@ Northern, educated with his brothers; terse; weighs his words; dry wit when prov
 - **Fears:** being nothing; Lady Stark's judgement.
 - **Long-term goal:** canon: the Night's Watch (not yet decided on-page).
 - **Current agenda:** (day 186) Unsworn. The Watch's envoy to Robb Stark with the Old Bear's three letters (the dead; men and food; the Lord of Winterfell's consent under seal for the free folk in the Gift); leaves Castle Black south at dawn day 187 with her, Aurael and Ghost; means to put the letters in Robb's hand, then come back, stand before Mormont, and tell Benjen what he is.
-- **Standing (player steer, OOC exch. 0194):** his promise never to father a bastard (exch. 0184) rules out only intercourse; he has not yet thought past kissing, but at some point he will realize they can do much more. Timing his own; acting on it a fork rolled openly.
+- **Standing (player steer, OOC exch. 0194):** his promise never to father a bastard (exch. 0184) rules out only intercourse. He realized it at the barrow (night 201) and held back; on night 205 he found how much they can do within it (exch. 0206). His moves stay his own, rolled openly at forks.
 - **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
@@ -202,11 +208,11 @@ House Stark; Robb above all.
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 
-- **Does not know:** the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding; that Rast's wager was with Morrec, for three stags (Rast's knowledge, exch. 0112); that Hake heard every word on the step on night 93 (he claimed his bad ear); Thorne's letter south (night 120); Thorne's hint to Morrec about 'her friends beyond the Wall'; (ch. 008) what the watcher is; Haggo the Weasel or any knife sent north among the three hundred; that Lady is dead (N38); where Arya is, or that their father saw her on Baelor's statue with Yoren below (day 171)
+- **Does not know:** whether she minded that he gave no warning at the end on night 205 (he began to ask and never finished); the truth of her origin and arrival (what sent her, the binding); anything of Return by Death, her guide, the old gods' binding; that Rast's wager was with Morrec, for three stags (Rast's knowledge, exch. 0112); that Hake heard every word on the step on night 93 (he claimed his bad ear); Thorne's letter south (night 120); Thorne's hint to Morrec about 'her friends beyond the Wall'; (ch. 008) what the watcher is; Haggo the Weasel or any knife sent north among the three hundred; that Lady is dead (N38); where Arya is, or that their father saw her on Baelor's statue with Yoren below (day 171)
 
 ## Relationship to the PC
 
-- **Attitude:** In love (as `relationships.md`); protective ('I want you safe', night 162); 'If I weren't going to kneel in that grove, I'd ask you' (night 93); unsworn, taking her south with him (dawn day 187)
+- **Attitude:** In love (as `relationships.md`); protective ('I want you safe', night 162); 'If I weren't going to kneel in that grove, I'd ask you' (night 93); unsworn, taking her south with him (dawn day 187). Intimate with her once, within his promise (night 205); tender, protective, possessive. **Not a proposal, not a declared couple:** he has not asked her, and neither has said 'I love you'. Whether he thinks of them as a couple is his own and open (player, exch. 0210: 'He might').
 - **Basis:** He found her first and went to her without waiting; he first kissed her on the kitchen step at Winterfell (day 36) and again at the tunnel gate (day 55); her kiss before the Watch (day 63); night 93 on the step; he drew steel for her and took twenty lashes (ch. 007); her kiss at his stirrup (day 153)
 - **How they met:** Found her under the heart tree, day 1
 
@@ -224,3 +230,4 @@ House Stark; Robb above all.
 | 008 | Took the hostages and the tally to Castle Black; heard of the King's death on the road (day 156) and his father's arrest (day 157); Aemon reminded him who he is and counselled him ('Love is the bane of honour'; as corrected, N2); carried the letters to the Nightfort; told her; she said she would follow him to any war; he chose to stay on the Wall, unsworn for now ('I want you safe'); told Mormont; heard of his father's execution (day 174) and held when Thorne taunted him | exch. 0163–0165 |
 | 008 | On the Wall when the dead were burned at the gate (night 127); went west as Benjen's steward and counted the first crossing (twenty-two, night 151); on his father's death chose to go south to Robb as the Watch's envoy, swearing to Mormont to come back (day 175); saw the second crossing and her parley with the watcher (night 180); takes her south at dawn on day 187 | exch. 0157–0158, 0172–0176 |
 | 009 | Rode south with her from Castle Black (dawn day 187); quarrelled with her over asking the Queen 'nicely'; held her the first night; at Queenscrown spoke of his father at last and kissed her: 'the only thing in the world that was ever mine first' | His own choices (rolls 48, 82); the player left the romance's moves to him (exch. 0184) |
+| 009 | Night 205, the alder hollow: she told him she wanted him; he gave way (roll 45). They were intimate short of intercourse, his first time and hers (player text, adopted). His promise held. He gave her no warning at the end and felt guilt, never voiced and tangled with joy; he held her afterwards ('I've got you') | Exch. 0203, 0206; player rulings exch. 0210 |
