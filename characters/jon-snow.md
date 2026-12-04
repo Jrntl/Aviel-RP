@@ -5,7 +5,7 @@
 - **Canon or original:** Canon
 - **Age:** 21 (campaign age, `world/canon.md`)
 - **Status:** Alive
-- **Current location:** an alder hollow half a league west of the kingsroad, about seven days' ride south of Winterfell (night 205), riding south with her to Robb
+- **Current location:** a thorn-tree hump at the kingsroad's edge north of the Neck, Moat Cailin two or three days on (night 208), riding south with her to Robb
 - **First appeared:** Chapter 001
 - **Last appeared:** Chapter 009
 
@@ -205,6 +205,8 @@ House Stark; Robb above all.
 | Knows | Day 205: Torgan, serjeant to Lord Hornwood, with forty or fifty late levies going south to Lord Halys; Jon told him Robb crossed at the Twins and goes to Riverrun; she gave out the honey cakes; Torgan: 'I don't know what I'll tell him I met' | Ch. 009, exch. 0203 | 2 |
 | Knows | Night 205, the alder hollow: she saw the look on him at the barrow and wants him to; she knows what men and women do, grew up in a tavern, never wanted it with anybody before; 'Not the baby part. Not till you can ask me… There's lots of other things'; 'I've been sure for three days. I'm very stubborn.' He told her of his promise never to father a bastard. He gave way (roll 45) | Ch. 009, exch. 0203 | 2 |
 | Knows | Night 205, the alder hollow (player-supplied text, adopted): they were intimate short of intercourse; she asked plainly for each step and for him to be less quiet ('It's not fair if it's only me'); neither had done this before; she: 'I'm so happy it's you'. His promise held | Ch. 009, exch. 0206 | 2 |
+| Knows | Night 205: she was not hurt ('Did I hurt *you*?'); 'I'd have said if I minded. I always say'; neither knows whether it is always like that. Aurael, to him alone: 'She is not hurt. I would know… Tonight, hold her.' Day 206: 'Whatever you think… You decide'; day 207 'You choose' | Ch. 009, exch. 0213 | 2 |
+| Knows | Night 208: she asked 'Don't you want to anymore?' and felt him holding still on nights 206 and 207 ('Like at the barrow'); he told her he wants to, and holds back because he can't ask her and has nothing to offer; Thorne | Ch. 009, exch. 0213 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 
