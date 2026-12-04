@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0189, 2026-12-04T14:34:21Z
+- **Last checkpoint:** Exchange 0190, 2026-12-04T14:42:59Z
 - **Gaps:** none
 
 ---
@@ -1038,6 +1038,40 @@ Still pending: your ruling on the seven slips (G1–G7), plus the dossier note t
 <!-- /exchange 0189 -->
 
 <!-- session resumed at 2026-12-04T14:30:55Z | marker-id: resume:39401de9-812e-47da-91d5-ec0e10865d55 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0190
+<!-- exchange: 190 | id: 6a683287-02ff-402c-80fe-fdfd8ef2defa | kind: transcribed | label: captured | sha256: 4ef08ff942f083c9413e404d54ce675d922d47e1e10dbaa0ba9f271e42e9a968 | time: 2026-12-04T14:36:58Z -->
+
+**Player:**
+
+> Correct all as recommended
+>
+> As well as add a ruling to check that sheet and to add the footer with the count of exchanges everytime. Do not rely on the context of this session as I will start to open new ones sooner
+
+**GM:**
+
+((OOC))
+
+Done. All of it is in the repository now, so a new session will pick it up without needing this conversation.
+
+**Rulings recorded.** You ruled to correct P1 (the rain) and G1–G7. Each one is written out in full, with the wrong words and the corrected reading, in `campaign/state.md` → GM Notes. They'll go into chapter 009's end-of-chapter notes and `world/canon.md` when the chapter closes. The dossier note (rain and snow wet her like anyone; she never feels cold) goes into the chapter-end character proposal.
+
+**The new standing rules are written into three places:**
+1. **`world/rules.md` → Pace and accuracy** (you approved it at the prompt). It says:
+   - read the Continuity Sheet before every narration, and count days instead of rounding;
+   - end every narration with the turn footer;
+   - aim for about 8–12 story turns per chapter;
+   - bookkeeping and turn length stay as they are.
+2. **`CLAUDE.md` §11, the pre-turn checklist** (you approved a 30-minute grant; I used it and closed it). Two new checks: the Continuity Sheet, and the footer with the count updated. Every new session loads this file first.
+3. **The play skill**, the procedure run on every story turn. It now has steps to update the turn count and keep the sheet current, read the sheet before writing, and end with the footer.
+
+**The count lives in `campaign/state.md` → Narrative turns.** Chapter 009 is at 2 (0184, 0185), so the next narration is turn 3. Only story narrations count.
+
+**A correction to my last message.** The agent's report was saved as exchange **0189**, not 0188; 0188 was your message. This one is 0190. `world/rules.md` cites 0189 for your ruling. The reference fix is logged for the chapter-end proposal.
+
+Ready for Winterfell's gate on day 197 whenever you are.
+
+<!-- /exchange 0190 -->
 
 ---
 
