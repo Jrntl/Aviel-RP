@@ -2,9 +2,9 @@
 
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
-**Campaign status:** IN PLAY — chapter 008 closing
+**Campaign status:** PAUSED between chapters — chapter 008 closed; chapter 009 next
 **Last updated:** 2026-12-04
-**Last chapter played:** Chapter 008 (closing); Chapter 007 *Through a Gate* closed
+**Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
 **Last checkpoint:** Exchange 0182, 2026-12-04T03:25:06Z
 **Last saved exchange:** 182
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
@@ -45,7 +45,7 @@
 
 ## Current Situation
 
-**Loop 2. Chapter 008 closed at night 186** (title proposed: *Come When the White Comes*). Everything in the north is settled as far as she can settle it: the Nightfort door is Benjen's to keep (thirty-eight through; next new moon about day 210); the watcher answered her on night 180 and she promised to come back and listen 'when the white comes'; Mance (day 181) keeps the crossings and asked her to speak for the free folk to the Stark; she said goodbye to everyone. At dawn day 187 she and Jon ride south, Jon as the Watch's envoy to Robb (letters: the dead; men and food; the Lord of Winterfell's consent under seal for the free folk in the Gift, which is the Watch's), with Aurael and Ghost. Only she remembers loop 1. **Anchor-06 is due on her waking, dawn day 187** (run `campaign.py anchor anchor-06` at the start of chapter 009, after the first `save`; GM-only).
+**Loop 2. Chapter 008 *Come When the White Comes* closed at night 186** (title agreed 2026-12-04). Everything in the north is settled as far as she can settle it: the Nightfort door is Benjen's to keep (thirty-eight through; next new moon about day 210); the watcher answered her on night 180 and she promised to come back and listen 'when the white comes'; Mance (day 181) keeps the crossings and asked her to speak for the free folk to the Stark; she said goodbye to everyone. At dawn day 187 she and Jon ride south, Jon as the Watch's envoy to Robb (letters: the dead; men and food; the Lord of Winterfell's consent under seal for the free folk in the Gift, which is the Watch's), with Aurael and Ghost. Only she remembers loop 1. **Anchor-06 is due on her waking, dawn day 187** (run `campaign.py anchor anchor-06` at the start of chapter 009, after the first `save`; GM-only).
 
 **Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
@@ -69,7 +69,7 @@
 
 ## Pending Player Decision
 
-**Now:** chapter 008 is closing (END CHAPTER in progress). Chapter 009 opens at dawn day 187 at Castle Black: the road south. The player steers.
+**Now:** chapter 008 is closed. Chapter 009 opens at dawn day 187 at Castle Black: the road south. The player steers.
 
 ## Thread Register
 
