@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0194, 2026-12-04T16:14:12Z
-**Last saved exchange:** 194
+**Last checkpoint:** Exchange 0195, 2026-12-04T16:17:41Z
+**Last saved exchange:** 195
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,29 +24,30 @@
 ## Current In-World Date
 
 - **Year (AC):** 299 by the campaign's reckoning (30-day moons; the year turned on day 151). The books date these events to 298 AC; the player kept the campaign's reckoning (2026-12-04), noted in `world/canon.md`
-- **Moon / day:** 2nd moon, 17th day (campaign convention: 30-day moons)
+- **Moon / day:** 2nd moon, 17th day (campaign convention: 30-day moons); the narration of exch. 0196 covers day 198 (18th day)
 - **Season:** late summer, the long summer ending
 - **Campaign day:** 197
-- **Time of day:** a little after noon
+- **Time of day:** night (after the crypts)
 
 ## Current Location
 
-- **Region:** the North, before Winterfell
-- **Place:** the last long rise of the kingsroad above Winterfell
-- **Immediate surroundings:** Winterfell below; a horn blown on the walls; the gate under the direwolf banner opening
+- **Region:** the North
+- **Place:** Winterfell
+- **Immediate surroundings:** the foot of the crypt stair; Jon carrying Rickon up
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | On Aurael; unhurt; rested | Lay on Hands 5 used day 192 (restored since) |
-| Jon Snow | On his garron, riding down to the gate | The Watch's envoy; the Old Bear's letters |
-| Aurael | Carrying her | Knows the grey-hooded man ('I would know him anywhere') |
-| Ghost | At the garron's heels | |
+| Aviel | Unhurt; rested | Lay on Hands 5 used day 192 (restored since) |
+| Jon Snow | Carrying Rickon up from the crypts | The Watch's envoy; Robb's letter: 'send him on to me at Riverrun' |
+| Rickon Stark | Asleep in Jon's arms | Slept in Lord Eddard's niche |
+| Ghost, Shaggydog | Behind them | Shaggydog (black now) let her near |
+| Aurael | In the godswood | Bran's leave |
 
 ## Current Situation
 
-**Loop 2. Chapter 009 (untitled) opened at dawn day 187.** Anchor-06 set on her waking (after exch. 0183; GM-only). Exch. 0184: they left Castle Black at dawn (Hobb, Grenn and Dormund at a window; she waved at Thorne on the armoury steps and he went inside; the raven cried 'Snow'); Mole's Town (a mile south: bread to the children and the women; a broken-nosed man in the tavern door looked her over, Ghost stared him down); the empty Gift (she would give Lida a holdfast; she asked if Robb could ask the Queen 'nicely' for Sansa; Jon: 'They cut off my father's head… Send her honey cakes?'; she: 'She was nice to me once'; he rode ahead, then came back). Night 187 in a roofless holdfast: Jon lay down behind her and put his arm over her; she held his hand to her heart; nothing said (roll 48). Day 188 Queenscrown; a summer storm held them at the empty inn days 188–190 (roll 7); she said 'Eddard Stark' aloud over bread for him; night 189 he kissed her and told her 'You're the only thing in the world that was ever mine first'; she: 'I'm not a thing… I'm a person… But yes' (roll 82; no proposal). Days 190–191 south through the melt; she holds his hand; the Gift ends. Morning day 192: the three hundred under Conwy stopped on a rise a mile ahead, coming north. Exch. 0185 (day 192): Conwy (hostile, roll 100) called Jon a deserter-in-waiting and her 'the girl'; Jon showed the Old Bear's seal and told the column the dead come to the gate; Conwy told Jon Robb passed a moon ago with Lady Catelyn at his side, and that an old knight, a maester and a crippled boy carried in a basket hold Winterfell. Aurael marked a grey-hooded man who never looked at her, only at her; Jon looked him over ('Hal, m'lord. Just Hal'; calm, measuring eyes) and told Conwy to watch him. She gave the last bread to the chained men and laid one hand on the coughing man in the third wagon in passing (Lay on Hands: cured); 'He said not to lay hands on them. I only laid one.' Rain days 194–195; 'Am I still? Today?' — 'You're still'; the ford in flood (day 195): Aurael carried Jon and her over in one bound, Jon's first flight, and towed the garron. Day 197 a little after noon: Winterfell below; a horn; the gate opening.
+**Loop 2. Chapter 009 (untitled) opened at dawn day 187.** Anchor-06 set on her waking (after exch. 0183; GM-only). Exch. 0184: they left Castle Black at dawn (Hobb, Grenn and Dormund at a window; she waved at Thorne on the armoury steps and he went inside; the raven cried 'Snow'); Mole's Town (a mile south: bread to the children and the women; a broken-nosed man in the tavern door looked her over, Ghost stared him down); the empty Gift (she would give Lida a holdfast; she asked if Robb could ask the Queen 'nicely' for Sansa; Jon: 'They cut off my father's head… Send her honey cakes?'; she: 'She was nice to me once'; he rode ahead, then came back). Night 187 in a roofless holdfast: Jon lay down behind her and put his arm over her; she held his hand to her heart; nothing said (roll 48). Day 188 Queenscrown; a summer storm held them at the empty inn days 188–190 (roll 7); she said 'Eddard Stark' aloud over bread for him; night 189 he kissed her and told her 'You're the only thing in the world that was ever mine first'; she: 'I'm not a thing… I'm a person… But yes' (roll 82; no proposal). Days 190–191 south through the melt; she holds his hand; the Gift ends. Morning day 192: the three hundred under Conwy stopped on a rise a mile ahead, coming north. Exch. 0185 (day 192): Conwy (hostile, roll 100) called Jon a deserter-in-waiting and her 'the girl'; Jon showed the Old Bear's seal and told the column the dead come to the gate; Conwy told Jon Robb passed a moon ago with Lady Catelyn at his side, and that an old knight, a maester and a crippled boy carried in a basket hold Winterfell. Aurael marked a grey-hooded man who never looked at her, only at her; Jon looked him over ('Hal, m'lord. Just Hal'; calm, measuring eyes) and told Conwy to watch him. She gave the last bread to the chained men and laid one hand on the coughing man in the third wagon in passing (Lay on Hands: cured); 'He said not to lay hands on them. I only laid one.' Rain days 194–195; 'Am I still? Today?' — 'You're still'; the ford in flood (day 195): Aurael carried Jon and her over in one bound, Jon's first flight, and towed the garron. Day 197 a little after noon: Winterfell below; a horn; the gate opening. Exch. 0191 (day 197, as corrected T1/J1/H1–H10): Ser Rodrik met them (his horse reared at Aurael; he held it); Bran in Hodor's basket dreamed Aurael and her at a black gate; Rickon ('the witch'; 'Everyone goes… I hate all of you'); Luwin limps (Shaggydog, night 171); Aurael to the godswood ('It's allowed. I'm the lord'). Luwin's turret: Robb's letter from the Twins (raven about day 191): courtesies only, Walder's offers declined by Lady Catelyn, Walder took it ill; Robb: 'send him on to me at Riverrun, and the lady with him if she'll come. I would have my brother with me'; Rodrik will find horses; twenty days to the Twins, four or five more to Riverrun; Sansa in the queen's keeping, no word of Arya; Jon told them of the thirteen dead, Mance's host, the crossings, the letters; Bran: the crypt dream, 'There must always be a Stark in Winterfell… So it's me'. She met Osha in Gage's kitchen (Mance's carving; 'one of the Others talked to me'; Osha: go south, over the sea; she: 'I'm coming back… I promised'). Supper: Bran's crow ('She is a knot. In the river'); she sang for Old Nan. Night: the crypts; Lyanna ('But she looks like *you*'); Lord Eddard's empty niche; Rickon asleep there with Shaggydog; Jon to the stone ('It's Aviel. You know her. She saved Bran'); she sang; he kissed her temple at the stair foot. They mean to ride south the day after tomorrow (dawn day 199).
 
 **Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
@@ -78,11 +79,11 @@
 
 > `world/rules.md` → Pace and accuracy: count only exchanges whose GM response is story narration; update before each narration; the footer quotes it.
 
-- **Chapter 009:** 3 — 0184 (turn 1), 0185 (turn 2), 0191 (turn 3). The next story narration is **turn 4**. Target about 8–12.
+- **Chapter 009:** 4 — 0184 (turn 1), 0185 (turn 2), 0191 (turn 3), 0196 (turn 4). The next story narration is **turn 5**. Target about 8–12.
 
 ## Pending Player Decision
 
-**Now:** day 197, a little after noon: riding down to Winterfell's gate. Winterfell is a stop on the road to Robb (player, OOC after 0185): a short stay, then south.
+**Now:** night of day 197 at Winterfell, up from the crypts. Day 198 at Winterfell, then south at dawn day 199 (Winterfell is a stop; player, OOC 0186).
 
 ## Continuity Sheet (read before every turn)
 

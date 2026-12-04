@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0194, 2026-12-04T16:14:12Z
+- **Last checkpoint:** Exchange 0195, 2026-12-04T16:17:41Z
 - **Gaps:** none
 
 ---
@@ -1631,6 +1631,30 @@ Chapter 009 is still at turn 3. Next is the morning of day 198 at Winterfell, wi
 <!-- /exchange 0194 -->
 
 <!-- session resumed at 2026-12-04T16:12:16Z | marker-id: resume:8b590236-eac4-4190-bbb2-9ed6a477b4ac | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0195
+<!-- exchange: 195 | id: f08c3ef1-a40e-4959-9bae-48d09d22f4e9 | kind: ooc | label: captured | sha256: 4be4d9f59dad599e76a9ebc54a98f18017d1f566f7afafbf004d6fe2331232c4 | time: 2026-12-04T16:14:22Z -->
+
+**Player:**
+
+> ((Add a rule - when there ia ssxual encounter. Narrate as much as possible and then stop. I would either steer from there or take it to a different platform to then come back and provide you with the text))
+
+**GM:**
+
+((OOC))
+
+Done. You approved the change at the permission prompt; it's committed and pushed. The rule is in `world/rules.md` → Content Boundaries:
+
+> **Sexual encounters: narrate, then stop.** When a sexual encounter happens in play, I narrate as much of it as the sexual-content limit allows, in literary language and in full sensual detail. I end the turn at the point where going further would cross that limit. I won't fade to black, skip past it, summarise the rest or jump to afterward. From that point, you either steer, and I continue within the same limit, or you bring back text you wrote elsewhere.
+
+**How it fits with the existing rules:**
+- **Text you bring back** falls under the existing rule for text you write elsewhere. It's saved word for word as your input. If you adopt it, it becomes part of the story. I won't continue, expand, rewrite or summarise it in explicit terms. My records describe it only in plain terms, and I pick the story up from where your text ends.
+- **The stop counts as a narrative turn** and ends with the usual footer.
+- **A new session will follow it without this conversation.** The rules file is read at the start of every session, and the romance line in the Continuity Sheet now points to the rule.
+
+Chapter 009 is still at turn 3. Next is the morning of day 198 at Winterfell. Say when.
+
+<!-- /exchange 0195 -->
 
 ---
 
