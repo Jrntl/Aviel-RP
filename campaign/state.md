@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0193, 2026-12-04T16:03:57Z
-**Last saved exchange:** 193
+**Last checkpoint:** Exchange 0194, 2026-12-04T16:14:12Z
+**Last saved exchange:** 194
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -106,7 +106,7 @@
 
 **Who knew her.** Lord Eddard knew her well (days 1–40: the deserter, the pups, the cooking; 'You saved my son's life. Twice'; his letter to Jon, day 88: '*Benjen writes of the girl also. I would not have either of you hurt*'). Robb, Bran, Rickon ('the witch'), Rodrik, Luwin, Gage, Hodor, Old Nan knew her from days 1–40; Osha met her day 197.
 
-**Romance (standing).** Jon makes the moves; she does not start things in ordinary moments ('leave it to Jon', 0184). Jon's promise to himself: never to father a bastard (0184); it covers only that (player, 0194). His kisses: day 36 kitchen step (first), 55 the gate, 189 Queenscrown, 194 under the pines in the rain, 197 her temple at the crypt stair.
+**Romance (standing).** Jon makes the moves; she does not start things in ordinary moments ('leave it to Jon', 0184). Jon's promise to himself: never to father a bastard (0184); it covers only that (player, 0194). His kisses: day 36 kitchen step (first), 55 the gate, 189 Queenscrown, 194 under the pines in the rain, 197 her temple at the crypt stair. **A sexual encounter:** narrate as much as the literary limit allows, then stop the turn there; the player steers or brings text (`world/rules.md` → Content Boundaries, OOC 0195).
 
 **The war (as ruled).** Robb crossed at the Twins about day 189 with **courtesies only** (Olyvar squires; two Frey grandsons to be fostered at Winterfell; the Frey levies march); Walder offered marriages for Robb and Arya and Lady Catelyn declined both; Walder took it as a slight. **No marriage pact.** Robb wrote: 'send him on to me at Riverrun'. Shaggydog was born grey and is black now.
 

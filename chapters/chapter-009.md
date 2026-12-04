@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0193, 2026-12-04T16:03:57Z
+- **Last checkpoint:** Exchange 0194, 2026-12-04T16:14:12Z
 - **Gaps:** none
 
 ---
@@ -1589,6 +1589,48 @@ The chapter is at turn 3 of about 8–12, on the night of day 197. Next is day 1
 <!-- /exchange 0193 -->
 
 <!-- session resumed at 2026-12-04T16:02:45Z | marker-id: resume:f00d4937-2757-423b-9238-72f02a2c0143 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0194
+<!-- exchange: 194 | id: 1badccca-2a7b-4f26-8f26-8e7990b052bb | kind: ooc | label: captured | sha256: 5f4f7363f3fa8cc7373020591d00c823b74a61e099754424dde23e7d2952376b | time: 2026-12-04T16:04:16Z -->
+
+**Player:**
+
+> ((Nothing pointing at Jon's parentage was found then?
+>
+> -----
+>
+> On a different note. Jon vowed not to father a bastard. Which mean anything but penetration. He has not thought of this yet. Aviel wouldn't either. But at some point Jon will realize that they can do way more than just kissing))
+
+**GM:**
+
+((OOC))
+
+**1. Jon's parentage: no, nothing was found in the crypts, and nothing could have been.** The table's policy is to follow the strongest book evidence. The books put no letter, object or proof in Lyanna's tomb or anywhere in the crypts. The "proof in the crypts" ideas are theories without textual support, so in this campaign the crypts hold the stone kings, the iron swords and the tombs, nothing more.
+
+What the turn did give you is one small pointer, in her literal way. At Lyanna's statue she said, "She looks like you." Jon answered that all Starks have that face; Arya has it. She said, "But she looks like *you*." She doesn't read subtext, so she won't build a theory on it; she just says what she sees. Jon set it aside.
+
+Later, things that could point to his parentage in play include:
+- people who know pieces of it (in the books, very few, and none near Winterfell);
+- anything Lord Eddard said or kept;
+- Bran's dreams (in the books he comes to see the past through the weirwoods);
+- what other people notice, as she did.
+
+None of this is scheduled. It comes up only when someone looks or speaks, and the answer stays GM-only until play reveals it.
+
+**2. Jon's promise: recorded as a standing steer.** His promise is on-page in chapter 009 (exchange 0184): "he would never father a bastard." As you say, that rules out only one thing. Neither of them has thought past kissing yet, and at some point Jon will realize there's a great deal more they can do. Here's how I'll play it:
+- **The realization is a given; the timing is Jon's.** It comes from his character, at a moment that fits: privacy, nearness, a night on the road.
+- **What he does about it is a fork, rolled openly**, like his other moves.
+- **She doesn't start it.** She's too naive and shy, and it wouldn't occur to her. She answers true to herself.
+- **His other brakes still count:** honour, his promise to Mormont, Aemon's "Love is the bane of honour", grief (he has just stood at his father's empty tomb), and how little privacy there is in a castle or a camp. This replaces my earlier estimate (OOC 0183) that anything beyond kisses before marriage was unlikely.
+- **The content rule is unchanged** (`world/rules.md`). Sexual content is written in literary rather than graphic language. Everything short of that, such as kisses, touch, breath and taste, is written in full sensual detail.
+
+The steer is in `campaign/state.md` and Jon's record, and a short romance line is now in the Continuity Sheet: who makes the moves, his promise, and the dates of his kisses. All of it is committed and pushed.
+
+Chapter 009 is still at turn 3. Next is the morning of day 198 at Winterfell, with one more night there before they ride south. Say when.
+
+<!-- /exchange 0194 -->
+
+<!-- session resumed at 2026-12-04T16:12:16Z | marker-id: resume:8b590236-eac4-4190-bbb2-9ed6a477b4ac | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
