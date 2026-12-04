@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** at the Wall fifteen years, and has known Maester Aemon as long; came north after the sack of King's Landing, when he knelt to the usurper. A knight of the Seven before he was a crow; still says a prayer to the Warrior from habit (ch. 005, exch. 0094, 0100, as corrected C9). Taught his letters by the septon at his father's keep; writes a knight's hand; wrote no letter in fifteen years until night 120; styles himself 'Ser Alliser Thorne, once of the King's household'. Keeps a cell in the armoury tower (ch. 007, exch. 0148)
 
 ## Appearance
@@ -14,8 +14,8 @@ Lean, hard, sour (canon)
 
 ## Motivations
 
-- **Current agenda:** Morrec is dead and his scheme with him; Jon held under the whip and stays; he writes south to a man at court of the wildlings and the woman who speaks the Others' tongue; patient for the three hundred.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Jon gone south and the girl with him: his letter south is in Slynt's hands; patient for the three hundred and the men among them he can use; turns his contempt on the free folk hostages and the Nightfort door. His hands shake in the mornings (she has seen it; GM: cause unsettled).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -54,5 +54,12 @@ Lean, hard, sour (canon)
 | Knows | Day 120 noon: heard Benjen tell Jon that Jon goes to the Nightfort party as steward for a moon ('She asked to go. He said yes…'). He went into the armoury and shut the door; his men beat Jon in the yard that afternoon | Ch. 007, exch. 0148 | 2 |
 | Believes | The King is 'besotted with the cook… it was in his letters, Clydas said; the whole castle knew' (hall gossip that pins it on Clydas, adopted A3) | Ch. 007, exch. 0148 (A3) | 2 |
 | Knows (GM-only) | Night 120: wrote south by candle in his cell in the armoury tower, in a knight's hand, plain wax, no device, signed 'Ser Alliser Thorne, once of the King's household', to the one man in King's Landing 'who would understand' (GM: Janos Slynt). The letter: the Lord Commander 'means to open the Wall to the wildlings. He has said so before witnesses, at the urging of a woman who came out of the wolfswood this summer with no name, no house and no past, who speaks the tongue of the Others and answers them in it, and whom the Others let walk away alive'; she has the King's ear, the Hand's protection and the Lord Commander's; she is drawing the free folk south 'a score at a time, through a gate that has been shut two hundred years'; 'I do not say what she is.' It goes not by raven but with a Mole's Town carter who owes him a favour and cannot read, on the next supply wagon; a moon or two to King's Landing | Ch. 007, exch. 0148 (as corrected, C14–C40: 'this summer'; channel A7) | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Night 127, on the walk at the far end by the stair (he came up at the first horn with his sword drawn and did not draw his bow): thirteen dead burned 'by the girl's method, from the girl's cauldrons, on the girl's word', no brother hurt; a young builder put his hand on his heart to her | Ch. 008, exch. 0157 (night 127), saw it | 2 |
+| Believes | He has lost the yard: understood on night 127 (perhaps since the golden creature came, when his own hands shook in the armoury door; perhaps since Jon took twenty lashes without a sound). His letter south had gone a week before (N11) | Ch. 008, exch. 0157 (his own thought) | 2 |
+| Knows | Days 155–158: King Robert dead; Jon's father taken for treason (the ravens; castle talk). Day 158: he looked at Jon across the yard a long time, said nothing, and went into the armoury | Ch. 008, exch. 0163 | 2 |
+| Knows | By day 168: Jon came back from the Nightfort and told the Old Bear he will not kneel (the whole castle heard by the second evening); he watches Jon and the seven in the yard from the armoury door and says nothing | Ch. 008, exch. 0165 | 2 |
+| Knows | Day 174: Ned executed after a public confession. His taunt from the high table in the common hall: 'I hear they've shortened Lord Stark by a head at last… A traitor and a liar', and whose blood Lord Snow's pride came from. Jon's answer before the hall: 'He was a better man than anyone in this hall, ser. You least of all' | Ch. 008, exch. 0165 (day 174) | 2 |
+| Knows | Dusk day 186: she goes south with Jon in the morning (castle-wide); she said goodbye to everyone but him | Ch. 008, exch. 0176 (day 186) | 2 |
 
-- **Does not know:** that Hake heard the step on night 93; Mormont's private reasons for sending Jon to the Nightfort
+- **Does not know:** that Hake heard the step on night 93; Mormont's private reasons for sending Jon to the Nightfort; (ch. 008) that she has seen his hands shake in the yard in the mornings, and said goodbye to him to Jon instead ('I hope your hands stop shaking', night 186)

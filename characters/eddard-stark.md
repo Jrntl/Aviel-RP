@@ -4,10 +4,10 @@
 - **House / affiliation:** House Stark
 - **Canon or original:** Canon
 - **Age:** 35 (book canon)
-- **Status:** Alive
-- **Current location:** King's Landing (the Red Keep), Hand of the King
+- **Status:** Dead (beheaded on the steps of the Great Sept of Baelor, day 171, by Ser Ilyn Payne with Ice, at King Joffrey's command)
+- **Current location:** — (died in King's Landing; held in the black cells from day 154)
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 007 (on-page in the Small Hall, exch. 0135)
+- **Last appeared:** Chapter 008 (POV, exch. 0159, 0162, 0165)
 - **Campaign facts:** Benjen's family tale, second-hand and unconfirmed (Ned never spoke of it; Robert only laughed when Benjen asked): at the Eyrie, when Ned was fifteen, he struck a Vale squire who said something of Lyanna; Jon Arryn's master-at-arms gave him twenty lashes and made him beg the squire's pardon; he would not, and took twenty more the next day. Campaign invention, not book canon; recorded like Gared's account (ch. 007, exch. 0134, adopted A2)
 
 ## Appearance
@@ -74,8 +74,19 @@ House Stark (and per book canon).
 | Knows | From Benjen's raven (sent about day 78; adopted, A6): Jon is well, has friends, and 'stood between a frightened boy and a beating'; Benjen 'writes of the girl also'. Ned wrote to Jon (it reached him day 88): proud of him; Arya asks after him every day and has a teacher, 'a Braavosi, a dancing master of sorts'; Sansa is well; 'Remember what you mean to swear, and remember that the swearing is yours to do, no one else's. Whatever you choose, you are my son' | Ch. 006, exch. 0124 (A6) | 2 |
 | Knows | About day 92, the Small Hall: Robert read her answer aloud (she stays; the hundred anyway; honey cakes every Midwinter, with extra cinnamon); Ned smiled slightly and said nothing | Ch. 007, exch. 0135 | 2 |
 | Knows | Has found a Watch man to march the three hundred north (per Robert's letter) | Ch. 007, exch. 0137 | 2 |
+| Knows | Day 100, the Small Hall: Tyrion gave Robert her letter at supper ('THERE ARE ONLY THREE FOR EVERY MILE. I COUNTED… A THOUSAND IF YOU CAN. I HOPE YOUR KNEE IS BETTER. FROM AVIEL. THE ONE WITH THE CAKES'); Robert laughed until he wept: 'She remembered my knee… The last person who asked after my knee was Lyanna.' He looked at his plate; Cersei smiled | Ch. 008, exch. 0159 (day 100) | 2 |
+| Knows | About day 128, the council: Mormont's letter: a wildling king with thirty thousand in the Frostfangs; wildling children and women to come 'a score at a time through the Nightfort at each new moon' under hostage terms, at the girl's asking ('The cook asked me nicely… and I find I have no good argument against her'); Robert: 'Wildling brats for honey cakes… Let him'; Renly laughed; Pycelle murmured of the old law and the Wall. He read it four times; remembered she had written *three for every mile* | Ch. 008, exch. 0159 (as corrected, S5, N13) | 2 |
+| Knows | About day 128: wrote to Robb: 'Do not oppose the Lord Commander. Not yet. Let the children through. Watch the Gift. Write to me of everything' | Ch. 008, exch. 0159 | 2 |
+| Knows | Coming to know it (S4), before day 150: Jon Arryn's book of lineages (black hair through the generations of Baratheons); with Littlefinger, an armourer's apprentice in the street of steel and a babe at the breast at Chataya's, both with Robert's black hair; 'The seed is strong'; Littlefinger: 'Trust no one in this city, my lord. Not me.' Then Winterfell: Sarro's confession in the cells under the First Keep (the maid in grey silk with a lion on her breast, fifty dragons) and the maid hanged before morning: the Queen's work | Ch. 008, exch. 0159, 0162 (as corrected, S4, N12, N42) | 2 |
+| Knows | Day 150, dusk, the godswood under the great oak (S1): told Cersei all he knew, Winterfell included; she: 'You'll never prove it'; 'It was there for the taking, when Jaime killed Aerys. Jaime told me so' (S2); 'When you play the game of thrones, Lord Stark, you win or you die. There is no middle ground.' He gave her until the King returned from his hunt to be gone with her children, 'and not to Casterly Rock' (S3) | Ch. 008, exch. 0159 (as corrected, S1–S3) | 2 |
+| Believes | The girl is safe, a thousand leagues away behind the Wall, the Old Bear and his bastard son (false: the Queen's knife marches north; GM-only, see Cersei) | Ch. 008, exch. 0159 | 2 |
+| Knows | Night 152, the boar feast: Robert killed the boar himself; he toasted the girl ('And to the girl at the Wall! The one with the cakes!… Tell her the knee held, Ned. Write and tell her'); Ned lifted his cup a little; Lancel kept filling Robert's cup. Dawn 153: Robert dead in his bed, hands loose on the coverlet; the empty cup by the bed with a dark ring in the bottom; Pycelle: 'His heart… Drink and surfeit'; Cersei dry-eyed in the doorway with Joffrey; no will, no regency | Ch. 008, exch. 0162 (as corrected, N42) | 2 |
+| Knows | Day 153: refused Renly's hundred swords to seize the children (by nightfall Renly was gone south with Ser Loras and fifty men); wrote to Stannis ('The throne is yours by right. Come with all the strength you can'); near midnight went to Janos Slynt with his own seal and promised him a lordship and lands when Stannis came; Slynt said yes. He did not go to Littlefinger | Ch. 008, exch. 0162 | 2 |
+| Knows | Day 154, the throne room: declared Joffrey, Myrcella and Tommen bastards born of incest and Stannis the heir; Cersei: 'Ser Barristan. Seize this man. He is a traitor'; Barristan did not move; Slynt: 'Now'; the gold cloaks speared his men from behind (Varly, Cayn, Tomard, all twenty); Ser Jaime killed Jory at the foot of the Iron Throne; Littlefinger's dagger at his throat: 'You were quite right not to trust me, my lord… You ought to have extended Janos the same courtesy.' Taken unhurt to the black cells | Ch. 008, exch. 0162 | 2 |
+| Knows | Day 168, the black cells: Varys, dressed as a turnkey: 'Confess your treason, and bend the knee to the boy, and the Queen will let you take the black… Sansa will live. Do it for her.' He said yes, for Sansa | Ch. 008, exch. 0165 | 2 |
+| Knows | Day 171, the steps of the Great Sept of Baelor: confessed his treason before the city; saw Arya clinging to the statue of Baelor with Needle, and Yoren below; cried 'Baelor!' and saw Yoren turn and push toward the statue; Joffrey: 'My mother wishes me to let Lord Eddard take the black. My lady Sansa has begged mercy for her father. But they have the soft hearts of women'; heard Sansa screaming; Ser Ilyn Payne beheaded him with Ice. His last thoughts were of Jon | Ch. 008, exch. 0165 (day 171) | 2 |
 
-- **Does not know:** anything of Return by Death, her guide, the old gods' binding; Aemon's sight (kept out of every letter); her own letter to the King (still with Tyrion, due in King's Landing about day 100)
+- **Does not know** (at his death, day 171): anything of Return by Death, her guide, the old gods' binding; Aemon's sight (kept out of every letter); Haggo the Weasel or any knife sent north among the three hundred; that Jon never said his vows; the ki-rin
 
 ## Relationship to the PC
 
@@ -91,3 +102,4 @@ Per book canon.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 001 | Received her in the solar; gave her his word and protection; went to the godswood; the leaves moved with no wind | exch. 0004 |
+| 008 | Learned the truth of the Queen's children and confronted her (day 150); Robert died (night 152–153); betrayed in the throne room by Slynt and Littlefinger and imprisoned (day 154); confessed for Sansa's sake and was beheaded on the steps of Baelor's Sept (day 171) | exch. 0159, 0162, 0165 |

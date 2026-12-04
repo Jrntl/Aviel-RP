@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** keeps an axe by his bed; a man stands on his door at night (ch. 005, exch. 0099). A map of the Wall's castles hangs on his solar wall, most of them marked with a black cross (ch. 006, exch. 0119). Lord Commander eleven years (ch. 003, exch. 0059; ch. 007 as corrected, C1). Married once, long ago, to a woman he did not love much and who did not love him at all (campaign invention, ch. 007, exch. 0140). His son (Jorah, canon) gave everything for a woman who wanted silk (Lynesse, canon), 'his name, his lands, his honour'; it made a slaver of him and an exile (told her only as 'a son', night 89; ch. 007, exch. 0132 as corrected, C14–C40). Learned the word 'hostages' from his father on Bear Island (ch. 007, exch. 0146)
 
 ## Appearance
@@ -14,8 +14,8 @@ Big, old, bald, bearded; a talking raven on his shoulder (canon)
 
 ## Motivations
 
-- **Current agenda:** The Nightfort crossings at the new moon (a score at a time, chiefs' children as hostages); letters to the Hand, the Warden and the northern lords; three hundred men from King's Landing to split among the castles; watch Thorne; judge Jon fit for his vows in time.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Without his envoy: keeps the crossings and the seven hostages; awaits the three hundred from King's Landing to split among the castles; sent a raven ahead to Winterfell for Robb that his envoy comes (roll 55, GM); watches Thorne; readies the Wall against the dead (the cauldrons).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -65,6 +65,19 @@ Big, old, bald, bearded; a talking raven on his shoulder (canon)
 | Suspects | Thorne can swear on his knighthood that he never spoke a word to Morrec that could be carried. It will be true, and every man will know what it is worth. Mormont did not send for him | Ch. 007, exch. 0146 | 2 |
 | Knows | Day 119: saw Thorne in the yard when the news of Morrec went round, still, hands behind his back, and every man looking at him sidelong and then away | Ch. 007, exch. 0148 | 2 |
 | Knows | Day 120 morning: she asked to go to the Nightfort; yes. Benjen leads (twenty rangers, Othell's builders to see the old gate sound, stewards for the stores), leaving a week before the new moon. She is to feed them and 'Tell them the crows won't eat them'; the free folk 'know her name now, and Mance's token, and will trust nobody else' to tell them they're safe. Jon goes as Benjen's steward (tallies, stores, counting the children in, an axe; not north of the gate); then back to Thorne's yard, and to the grove when Mormont judges him fit | Ch. 007, exch. 0148 (as corrected, C13) | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Day 122: Aurael: 'I am what she called. I keep her. I will harm no one… who does not try to harm her… I will not go in your hall'. Day 123: she proposed Aurael carry word to Mance; he wrote the terms himself (the Nightfort, the new moon, a score at a time, no fighting men, a child from every chief's hearth; 'I'll hang you from the top of the Wall') under his seal; she tied them and Mance's token to Aurael's horn with blue cloth from her kerchief; Aurael flew north | Ch. 008, exch. 0155 | 2 |
+| Knows | Night 123: Mance's answer by Aurael: yes; seven chiefs, seven children, a score at the new moon (sent her up the Wall with Jon to wait for it: 'Snow. Take her up') | Ch. 008, exch. 0156 (likely reported to him that night) | 2 |
+| Knows | Night 127: thirteen dead at the north gate burned with oil from the two iron cauldrons he had Othell's builders hang on the winch arms over the gate (and laughed at himself for), and fire arrows; no brother hurt | Ch. 008, exch. 0157 (his own command) | 2 |
+| Knows | About day 128: his letter to the King's council: a wildling king and thirty thousand gathering in the Frostfangs; children and women 'a score at a time through the Nightfort at each new moon' (S5) under hostage terms, at the girl's asking: 'The cook asked me nicely, and I find I have no good argument against her' | Ch. 008, exch. 0159 (his own letter) | 2 |
+| Knows | Night 142: gave Jon the tablet and stylus to count every crosser ('If I'm to be hanged by the Lords of the North for this, I'll be hanged with a tally in my hand'); ordered the Nightfort held through the winter by Benjen with ten rangers and the builders, the door opened from inside at each new moon; the free folk in the old halls on the Gift, by Robb's leave; the chiefs' children to Castle Black in his own keeping | Ch. 008, exch. 0158, 0163 | 2 |
+| Knows | Day 155: a raven from King's Landing: King Robert dead in his bed after a feast, 'his heart'; Joffrey king. Sent Bulwer west to Benjen | Ch. 008, exch. 0163 (Bulwer's report) | 2 |
+| Knows | Day 157: Jon back with the seven hostages and the tally of twenty-two; the council's raven (Ned taken for treason; his household men put to the sword; the black cells) | Ch. 008, exch. 0163 | 2 |
+| Knows | Day 159: Robb wrote to him, wanting no men from the Wall ('the Wall has its own war'): 'He's right.' Told Jon he is not sworn and will not be chained, 'not with Eddard Stark's son'; let Jon carry Robb's letter and the council's to Benjen, on Jon's oath to come back and say to his face what he means to do | Ch. 008, exch. 0163 (day 159) | 2 |
+| Knows | Day 167: Jon stays, unsworn (the dead; Robb's numbers; 'a girl at the Nightfort who'd follow you into the Seven Hells'); his terms: not pressed to the grove while his father is in a cell (he and the maester agree), but 'Before the year's out you'll stand in front of me and tell me what you are'; Jon to take the new-moon wagons back in eight days (N24), with Dywen's grandson; 'And come *back*, Snow. I want my steward' (N41) | Ch. 008, exch. 0165 (day 167) | 2 |
+| Knows | Day 174: the raven of Ned's execution on day 171, after a public confession; told Jon himself in the yard. Jon: somebody made him say it; Mormont: 'Aye… I'd think so too'. Thorne's taunt in the hall and Jon's answer (castle talk; he was in the yard) | Ch. 008, exch. 0165 (day 174) | 2 |
+| Knows | Day 175: Jon goes south to Robb, for his brother, his sisters, his father and 'for vengeance too', and swore to come back. Made him the Watch's envoy to Robb Stark with three letters (the dead walk; three men to the mile, men and food wanted; the free folk in the Gift at the Nightfort by Robb's leave, in writing under his seal, 'so the Karstarks can stop shouting'); 'She'll go with you… bring her back with you when you come' | Ch. 008, exch. 0172 (day 175) | 2 |
+| Knows | Dusk day 186: she and Jon go south at dawn on day 187. His farewell in the solar: 'Bring him back, girl'; to Jon: 'You'll put them in your brother's hand. And then you'll come and stand in front of me.' The second crossing (sixteen; thirty-eight in all), the watcher's words and Mance's yes (likely, from Jon) | Ch. 008, exch. 0176 (day 186) | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 

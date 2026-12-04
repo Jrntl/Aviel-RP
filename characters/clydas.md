@@ -4,7 +4,7 @@
 - **Canon or original:** Canon
 - **Status:** Alive
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** Maester Aemon's steward for about twenty years ('the first time in twenty years', ch. 005, exch. 0099; Aemon's 'lying to me about the dusting for twenty years' was said to her, not in Clydas's hearing). Mormont calls him 'a clam'. Labels the jars, pots and twists in the maester's storeroom in his small neat hand (ch. 006, exch. 0124). Holds the only key to the storeroom, locked since day 89 (ch. 007, exch. 0129). Hall gossip pins the talk of the King's letters on him ('it was in his letters, Clydas said'; ch. 007, A3); Mormont still holds that nothing stays inside a tower at Castle Black, 'Clydas or no Clydas' (C3). He told Sam of Mormont's council on the three hundred, and Thorne's council words of night 89 reached Grenn through him and Sam (ch. 007, exch. 0138; A6)
 
 ## Motivations
@@ -39,6 +39,10 @@
 | Knows | Days 96–105: the great snow; Mormont's council: the three hundred to be split at the gate (fifty to the Shadow Tower, fifty to Eastwatch, the rest to reopen Greyguard, Stonedoor and the Deep Lake), only men Noye and Benjen pick to stay at Castle Black, none near the kitchens or the maester's stair. He poured the wine at the council, and told Sam of it | Ch. 007, exch. 0138 | 2 |
 | Knows | Morning day 106, Mormont's solar: he will not send her to Mance's camp; parley at the Fist of the First Men, four days north-west (an old ringfort on a hill, trees cleared, high ground), Benjen and twelve of his best (Hake, Othor, Jafer and the ridge men) to hold it; Mance may come up with no more than twelve, all in sight; she will talk to him 'properly'; five days to make ready (leave about day 111); Gerta goes back through the gate at noon with the answer; if snow closes the forest they winter at the Fist. Free folk gathering in the Frostfangs: tens of thousands, uncounted; how many, no ranger could say (the villages empty from the Milkwater to the Frostfangs, the tracks all going west). Jon asked to go; refused | Ch. 007, exch. 0140 (as corrected, C14–C40: 'thirty thousand' first came from Mance at the Fist) | 2 |
 | Knows | Day 119: the ranging back at Castle Black. Morrec had deserted north over the Wall by rope on night 113 with Brannet and the sweetsleep, and was found risen on the track and burned. He was present when Mormont told Sam, before him and the maester, that Sam was right in every word ('I should have told sooner, my lord. I was afraid'). He was not present at her plea or Mormont's terms (she was alone with Mormont); he learns the Nightfort plan from the orders (day 120) | Ch. 007, exch. 0146 (trimmed) | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Night 127: thirteen dead burned at the north gate from the cauldrons, no brother hurt | Ch. 008, exch. 0157 (castle-wide) | 2 |
+| Knows (likely; the rookery) | The ravens: day 155, King Robert dead; day 159, Robb Stark's letters; day 174, Lord Eddard executed | Ch. 008, exch. 0163, 0165 | 2 |
+| Knows | Night 157: brought the council's raven up from the rookery to the maester while Sam read to him (Lord Eddard taken for treason; his household men put to the sword; held in the black cells) | Ch. 008, exch. 0163 | 2 |
 
 - **Does not know:** Thorne's letter south (night 120)
 

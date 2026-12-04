@@ -4,8 +4,9 @@
 - **Canon or original:** Canon
 - **Age:** about 24–25 (book canon)
 - **Status:** Alive
-- **Current location:** the kingsroad south with Yoren (left Castle Black day 58, with her letter and Mormont's plea); reaches Winterfell about day 71
+- **Current location:** King's Landing (from day 100)
 - **First appeared:** Chapter 002
+- **Last appeared:** Chapter 008
 
 ## Appearance
 
@@ -21,8 +22,8 @@ Wry, self-mocking, quick.
 
 ## Motivations
 
-- **Current agenda:** Protect her secret; misdirected Cersei to Theon; means to seek out Jon Snow; visit the Wall.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** (day 186, GM) In King's Landing (unlike canon); saw Ned beheaded; told Cersei to her face she poisoned Robert; waits on his father's word (canon: Tywin will name him acting Hand).
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -45,6 +46,15 @@ Wry, self-mocking, quick.
 | Knows | Arrival at Castle Black (day 53); at Mormont's supper argued she must not go south (Cersei); promised to put her letter 'in the King's own hand' | Ch. 003, exch. 0058, 0064 | 1 |
 | Knows | (C-adopt) she told him her age on the road | Ch. 003, off-page | 1 |
 | Knows | Days 40–53, by a fire on the road north (off-page; adopted, ch. 006 A2): told her and Jon 'my sister is not kind' (her memory adds 'Whatever she seemed') | Ch. 006, exch. 0123, 0124 (recalled; as corrected, C20) | 1\* |
+| Knows | Days 58–100: carried her letter six weeks down the kingsroad with Yoren; at Winterfell (two nights, about day 71) drew a saddle with a high back and leg straps for Bran, who asked whether Aviel was well | Ch. 008, exch. 0159 | 2 |
+| Knows | Day 100, the Small Hall: gave Robert her letter at supper; Robert laughed until he wept ('She remembered my knee… The last person who asked after my knee was Lyanna'); Cersei smiled the smile she had worn at every misfortune of his since they were children (S9) | Ch. 008, exch. 0159 (as corrected, S9) | 2 |
+| Believes | His sister still wants the girl dead, and there is nothing he can do about it from King's Landing (true; see Cersei, GM-only) | Ch. 008, exch. 0159 | 2 |
+| Does not know | Haggo the Weasel or any knife among the three hundred; he has not thought of the three hundred at all | Ch. 008, exch. 0159 (as corrected, S8) | 2 |
+| Knows | Night 152: Robert raised a cup to the girl at the boar feast the night he died | Ch. 008, exch. 0162 | 2 |
+| Suspects | Robert was poisoned: dawn 153, with the family at the foot of the bed, he saw the body (hands folded neatly on the coverlet, not how men who die of drink lie) and the cup | Ch. 008, exch. 0162 (as corrected, N42) | 2 |
+| Knows | Day 154: abed with a Lysene girl during the throne room; at noon a shaking serving man told him the Hand tried to take the throne, all his men were killed, Ser Jaime killed the captain of his guard | Ch. 008, exch. 0162 | 2 |
+| Knows | Evening 154, Cersei's solar: told her to keep Ned alive as a hostage against the North and a war Father is not ready for, or let him take the black ('His bastard's there already'); 'Joffrey is spiteful, and green…' (N5); 'You poisoned Robert.' She denied it ('Robert died of his own appetites… Pycelle says so') and said 'Joffrey will decide'. He saw she was happy, as at the King's supper two moons before (N6) | Ch. 008, exch. 0162 (as corrected, N5, N6) | 2 |
+| Knows (likely; public) | Day 171: Ned confessed on the steps of Baelor's Sept and Joffrey had him beheaded | Ch. 008, exch. 0165 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page (adopted off-page) in ch. 006.*
 
@@ -61,3 +71,4 @@ Per book canon.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 002 | Arrived at Winterfell with the court, day 31 | Canon clock |
+| 008 | Gave the King her letter (day 100); suspected Robert was poisoned and said so to Cersei, counselling her to keep Ned alive (day 154) | Her letter; Robert's death |

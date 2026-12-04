@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** Winterfell
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 008
 
 ## Appearance
 
@@ -23,8 +23,8 @@ Per book canon.
 
 ## Motivations
 
-- **Current agenda:** Ordinary life at Winterfell.
-- **Agenda last updated:** Ch 001, day 2
+- **Current agenda:** (day 186, GM) Lord in Winterfell in Robb's name, with Ser Rodrik as castellan and Maester Luwin; Rickon; rides Tyrion's saddle; dreams of a golden light at a black gate.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 
@@ -50,6 +50,10 @@ House Stark (and per book canon).
 | Knows | Woke day 65 at Winterfell; legs dead; remembers nothing of the fall; dreamed of a rose-gold light under him; asks for Jon and 'the lady with the light' | Off-screen, day 65 (told in Robb's letter, ch. 006, exch. 0113) | 2 |
 | Knows | At his asking, Robb wrote to Castle Black for Jon and to thank 'the lady with the light' ('He made me promise to write it') | Ch. 006, exch. 0113 | 2 |
 | Knows (if the raven arrived; sent day 70) | Her letter to him, written with Maester Aemon (begun day 68, copied fair and sent day 70; a page and a half; 'saddle' in her third spelling). Exact text not on-page; per her plan: thanks for his thanks; sorry about his legs; get a good, gentle horse and a saddle with a back and straps, like a man in her city who lost both legs to a cart and rode everywhere after; the snow from the top of the Wall; he should still climb, 'Just differently' | Ch. 006, exch. 0116, 0119 (A7) | 2 |
+| Knows | About day 71: Tyrion Lannister, stopping two nights at Winterfell, drew him a saddle with a high back and straps for his legs; Mikken made it, grumbling; Hodor lifted him into it and he sat Dancer in the yard and cried. He rides every day now | Ch. 008, exch. 0159 | 2 |
+| Knows | Her letter came while Mikken was still at work on the saddle (S7; confirms the row above): a page and a half in big wobbly letters, 'saddle' spelled three ways; the man in the Lower City who lost both legs to a cart and rode everywhere in a saddle with a back and straps, 'Faster than anybody. You should get one'; the snow from the top of the Wall, 'You should still climb. Just differently.' He keeps it under his pillow | Ch. 008, exch. 0159 (as corrected, S7) | 2 |
+| Knows (overheard) | Mormont's letter to Robb: the Greatjon shouting in the solar about wildlings in the Gift; Lord Karstark's grandfather died at wildlings' hands in the Gift; Robb: 'I believe him. My uncle signed it. Let the children through. We'll watch' | Ch. 008, exch. 0159 | 2 |
+| Knows (dream; its meaning unknown to him) | A crow with three eyes in a tree too tall to see the top of, calling his name; the Wall under the stars; at a black gate in a ruined castle on the Wall, a girl with hair like the morning and a horned golden creature at her back, looking into a dark forest where something pale between two pines looked back. The crow: 'She is a knot. In the river… The water goes round and round her, and comes back. I have watched it come back twice. I do not know why' | Ch. 008, exch. 0159 | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
@@ -67,3 +71,4 @@ Per book canon.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 001 | Watched her arrive from an embrasure on the wall-walk above the gate | exch. 0004 |
+| 008 | Rides every day in Tyrion's saddle; her letter under his pillow; dreams of the three-eyed crow and of her at the Nightfort gate | Tyrion's drawing; her letter; the crow |

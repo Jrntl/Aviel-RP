@@ -6,7 +6,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black, the maester's tower below the rookery
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** at the Wall sixty-five years. He came at five-and-thirty with his eyes already going, and saw the Wall once, from the kingsroad, riding north ('a long grey line on the edge of a grey sky… smaller than the songs'); blind from then until night 63. Since blindness he has had what could be read of the vault books read to him. From his chair to his window is eleven steps. Until day 64 he had not come into the common hall at noon in years; he eats in his rooms off a tray (ch. 005, exch. 0094, 0096, 0099, 0100, as corrected C31). Keeps his medicines in the storeroom at the foot of his stair (unlocked until day 89; locked since, Clydas keeping the key: ch. 007, exch. 0129), labelled in Clydas's hand ('Most of them can cure a man. All of them can kill one'). Sweetsleep, by his teaching as she repeats it: 'the most dangerous thing on the shelf'; a pinch helps a man with a bad heart sleep, and three pinches stop his heart altogether; the jar was full on her first morning (ch. 006, exch. 0123, 0124)
 
 ## Appearance
@@ -15,8 +15,8 @@ Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 
 
 ## Motivations
 
-- **Current agenda:** Her Healer lessons; Sam reads to him; counselled Jon ('choose it whole'); keep his sight and her gifts out of letters.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Sees, dimly; Sam reads to him; keeps his sight and her gifts out of every letter; told her 'What is given freely comes back'; fears for Jon gone south unsworn.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -59,6 +59,16 @@ Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 
 | Knows | Days 96–105: the great snow; Mormont's council: the three hundred to be split at the gate (fifty to the Shadow Tower, fifty to Eastwatch, the rest to reopen Greyguard, Stonedoor and the Deep Lake), only men Noye and Benjen pick to stay at Castle Black, none near the kitchens or the maester's stair. He told Sam it is the first time in sixty years that three castles have been opened | Ch. 007, exch. 0138 | 2 |
 | Knows | Morning day 106, Mormont's solar: he will not send her to Mance's camp; parley at the Fist of the First Men, four days north-west (an old ringfort on a hill, trees cleared, high ground), Benjen and twelve of his best (Hake, Othor, Jafer and the ridge men) to hold it; Mance may come up with no more than twelve, all in sight; she will talk to him 'properly'; five days to make ready (leave about day 111); Gerta goes back through the gate at noon with the answer; if snow closes the forest they winter at the Fist. Free folk gathering in the Frostfangs: tens of thousands, uncounted; how many, no ranger could say (the villages empty from the Milkwater to the Frostfangs, the tracks all going west). Jon asked to go; refused | Ch. 007, exch. 0140 (as corrected, C14–C40: 'thirty thousand' first came from Mance at the Fist) | 2 |
 | Knows | Day 119: the ranging back at Castle Black. Morrec had deserted north over the Wall by rope on night 113 with Brannet and the sweetsleep, and was found risen on the track and burned. He was present when Mormont told Sam, before Clydas and him, that Sam was right in every word ('I should have told sooner, my lord. I was afraid'). He was not present at her plea or Mormont's terms (she was alone with Mormont); he learns the Nightfort plan from the orders (day 120) | Ch. 007, exch. 0146 (trimmed) | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Dawn day 123: met Aurael in the yard; no book he knows speaks of such a creature; greeted her in High Valyrian and she answered in purer High Valyrian than his, with a joke; he laughed | Ch. 008, exch. 0155 | 2 |
+| Knows | Night 127: thirteen dead burned at the north gate from the cauldrons, no brother hurt | Ch. 008, exch. 0157 (castle-wide) | 2 |
+| Knows | Day 155: King Robert dead (the raven) | Ch. 008, exch. 0163 (the rookery; castle-wide) | 2 |
+| Knows | Night 157: Clydas brought the council's raven; he read it a hand's breadth from his eyes (Ned taken for treason; his household men put to the sword; the black cells), sent Sam for Jon and read it to him; Jon asked who, and of his sisters ('It says nothing of your sisters'). To Sam: 'Go after him, Samwell… Don't speak to him. Only go' | Ch. 008, exch. 0163 (night 157) | 2 |
+| Knows | Night 158: called Jon up from the foot of the stair; reminded him of what he had told him on day 93 (his father, his brother, the crown given up, sixty-five years at the Wall); told him how he could do nothing when his brother's grandson and his son and the little children were killed; 'Love is the bane of honour'; would not tell him what to do. Jon: 'I'll say them… Before the year's out' (as corrected, N2) | Ch. 008, exch. 0163 (night 158) | 2 |
+| Knows | Day 159: Robb's letter to Jon ('Stay'; no men asked of the Watch); Robb thinks Jon sworn | Ch. 008, exch. 0163 (likely from Mormont or Jon) | 2 |
+| Knows | By day 167: he and Mormont agree Jon is not to be pressed to the grove while his father is in a cell | Ch. 008, exch. 0165 (Mormont: 'The maester and I agree') | 2 |
+| Knows | Day 174: Ned executed on day 171 after a public confession (the raven); Jon sent word by Sam that he would come up that night | Ch. 008, exch. 0165 (day 174) | 2 |
+| Knows | Dusk day 186: she goes south with Jon in the morning. She knelt by his chair; his farewell: 'Go with the gods. All of them. Yours and ours… What is given freely comes back… Thank you for my eyes' | Ch. 008, exch. 0176 (day 186) | 2 |
 
 *Loop 1\*: learned on days 53–54, before the loop-2 anchor (dawn, day 55); first on-page in ch. 005.*
 
@@ -74,3 +84,4 @@ Ancient, frail; chain of many metals (book canon). Blind from 35 until night 63 
 |---|---|---|
 | 003 | Ruled she stays, in his tower; Clydas to the rookery | Her warmth; the old tongue |
 | 005 | **Sees again** (dimly at a distance), after sixty-five years blind; asked Mormont to keep it out of every letter | Her *lesser restoration*, night of day 63–64 (exch. 0099) |
+| 008 | Read Jon the raven of his father's arrest; reminded him who he is and counselled him (as corrected, N2); agreed with Mormont that Jon is not pressed to the grove while his father is in a cell; blessed her on her leaving ('Thank you for my eyes') | exch. 0163, 0165, 0176 |

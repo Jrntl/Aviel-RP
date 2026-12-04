@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** armourer at Storm's End and a soldier before the Wall; lost his arm at the siege of Storm's End in Robert's Rebellion (a glancing axe blow festered and the arm was taken off; he looked down at it on the floor) (book canon; ch. 007, exch. 0129, adopted A1). Laid the thirty strokes on Dunne (day 53, eleven days before day 64). Has 'a moon's worth of arrowheads to make before the snows' and wants a man on his bellows (ch. 005, exch. 0100, as corrected C10)
 
 ## Appearance
@@ -14,8 +14,8 @@ One-armed, broad (canon)
 
 ## Motivations
 
-- **Current agenda:** Kept Rast at his bellows past day 96 (ch. 007, A4); with Benjen, picks which of the three hundred stay at Castle Black; Grenn's reports.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) His forge; with Benjen away, picks which of the three hundred stay at Castle Black; Grenn's reports.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -43,5 +43,10 @@ One-armed, broad (canon)
 | Knows | About day 96: summoned with Benjen, Hake and the maester after the King's second raven (the three hundred) | Ch. 007, exch. 0137 | 2 |
 | Knows | Days 96 onward: kept Rast at his bellows past the end of his moon (adopted, A4) | Ch. 007, exch. 0138 (A4) | 2 |
 | Knows | Days 96–105: the great snow; Mormont's council: the three hundred to be split at the gate (fifty to the Shadow Tower, fifty to Eastwatch, the rest to reopen Greyguard, Stonedoor and the Deep Lake), only men Noye and Benjen pick to stay at Castle Black, none near the kitchens or the maester's stair | Ch. 007, exch. 0138 | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Night 127: thirteen dead burned at the north gate from the cauldrons, no brother hurt | Ch. 008, exch. 0157 (castle-wide) | 2 |
+| Knows | Days 155–174 (the ravens; castle talk): King Robert dead; Lord Eddard taken for treason, then executed after a public confession (raven day 174); Thorne's taunt in the common hall and Jon's answer | Ch. 008, exch. 0163, 0165 | 2 |
+| Knows | By day 174: caught Wat, a free folk hostage, on the Wall top with a borrowed bow trying to shoot a gull, and brought him down by the ear | Ch. 008, exch. 0165 | 2 |
+| Knows | Dusk day 186: she goes south with Jon in the morning; at the forge he put his one big hand on her head and said nothing | Ch. 008, exch. 0176 (day 186) | 2 |
 
 - **Does not know:** Thorne's letter south (night 120)

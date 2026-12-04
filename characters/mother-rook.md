@@ -2,7 +2,7 @@
 
 - **Full name / titles:** Mother Rook, old woman of an old clan; last speaker of the Old Tongue in her band; half blind these twenty winters (the snow took her eyes); keeps the old ways
 - **Canon or original:** Original
-- **Status:** Alive
+- **Status:** Dead (died in the snow on the road west, before about day 123; burned by her band)
 - **Current location:** beyond the Wall, going west toward the Frostfangs
 - **First appeared:** Chapter 005
 - **Last appeared:** Chapter 005

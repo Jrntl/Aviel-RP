@@ -1,9 +1,10 @@
 # Othor
 
 - **Canon or original:** Canon
+- **Age:** about forty (ch. 008, exch. 0176)
 - **Status:** Alive
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** from the Wolfswood (ch. 006, exch. 0107)
 
 ## Personality
@@ -12,8 +13,8 @@ Ranger of the Night's Watch in Benjen's party (canon; in the books dies and rise
 
 ## Motivations
 
-- **Current agenda:** The Nightfort party.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Castle Black; the ranging men.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -44,3 +45,6 @@ Ranger of the Night's Watch in Benjen's party (canon; in the books dies and rise
 | Knows (in part) | Day 115, the Fist (he held the ring wall, two to a gap, while only Benjen sat with her and Mance; he saw the parley and the carving handed over, and heard the words in part or had them told on the ride home): Mance came up with eleven (Gerta, Tormund among them); she knew him as the singer from Winterfell's kitchen yard on the feast day ('The Dornishman's Wife'; she gave him a cake); Mance: three days under Ned's roof at the King's feast. His report: the dead walk everywhere north of the Milkwater, whole clans, 'they… come back, at night, with blue eyes, for their wives'; the free folk burn their dead; thirty thousand and more gathered — every clan, giants, skinchangers; he means to bring them south of the Wall 'through it, over it, under it… I'd rather through a gate'. She told him the ridge, the hollow and the Other's words; Mance: 'Nobody talks to them… They don't talk'; she: 'It would have been rude not to.' She promised: 'I can ask him… the children, at least. And the old ones. And the mothers with babies… I promise I'll ask him. Properly. However many times it takes.' Mance gave her his mother's carving — a small black figure of a woman with a horn at her lips, on a thong: free folk will let her pass and feed her; give word to anyone in furs and say his name. His last request: if the cold talks to her again, 'Ask it what it wants… Nobody's ever asked' | Ch. 007, exch. 0143 (as corrected, slip n) | 2 |
 | Knows | Day 117 noon on the track south of the Fist: four dead in daylight; one dragged Lark down by the throat and arm, another had Garth's leg; she burned Lark's attacker apart with her light; oil and torches took the rest; she healed Lark (throat, broken arm) and Garth (leg). The one she burned was Morrec (broken nose; the pink seam she made); his pouch held an oilcloth twist of sweetsleep. The other in black was too burned to know (presumably Brannet, learned on return, day 119). She: 'I healed him. I thought he couldn't sleep' | Ch. 007, exch. 0146 (as corrected: Brannet not identified on the track) | 2 |
 | Knows | Day 119, back at Castle Black (castle talk; implied): Morrec and Brannet of the door end had gone over the Wall by rope on night 113 with the sweetsleep. So the second dead man in black on the track was probably Brannet | Ch. 007, exch. 0146 | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Night 127: thirteen dead burned at the north gate from the cauldrons, no brother hurt; days 155–174: King Robert dead, Lord Eddard taken for treason and then executed (ravens; castle talk) | Ch. 008, exch. 0157, 0163, 0165 (castle-wide) | 2 |
+| Knows | Dusk day 186: she goes south with Jon in the morning. He knelt in the mud of the yard in front of her; she made him get up and hugged him, and he wept openly | Ch. 008, exch. 0176 (day 186) | 2 |

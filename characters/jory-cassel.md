@@ -4,10 +4,10 @@
 - **House / affiliation:** House Stark
 - **Canon or original:** Canon
 - **Age:** adult (book canon)
-- **Status:** Alive
-- **Current location:** Winterfell
+- **Status:** Dead (killed by Ser Jaime Lannister at the foot of the Iron Throne, day 154)
+- **Current location:** — (died in the throne room of the Red Keep, King's Landing)
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 008 (exch. 0162, 0165)
 
 ## Appearance
 
@@ -70,3 +70,4 @@ House Stark.
 |---------|-----------------|-------|
 | 001 | Counselled caution; set the watch | exch. 0001 |
 | 001 | Advised keeping her sword; escorted her to the tree; saw the raven | exch. 0003 |
+| 008 | Fought clear of the gold cloaks toward the Queen and was killed by Ser Jaime at the foot of the Iron Throne (day 154) | Slynt's betrayal of Lord Eddard |

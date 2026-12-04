@@ -3,15 +3,15 @@
 - **Full name / titles:** Gerta, spearwife from the Milkwater, leader of a fleeing band; two spears; husband killed by the cold that walks
 - **Canon or original:** Original
 - **Status:** Alive
-- **Current location:** beyond the Wall, with Mance Rayder's people (at the Fist, day 115)
+- **Current location:** beyond the Wall, with Mance Rayder's host on the Milkwater (day 123)
 - **First appeared:** Chapter 005
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** the cold came to their village, three days east of the valley, nine days before day 61 (night of day 52), walking in among the huts with blue eyes; her man went out to meet it with an axe and did not come back, and Lida's man died there too. She has carried her spears since. The band: a dozen or more, starving, 'four that can fight', four or five small children (ch. 005, exch. 0088, 0091). The frozen-stream valley where she met the crows lies two days' ride north and west of the Wall; there Lida held the baby, and Gerta had her spears (ch. 005 C20; ch. 007 as corrected, C14–C40). By day 105 she was thinner, with a new scar across the back of one hand; came to the north gate alone under a planted spear, point down, the free folk's sign for talk (ch. 007, exch. 0138)
 
 ## Motivations
 
-- **Current agenda:** Carried Mormont's answer back to Mance (day 106).
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) With Mance's host; her band's people come through the door a score at a time; her hostage Wat is at Castle Black.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -26,3 +26,5 @@
 | Knows | Day 105: Gerta came alone to the north gate under a planted spear; Benjen, Hake and Othor brought her in. In Mormont's solar (Benjen, Aemon, Hake, Othor, her, Jon by the wall): Mance Rayder, King-beyond-the-Wall, will speak with the morning-haired woman 'who spoke the true tongue to Mother Rook, and healed Lida's babe with light from her hands, and rides with the crows who burned the cold's dead'; he swears by the old gods and the new 'no harm to her, nor to any crow that comes with her'; meet wherever she likes, this side of the Milkwater or the other; 'He says the cold is coming. And the old woman says she was made for the long night. He'd like to know what she knows of it.' Mormont: 'He wore the black twenty years, at the Shadow Tower', and broke his oath; 'a broken oath with a cloak on it'; Gerta: 'He broke your oath, crow. Not his own… he didn't send to you. He sent to her' | Ch. 007, exch. 0138 (as corrected, rulings k and n) | 2 |
 | Knows | Day 106 noon: sent back through the gate with Mormont's answer: the Fist of the First Men, Benjen and twelve, Mance with no more than twelve, all in sight | Ch. 007, exch. 0140 | 2 |
 | Knows | Day 115, the Fist: Mance came up with eleven (Gerta, Tormund among them); she knew him as the singer from Winterfell's kitchen yard on the feast day ('The Dornishman's Wife'; she gave him a cake); Mance: three days under Ned's roof at the King's feast. His report: the dead walk everywhere north of the Milkwater, whole clans, 'they… come back, at night, with blue eyes, for their wives'; the free folk burn their dead; thirty thousand and more gathered — every clan, giants, skinchangers; he means to bring them south of the Wall 'through it, over it, under it… I'd rather through a gate'. She told him the ridge, the hollow and the Other's words; Mance: 'Nobody talks to them… They don't talk'; she: 'It would have been rude not to.' She promised: 'I can ask him… the children, at least. And the old ones. And the mothers with babies… I promise I'll ask him. Properly. However many times it takes.' Mance gave her his mother's carving — a small black figure of a woman with a horn at her lips, on a thong: free folk will let her pass and feed her; give word to anyone in furs and say his name. His last request: if the cold talks to her again, 'Ask it what it wants… Nobody's ever asked' | Ch. 007, exch. 0143 (as corrected, slip n) | 2 |
+| Knows | Day 123: saw Aurael; at Mance's council said yes for her band and named the boy Wat as its hostage | Ch. 008, exch. 0156 (as corrected, N10) | 2 |
+| Knows | Night 123, at the tent flap after the council: asked Lida 'will you go?' | Ch. 008, exch. 0156 | 2 |

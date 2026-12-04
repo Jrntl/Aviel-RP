@@ -6,7 +6,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 006
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 
 ## Appearance
 
@@ -18,8 +18,8 @@ Book Sam: frightened, bookish, kind, self-confessed craven.
 
 ## Motivations
 
-- **Current agenda:** Vindicated by the Old Bear; reads to Aemon; teaches her letters.
-- **Agenda last updated:** Ch 007 end, day 120
+- **Current agenda:** (day 186) Reads to Aemon; friend to Grenn and Pyp; misses her; letters with the free folk children if asked.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -45,3 +45,11 @@ Book Sam: frightened, bookish, kind, self-confessed craven.
 | Knows | Days 90–92 at Jon's pallet; dawn day 92, the third day, she came and healed his back with her light (the whole barracks lit gold); he held her | Ch. 007, exch. 0134 (day as corrected, C14–C40) | 2 |
 | Knows | Days 96–105, from Clydas, who poured the wine: Mormont's council on the three hundred (fifty to the Shadow Tower, fifty to Eastwatch, the rest to reopen Greyguard, Stonedoor and the Deep Lake), only men Noye and Benjen pick to stay at Castle Black, none near the kitchens or the maester's stair. The maester: three castles opened is 'the first time in sixty years'. He told her ('The men are because of the cakes') | Ch. 007, exch. 0138 | 2 |
 | Knows | Day 119: Mormont told him before Clydas and the maester that he was right in every word about Morrec; Morrec deserted north and died, the sweetsleep in his pouch. He wept, then said: 'I should have told sooner, my lord. I was afraid' | Ch. 007, exch. 0146 | 2 |
+| Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Night 127: thirteen dead burned at the north gate from the cauldrons, no brother hurt | Ch. 008, exch. 0157 (castle-wide) | 2 |
+| Knows | Day 143: at the gate with Grenn and Pyp to see the Nightfort column leave; he wept | Ch. 008, exch. 0157 | 2 |
+| Knows | Day 155: King Robert dead (the raven) | Ch. 008, exch. 0163 (castle-wide) | 2 |
+| Knows | Night 157: reading the *Lives of Four Kings* to the maester when Clydas brought the council's raven; fetched Jon from the hostages' tower; heard it read (Ned taken for treason; his household men put to the sword); saw Jon's face; went after him on the maester's word | Ch. 008, exch. 0163 (night 157), present | 2 |
+| Knows | Dawn day 160: brought Jon bread and a skin of wine for the road to the Nightfort | Ch. 008, exch. 0163 | 2 |
+| Knows | Day 174, the common hall: at Jon's table with the seven when Mormont came for Jon; Ned executed; heard Thorne's taunt and Jon's answer ('He was a better man than anyone in this hall, ser. You least of all'); Jon asked him to tell the maester he would come up that night | Ch. 008, exch. 0165 (day 174), present | 2 |
+| Knows | Dusk day 186: she goes south with Jon in the morning; went up the maester's stair with them and heard the maester's farewell ('Thank you for my eyes'); wept all the way down, and she held his hand | Ch. 008, exch. 0176 (day 186) | 2 |

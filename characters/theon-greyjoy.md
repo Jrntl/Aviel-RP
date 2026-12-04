@@ -25,8 +25,8 @@ Glib, crude jests, ironborn pride; calls Jon 'bastard'.
 
 - **Wants:** to be taken seriously; women; to matter.
 - **Fears:** Ice; the heart trees (denied).
-- **Current agenda:** Humiliated by her refusal; means to sell what he knows of her to the queen's brothers (Jaime, or Tyrion 'very curious about anything strange') when the court comes.
-- **Agenda last updated:** Ch 001 end, day 4
+- **Current agenda:** (day 186, GM) With Robb's host as his friend and ward; still holds what he knows of her ('back from the dead', the eyes, the bag) to sell or use.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Loyalties and Allegiances
 

@@ -4,8 +4,9 @@
 - **Canon or original:** Canon
 - **Age:** about 32 (book canon)
 - **Status:** Alive
-- **Current location:** Winterfell
+- **Current location:** King's Landing (the Red Keep)
 - **First appeared:** Chapter 002
+- **Last appeared:** Chapter 008 (exch. 0162)
 
 ## Appearance
 
@@ -21,8 +22,8 @@ Mocking, lazy grace.
 
 ## Motivations
 
-- **Current agenda:** Silenced Ryman; torn over Cersei's unspoken wish to be rid of the girl; fears Bran's waking.
-- **Agenda last updated:** Ch 002, day 31
+- **Current agenda:** (day 186, GM) Lord Commander of the Kingsguard in King's Landing; wants the field; likely to ride to his father's host.
+- **Agenda last updated:** Ch 008 end, day 186
 
 ## Knowledge
 
@@ -38,6 +39,7 @@ Mocking, lazy grace.
 | Knows | Sarro taken alive; Wyl and Stark spears barred him from the cells; Cersei will say Senelle acted alone and sent for Ser Meryn | Ch. 002, exch. 0041 | 1 |
 | Suspects | Ser Meryn killed Senelle on Cersei's order | Ch. 002, exch. 0041 | 1 |
 | Knows | At the door when she told Robert she goes to the Wall | Ch. 002, exch. 0043 | 1 |
+| Knows | Day 154, the throne room: stood at the bottom of the steps; when Jory Cassel broke clear of the spears and ran toward the Queen, he stepped down and killed him (one stroke turned his sword, the next went in under his ear) at the foot of the Iron Throne | Ch. 008, exch. 0162 | 2 |
 
 ## Relationship to the PC
 
@@ -52,3 +54,4 @@ Per book canon.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 002 | Arrived at Winterfell with the court, day 31 | Canon clock |
+| 008 | Killed Jory Cassel at the foot of the Iron Throne (day 154) | Ned's attempt to take the Queen |

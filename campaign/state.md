@@ -2,11 +2,11 @@
 
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
-**Campaign status:** IN PLAY — chapter 005
-**Last updated:** 2026-12-01
-**Last chapter played:** Chapter 007 *Through a Gate* (closed 2026-12-03)
-**Last checkpoint:** Exchange 0153, 2026-12-03T15:27:40Z
-**Last saved exchange:** 153
+**Campaign status:** PAUSED between chapters — chapter 008 closed; chapter 009 next
+**Last updated:** 2026-12-04
+**Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
+**Last checkpoint:** Exchange 0182, 2026-12-04T03:25:06Z
+**Last saved exchange:** 182
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -23,75 +23,53 @@
 
 ## Current In-World Date
 
-- **Year (AC):** 298
-- **Moon / day:** 11th moon, 30th day (campaign convention: 30-day moons)
+- **Year (AC):** 299 by the campaign's reckoning (30-day moons; the year turned on day 151). The books date these events to 298 AC; the player kept the campaign's reckoning (2026-12-04), noted in `world/canon.md`
+- **Moon / day:** 2nd moon, 6th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 120
-- **Time of day:** afternoon
+- **Campaign day:** 186
+- **Time of day:** night, the eve of departure
 
 ## Current Location
 
-- **Region:** the North
+- **Region:** the Wall
 - **Place:** Castle Black
-- **Immediate surroundings:** the Lord Commander's solar
+- **Immediate surroundings:** the kitchen step behind Hobb's kitchens
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Castle Black, day 120; unhurt; rested | Preparing for the Nightfort; Mance's token on a thong |
+| Aviel | Castle Black, night 186; unhurt; rested | Leaving south at dawn day 187 with Jon, Aurael and Ghost |
+| Jon Snow | Castle Black | The Watch's envoy to Robb, with the Old Bear's letters; Ghost across their feet |
+| Aurael | In the yard, folded in the snow | Goes south with them |
 
 ## Current Situation
 
-**Loop 2**, chapter 006 closed at night 88, Castle Black. Three weeks have passed since the return (lessons, bread, the step, Sam). The King offered her a Red Keep kitchen and a hundred more men; she stays and asked for the hundred anyway. Sam saw Morrec leave the maester's unlocked storeroom with something in his sleeve; the sweetsleep jar is a third full; she believes Morrec cannot sleep. Grenn will tell Noye at first light. **Anchor-05 is due on her waking, day 89** (run `anchor anchor-05` at the start of chapter 007, after `save`). Only she remembers loop 1.
+**Loop 2. Chapter 008 *Come When the White Comes* closed at night 186** (title agreed 2026-12-04). Everything in the north is settled as far as she can settle it: the Nightfort door is Benjen's to keep (thirty-eight through; next new moon about day 210); the watcher answered her on night 180 and she promised to come back and listen 'when the white comes'; Mance (day 181) keeps the crossings and asked her to speak for the free folk to the Stark; she said goodbye to everyone. At dawn day 187 she and Jon ride south, Jon as the Watch's envoy to Robb (letters: the dead; men and food; the Lord of Winterfell's consent under seal for the free folk in the Gift, which is the Watch's), with Aurael and Ghost. Only she remembers loop 1. **Anchor-06 is due on her waking, dawn day 187** (run `campaign.py anchor anchor-06` at the start of chapter 009, after the first `save`; GM-only).
 
-**Chapter 005 slips and rulings:** all resolved at chapter end (2026-12-02) and logged in chapter 005 End-of-Chapter Notes (C1–C35, A1–A9, R1–R3) and `world/canon.md`.
+**Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
-**Chapter 006 slips and rulings:** all resolved at chapter end (2026-12-02): chapter 006 End-of-Chapter Notes C1–C35, A1–A8, R1–R7, and `world/canon.md`.
-
-**Her answer (day 88):** she stays; Mormont writes the King for her (thanks; send the hundred anyway; honey cakes every Midwinter; perhaps in spring). Anchor-05 is due the next morning on waking.
-
-**Was pending (day 88), now answered:** the King's offer — come south to King's Landing (a Red Keep kitchen, silk, his protection, and a hundred more men for the Wall the day she rides in; 'The queen says you should come'); Ned's warning: 'She must choose freely.' Two hundred men are coming either way.
-
-**New standing arrangement (exch. 0109):** Mormont: she may stay at Castle Black as long as she wants and he is Lord Commander; she will teach the rangers about the dead (Benjen beside her); she still does the bread. Grenn and Jon alternate nights at the foot of her stair.
-
-**Chapter 007 slips and rulings:** all resolved at chapter end (2026-12-03): chapter 007 End-of-Chapter Notes C1–C40, A1–A9, R1–R5, and `world/canon.md`. Milestone level 6 approved; the level-6 changes await the player's confirmation (one more prepared spell).
+**POV steer (player, before exch. 0163), standing until the player says otherwise:** focus mostly on Jon's POV.
 
 **Player steering (OOC exch. 0131), standing:** above all, she will not let harm come to Jon, even if she has to put herself in danger.
 
-**Day 89 noon:** Jon drew steel on Morrec (rolls: restraint nat 1; steel; hit 8 of 11; Morrec's knife missed; pulled apart after one exchange); she healed Morrec (Lay on Hands, about 8 points); Thorne called for the ice cells; Mormont arriving.
+**Player steering (OOC exch. 0169), standing:** if Jon leaves the Wall she goes with him, for certain, whatever he says or does. She loves him; she has never loved before; her love is pure and loyal; she would die for him without hesitation.
 
-**Night 89:** Jon and Morrec in the ice cells; judgment at dawn day 90 in the yard. She offered Mormont to go south to the King instead, so that Jon stays. Invented: Harmon, an old builder.
-
-**Day 90 dawn:** Morrec flogged (twenty), kept under Othell's watch; Jon sentenced to the Shadow Tower (Ser Denys Mallister) for the winter and longer, leaving in three days with the supply train, vows there. She walked to the foot of the steps.
-
-**Day 90:** she offered publicly to go south; Jon refused; Mormont (roll 79): she goes nowhere; Jon twenty lashes, stays, vows at Castle Black; she may not heal his back for three days (until the morning of day 93). Jon's back: badly cut, Clydas and Grenn tend it; poppy from Aemon.
+**Player steering (OOC exch. 0173), standing:** she is against war, entirely, and will look for ways to stop it without breaking her oath. Her oath (Redemption: violence as the last resort; she slays only when it will clearly save other lives) lets her kill when a particular person or group is causing the war and every other avenue has failed: then she can be a cold killer with tears running down her face. Who that is must come from her own Knowledge on-page, never book knowledge.
 
 **Player's long-term hopes (OOC exch. 0136), not commitments:** that she might prove to be the 'younger and more beautiful' queen of Cersei's prophecy without meaning to; that she might marry Jon and his parentage come to light; that she might go among the Dothraki before Drogo dies. GM answer pending in that OOC; nothing is scripted; causes must come from play.
 
-**The parley (day 106):** Mormont agreed (roll 46): the Fist of the First Men, four days north-west; Benjen and twelve rangers with her; Mance with no more than twelve; leave about day 111. Jon refused leave to go.
-
-**Rolls (exch. 0141):** preparation days 106–111: d100 91 vs 70%, nothing; the ride: d100 38 vs 80%, event: straggling dead (d4 = 3): four dead at dusk on the third day (113) while making camp; seen in time (d20 17); four grabs: three miss, one hits her for 6 (HP 39→33); her sword: hit (radiant and smite, 20 damage, one destroyed; a 1st-level slot spent), then a miss; the rangers burn the rest (d100 63 ≤ 70) with no one else hurt. One of the dead wears the black: Will, of Waymar Royce's ranging (canon prologue).
-
-**Day 115:** at the Fist with Benjen and twelve rangers; her arm bruised (HP 33/39; one 1st-level slot spent on a smite, day 113). Mance Rayder coming up the hill with Gerta and ten more. GM decision (player's leave, OOC 0142): Mance was at Winterfell for the feast (canon) and met her; details GM-only in mance-rayder.md.
-
-**Her promise to Mance (day 115):** to ask the Lord Commander, properly and as many times as it takes, to let the free folk through — the children, the old and the mothers first. Possession: Mance's mother's carving (a woman with a horn at her lips), a token of safe passage. Mance's request: ask the cold what it wants.
-
-**Rolls (exch. 0146), shown in the narration:** ride home days 116–119: d100 35 vs 80% → event, d4 3 → straggling dead. Castle Black while she was gone: d100 49 vs 80% → event, d6 2 → Morrec deserted (night 113, north over the Wall by rope with one door-end man, Brannet, and the sweetsleep). The dead on the road (day 117, by day, seen in time d20 16): four — Morrec, Brannet and two free folk. Round 1 (her AC 18; rangers AC 13): #1 at her 15, miss; #2 at Lark 21, hit 6; #3 at Garth 21, hit 3; #4 at Lark 13, miss; fire d100 92 (needs ≤75), fails. Round 2: #2 at Lark 21, hit 4 (Lark 3/13); #3 at Garth 10, miss; #1 at her 10, miss; #4 at Othor 6, miss; her sword 8 miss, then 25 hit for 31: #2 (Morrec) destroyed; fire 86, fails. Round 3: #1 at her 9, miss; #3 at Garth 20, hit 5 (Garth 7/15); #4 at Othor 9, miss; fire 64, the rest burn. She healed Lark and Garth with Lay on Hands. On Morrec's body: an oilcloth twist of sweetsleep. Her plea to Mormont (day 119, with Emissary of Peace): Persuasion d20 12 + 7 + 5 = 24 → he takes the first children through now, a few at a time, while he writes south; Thorne not present (d100 71 vs 60%).
-
-**Player steering (OOC exch. 0147):** she would want to be among the children and the women at the Nightfort crossings, helping; that means leaving Jon at Castle Black — write the conflict.
-
 **Player decisions (OOC after ch. 007, 2026-12-03):** level 6 applied; prepared seven: consecration, prayer of healing, bless, protection from evil and good, aid, find steed, cure wounds. **Find steed** (2024 version): in play she will find 'another door' and a companion that will mean a great deal to her (write it so). **Warding bond rings:** a matched pair of platinum rings, to come in play — Jon may get them or she may find them; they will mean a great deal (after 'I want to marry you'). **Combat checklist (GM, every fight):** Sentinel Shield (initiative advantage), Aura of Protection +4, bless or consecration before contact if seen in time, Divine Smite on the dead, Protection reaction for an adjacent ally, Rebuke the Violent when an ally is hit, Lay on Hands or Healing Hands for the fallen, Radiant Soul when outnumbered, Divine Sense; list what she used in the roll header.
 
-**Ki-rin (player, 2026-12-03):** her find steed is a true ki-rin (`player/ki-rin.md`). GM: at the start of the next play session, record the bond's origin in `secrets/secrets.md` (GM-only) before narrating its first appearance.
+**Ki-rin (player, 2026-12-03):** her find steed is a true ki-rin (`player/ki-rin.md`). GM: the bond's origin is recorded in `secrets/secrets.md` (GM-only).
 
 **Player steering (exch. 0101), standing:** when she finds Grenn at the foot of the maester's stair (his turn instead of Jon's) she is puzzled why he is there and where Jon is; she sits and talks with him, and they keep talking as the days go by: a real friendship. Likewise with the men of the ranging: she likes **Othor** a lot, and **Lark** (the young one), and the others (Jafer, Mallador, Garth, Hake) as well; she seeks them out.
 
-Exhaustion: 0 (rested nights 61–62). Rest of the ride: 60%, d100 91, no event. Day 63: back at Castle Black; the reunion kiss in the yard. Spell slots: one 2nd-level spent (*lesser restoration*, night 63); Lay on Hands and the rest as after the long rest of night 62, less what she spent since (none on-page at the Wall).
+**Resources (night 186):** HP full; exhaustion 0; slots and Lay on Hands as after a long rest (nothing spent since day 181's flight).
 
 ## Pending Player Decision
 
-Chapter 008 opens at Castle Black after day 120: about three weeks until the Nightfort party leaves (about day 143) for the first crossing at the new moon (about day 150). She must send word to Mance. Jon goes as Benjen's steward.
+**Now:** chapter 008 is closed. Chapter 009 opens at dawn day 187 at Castle Black: the road south. The player steers.
 
 ## Thread Register
 
@@ -104,26 +82,27 @@ Chapter 008 opens at Castle Black after day 120: about three weeks until the Nig
 | Hesperiel's silence since the Wall; his warnings | 001 | active | Hesperiel | 003 | Absent at and beyond the Wall |
 | The Other who spoke to her ('the cold will come') | 004 | active | an Other | 005 | It will remember her; she speaks its tongue and knows it now |
 | The rangers saw her wings and heard her speak like cracking ice; 'Nobody went this time' | 004 | active | Benjen and his rangers, Mormont, Aemon, Jon | 005 | |
-| Jon and the vows | 002 | active | Jon, Benjen, Aemon | 005 | Benjen: 'Can you say them with her watching?'; the yard kiss; Aemon: 'Before another year is out… you'll kneel in the grove and say them' — 'Yes, Maester'; her promise to Lady Catelyn not to make it harder |
-| Her letter to the King asking for men (with Tyrion, going south) | 003 | active | Tyrion, Robert | 003 | |
-| Thorne's enmity; the barracks and the maester's stair | 003 | active | Thorne, Rast | 003 | |
-| Healer training with Aemon | 003 | active | Aemon | 005 | Ten workweeks from day 54; paused days 55–63; resumes after two nights in a bed (about day 66) |
-| The queen (she believes the queen was kind; Sarro said 'Watch the lion') | 002 | active | Cersei | 002 | |
-| Arya and Needle; she promised to write through Jon | 002 | active | Arya | 002 | |
-| Theon's grudge | 002 | dormant | Theon | 002 | |
-| Mance Rayder and the free folk: her promise to ask; the Nightfort crossings at the new moon (children, mothers, old; chiefs' children as hostages) | 007 | active | Mance, Mormont, Benjen | 007 | She must send word to Mance (anyone in furs, his name, his token) |
-| 'I want to marry you' — 'If I weren't going to kneel… I'd ask you' | 007 | active | Jon | 007 | |
-| Ask the cold what it wants (Mance's request) | 007 | active | an Other | 007 | |
-| The King's offer: she stays; she asked for the other hundred men anyway (honey cakes every Midwinter; perhaps in spring) | 006 | active | Robert, Mormont, Ned | 006 | Two hundred men coming before the year's end |
-| Sam Tarly: friend; reads to Aemon and teaches her letters | 006 | active | Sam, Aemon | 006 | |
-| Rast: she healed his hands; bread every noon | 006 | active | Rast, Noye | 006 | |
-| The rangers' lessons (weekly, with Benjen) | 006 | active | Benjen, the rangers | 006 | |
-| Thorne and Jon | 006 | active | Thorne, Jon | 007 | The shed, the lashes; Jon leaves the yard for the Nightfort |
-| Aemon sees again; Mormont keeps it out of every letter (the queen, the archmaesters, the High Septon, every lord would want her) | 005 | active | Aemon, Mormont | 005 | She heard Aemon's reasons |
+| Jon and the vows | 002 | active | Jon, Benjen, Aemon, Mormont | 008 | Unsworn: he stayed while his father was in a cell (day 162), then chose the south after Lord Eddard's death, as the Watch's envoy, meaning to come back; Benjen: 'Come back and tell me what you are'; Mormont: 'you'll come and stand in front of me'; her promise to Lady Catelyn not to make it harder |
+| Thorne's enmity; the barracks and the maester's stair | 003 | dormant | Thorne | 008 | She leaves the Wall; she said goodbye to him in her head ('I hope your hands stop shaking'); his hands shake in the mornings |
+| Healer training with Aemon | 003 | dormant | Aemon | 008 | Paused: she leaves her teacher (day 187) |
+| The queen (she believes the queen was kind once; Sarro said 'Watch the lion') | 002 | active | Cersei | 008 | Queen Regent now; her son's king had Lord Eddard's head |
+| Arya and Needle; she promised to write through Jon | 002 | active | Arya | 008 | Jon's letters: nothing of Arya since her father's arrest |
+| Theon's grudge | 002 | dormant | Theon | 002 | Theon is Robb's ward (she knows), so he will be with Robb's host |
+| Mance Rayder and the free folk: the Nightfort crossings (children, mothers, old; chiefs' children as hostages) | 007 | active | Mance, Mormont, Benjen, Lida | 008 | Thirty-eight through (nights 151, 180); Benjen keeps the door, Mance the crossings; next new moon about day 210 |
+| 'I want to marry you' — 'If I weren't going to kneel… I'd ask you' | 007 | active | Jon | 008 | He has not knelt; they go south together |
+| Sam Tarly: friend; reads to Aemon and teaches her letters | 006 | dormant | Sam, Aemon | 008 | Goodbye on the maester's stair |
+| Rast: she healed his hands; bread every noon | 006 | dormant | Rast, Noye | 006 | She leaves |
+| The rangers' lessons (weekly, with Benjen) | 006 | dormant | Benjen, the rangers | 008 | She taught Benjen's rangers bread at the Nightfort (day 182) |
+| Thorne and Jon | 006 | dormant | Thorne, Jon | 008 | Thorne's taunt of Lord Eddard's death (day 174); Jon goes south |
+| Aemon sees again; Mormont keeps it out of every letter (the queen, the archmaesters, the High Septon, every lord would want her) | 005 | dormant | Aemon, Mormont | 008 | 'Thank you for my eyes' (day 186) |
 | Mormont's letters of the dead and an Other, to Winterfell and the King's own hand, with her name under his | 005 | active | Mormont, Robert, Robb | 005 | Flew at first light day 64 |
-| Gerta's band and Mother Rook (the true tongue), gone west | 005 | dormant | Gerta, Mother Rook | 005 | |
-| Grenn, Othor, Lark and the ranging men: friendships (player steering, exch. 0101) | 005 | active | Grenn, Othor, Lark, Hake, Jafer, Mallador, Garth | 005 | |
-| The King's standing offer ('send a raven to me') | 002 | active | Robert | 003 | |
+| Gerta's band and Mother Rook (the true tongue) | 005 | dormant | Gerta, Lida, Wat | 008 | Lida and Morning crossed (day 151); Wat a hostage at Castle Black; Mother Rook dead |
+| Grenn, Othor, Lark and the ranging men: friendships (player steering, exch. 0101) | 005 | dormant | Grenn, Othor, Lark, Hake, Jafer, Mallador, Garth | 008 | Goodbyes at Castle Black (day 186); Grenn sees to the seven children |
+| The road south: Jon, the Watch's envoy to Robb, with the Old Bear's letters; she goes with him | 008 | active | Jon, Aurael, Robb, Mormont, Benjen | 008 | Leave at dawn day 187; Benjen: 'Look after him' (she promised); Mormont: 'Bring him back, girl' |
+| Lord Eddard's death; Robb's war; Sansa held; Arya missing | 008 | active | Robb, Sansa, Arya, Joffrey, Cersei | 008 | Lord Eddard beheaded at Baelor's Sept, day 171; Robb called the banners and marches |
+| Mance's request: speak for the free folk to Robb (the North's peace for free folk in the Gift; they will stand against the cold beside the North) | 008 | active | Mance, Robb | 008 | 'I'll ask nicely. As many times as it takes' |
+| The watcher at the Nightfort: 'Come to the wood when the white comes… then we will speak of what you can give' | 008 | active | the Nightfort watcher | 008 | She promised to listen and gave it her name; 'You do not burn' (she does not understand it); Mance: don't go alone |
+| Three Others on dead horses watching Mance's host above the Milkwater | 008 | active | the Others, Mance | 008 | One looked up at her (day 181) |
 
 ## Resolved Threads
 
@@ -140,10 +119,14 @@ Chapter 008 opens at Castle Black after day 120: about three weeks until the Nig
 | Jon's punishment (the Shadow Tower) | 007 | 007 | Changed to twenty lashes; he stays |
 | Her oath to Mormont (obey Benjen) and her promise to Jon to come back | 003 | 005 | Both kept: all eight home, day 63 |
 | Aemon's eyes: can *lesser restoration* reach them? | 002 | 005 | Yes: he sees, dimly at a distance (ruling a). Bran's severed spine stays beyond it (she does not yet know) |
+| Ask the cold what it wants (Mance's request) | 007 | 008 | The Nightfort watcher answered on night 180: the land wants to sleep; the warm ones burn; the dead are the land's; 'come when the white comes'. She told Mance (day 181) |
+| The King's offer, his standing offer, and her letter asking for men | 002 | 008 | Moot: King Robert died after the boar feast (word day 159) |
 
 ## Wider Realm (as commonly known)
 
 <!-- The big-picture political/military situation as it would be commonly known where the PC is. The true situation, if different, goes in secrets/secrets.md. -->
+
+At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); Joffrey is king, the Queen regent. Lord Eddard Stark was taken for treason (day 154), his household men killed, and beheaded on the steps of Baelor's Sept on day 171 after confessing. Sansa is held in King's Landing; nothing is known of Arya. Robb Stark has called the North's banners and marches south. The free folk come through the Nightfort a score at each new moon by the Lord Commander's leave; the northern lords are angry at wildlings in the Gift.
 
 ## GM Notes
 
