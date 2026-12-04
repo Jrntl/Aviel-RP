@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0208: complete player text)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0207, 2026-12-04T20:43:21Z
-**Last saved exchange:** 207
+**Last checkpoint:** Exchange 0208, 2026-12-04T20:45:22Z
+**Last saved exchange:** 208
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -230,5 +230,6 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
 - **X1 — player-supplied text and cut (exch. 0206, 2026-12-04):** the player brought back text written in another app and cut the GM's exch. 0203 earlier, 'to where he has his hand on her shirt'. GM reading of the join: 0203 stands through '…He found the hem of her shirt. He stopped there, with his hand on the warm skin of her waist'; struck from ', and lifted his head, and looked down at her.' to the end of the narration (the shirt over her head, his mouth, 'Don't stop', the laces of her skirt). The player's text follows from 'He slid his hand higher under her shirt…' and ends mid-sentence ('His f'). Saved verbatim as player input in exch. 0206 (`world/rules.md` → Player-supplied explicit text); adopted by the player, so it is continuity by retcon, logged at the chapter end. Records describe it only in plain terms; the GM never continues, expands or summarises it explicitly. Continuity items in it (clothing, a scar, Ghost, a stray line to the writer, repeated beats, the ending) go to the player for a ruling.
   - **Complete text (exch. 0208):** the player uploaded the complete version as a file. Its lines 1–238 match 0206 word for word; it goes on past 'breathing hard.' (from 'His free hand stroked slowly along her hip…' to '…safe and wanted and entirely his.'), so E7 is answered. In plain terms the new part adds: she asked for more and he gave it; she reached release a second time; then he gathered her against his chest and held her ('I've got you'); she was too spent for words. The capture records the upload only as a file path, and the file goes with the container, so the remainder is not yet saved verbatim: the player was asked to paste it as a message (`world/rules.md` → Player-supplied explicit text). The GM does not copy it in. A second agent is analysing the new part.
 - Capture note: exch. 0207 is the analysis agent's hand-back (Aviel and Jon in the player's text), captured as a player prompt like 0189; not a narrative turn. Its rulings E1–E17 and record lines D await the player (raised OOC in 0207).
+- Capture note: exch. 0209 is the second analysis agent's hand-back (lines 239–283 of the complete text), captured as a player prompt like 0189 and 0207; not a narrative turn. Its findings and the revised record lines and rulings were raised OOC in 0209.
 - Reference fix for the ch. 009 end proposal: `world/rules.md` → Pace and accuracy and its Change Log row cite 'exch. 0189' for the player's ruling; it was exch. 0190 (0189 is the agent hand-back).
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.
