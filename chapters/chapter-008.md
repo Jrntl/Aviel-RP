@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0177, 2026-12-04T01:22:51Z
+- **Last checkpoint:** Exchange 0178, 2026-12-04T01:46:15Z
 - **Gaps:** none
 
 ---
@@ -2706,6 +2706,23 @@ Exchange 0176 is saved and pushed. The chapter is ready to end once you've ruled
 <!-- /exchange 0177 -->
 
 <!-- session resumed at 2026-12-04T01:22:05Z | marker-id: resume:c1d02c5e-c465-4d7c-be80-b91f5af05977 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0178
+<!-- exchange: 178 | id: 9858e526-d712-4e83-a83d-56f9561ab77a | kind: transcribed | label: captured | sha256: 909087fa1befe571327f1287138520fa3bcf7eda318f5eac15eb07a02354732d | time: 2026-12-04T01:24:14Z -->
+
+**Player:**
+
+> Approve as recommended
+
+**GM:**
+
+((Rulings recorded: S10 is adopted and S14 is corrected. I've changed Mance's record and the GM notes to match: the Gift is the Watch's, and what Mance wants from Robb is the North's peace.
+
+The chapter is closing now. Two checks of the whole of chapter 008 are running: one builds each character's knowledge from it, and one looks for continuity, canon and style slips. When they finish, I'll bring you any new slips with a recommended ruling for each. After that come the chapter notes and the update to Aviel's character file, for your approval.))
+
+<!-- /exchange 0178 -->
+
+<!-- context compaction (auto) at 2026-12-04T01:35:48Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T01:35:48Z | later exchanges were captured by hook, not copied from context -->
 
 ---
 
