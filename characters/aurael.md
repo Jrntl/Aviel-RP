@@ -46,6 +46,7 @@ Speaks aloud in any tongue and in the mind (telepathy 120 ft); calls her 'child'
 | Knows | Days 187–191: carried her south; lay across the holdfast doorway as a wall (night 187) and saw Jon lie down beside her; lay in the inn yard at Queenscrown through the storm ('I have been colder… Go inside, wolf') | Ch. 009, exch. 0184 | 2 |
 | Knows | Day 192: marked a grey-hooded man in Conwy's column who never looked at her, only at Aviel, and told Jon; 'I would know him anywhere'. Day 195: carried Jon and Aviel over the flooded ford and towed the garron | Ch. 009, exch. 0185 | 2 |
 | Knows | Day 197: Winterfell; Rodrik's horse reared at her; lodged in the godswood by Bran's leave | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Day 198: carried Bran (strapped in his own saddle, Mikken's double girth) three times round Winterfell at Bell Tower height; spoke in his mind; lay by the heart tree at night | Ch. 009, exch. 0196 | 2 |
 
 ## Secrets (GM-only)
 

@@ -32,6 +32,7 @@ Gruff; runs his kitchen hard.
 | Knows | The queen summoned her with cakes; she went | Ch. 002, exch. 0023 | 1 |
 | Knows | Threatened a royal steward with a cleaver over the ovens; the healing (castle talk) | Ch. 002, exch. 0021, 0030 | 1 |
 | Knows | Day 197: she came back ('I've been at the Wall… I taught them bread… Hobb says they'll go back to how they were'); set her to onions; heard her tell Osha of thirteen dead burned and an Other that talked to her | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Day 198: let her use the big oven for honey cakes for the road | Ch. 009, exch. 0196 | 2 |
 
 ## Relationship to the PC
 

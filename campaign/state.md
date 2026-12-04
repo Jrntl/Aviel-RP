@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0195, 2026-12-04T16:17:41Z
-**Last saved exchange:** 195
+**Last checkpoint:** Exchange 0196, 2026-12-04T16:54:36Z
+**Last saved exchange:** 196
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -24,36 +24,37 @@
 ## Current In-World Date
 
 - **Year (AC):** 299 by the campaign's reckoning (30-day moons; the year turned on day 151). The books date these events to 298 AC; the player kept the campaign's reckoning (2026-12-04), noted in `world/canon.md`
-- **Moon / day:** 2nd moon, 17th day (campaign convention: 30-day moons); the narration of exch. 0196 covers day 198 (18th day)
+- **Moon / day:** 2nd moon, 18th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 197
-- **Time of day:** night (after the crypts)
+- **Campaign day:** 198
+- **Time of day:** late night
 
 ## Current Location
 
 - **Region:** the North
 - **Place:** Winterfell
-- **Immediate surroundings:** the foot of the crypt stair; Jon carrying Rickon up
+- **Immediate surroundings:** the godswood, at the heart tree by the black pool
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | Unhurt; rested | Lay on Hands 5 used day 192 (restored since) |
-| Jon Snow | Carrying Rickon up from the crypts | The Watch's envoy; Robb's letter: 'send him on to me at Riverrun' |
-| Rickon Stark | Asleep in Jon's arms | Slept in Lord Eddard's niche |
-| Ghost, Shaggydog | Behind them | Shaggydog (black now) let her near |
-| Aurael | In the godswood | Bran's leave |
+| Aviel | Asleep against Jon's shoulder; a bruised shin (Rickon's kick) | Promised Osha a message for Mance |
+| Jon Snow | Awake; not sleeping | Two horses from Rodrik; Luwin's packet for Robb |
+| Aurael | Lying by the black pool, at their backs | Flew Bran (three turns, Bell Tower height) |
+| Ghost | At their feet | |
 
 ## Current Situation
 
-**Loop 2. Chapter 009 (untitled) opened at dawn day 187.** Anchor-06 set on her waking (after exch. 0183; GM-only). Exch. 0184: they left Castle Black at dawn (Hobb, Grenn and Dormund at a window; she waved at Thorne on the armoury steps and he went inside; the raven cried 'Snow'); Mole's Town (a mile south: bread to the children and the women; a broken-nosed man in the tavern door looked her over, Ghost stared him down); the empty Gift (she would give Lida a holdfast; she asked if Robb could ask the Queen 'nicely' for Sansa; Jon: 'They cut off my father's head… Send her honey cakes?'; she: 'She was nice to me once'; he rode ahead, then came back). Night 187 in a roofless holdfast: Jon lay down behind her and put his arm over her; she held his hand to her heart; nothing said (roll 48). Day 188 Queenscrown; a summer storm held them at the empty inn days 188–190 (roll 7); she said 'Eddard Stark' aloud over bread for him; night 189 he kissed her and told her 'You're the only thing in the world that was ever mine first'; she: 'I'm not a thing… I'm a person… But yes' (roll 82; no proposal). Days 190–191 south through the melt; she holds his hand; the Gift ends. Morning day 192: the three hundred under Conwy stopped on a rise a mile ahead, coming north. Exch. 0185 (day 192): Conwy (hostile, roll 100) called Jon a deserter-in-waiting and her 'the girl'; Jon showed the Old Bear's seal and told the column the dead come to the gate; Conwy told Jon Robb passed a moon ago with Lady Catelyn at his side, and that an old knight, a maester and a crippled boy carried in a basket hold Winterfell. Aurael marked a grey-hooded man who never looked at her, only at her; Jon looked him over ('Hal, m'lord. Just Hal'; calm, measuring eyes) and told Conwy to watch him. She gave the last bread to the chained men and laid one hand on the coughing man in the third wagon in passing (Lay on Hands: cured); 'He said not to lay hands on them. I only laid one.' Rain days 194–195; 'Am I still? Today?' — 'You're still'; the ford in flood (day 195): Aurael carried Jon and her over in one bound, Jon's first flight, and towed the garron. Day 197 a little after noon: Winterfell below; a horn; the gate opening. Exch. 0191 (day 197, as corrected T1/J1/H1–H10): Ser Rodrik met them (his horse reared at Aurael; he held it); Bran in Hodor's basket dreamed Aurael and her at a black gate; Rickon ('the witch'; 'Everyone goes… I hate all of you'); Luwin limps (Shaggydog, night 171); Aurael to the godswood ('It's allowed. I'm the lord'). Luwin's turret: Robb's letter from the Twins (raven about day 191): courtesies only, Walder's offers declined by Lady Catelyn, Walder took it ill; Robb: 'send him on to me at Riverrun, and the lady with him if she'll come. I would have my brother with me'; Rodrik will find horses; twenty days to the Twins, four or five more to Riverrun; Sansa in the queen's keeping, no word of Arya; Jon told them of the thirteen dead, Mance's host, the crossings, the letters; Bran: the crypt dream, 'There must always be a Stark in Winterfell… So it's me'. She met Osha in Gage's kitchen (Mance's carving; 'one of the Others talked to me'; Osha: go south, over the sea; she: 'I'm coming back… I promised'). Supper: Bran's crow ('She is a knot. In the river'); she sang for Old Nan. Night: the crypts; Lyanna ('But she looks like *you*'); Lord Eddard's empty niche; Rickon asleep there with Shaggydog; Jon to the stone ('It's Aviel. You know her. She saved Bran'); she sang; he kissed her temple at the stair foot. They mean to ride south the day after tomorrow (dawn day 199).
+**Loop 2. Chapter 009 (untitled) opened at dawn day 187.** Anchor-06 set on her waking (after exch. 0183; GM-only). Exch. 0184: they left Castle Black at dawn (Hobb, Grenn and Dormund at a window; she waved at Thorne on the armoury steps and he went inside; the raven cried 'Snow'); Mole's Town (a mile south: bread to the children and the women; a broken-nosed man in the tavern door looked her over, Ghost stared him down); the empty Gift (she would give Lida a holdfast; she asked if Robb could ask the Queen 'nicely' for Sansa; Jon: 'They cut off my father's head… Send her honey cakes?'; she: 'She was nice to me once'; he rode ahead, then came back). Night 187 in a roofless holdfast: Jon lay down behind her and put his arm over her; she held his hand to her heart; nothing said (roll 48). Day 188 Queenscrown; a summer storm held them at the empty inn days 188–190 (roll 7); she said 'Eddard Stark' aloud over bread for him; night 189 he kissed her and told her 'You're the only thing in the world that was ever mine first'; she: 'I'm not a thing… I'm a person… But yes' (roll 82; no proposal). Days 190–191 south through the melt; she holds his hand; the Gift ends. Morning day 192: the three hundred under Conwy stopped on a rise a mile ahead, coming north. Exch. 0185 (day 192): Conwy (hostile, roll 100) called Jon a deserter-in-waiting and her 'the girl'; Jon showed the Old Bear's seal and told the column the dead come to the gate; Conwy told Jon Robb passed a moon ago with Lady Catelyn at his side, and that an old knight, a maester and a crippled boy carried in a basket hold Winterfell. Aurael marked a grey-hooded man who never looked at her, only at her; Jon looked him over ('Hal, m'lord. Just Hal'; calm, measuring eyes) and told Conwy to watch him. She gave the last bread to the chained men and laid one hand on the coughing man in the third wagon in passing (Lay on Hands: cured); 'He said not to lay hands on them. I only laid one.' Rain days 194–195; 'Am I still? Today?' — 'You're still'; the ford in flood (day 195): Aurael carried Jon and her over in one bound, Jon's first flight, and towed the garron. Day 197 a little after noon: Winterfell below; a horn; the gate opening. Exch. 0191 (day 197, as corrected T1/J1/H1–H10): Ser Rodrik met them (his horse reared at Aurael; he held it); Bran in Hodor's basket dreamed Aurael and her at a black gate; Rickon ('the witch'; 'Everyone goes… I hate all of you'); Luwin limps (Shaggydog, night 171); Aurael to the godswood ('It's allowed. I'm the lord'). Luwin's turret: Robb's letter from the Twins (raven about day 191): courtesies only, Walder's offers declined by Lady Catelyn, Walder took it ill; Robb: 'send him on to me at Riverrun, and the lady with him if she'll come. I would have my brother with me'; Rodrik will find horses; twenty days to the Twins, four or five more to Riverrun; Sansa in the queen's keeping, no word of Arya; Jon told them of the thirteen dead, Mance's host, the crossings, the letters; Bran: the crypt dream, 'There must always be a Stark in Winterfell… So it's me'. She met Osha in Gage's kitchen (Mance's carving; 'one of the Others talked to me'; Osha: go south, over the sea; she: 'I'm coming back… I promised'). Supper: Bran's crow ('She is a knot. In the river'); she sang for Old Nan. Night: the crypts; Lyanna ('But she looks like *you*'); Lord Eddard's empty niche; Rickon asleep there with Shaggydog; Jon to the stone ('It's Aviel. You know her. She saved Bran'); she sang; he kissed her temple at the stair foot. They mean to ride south the day after tomorrow (dawn day 199). Exch. 0196 (day 198): Rodrik gave Jon two horses (a long-legged bay gelding, white blaze, mean eye; a dun mare with a black stripe down her spine); the Watch's garron stays; 'They call him the Late Lord Frey… I'd not eat his bread'; 'Lord Eddard thought well of her'. Bran rode Dancer round the yard and asked to fly; Aurael agreed; Rodrik forbade it, then gave way (roll 17) on terms: Bran's own saddle (Mikken stitched a double girth), her arms round him, no higher than the Bell Tower, not beyond the walls, three times round; she promised and kept it. Bran flew ('Hold on with both hands' — the voice from his dream; Aurael in his mind: 'Look up, little lord'); he did not like the broken tower's window; he cried. Rickon: 'Bring Father back' — 'I can't'; he kicked her shin; she held him. Honey cakes for the road ('enough for Robb'). Osha: 'Tell him Osha's alive… she ran south when the cold came, and she was right to' — she promised; to Jon: 'She talks to them. The cold ones. You know that?' Luwin's packet for Robb (accounts, stores, Bran's own letter, his account of Aurael); 'There's her'. Night: the godswood; Jon thought of wedding before the heart tree and said nothing (roll 87); he kissed her; the heart tree's leaves stirred with no wind; she: 'Hello… We'll be quiet'; she fell asleep against him. They ride at first light, day 199.
 
 **Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
 **POV steer (player, before exch. 0163), standing until the player says otherwise:** focus mostly on Jon's POV.
 
 **Player decisions on pace and accuracy (OOC exch. 0187–0188; made binding exch. 0190; 2026-12-04):** (1) a continuity sheet built from a survey of every correction so far, read before every turn (to be added below as **Continuity Sheet**); (2) per-turn bookkeeping stays as it is (lighter bookkeeping risks stale records); (3) play stays in this one session; (4) shorter chapters, about **8–12 narrative turns**, with a short OOC stats footer at the end of every narration (chapter, narrative turn number, target, in-world day); OOC-only exchanges are not counted (ch. 009: 0184 = turn 1, 0185 = turn 2); (5) turn length unchanged (4,000–6,000 words): shortening would save time but not clearly improve quality or accuracy. To be written into `world/rules.md` by proposal at the chapter end.
+
+**Player suggestion, GM agreed (OOC exch. 0197):** Bran (14) has a boy's crush on her: hero-worship, blushing, wanting to impress her (basis: she saved his life, wrote to him, flew him; on-page he went red to his ears at 'good morning, Bran', ch. 001). **Limits (age rule, `world/canon.md` → Age-Adjusted Continuity):** one-sided, innocent and non-sexual; she never reciprocates or treats it as romance (she does not read faces and sees him as Bran); Bran's POV keeps to a boy's feelings, with no sexualised thought or description of her.
 
 **Player steering (OOC exch. 0194), standing:** Jon's promise (on-page, exch. 0184) is never to father a bastard; it rules out only intercourse, not other intimacy. Neither he nor she has thought of this yet. At some point **Jon will realize** that they can do much more than kiss. When is his, from his character, at a moment that fits; what he does about it is a fork rolled openly, like his other moves. She does not start it (she is naive and shy); she answers true to herself. Sexual content stays literary per `world/rules.md` → Content Boundaries; everything short of that in full sensual detail (Narrative Preferences). Supersedes the GM's earlier estimate (OOC 0183) that more than kisses outside marriage was unlikely; his other brakes (honour, Mormont, Aemon's 'Love is the bane of honour', grief, no privacy) still weigh.
 
@@ -83,7 +84,7 @@
 
 ## Pending Player Decision
 
-**Now:** night of day 197 at Winterfell, up from the crypts. Day 198 at Winterfell, then south at dawn day 199 (Winterfell is a stop; player, OOC 0186).
+**Now:** late night of day 198, the godswood at Winterfell. They ride south at first light, day 199.
 
 ## Continuity Sheet (read before every turn)
 
@@ -200,9 +201,18 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
   - H8 (0191): 'his face had gone white under its freckles' → **'his face had gone white'**.
   - H9 (0191): 'Hobb says they'll go back to how they were' → **adopted**: Hobb said it at Castle Black before day 187.
   - H10 (0191): 'the only crossing for fifty leagues' → **'the only bridge over the Green Fork for a long way'** (inside T1's replaced paragraph).
-- **PENDING player ruling (found by the GM before exch. 0196; raised OOC in 0196):** Jon has been at Winterfell about fourteen years (C1, ch. 001; ages shifted, canon dates kept).
+- **PENDING player ruling (H11–H13 found before exch. 0196, raised in 0196; H14–H22 found after it, raised OOC in 0197):** Jon has been at Winterfell about fourteen years (C1, ch. 001; ages shifted, canon dates kept).
   - H11 (0191): 'He had smelled it every day of his life until the day he rode north' (as corrected H1) → **'He had smelled it every day for fourteen years, until the day he rode north'**.
   - H12 (0191): 'Jon had sat at the end of the high table all his life until the king came' → **'Jon had sat at the end of the high table every night until the king came'**.
   - H13 (0191): 'the one by the stair that had been his since he was too small to see over the sill' → **'the one by the stair that had been his since he was a boy'**.
+  - H14 (0196): 'He did not have to say more. Jon had been there too.' → strike 'He did not have to say more.' (on the Never list).
+  - H15 (0196): Rodrik knows she promised Lord Eddard not to stay his hand (made in the hall, day 3; his record shows only the holdfast) → **adopt**: he was in the hall.
+  - H16 (0196): 'said a word Jon had not heard him say since the day a horse kicked him in the ribs' → **'said a word Jon had never heard him say'** (an invented past event).
+  - H17 (0196): Bran: 'in a few days, or a fortnight' → **'in a few days, or a few more'** (the wards are expected about days 205–210).
+  - H18 (0196): 'Old Nan said his grandmother had been wed before this very tree, in a snowfall, by torchlight, with the whole of Winterfell standing silent in the dark.' → strike (an invented past event).
+  - H19 (0196): Jon: 'I came on him once, when I was small. I went away again.' → **adopt** (Jon's own small memory, fitting Lord Eddard's canon habit).
+  - H20 (0196): her pack: 'the oilcloth bundle of letters,' → strike (Jon carries the Old Bear's letters; Luwin's packet came at supper).
+  - H21 (0196): 'on another night, on the Wall: *If I weren't going to kneel, I'd ask you.*' → **'on another night, at the Wall: *If I weren't going to kneel in that grove, I'd ask you.*'** (exact words, ch. 007).
+  - H22 (0196): 'The night was warm, the last warm of the summer' → **'The night was warm, late in the summer'** (no foretelling the season).
 - Reference fix for the ch. 009 end proposal: `world/rules.md` → Pace and accuracy and its Change Log row cite 'exch. 0189' for the player's ruling; it was exch. 0190 (0189 is the agent hand-back).
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.

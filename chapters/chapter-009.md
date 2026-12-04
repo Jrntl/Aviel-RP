@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0195, 2026-12-04T16:17:41Z
+- **Last checkpoint:** Exchange 0196, 2026-12-04T16:54:36Z
 - **Gaps:** none
 
 ---
@@ -1655,6 +1655,361 @@ Done. You approved the change at the permission prompt; it's committed and pushe
 Chapter 009 is still at turn 3. Next is the morning of day 198 at Winterfell. Say when.
 
 <!-- /exchange 0195 -->
+
+#### Exchange 0196
+<!-- exchange: 196 | id: e6f0f5da-2801-4e1a-8a9d-7cc07f07eead | kind: transcribed | label: unverified | sha256: f7ec937cdf25932ba1580e871e9ceaab8f6012d5b9341cc6d7521ff4d527da5d | time: 2026-12-04T16:21:56Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**Rolls (open)**
+- Ser Rodrik, asked to let Bran fly: d100 **17** (1–55 he gives way, on his own conditions; 56–100 he forbids it and holds firm). **He gives way.**
+- Jon at the heart tree: d100 **87** (1–20 he asks her to marry him; 21–50 he speaks of "after the war"; 51–100 he says nothing of it). **He says nothing of it.**
+
+---
+
+**JON**
+
+Ser Rodrik had the horses out before the sun cleared the walls.
+
+Jon found him in the yard between two of them, a hand on each neck, as though either might bolt the moment he let go. One was a long-legged bay gelding with a white blaze and a mean eye. The other was a dun mare, short in the back and deep in the chest, with a black stripe down her spine as straight as a line ruled in ink.
+
+"The bay will run till his heart breaks," Ser Rodrik said, by way of good morning. "Don't let him. The mare will carry your gear and the lady's and never say a word about it. They're the best I have left." He looked at the Watch's garron, dozing at the rail with one hind hoof cocked. "That one stays. I'll send it north with the next man who goes. If any man goes."
+
+"Thank you, ser."
+
+"Thank your brother. If I had my way you'd ride out on the two best horses in the North with a hundred men at your back." The white whiskers bristled. "I haven't a hundred men. I haven't fifty. Lord Robb took every man who could hold a spear and left me boys and greybeards to keep the walls." He ran a hand down the bay's neck, and the bay laid its ears back at him and let him. "When you come to the Neck, keep to the causeway. The crannogmen don't love strangers, and the bogs love them less. And when you come past the Twins, don't stop for supper."
+
+Jon looked at him.
+
+"They call him the Late Lord Frey," said Ser Rodrik. "He came to the Trident when the battle was done, and he has been counting what he's owed ever since. Now he's had a refusal from Lady Catelyn's own mouth, under his own roof." He grunted. "I'd not eat his bread. Nor let the lady eat it."
+
+"She'll eat anybody's bread," Jon said. "She'll bake it for them first."
+
+Something moved in the old man's face that on a younger one might have been a smile. "Aye. I remember." He gave the mare's girth a tug it did not need. "She rides with you, then. All the way."
+
+"Wherever I go."
+
+Ser Rodrik considered that for some time. "Lord Eddard thought well of her," he said at last. "I was at the holdfast, the day of the deserter. She asked him if she could come and promised not to stay his hand, and then she knelt by that poor wretch and sang while it was done, and never once tried to stop it. I've seen knights who couldn't have kept that promise." He nodded, once, as if settling an account with himself. "I'll not say more than that."
+
+He did not have to say more. Jon had been there too.
+
+Behind them, somebody shouted across the yard. It was a high, cracking shout, half a boy's and half a man's. Jon turned.
+
+Bran came out of the stables on Dancer.
+
+He came at a walk first, Hodor ambling at the mare's shoulder and Summer at her heels. He sat high in the strange saddle Tyrion Lannister had drawn: a tall curved back, a padded rest, straps across his thighs and buckled at his waist, all of it good leather oiled dark. His hands were light on the reins. His face was set with the fierce concentration of somebody about to be watched. When he reached the open yard he touched his heels to Dancer, or did whatever he did now instead of touching his heels, and the mare went into a trot, then a canter, round the yard in a long loop past the well and the armoury racks and the kitchen door. The washerwomen stopped wringing and turned to look, and the stableboys came out of the stalls.
+
+The girl was running beside him.
+
+She had come out of the kitchens with flour to the elbows. She must have seen him from the door, because she was half across the yard before Jon saw her, hair flying behind her, skirts bunched in one fist, keeping up with the mare for the first stretch, then falling behind, then cutting across the loop to meet him on the other side.
+
+"Bran!" she was shouting, laughing, breathless. "*Bran!* Look at you! You're *fast!*"
+
+Bran did not look at her. He was too busy being fast. But Jon saw his face as he came round past the stables: red-cheeked, lips pressed tight together to keep in something that wanted out. Three times round the yard he went, and on the third he brought Dancer down to a walk with a flourish that was meant for every eye in Winterfell, and stopped by the well.
+
+The ki-rin was standing by the well.
+
+Jon had not seen her come from the godswood. Nobody ever saw her come anywhere; she was simply there, as tall at the shoulder as a destrier and taller, gold in the early sun, her long horn spiralling up white and pale. The stableboys kept a careful ring of yard between themselves and her. Dancer stood with her ears pricked and her nostrils wide and trembling, and did not bolt; whether that was the mare's courage or the ki-rin's doing, Jon could not have said.
+
+Bran sat in his saddle and looked up at her for a long time.
+
+Then he looked at the girl, who had come running up flushed and floury to stand at Dancer's shoulder.
+
+"Can I fly?" said Bran. "On her. Will she let me?"
+
+"*Yes,*" the girl said, at once. Then her face changed, and she put a floury hand over her mouth. "I mean, I have to ask her. She's not mine. I mean she is, but she's not *mine*. Wait."
+
+She turned and looked up at the ki-rin, and was quiet. Jon could hear nothing. He never could, unless the creature chose to speak to him. But he saw the great gold head come down and down, until the amber eyes were level with Bran's in his high saddle and the long white horn lay along the air a foot above Dancer's mane. The mare shivered all over. Bran sat absolutely still and looked into those eyes from a hand's breadth away, and did not flinch.
+
+"She says yes," said the girl. "She says she'd like that very much. She says you look like you'd be good at it."
+
+"*No.*"
+
+Ser Rodrik had crossed the yard faster than Jon had seen him move since Jon was a boy. He stood with his feet set wide and his jaw set hard, between the ki-rin and the well, as if he meant to hold off the creature with his bare hands if he had to.
+
+Bran turned in his saddle. His face had gone from red to white in an eyeblink. "I'm the lord of Winterfell," he said.
+
+"You're a boy who can't catch himself if he falls," said Ser Rodrik, "and I'm your castellan, and your lord brother left you in my keeping, and I'll be cursed before I see you—"
+
+He stopped.
+
+Jon saw it hit him. He saw the old knight remember, as everyone in the yard remembered, what had happened the last time Bran Stark had been somewhere high. His whiskers worked. He looked at Bran, and at the girl, and up at the ki-rin, and at Jon, as though Jon might help him. Jon found he could not.
+
+"Your lord father would never—" said Ser Rodrik, and stopped again.
+
+Nobody said anything. Hodor shifted from foot to foot. Somewhere a door banged.
+
+"It's *mine*," said Bran, very low, so that only those nearest could hear him. "It's the only thing that's mine. Please, ser."
+
+Ser Rodrik Cassel closed his eyes. When he opened them he looked ten years older and somehow less tired.
+
+"*Mikken!*" he bellowed, so loud that the dun mare threw up her head. "Mikken, get out here and bring your awl!"
+
+Then, to the girl, in a voice like a man laying down terms of surrender on a field: "His own saddle, and girthed so a gale wouldn't shift it. Every strap. You behind him, my lady, with your arms round him every moment, both arms. No higher than the top of the Bell Tower. Not beyond the walls, not by a foot. Three times round, and then you bring him down. And if he so much as turns green, you bring him down *then*. Do you understand me?"
+
+"Yes, Ser Rodrik," she said earnestly. "I promise."
+
+"Hm," said Ser Rodrik. He turned away and stood with his back to all of them, staring very hard at the stable wall.
+
+It took Mikken most of an hour. He came grumbling out of the forge with his apron on and his awl and his needles, took one look at the ki-rin and said a word Jon had not heard him say since the day a horse kicked him in the ribs. Then he set to work. The saddle had been made for a horse, and the ki-rin was not a horse; she was broader through the barrel than any horse in the North. In the end he stitched two girths into one, long enough to go round her, and fitted extra straps at the back, cursing all the while under his breath about dwarfs and drawings and gods' own horses. The ki-rin stood for all of it as patiently as a cow at milking. When he was done he stood back and wiped his hands and spat, and said, "That'll hold. It'll hold if she flies upside down. Don't let her fly upside down."
+
+"She won't," said the girl. "I asked."
+
+Hodor lifted Bran out of Dancer's saddle and into the other, and the girl and Mikken buckled him in, strap by strap. Then she swung up behind him, light and quick, and put both her arms round his chest and laced her fingers together over his heart.
+
+Jon found that his own hands had closed into fists. He made them open.
+
+---
+
+**BRAN**
+
+She smelled of flour and onions and something sweet, cinnamon maybe, and she was warm. That was the first thing. All along his back she was warm, the way a fire is warm, and her arms round his chest were small and strong and did not shake at all.
+
+He could feel the ki-rin breathing under him, slow and enormous, like a bellows in Mikken's forge. He could feel his own heart going so hard he thought it must shake his whole body, even the parts of him he could not feel anymore. He kept his eyes on the white horn. He did not look down at the yard. He did not look at Ser Rodrik's back, or Jon's face, or the faces at every door and window of Winterfell, because they would all be watching him and thinking the same thing, the thing they were always thinking, the thing he could see in their eyes whenever Hodor carried him past: *the poor boy. The poor broken boy.*
+
+Then she said, quite close to his ear, cheerful and ordinary: "Hold on with both hands."
+
+Bran stopped breathing.
+
+He knew that voice. Not her voice, though it was her voice. He knew the *words*. He had heard them in the dark, in the long dream with no top and no bottom, falling, with the wind roaring past him and the ground coming up and the crow screaming at him from somewhere: *Hold on with both hands. You promised.* And a light had come up under him, rose and gold, and slowed him, and slowed him, and then there had been nothing until he woke.
+
+He had told Maester Luwin about the voice. Luwin had said, gently, that dreams took things from the waking world and gave them back strange, and that she had spoken to him the night before he climbed, and that was all it was.
+
+He put both hands on the pommel strap and held on.
+
+The ground went away.
+
+It did not go slowly. One moment he was sitting in the yard, the next his stomach had dropped through the bottom of the saddle and down into the cobbles, and the yard was falling away underneath him. The faces turned up and turned to pale coins and then to specks. Hodor's voice came up after him, huge and frightened and delighted, "*HODOR! HODOR!*" Summer was running in circles below, his head thrown back, howling. On the wall-walk above the kitchens a small figure was jumping up and down beside a black shape. It was Rickon, with his fists in the air, shouting something the wind tore away.
+
+And then they were over the roofs.
+
+Bran had seen the roofs before. He had seen them from the wall-walks and the guard towers, from the top of the First Keep among the gargoyles, from places nobody else had ever been. He had seen them nearly every day of his life before he fell. He had thought he knew how Winterfell looked from above.
+
+He had not known anything.
+
+It lay spread out below him like one of Maester Luwin's maps, only alive. There were the slate roofs of the Great Keep, wet and shining. There was the long hall, its roof-ridge furred with moss. There was the yard, with its tiny people and its tiny horses. The glass gardens were a field of light, every pane catching the sun so that he had to squint. There were the two great walls, inner and outer, grey and tremendous, with the moat a silver ribbon between them. And there was the godswood, a dark green island in the middle of all that stone. In the heart of it the white heart tree stood with its red crown, and the black pool lay beside it like an eye looking up at the sky. They went through the steam of the hot springs where it came up out of the trees, a warm wet breath, gone in a moment, and Bran laughed out loud, because he could not help it.
+
+They went round the Bell Tower. Its top went past at his right hand, so close he could see the rooks' nests under the eaves and the green bloom on the bells. He laughed again. He could hear her laughing behind him, and her arms never loosened at all.
+
+Then the broken tower came round.
+
+He had not been near it since. He made Hodor go the long way round. Now it was right there in front of him, black and burned and broken-topped, and the ki-rin was flying past it at the height of the window. The high window, near the top, where—
+
+He did not like the window.
+
+He did not know why. He looked at it and something went cold in his belly, colder than the wind. It was like reaching into a familiar box in the dark and touching something that was not supposed to be there. He did not remember anything. Maester Luwin said he likely never would, and that was a mercy. But he did not like the window, and he turned his face away from it, and felt her arms tighten round him as he did. Whether she had felt him go stiff, or whether it was only the ki-rin turning, he did not know.
+
+*Look up, little lord,* said a voice.
+
+It was not her voice. It was not anybody's voice. It came from inside his own head, warm and enormous and amused, as though somebody very large had leaned down and spoken gently into his ear.
+
+*Look up. Not down. Up, and out.*
+
+Bran looked up, and out.
+
+The North went on forever.
+
+There was the wolfswood, dark to the west, rolling away in long green-black hills to the edge of seeing. There was the kingsroad going north, a pale thread through the hills toward the Wall that was somewhere beyond the sky, and the same road going south, out past Wintertown's roofs and smoke, away and away. There were rivers like silver wire, and lakes like dropped coins, and the shadows of clouds moving over everything, slow and enormous. It was more of the world than he had ever seen. It was more than he had known was there.
+
+*Fly,* the crow had said to him, in the dark, falling. *Fly. Or die.*
+
+He had not flown then. He had fallen, and he had not died, because of her. And now he was flying.
+
+Bran did not know when he started crying. He only knew that the wind was taking the tears off his face as fast as they came, so it did not matter.
+
+"Higher," he said. "*Higher.* Over the walls. Please."
+
+"Ser Rodrik said the Bell Tower," she said behind him.
+
+"I'm the lord of Winterfell."
+
+"I know," she said. "But I promised him."
+
+He did not, it turned out, mind as much as he would have thought.
+
+Three times round. The ki-rin came down in the yard as gently as a leaf on a pond, and folded her long legs, and knelt. Then the noise came at them from every side, all of Winterfell shouting at once, and Hodor shouting loudest of all, and Summer leaping and yelping like a pup with his paws on the ki-rin's shoulder.
+
+Bran sat in his saddle with his face wet and his hands still locked on the pommel strap, and found that he could not let go of it. His hands would not open.
+
+She reached round him and unfolded his fingers one by one, gently, the way you take a thing from a sleeping child.
+
+"You held on with both hands," she said. "Just like you promised."
+
+Two Frey boys were coming from the Twins to be fostered at Winterfell. Maester Luwin had read it out from Robb's letter. They would come in a few days, or a fortnight, and they would see him carried about the yard in a basket on a simpleton's back, and they would look at him the way everyone looked at him.
+
+*Let them,* Bran thought. *Let them look. I've flown.*
+
+---
+
+**JON**
+
+Rickon found her in the afternoon.
+
+Jon was at the stables with the bay, checking the shoes, when he heard the boy's voice across the yard, high and furious, and looked up. She was coming out of the kitchens with a covered basket on her arm. Rickon was standing in her way, with Shaggydog at his side and his fists balled.
+
+"You flew Bran," said Rickon. "You didn't fly *me*."
+
+"Ser Rodrik said just Bran today," she said. "I'm sorry. I promised him."
+
+"You're a witch." Rickon's chin was jutting. He had Lady Catelyn's chin, and Robb's, and he had pushed it out the same way since before he could talk. "Old Nan says. Old Nan says witches can do anything. You put Bran's bones back. Everybody says. You put them back."
+
+"Bones are—" she began.
+
+"So bring Father back."
+
+The yard had gone quiet again, the way it went quiet every time she was in it. Jon put down the bay's hoof and straightened, slowly.
+
+The girl stood with the basket on her arm and looked down at Rickon, and for a long moment she did not say anything. Jon could see her face from where he stood. He saw the gold go out of her eyes, all at once, the way a lamp goes when a door opens on a draught. It left them a dark amber, almost brown.
+
+"I can't," she said.
+
+"*You can.*"
+
+"I can't, Rickon." Her voice was very quiet. "I can't bring anybody back. I'm so sorry. If I could, I would. I'd do it right now. I'd do it for you. But I can't."
+
+Rickon kicked her.
+
+It was a good kick, hard, on the shin, with all the strength of a boy of nine behind it. Jon took a step forward. Shaggydog's lips came up off his teeth. She did not move at all. She stood there and let him kick her, and did not even look down. And when Rickon pulled his foot back to do it again and then did not, because his face had crumpled and he was crying too hard to aim, she set the basket down on the cobbles, knelt in front of him, and opened her arms.
+
+He did not go into them. Not at first. He stood there with his fists balled and his whole face wet and red and furious, shaking. Then he took one step, and another, and put his forehead on her shoulder and stayed there with his fists still balled at his sides, while she held him and said nothing. Shaggydog sat down beside them and put his black head on his paws.
+
+It lasted perhaps twenty heartbeats. Then Rickon tore himself away and ran, and the black wolf ran after him, and they were gone round the corner of the Great Keep.
+
+She stayed on her knees on the cobbles for a little while. Then she got up, picked up her basket and came across the yard to the stables. She stopped in front of Jon and held it out.
+
+"Honey cakes," she said. "For the road. Gage let me use the big oven." Her voice was quite steady. Her eyes were still that dark, drowned amber. "They're sun ones. I made enough for Robb, too."
+
+Jon took the basket. He did not know what to say. He said, "Your leg."
+
+"It's all right." She looked down at it as if she had forgotten she had legs. "He's very strong. That's good. He'll need to be."
+
+---
+
+Osha came at sunset, with a water bucket and her chain dragging on the flags.
+
+She came the long way round the well to where the girl was sitting on the mounting block by the stable door, sorting oddments into her pack: the oilcloth bundle of letters, a comb that would never once get through that hair, the wooden wolf in its scrap of cloth. Osha set down her bucket. She was a tall rawboned woman with a hard brown face and brown hair hacked short, and she looked at Jon once, the long flat look of a woman who had been looking at crows all her life and had never yet seen one worth a second glance. Then she looked at the girl.
+
+"You said you're going back north," said Osha. "After."
+
+"Yes."
+
+"If you see Mance." Osha's voice was low, and she kept her eyes on the girl. "Tell him Osha's alive. Tell him she ran south when the cold came, and she was right to."
+
+"I will," said the girl at once. "I promise. Osha. Alive. You ran south and you were right."
+
+Osha grunted. She picked up her bucket. Then she looked at Jon again, and this time it was a longer look.
+
+"Crow," she said.
+
+"I'm not sworn."
+
+"You will be, or you'll be dead. One or the other. It's the same for all of you, in the end." She jerked her chin at the girl, who had gone back to wrapping the wooden wolf in its cloth, carefully, as if it might break. "She talks to them. The cold ones. You know that?"
+
+"I know."
+
+"Then you know more than the old knight does," said Osha, and went away to the kitchens with her bucket, her chain dragging behind her on the stone.
+
+---
+
+Maester Luwin brought the letters to supper: a thick packet in oilcloth, sealed with grey wax and the direwolf. Winterfell's accounts for Robb, he said, and his own report of the harvest and the stores, and a letter from Bran in Bran's own hand, which Bran had not let him read. He handed them to Jon at the high table. Then he sat down with his stick across his knees and said nothing for a while.
+
+"My lord your brother will want to know of the creature," he said finally. "I have written what I saw this morning. I have written it plainly. I do not know what else to write." He looked at the girl across the table. She was feeding Ghost bits of crackling under the board and pretending she wasn't. "I have read every book in Winterfell's library that survived the fire. I sent to the Citadel about her the first moon she was here. There is nothing in any of them. Nothing."
+
+"There's her," said Jon.
+
+Luwin looked at him a long moment, and then, unexpectedly, smiled, a small tired smile in a small grey face. "Yes," he said. "There's her."
+
+---
+
+**JON**
+
+She was in the godswood when he went to find her, as he had known she would be.
+
+The night was warm, the last warm of the summer, and the godswood was full of it. The air was thick and damp and green, and the hot pools steamed softly in the dark between the trees. The sentinels and soldier pines stood close. The leaves of the oaks and ironwoods were black against a sky full of stars. Somewhere water dripped. Jon walked the narrow path he had walked ten thousand times as a boy, and came out at the centre, where the heart tree stood.
+
+It was as it had always been. The great white weirwood with its bone-pale trunk, the red leaves stirring overhead like a canopy of hands, the long melancholy face carved into the bark so long ago that no one knew who had done it. Red sap had run from its eyes and hardened. The black pool lay at its foot, still as glass. In the darkness the face looked as though it were grieving.
+
+The ki-rin lay by the pool with her legs folded under her, her gold dimmed to a soft dull glow in the dark, her horn pale. The girl was sitting with her back against the creature's flank and her knees drawn up, her head tipped back, looking up into the red leaves.
+
+She did not turn when he came. "Hello," she said. "I thought you'd come."
+
+Jon sat down beside her. The ki-rin's flank was warm against his back. After a moment Ghost came out of the trees, padded round the black pool, and lay down at their feet with his chin on his paws.
+
+For a while neither of them said anything.
+
+"Father used to sit there," Jon said at last. He nodded at a great pale root that curled out from the heart tree's foot to the water's edge. "After he took a man's life. He'd come here and sit on that root and clean Ice. Oil and a cloth. Up and down the blade, slow, for a long time. He'd never say anything. If you came on him, you went away again." He looked at the root. "I came on him once, when I was small. I went away again."
+
+"That's sad," she said. She thought about it. "And nice. That he came to the tree. That he didn't just put the sword away."
+
+"Aye."
+
+The red leaves moved overhead. There was no wind.
+
+"Bran laughed the whole way," she said. "The whole time. And then he cried. And then he laughed again. And when we came down his hands wouldn't let go, so I helped." She was quiet a moment. "Is that bad? That I made him cry?"
+
+"No," said Jon. "That isn't bad."
+
+"Oh. Good." Another pause. "Rickon asked me to bring your father back."
+
+"I heard."
+
+"I can't." She said it to the leaves. "I wanted to. More than anything. I wanted to so much it hurt, here." She touched her chest, flat, over her heart. "But I can't."
+
+Jon took her hand. It was warm, as it always was, small, with the sword calluses hard at the base of the fingers. She turned it over in his and laced her fingers through his and held on.
+
+He looked at the heart tree.
+
+He thought, because he could not help it, of what Northmen did before heart trees. A man and a woman came to the godswood, and stood together before the face in the bark, and said the words, and it was done. There was no septon, no song, no gilt and no crowd. Only the tree and the two of them, and the old gods listening. Father had wed Lady Catelyn in a sept in the south, but he had brought her here after, and she had never once loved the place. Old Nan said his grandmother had been wed before this very tree, in a snowfall, by torchlight, with the whole of Winterfell standing silent in the dark.
+
+He could do it now. He could get up off the ground and pull her up after him and stand her before that long red-eyed face and say it. The words were there, waiting. He had said half of them already, on another night, on the Wall: *If I weren't going to kneel, I'd ask you.*
+
+He had not knelt. He did not know if he ever would. He had sworn to the Old Bear that he would come back and stand in front of him and say what he was. He did not know yet what he was. A bastard with a borrowed horse and his brother's letter in his saddlebag, riding to a war. *My brother,* Robb had written. It was not a name. It was not a place. It was nothing he could put in her hands and say: *here, this is mine, and I give it to you.*
+
+And there was Father's empty niche in the crypts, with the stone dust still on the floor.
+
+He said nothing.
+
+He sat with her hand in his and looked at the heart tree, and the heart tree looked back at him out of its red weeping eyes, and he said nothing at all.
+
+But when she turned her face toward him in the dark, he kissed her.
+
+He kissed her slowly. He had all the night, and he did not hurry. Her mouth was warm and soft and tasted faintly of honey from the cakes. She made a small sound against his lips, surprised and pleased, as if she had not known until that moment that this was what she had been waiting for. He put his free hand in her hair, and it was like putting his hand into warm silk, endless, curling round his fingers as if it wanted to hold him there. She kissed him back. She did not hide her face after, not this time either. She leaned her forehead against his, eyes closed, breathing a little fast. Her lashes were wet, and her eyes, when she opened them, had come back to gold. Pure gold, molten, so bright they lit a hand's breadth of the dark between their two faces.
+
+"Oh," she said softly.
+
+Above them the red leaves of the heart tree stirred and whispered, all together, a long slow rustle that went right round the crown of the tree and came back again.
+
+There was no wind. The steam lay flat and still on the black pool. Not a leaf moved on any other tree in the godswood.
+
+Jon felt the hairs rise on his arms. He looked up into the leaves, and then at the carved face. It looked down at them exactly as it always had, long and grave and grieving.
+
+The girl looked up too. She looked at the tree for a moment with grave courtesy, as though someone had come into a room where she was sitting.
+
+"Hello," she said to it politely. "I'm sorry. We'll be quiet."
+
+The leaves went still.
+
+Ghost lifted his head from his paws and looked at the tree, his red eyes catching the starlight. Then he put his head down again. Behind them, the ki-rin breathed out, long and slow, a warm sigh that stirred the girl's hair across Jon's face.
+
+"We go at first light," Jon said, when he could.
+
+"I know." She settled against his shoulder, her hand still laced in his, and closed her eyes. "I like this tree," she said, half asleep already. "It's a good tree. It listens."
+
+Jon sat in the dark with the girl asleep against him and the ki-rin breathing at his back, and looked at the face in the heart tree for a long time. He did not sleep at all.
+
+---
+
+((OOC: I found three more slips in turn 3. Jon has been at Winterfell about fourteen years (ruling C1), so "every day of his life", "all his life" and "since he was too small to see over the sill" are wrong. Suggested readings: **H11** *"every day for fourteen years, until the day he rode north"*; **H12** *"every night until the king came"*; **H13** *"since he was a boy"*. They're logged as pending in `campaign/state.md`.))
+
+((Chapter 009 · turn 4 of about 8–12 · day 198, 2nd moon, 18th day))
+
+<!-- /exchange 0196 -->
+
+<!-- session resumed at 2026-12-04T16:52:34Z | marker-id: resume:d28dfe1c-0c54-4dd4-92a3-2ba08b040319 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

@@ -42,6 +42,7 @@ Free folk; owes her life to Robb's mercy in the wolfswood.
 | Knows | Day 197, kitchens: Aviel ('I'm a cook… I don't know what I am now') said 'free folk', padded her fetter with wool (washing with salt water daily; Maester Aemon taught her); Mance's carving slipped from her collar: 'Mance gave it to me… if I met anyone in furs, to say his name… It was his mother's. I'm keeping it safe for him. I promised.' Mance alive on the Milkwater with thousands; children, mothers and old coming through the Nightfort gate, 'Thirty-eight so far'; the Lord Commander lets them and Lord Robb said yes; Jon takes the letter to Robb so they can live in the Gift | Ch. 009, exch. 0191 | 2 |
 | Knows | Aviel: 'We burned thirteen at the gate. They were very sad… one of the Others talked to me. In the snow. It said the cold will come.' Osha told her to go south, over the sea; she: 'I'm going south… the day after tomorrow, I think. But I'm coming back… I promised' | Ch. 009, exch. 0191 | 2 |
 | Suspects | The girl is either mad or 'a god's own'; cannot tell which | Ch. 009, exch. 0191 | 2 |
+| Knows | Day 198: asked her to tell Mance 'Osha's alive… she ran south when the cold came, and she was right to'; she promised. To Jon: 'Crow' — 'I'm not sworn' — 'You will be, or you'll be dead'; 'She talks to them. The cold ones. You know that?' — 'I know' | Ch. 009, exch. 0196 | 2 |
 
 ## Relationship to the PC
 

@@ -47,6 +47,7 @@ House Stark (and per book canon).
 | Knows | Day 65: wrote Robb's answer to Mormont in his own hand: Mormont's letter sent on to Lord Eddard; Bran awake that morning, his legs dead and, in Luwin's judgement, staying so; Bran's dream of the rose-gold light and his thanks | Ch. 006, exch. 0113 (as corrected, C12) | 2 |
 | Knows | Night 171: both boys dreamed Lord Eddard in the crypts; went down after Rickon with Hodor, Bran and Osha; Shaggydog tore his leg (limps on a stick since); the raven came some days after | Off-screen, night 171 | 2 |
 | Knows | Day 197: the ki-rin; Jon's news in his turret (as Rodrik); gave Jon Robb's letter; told him Sansa's one letter and no word of Arya | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Day 198: saw Bran fly; wrote it plainly to Robb; gave Jon the packet (accounts, stores, Bran's letter, his account of Aurael); told Jon nothing in any book; 'There's her' | Ch. 009, exch. 0196 | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

@@ -24,7 +24,7 @@ Per book canon.
 ## Motivations
 
 - **Current agenda:** (day 186, GM) Lord in Winterfell in Robb's name, with Ser Rodrik as castellan and Maester Luwin; Rickon; rides Tyrion's saddle; dreams of a golden light at a black gate.
-- **Agenda last updated:** Ch 008 end, day 186
+- **Agenda last updated:** Ch 008 end, day 186; ch. 009, day 198: has flown on Aurael; the Frey wards to come
 
 ## Loyalties and Allegiances
 
@@ -58,13 +58,16 @@ House Stark (and per book canon).
 | Knows | She: 'I'm sorry. I didn't have enough… it still isn't enough for backs'; she spelled 'saddle' three ways ('Was it three?'); she was glad he rides | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
 | Knows | Jon's news in Luwin's turret: thirteen dead burned at Castle Black's gate with cauldrons of oil; Mance Rayder's host on the Milkwater; children, mothers and old through the Nightfort; the Old Bear's three letters for Robb (the dead; men and food; consent under seal for the free folk in the Gift); Robb's letter and the Frey courtesies | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
 | Knows | Told Jon and her the crow's words at supper; she did not know what they meant ('Is it a bad thing?') | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Day 198: rode Dancer round the yard for her; asked to fly; Aurael agreed ('you look like you'd be good at it'); Rodrik gave way on terms (Bell Tower height, inside the walls, three turns, her arms round him) | Ch. 009, exch. 0196 | 2 |
+| Knows | The flight: her 'Hold on with both hands' — the same words as the voice in his falling dream; Aurael's voice in his mind: 'Look up, little lord. Not down. Up, and out'; the castle and the North from above; he did not like the broken tower's high window and does not know why; he cried; his hands would not open after; she: 'You held on with both hands. Just like you promised' | Ch. 009, exch. 0196 | 2 |
+| Believes | 'Let them look. I've flown' (of the Frey wards to come) | Ch. 009, exch. 0196 | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 
-- **Attitude:** Curious
-- **Basis:** Saw her arrive
+- **Attitude:** Devoted; a boy's crush on her (one-sided, innocent; GM agreed with the player's suggestion, OOC exch. 0197)
+- **Basis:** went red to his ears at her 'good morning, Bran' (ch. 001); she healed him and slowed his fall in his dream; her letter under his pillow; she flew him (day 198)
 
 ## Secrets (GM-only)
 
