@@ -4,7 +4,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black (back from the Fist, day 119)
 - **First appeared:** Chapter 004
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** used to whistle on the bridges over the Honeywine in summer (ch. 005, exch. 0094)
 
 ## Personality
@@ -42,3 +42,8 @@ Youngest ranger in Benjen's party, seventeen, from Oldtown; whistles beautifully
 | Knows | Day 117 noon on the track south of the Fist: four dead in daylight; one dragged Lark down by the throat and arm, another had Garth's leg; she burned Lark's attacker apart with her light; oil and torches took the rest; she healed Lark (throat, broken arm) and Garth (leg). The one she burned was Morrec (broken nose; the pink seam she made); his pouch held an oilcloth twist of sweetsleep. The other in black was too burned to know (presumably Brannet, learned on return, day 119). She: 'I healed him. I thought he couldn't sleep' | Ch. 007, exch. 0146 (as corrected: Brannet not identified on the track) | 2 |
 | Knows | Day 119, back at Castle Black (castle talk; implied): Morrec and Brannet of the door end had gone over the Wall by rope on night 113 with the sweetsleep. So the second dead man in black on the track was probably Brannet | Ch. 007, exch. 0146 | 2 |
 | Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Night 127: thirteen dead burned at the north gate from the cauldrons, no brother hurt | Ch. 008, exch. 0157 (castle-wide) | 2 |
+| Knows | Days 143–151: with the Nightfort column (twenty rangers, a dozen of Othell's builders, six stewards, Jon, her); four days storm-bound in the roofed tower at Deep Lake; night 146 he dragged the tower door open and the ki-rin went out alone into the storm; it came back at dawn: twenty-two free folk dug in under the old gate arch | Ch. 008, exch. 0157 | 2 |
+| Knows (presumably; back at Castle Black by day 186) | Night 151: the crossing at the Nightfort (twenty-two through; the pale thing between the pines). Day 153: rode east with Jon and the seven hostages, one of the ten rangers of the escort; day 156 Bulwer's news on the road (King Robert dead) | Ch. 008, exch. 0158, 0163 | 2 |
+| Knows | Days 157–174: Lord Eddard taken for treason and then executed (ravens; castle talk) | Ch. 008, exch. 0163, 0165 (castle-wide) | 2 |
+| Knows | Dusk day 186: she goes south with Jon in the morning; she said goodbye to him in the yard | Ch. 008, exch. 0176 (day 186) | 2 |

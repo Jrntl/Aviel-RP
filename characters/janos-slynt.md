@@ -5,8 +5,8 @@
 - **Canon or original:** Canon
 - **Status:** Alive
 - **Current location:** King's Landing
-- **First appeared:** — (not named on-page; see GM-only below)
-- **Last appeared:** —
+- **First appeared:** Chapter 008 (exch. 0162; named earlier only in GM-only records)
+- **Last appeared:** Chapter 008
 
 ## Motivations
 
@@ -20,6 +20,9 @@
 | Knows / suspects / believes | Detail | How and when learned | Loop |
 |-----------------------------|--------|----------------------|------|
 | Knows | By about day 92: his gold cloaks are going through the black cells under the Red Keep, picking men who would rather freeze on the Wall than hang, for the King's two hundred (later three hundred) | Ch. 007, exch. 0135, 0137 (Cersei's thought; Robert's letter: 'The gold cloaks are choosing them now') | 2 |
+| Knows | Near midnight 153: the Hand came to him himself, with his own seal, for the City Watch at his back in the throne room in the morning to take the Queen and her children into custody, and promised him a lordship and lands when Stannis came; he said yes. An hour later he went to Littlefinger, who told him to tell the Queen what he had told the Hand and do whatever she asks: 'the Queen will remember who sent you to her' | Ch. 008, exch. 0162 | 2 |
+| Knows | Day 154, the throne room: when Ned said 'Commander. Take them' and the Queen called Ned a traitor, he said 'Now', and the gold cloaks speared the men of Winterfell from behind; Ned was taken alive to the black cells | Ch. 008, exch. 0162 | 2 |
+| Knows (likely; his men held Ned's arms) | Day 171: Ned's confession on the steps of Baelor's Sept and his beheading at Joffrey's word | Ch. 008, exch. 0165 | 2 |
 
 - **Does not know:** Thorne's letter (sent night 120; not yet arrived)
 
@@ -38,3 +41,4 @@
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 007 | (GM-only) Named as the recipient of Thorne's letter | Thorne's letter, night 120 |
+| 008 | Said yes to Ned for the gold cloaks, then went to Littlefinger and on to the Queen; gave the word in the throne room (day 154) | Ned's offer; Littlefinger's counsel |

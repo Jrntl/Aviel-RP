@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0181, 2026-12-04T02:15:18Z
+- **Last checkpoint:** Exchange 0181, 2026-12-04T03:09:58Z
 - **Gaps:** none
 
 ---
@@ -3186,6 +3186,8 @@ The agent copying this chapter's knowledge into the character files is waiting f
 When it finishes I'll do the rest: the GM-side updates, the chapter summary, the chapter notes, and Aviel's character-file update. The notes and the character file come to you for approval before the chapter closes.))
 
 <!-- /exchange 0181 -->
+
+<!-- context compaction (auto) at 2026-12-04T02:29:38Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T02:29:38Z | later exchanges were captured by hook, not copied from context -->
 
 ---
 

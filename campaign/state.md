@@ -5,7 +5,7 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0181, 2026-12-04T02:15:18Z
+**Last checkpoint:** Exchange 0181, 2026-12-04T03:09:58Z
 **Last saved exchange:** 181
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 

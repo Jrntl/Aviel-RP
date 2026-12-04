@@ -5,7 +5,7 @@
 - **Status:** Alive
 - **Current location:** Castle Black
 - **First appeared:** Chapter 003
-- **Last appeared:** Chapter 007
+- **Last appeared:** Chapter 008
 - **Campaign facts:** a farm boy; his mother died when he was small; the girl in the next village laughed at him; his father's pigs are Big Bess, Brindle, the boar called the Septon, and Ser Pig, his runt; means to be a ranger like Othor (ch. 006, exch. 0111, 0119)
 
 ## Appearance
@@ -54,5 +54,12 @@ Big, slow, loyal (canon)
 | Knows | Night 90 on the step (his own night, by the rota): Jon, waking before the poppy took him, said 'tell her she did right. Not to come' | Ch. 007, exch. 0133 (as corrected, C14–C40) | 2 |
 | Knows | Days 90–92 at Jon's pallet; dawn day 92, the third day, she came and healed his back with her light (the whole barracks lit gold); he held her | Ch. 007, exch. 0134 (day as corrected, C14–C40) | 2 |
 | Knows | Dawn day 122: the horn blew three times (the enemy) from the Wall (Pate, a builder); a huge golden ki-rin walked up the Wall's face through the air and came down into the yard; the girl ran between it and the swords: 'It's mine! Her name's Aurael!… She's a ki-rin… She came out of the door. In my light'; Mormont lowered his axe; some knelt (the boiled-ham builder and three others), some made the sign of the Seven | Ch. 008, exch. 0154 | 2 |
+| Knows | Night 127: thirteen dead burned at the north gate from the cauldrons, no brother hurt | Ch. 008, exch. 0157 (castle-wide) | 2 |
+| Knows | Day 143: at the gate with Pyp and Sam to see the Nightfort column leave | Ch. 008, exch. 0157 | 2 |
+| Knows | Days 155–157: King Robert dead; Jon back with the seven hostages; Jon's father taken for treason (the ravens; castle talk) | Ch. 008, exch. 0163 | 2 |
+| Knows | Dawn day 160, at the gate, promised Jon: 'I'll watch them. All seven. Go on'; kept them while Jon was at the Nightfort | Ch. 008, exch. 0163, 0165 | 2 |
+| Knows | While Jon was away: Dormund blacked a brother's eye in the yard for calling his father a savage; he stood between them, took the brother's fist on his jaw and laughed. Dormund follows him everywhere and teaches him Old Tongue swear words | Ch. 008, exch. 0165, 0176 | 2 |
+| Knows | Day 174, the common hall: at Jon's table with Pyp, Sam and the seven when Mormont came for Jon; Ned executed; Thorne's taunt (he half rose) and Jon's answer; took the children out at Jon's word | Ch. 008, exch. 0165 (day 174), present | 2 |
+| Knows | Dusk day 186: she goes south with Jon in the morning; she sat with him on the step at the foot of the maester's stair and they talked a long time; he wept, and told Jon 'you look after her'. He still sees to the seven in the old tower | Ch. 008, exch. 0176 (day 186) | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*

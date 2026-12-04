@@ -4,10 +4,10 @@
 - **House / affiliation:** House Stark household
 - **Canon or original:** Canon
 - **Age:** older (book canon)
-- **Status:** Alive
-- **Current location:** Winterfell
+- **Status:** Dead (killed on the stair of the Tower of the Hand when Lannister men came for Sansa, day 154)
+- **Current location:** — (died in the Red Keep, King's Landing)
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 001
+- **Last appeared:** Chapter 008 (exch. 0162)
 
 ## Appearance
 
@@ -57,3 +57,4 @@ Per book canon.
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 001 | Stood by Catelyn, lips thin, as she arrived | exch. 0004 |
+| 008 | Screamed on the stair until she stopped, when Lannister men came for Sansa (day 154) | Lord Eddard's arrest |
