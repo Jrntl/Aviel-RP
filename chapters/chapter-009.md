@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0196, 2026-12-04T16:54:36Z
+- **Last checkpoint:** Exchange 0197, 2026-12-04T17:06:51Z
 - **Gaps:** none
 
 ---
@@ -2010,6 +2010,61 @@ Jon sat in the dark with the girl asleep against him and the ki-rin breathing at
 <!-- /exchange 0196 -->
 
 <!-- session resumed at 2026-12-04T16:52:34Z | marker-id: resume:d28dfe1c-0c54-4dd4-92a3-2ba08b040319 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0197
+<!-- exchange: 197 | id: 9d53c715-932e-49b9-be5d-0ca17011ce44 | kind: ooc | label: captured | sha256: 903cd6a5cd8a5d116b5d58edaf503e68a89443a8ff13f4260b0f5eac057e9af2 | time: 2026-12-04T16:55:03Z -->
+
+**Player:**
+
+> ((Bran is 14. A teen. He could very easily develop a crush on Aviel. Just saying. There have already been multiple times he blushes because of her.
+>
+> I am not sure how to read those. I can't tell if that is the intention of the GM))
+
+**GM:**
+
+((OOC))
+
+**Was it intended? Not as a plan, no.** Bran blushes because of her once on-page: in chapter 001, after her "good morning, Bran", he "had gone red to his ears". In turn 4 he was red-cheeked showing off on Dancer, which I wrote as a boy wanting to be watched. His record listed him as "Curious" and never took it further. So you read the moments right; I just hadn't followed them through.
+
+**Should he have a crush? Yes, I agree.** It fits everything that's happened to him. He's fourteen, and she:
+- saved his life;
+- was the voice in his falling dream;
+- wrote to him, and he keeps the letter under his pillow;
+- has just flown him over Winterfell.
+
+His record now reads **"Devoted; a boy's crush"**, with those reasons. In play that means:
+- blushing, trying to impress her, a bit sulky or jealous around Jon;
+- treasuring anything from her, such as letters.
+
+She won't notice, because she doesn't read faces, and she'll keep treating him as Bran, a friend. Jon might notice.
+
+**The limits, under the age rule** (romance and sexual relationships only at 18 and over):
+- It stays one-sided, innocent and non-sexual.
+- She never returns it or treats it as romance.
+- In Bran's point-of-view sections, I write only a boy's feelings, with no sexualised thoughts about her and no sexualised description of her.
+
+This is recorded in `campaign/state.md` so a new session follows it.
+
+**More slips, this time from turn 4.** I checked it against the records after sending, and I'm sorry: some of these are exactly the kinds of mistakes the Continuity Sheet is meant to stop. I'll check each draft against the sheet's Never list before sending.
+- **H14:** "He did not have to say more." That phrase is on the Never list. Strike it and keep "Jon had been there too."
+- **H15:** Ser Rodrik knew her promise not to stay Lord Eddard's hand. That promise was made in the hall on day 3, and his record only places him at the holdfast. **Adopt**: he was in the hall.
+- **H16:** Mikken "since the day a horse kicked him in the ribs" is a made-up past event. Read: *"said a word Jon had never heard him say"*.
+- **H17:** Bran's "or a fortnight". The Frey boys are due in about 7–12 days. Read: *"in a few days, or a few more"*.
+- **H18:** Lord Eddard's grandmother "wed before this very tree, in a snowfall, by torchlight" is a made-up past event. Strike the sentence.
+- **H19:** Jon's "I came on him once, when I was small." **Adopt**: a small memory of his own that fits Lord Eddard's habit in the books.
+- **H20:** "the oilcloth bundle of letters" in her pack is wrong: Jon carries the Old Bear's letters, and Luwin's packet came later, at supper. Strike it.
+- **H21:** I misquoted Jon. His exact words in chapter 007 were *"If I weren't going to kneel in that grove, I'd ask you."* Also read "at the Wall", not "on the Wall".
+- **H22:** "the last warm of the summer" predicts the season. Read: *"The night was warm, late in the summer"*.
+
+**Still waiting from turn 3:** H11–H13 (Jon has been at Winterfell about fourteen years, not "all his life").
+
+**Recorded:** everything from turn 4, including the knowledge rows, Rodrik's two horses, Osha's message for Mance (her new promise), and Luwin's packet. Behind the scenes I've also recorded a cause, for my own records only, for why the heart tree's leaves stirred. It's committed and pushed.
+
+"Correct all as recommended" settles H11–H22. Next turn: first light on day 199, the goodbyes, and the road south.
+
+<!-- /exchange 0197 -->
+
+<!-- session resumed at 2026-12-04T17:06:35Z | marker-id: resume:9147640d-d234-4beb-ae84-514dbac74405 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

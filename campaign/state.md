@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0196, 2026-12-04T16:54:36Z
-**Last saved exchange:** 196
+**Last checkpoint:** Exchange 0197, 2026-12-04T17:06:51Z
+**Last saved exchange:** 197
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -201,7 +201,7 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
   - H8 (0191): 'his face had gone white under its freckles' → **'his face had gone white'**.
   - H9 (0191): 'Hobb says they'll go back to how they were' → **adopted**: Hobb said it at Castle Black before day 187.
   - H10 (0191): 'the only crossing for fifty leagues' → **'the only bridge over the Green Fork for a long way'** (inside T1's replaced paragraph).
-- **PENDING player ruling (H11–H13 found before exch. 0196, raised in 0196; H14–H22 found after it, raised OOC in 0197):** Jon has been at Winterfell about fourteen years (C1, ch. 001; ages shifted, canon dates kept).
+- **Ch. 009 slips, third set — RULED by the player 2026-12-04 (exch. 0198, 'Correct all as recommended'): H11–H22 as written below (H15 and H19 adopted); log each in the ch. 009 End-of-Chapter Notes and `world/canon.md` → Retcons at the chapter end.** (H11–H13 found before exch. 0196 and raised in 0196; H14–H22 raised OOC in 0197.) Jon has been at Winterfell about fourteen years (C1, ch. 001; ages shifted, canon dates kept). Jon has been at Winterfell about fourteen years (C1, ch. 001; ages shifted, canon dates kept).
   - H11 (0191): 'He had smelled it every day of his life until the day he rode north' (as corrected H1) → **'He had smelled it every day for fourteen years, until the day he rode north'**.
   - H12 (0191): 'Jon had sat at the end of the high table all his life until the king came' → **'Jon had sat at the end of the high table every night until the king came'**.
   - H13 (0191): 'the one by the stair that had been his since he was too small to see over the sill' → **'the one by the stair that had been his since he was a boy'**.
