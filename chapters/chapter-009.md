@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0212, 2026-12-04T21:15:29Z
+- **Last checkpoint:** Exchange 0213, 2026-12-04T22:21:55Z
 - **Gaps:** none
 
 ---
@@ -3725,6 +3725,388 @@ Say **Continue** whenever you're ready. Turn 7 picks up in the alder hollow on n
 - Her eyes will glow again, and her shyness will return once she is herself.))
 
 <!-- /exchange 0212 -->
+
+#### Exchange 0213
+<!-- exchange: 213 | id: 3286b0c3-07f4-4b94-90c9-443e9c4e48f0 | kind: transcribed | label: unverified | sha256: 4b581fc41cd8ce5541ec2da678d808988641683f4e831e57c9a4ab948c73697a | time: 2026-12-04T21:18:27Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**Rolls (open)**
+- Jon, after the night: d100 **100** (1–40 he takes them as bound and means to ask her when he can; 41–75 he does not know what they are; 76–100 he holds that nothing has changed in what he can offer her). **Nothing has changed in what he can offer her.**
+- The road, days 206–208 (several days of travel; an event on 70 or less): d100 **78**. **No event.**
+- Jon, the nights on the road: d100 **76** (1–60 he reaches for her again; 61–100 he holds back). **He holds back.**
+
+---
+
+**JON**
+
+The fire had burned down to a bed of red. One stubborn knot of alder at its edge was still putting up a small yellow flame. The stream went on over its stones. Off among the trees a horse blew and stamped, then went quiet.
+
+She lay on his chest with her face against the side of his neck. He could feel her breathing slow a little at a time, the way a runner's does at the bottom of a long hill.
+
+He had begun to ask her something and had not finished. He could not now remember how he had meant to finish it. He only remembered that he hadn't.
+
+"Aviel," he said. His voice was hoarse. "Did I hurt you?"
+
+She did not answer. For a long moment there was only her breathing and the stream, and the cold thing that had gone through him before came back and sat in his belly. Then she stirred. She lifted her head off his throat slowly, as though it were very heavy, and looked down at him.
+
+Her eyes were alight. The embers gave off a dull red. Her eyes burned gold, the whole of them, lit from inside, and the light lay on his face and his chest and on the moss under his shoulder. He had seen them brighten when she was frightened and when she was glad, and once, on the Wall, when she told him she would die for him. He had never seen them like this.
+
+"No," she said. She thought about it, frowning a little, the way she did over a sum. "No. You didn't hurt me at all." Then, anxiously: "Did I hurt *you*?"
+
+He laughed. It came up out of his chest without his leave, and she rode it up and down and looked offended.
+
+"No," he said. "No. You didn't."
+
+"Good." She put her head back down on him and sighed.
+
+Then she lifted it again, quickly. He felt her go still all over. Where her cheek lay against his skin, he felt the heat come up into her face, slow, then all at once. She had remembered, he thought, what she was wearing, which was nearly nothing, and everything that had gone before.
+
+"Oh," she said into his neck. "Oh, *no*."
+
+"What?"
+
+"My shirt," she said, muffled. "Where's my shirt?"
+
+He found it at last by feel, pressed into the moss under the two of them. She sat up with her back to him, her curls falling round her to the waist like a curtain someone had drawn in a hurry. She dragged the shirt over her head and fought her arms into it, then sat looking down at herself in the last of the firelight.
+
+"It's inside out," she said.
+
+"Aye."
+
+She considered it. Then she said, with great dignity, "I don't care," and lay back down on him in it, and pulled at the laces of her skirt, which defeated her. After a while she gave up and let them be.
+
+They lay there. The yellow flame at the edge of the fire went out, and the red bed of embers ticked and settled. Somewhere upstream a frog started up and was answered by another.
+
+"Jon," she said, so long after that he had thought she was asleep. "Is it always like that?"
+
+He looked up at the dark shapes of the alders against the dark.
+
+"I don't know," he said. "I've never. Not with anyone."
+
+"Neither have I." She thought about that, with her chin on his breastbone. "So we don't know."
+
+"No."
+
+"Good," she said, satisfied, as if they had settled something between them.
+
+He lay with that for a while. It was not the thing still sitting in his belly.
+
+"At the end," he said. His face was hot; he was glad of the dark. "I should have— I didn't say. I didn't—"
+
+She lifted her head again. "Say what?"
+
+He could not find the words. He had found none for anything tonight, and none for this. She looked at him with her lit eyes, puzzled, working it out. He saw the exact moment she did, because the colour came up out of the collar of the inside-out shirt and climbed her throat and filled her face.
+
+"Oh," she said. "*That.*" She put her face back down on his chest so fast her nose hit his collarbone. "It's all right."
+
+"It's not—"
+
+"It is. I'd have said if I minded. I always say." A pause. Then, a little crossly: "You *know* I always say."
+
+"I know."
+
+"Well, then."
+
+He laughed again, helplessly. She lay on him and shook with it too, though he could not tell whether she was laughing or only being shaken. When it stopped, she yawned enormously against his neck.
+
+"I'm so sleepy," she said. "Is it all right if I sleep here? On you?"
+
+"Aye."
+
+His cloak was half under him. He worked it free a little at a time, without moving her more than he had to, and drew it up over them both. She made a small sound of approval and burrowed. She was asleep before he had finished tucking it round her shoulder. Her breath went long and slow against his throat. The cloak and her weight and the heat of her lay over him like a banked fire, and he could not have moved if the Others had walked into the hollow.
+
+Something pale came out between the alders. Ghost picked his way down the bank without a sound, his muzzle dark from whatever he had found in the night. He looked at them a long moment with his red eyes, the way he looked at everything. Then he turned round twice and lay down against Jon's legs, put his head on his paws and watched the last of the fire.
+
+Jon lay awake.
+
+He had kept his promise. That was the first thing he made himself think. He had sworn it as a boy, before he had known what it would cost him or whom it would cost: never a bastard, not on anyone. He had kept it to the letter. *Not the baby part,* she had said, scarlet across the fire. *Not till you can ask me.* He had held to that line, and so had she. Nobody could say he hadn't.
+
+*I would not have either of you hurt,* his father had written him. Jon had told the stone in the crypt that nobody was hurt. Nobody was hurt now either. She had said so, twice, and she always said.
+
+Then why did it sit in him like that?
+
+*Remember what you mean to swear,* the letter had said, *and remember that the swearing is yours to do, no one else's.* He had read it so many times on the Wall that he did not need the paper. It was still inside his doublet, folded small, and his doublet was somewhere in the dark with his shirt.
+
+What did he mean to swear? He had sworn to the Old Bear that he would come back and stand in front of him and say what he was. He had told Benjen the same. He had told Aemon he would say the words before the year was out, and then he had not, and then his father had died and he had come south instead. He was an envoy with three letters. He had a sword, a cloak, two horses that were Robb's, and a name every man in the North knew for what it meant. That was the whole of what he had in the world. He had counted it on the Wall often enough to know.
+
+*You're the only thing in the world that was ever mine first,* he had told her at Queenscrown. *I'm not a thing,* she had said. *I'm a person.* She was right. She was not his, whatever he had felt tonight with her trembling in his hands. He had felt it so hard it frightened him. She had given him tonight. Giving it did not make her his to keep, and it did not give him anything to keep her with.
+
+He lay and turned it over and over in the dark, the way she turned bread. Everything had changed, and the one thing that mattered had not: what he could offer her. Nothing. And she had said *not till you can ask me*.
+
+Among the alders, something gold opened.
+
+It was a single amber eye, lit like a coal under ash, a little way off in the dark where the ki-rin lay. It looked at him.
+
+*She is not hurt,* said Aurael in his head, very quietly. *I would know.*
+
+"I know," Jon whispered.
+
+The eye considered him.
+
+*You are thinking so loudly I cannot sleep, wolf.* There was something in the voice that might have been dryness, from anything less vast. *Whatever it is, think it tomorrow. Tonight, hold her.*
+
+The eye closed.
+
+He held her. After a long time, when the embers were nearly grey and the frogs had given up, he slept.
+
+---
+
+**AVIEL**
+
+She woke because the sun had found a gap in the alders and was lying across her eyes.
+
+She was warm. She was always warm, but this was a different kind: heavy and close, the warm of being underneath something, the way it was in the orphanage in the fever winter when the little ones crowded into one bed. Something under her was going slowly up and down, up and down. She lay and listened to it for a while before she understood that it was Jon breathing.
+
+Then she remembered. Not a little at a time, the way you remember a dream. All at once, all of it, like a shelf coming down.
+
+She lay perfectly still.
+
+*I did that,* she thought. *We did that.* The heat started in her face and went all the way down to her toes and back up again. She wanted to laugh. She wanted to crawl under the cloak and live there forever and never come out. In the end she did a little of both. She put her face in his chest and laughed without making any sound, until her shoulders shook and her eyes ran. He did not wake. His arm only tightened round her a little, and then went loose again.
+
+When she could, she slid out from under the cloak very slowly, one bit of her at a time. Ghost lifted his head from Jon's ankles and looked at her. She put her finger to her lips. Ghost put his head back down. Ghost could always keep a secret.
+
+She went down the bank to the pool on her bare feet.
+
+The water came down over the flat stones and pooled up round and dark and clear, with brown leaves turning slowly on the bottom. She knelt and washed her face, her neck, and all the rest of her she could reach without taking everything off in daylight. The water was the kind that would have made Jon swear and Grenn yell. She knew that. To her it only felt like water: wet, and clean, and pleasant on her hot face. She had stopped wondering why a long time ago. It was a thing she was, like the eyes.
+
+She took off her shirt, turned it the right way out, and put it back on. She did the laces of her skirt up properly. She sat back on her heels and looked at her reflection in the pool, wobbling with the current. Her eyes were glowing.
+
+"Stop it," she told them. They did not.
+
+She found she was humming.
+
+She stopped. Then she started again, because she could not help it. She had hummed in Cook's kitchen every morning of her life, and there was no reason to stop now.
+
+She thought about it while she hummed. She thought about things best when her hands were busy, so she went back up the bank, very quietly, and took the bacon out of Gage's sack and the little black pot out of her bag. She raked the ashes until she found the red underneath, and fed it twigs till it caught. She thought while she did it.
+
+She was happy. That was the first thing, and the biggest. She took it out and looked at it the way she would look at a new pot, turning it to see if there was a crack. There wasn't. It was a whole, plain, solid happiness, and it filled her right up.
+
+What else?
+
+Jon was still Jon. He was still going to the Old Bear, when he had put the letters in Robb's hand, to stand in front of him and say what he was. He had not said he wasn't going to kneel in the grove. He had not asked her anything. She had not asked him to. *Not till you can ask me,* she had said, and she had meant it, and he had held to it, and so had she. Last night was last night. It had been the nicest thing that had ever happened to her in her whole life, in either world. She didn't think there was a word for what they were now. She wasn't sure there needed to be one. *It's what it is, girl,* Cook would have said. *Now make the soup.*
+
+So she made the bacon. She watched it very hard the whole time, and turned it at exactly the right moment, and did not burn it.
+
+Hooves came down the bank behind her, slow and light. Aurael bent her great gold head to the pool and drank, and the sun came through her mane and lay on the water in moving streaks of rose and amber.
+
+*Good morning,* said the ki-rin.
+
+"Good morning."
+
+*You are humming.*
+
+"I always hum."
+
+*Not like that.*
+
+Aviel went red to her collar and turned the bacon again, though it did not need it.
+
+Aurael lifted her dripping muzzle and looked at her with one great eye. It was a long look, the kind Aurael gave her sometimes, as though she were looking at something a long way behind her as well as at her.
+
+*Are you happy?*
+
+"Yes," said Aviel.
+
+*Then so am I.* The ki-rin turned her head toward the cloak on the moss. *He is awake. He is pretending not to be.*
+
+Aviel dropped the fork in the fire.
+
+---
+
+**JON**
+
+He gave up pretending when he heard the fork go in.
+
+She was crouched over the little black pot with her back to him and her curls tied up anyhow in the faded blue kerchief, fishing in the embers with a stick. The bacon smelled better than anything had ever smelled. He sat up, found his shirt in the moss and pulled it on, then found his doublet and put that on too. He felt the letter inside it, folded small, against his ribs.
+
+"Good morning," she said to the pot.
+
+"Good morning."
+
+She got the fork out, wiped it on the grass and put bacon on hard bread. She held it out to him over her shoulder without turning round.
+
+He came and crouched beside her to take it. She would not look at him. She looked at the fire, the pot, the bacon and the pool, and at a spot on the moss near his left knee. Her face was pink, and her eyes were lit like two lamps in daylight. Her mouth was pressed tight, as if she were holding something in with it.
+
+"You didn't burn it," he said.
+
+"No. I was very careful."
+
+Silence. The stream went over its stones. He looked at the bacon. She looked at the spot by his knee.
+
+Then she made a small sound, and he made one too, and then they were both laughing. She had her face in her hands and he was sitting on the moss, helpless, holding the bacon up out of the dirt. Aurael at the pool lifted her head and regarded them both with what he was almost sure was patience.
+
+When it stopped, he put the bacon down on a stone, leaned over and kissed her.
+
+It was brief. Her mouth was warm and tasted of the bread she had been eating while she cooked. She made the same small sound against his lips. When he drew back, she was looking at him at last, straight at him, her eyes gone so bright he had to squint.
+
+"Oh," she said. Then, accusingly: "You did that on purpose."
+
+"Aye."
+
+She went and dropped the fork in the fire again.
+
+---
+
+They broke camp in the full sun. He saw to the horses: the bay with his blaze and his bad temper, who tried to take a piece out of Jon's shoulder as he did every morning, and the dun mare, who did not. He checked the girths and the sack and the oilcloth packet of letters in the saddlebag where it always rode. She rolled the bedding and stamped out the fire and rubbed the ashes into the moss so carefully that nobody could have said there had been a fire there at all. He did not know where she had learned that. He had never asked.
+
+When they were ready, he stood at the bay's head and looked south.
+
+"The ground goes bad south of here," he said. "Wet bottoms all the way to the Neck, and the Neck's worse. If we push on we'll be past the worst of these by dark. Or we can rest the horses half a day. They've earned it."
+
+He waited. Ordinarily she had an opinion. She had an opinion about everything, and she usually told it to him three times. The horses would want rest, she'd say, and there was a sheep somewhere, or the light was pretty on the water, or she had seen a heron and wanted to see it again.
+
+"Whatever you think," she said.
+
+He looked at her.
+
+She was standing by Aurael with one hand in the gold mane. She looked surprised, as though somebody else had said it and she had only heard.
+
+"I mean it," she said, slowly, trying the words. "You decide. I don't mind."
+
+"We'll push on, then."
+
+"All right."
+
+She swung up onto Aurael's back without another word. He stood a moment longer with the bay's rein in his hand. He could not remember her saying *whatever you think* to anyone about anything, not since the night he found her under the heart tree. He did not know what to make of it. It sat strangely on her. He found, a little to his own surprise, that he did not dislike it.
+
+---
+
+The road went on south.
+
+It ran on its old raised bank of stone, broken and patched and grassed over, a man's height above the wet ground on either side. The country it crossed was low and green and full of water. There were alder carrs and willow thickets, black pools with the sky lying flat in them, and long stretches of reed that hissed when the wind went over. Herons stood in the shallows on one leg, and rose when the ki-rin passed overhead, slow and offended, with their legs trailing. The air smelled of peat and still water and green things rotting sweetly in the sun. In the afternoons the midges came up in clouds and were terrible, and only the smoke of the fire drove them off at night.
+
+They saw nobody. All day the road was empty both ways, as far as Jon could see, and on the raised bank he could see a long way. Once, far behind them to the north, he thought he saw a smudge on the road that might be Torgan's levies, still marching. When he looked again it was gone.
+
+She rode Aurael at his side, or a little above it when the ki-rin grew bored with walking and stepped up onto the air. She sang. She sang the dockside songs she had sung on the ride into Winterfell, before the king came: *Wait for Me at the Gate*, and a rowing song with a chorus she kept getting him to try, which he kept getting wrong. She told him about a heron she had once seen in Baldur's Gate stealing a fish off a fishwife's stall, and what the fishwife had said, which made him laugh out loud on an empty road.
+
+When he asked which way she thought they should go round a stretch where the bank had fallen in, she said, "You choose."
+
+That was the second time. It came out of her easier than the first.
+
+They camped that night on a dry rise among birches, with the road below and the marsh going away silver under a half moon. She lay down against him under the cloak, as she had on the road from the Wall, her back to his chest and her head under his chin, and he put his arm over her.
+
+That was all he did.
+
+He lay there with her warm along the whole length of him and her hair in his face and her breath going slow and even. He wanted her so badly his hands shook with it. He held them still, flat, one on the cloak and one under his own head. He held all of himself still, the way he had at the barrow in the fog, and listened to the frogs in the marsh, and thought about the letter folded small inside his doublet.
+
+*Nothing's changed,* he told himself. *Not the part that matters.*
+
+After a time he felt her breathing go long, and knew she was asleep. Later still, he slept.
+
+---
+
+On the second day out of the alder hollow it rained, a warm, fine, grey rain that hung on the marsh like smoke and beaded on everything without seeming to fall. She rode with her hood back and her face turned up to it, and her curls went dark and heavy with wet. When he told her she would catch her death, she said, "I never do," and did not.
+
+They talked of Robb.
+
+She wanted to know whether Robb would like Aurael. Jon said that Robb would like anything that flew and could carry a man. She wanted to know whether Robb was a king now. Jon said he had not been when he wrote. Ser Rodrik thought the lords would want him to be, after Father, but Robb had said nothing of it in his letter.
+
+"Then I'll call him Lord Robb," she said, "and if he's a king I'll say sorry and call him that."
+
+"He won't mind."
+
+"Torgan minded."
+
+"Torgan's not Robb."
+
+She thought about it. "I'm going to ask him about the free folk," she said. "First. Before anything. I promised Mance. And then I'll ask him again, if he says no. I'll ask nicely."
+
+"I know you will."
+
+"You'll help me?"
+
+"Aye."
+
+She smiled at him through the rain, so bright that he had to look away at the road.
+
+He thought, riding on, of who would be with Robb. The Greatjon, and Karstark, and Lady Catelyn. And Theon. Theon would be at Robb's side; Theon was always at Robb's side. Jon thought of Theon in Winterfell's yard with blood on his practice sword and that smile. *Is that what she's paying you with?… she said no to me.* He thought of Theon telling her she could be his salt wife, and of her face when she told Jon on the kitchen step, asking him *please don't*. He found his hand had closed hard on the bay's reins. The bay threw his head and tried to bite him for it.
+
+He made himself open his hand.
+
+That night it was the same. She lay down against him under the wet cloak, which steamed a little where her warmth reached it. He put his arm over her, and held still, and did not sleep for a long time. Partway through the dark she put her hand back over her shoulder and found his, the way she had the first night out from the Wall in the roofless holdfast. She drew it down and held it against her heart, under the cloak, without a word. He could feel it beating, fast at first and then slower.
+
+He did not move his hand. He did not move at all.
+
+---
+
+The third day the rain blew off east in the morning. The land under it began to change again, slowly, so slowly that he did not notice when it happened. The birch rises grew fewer and lower. The pools grew wider and joined up. By afternoon there was more water than land on either side of the raised road, and the reeds were taller than a man on horseback. Wherever a stream crossed under the road, the old stones of the culverts were green with weed and hung with frog-spawn. Aurael went up a hundred feet to look and came down to say, in her calm voice, that it went on like this as far as she could see, and further. Somewhere to the south it grew darker and greener and the trees came back. There were birds on the water so thick that it looked like a field of black seed. And there was mist on it, even in the sun.
+
+"The Neck," Jon said. "The edge of it. Moat Cailin's at the head of the causeway. Two days, maybe three."
+
+"Is it a castle?"
+
+"It was. It's mostly fallen now. Three towers left standing, Old Nan used to say. And bogs on every side. No army's ever taken it from the south."
+
+"What about from the north?"
+
+He opened his mouth and shut it again. "I don't know," he said. "I never asked."
+
+She was delighted with that, for some reason, and laughed at him the rest of the afternoon.
+
+They camped where they could: on a long hump of dry ground at the road's edge with three crooked thorn trees on it, the only high place in sight. The marsh went away all round them, gold and then grey as the light went. The frogs started up in their thousands, so loud he had to raise his voice. She cooked oats with the last of the onions and a little of the bacon, sitting cross-legged by the fire on her folded cloak. She hummed. Ghost went off into the reeds after something and did not come back. Aurael lay down on the far side of the thorn trees and turned her light down low, the way she did, until she was only a faint gold glow in the dusk, and then nothing.
+
+When the fire was low, she lay down against him under the cloak, her back to his chest and her head under his chin. He put his arm over her.
+
+He held still.
+
+The frogs roared. A night bird went over, crying, very high. Her hair smelled of rain and woodsmoke and the faint sweet smell that was only her. Her body was warm against his all the way down, and the wanting came up in him like the water had come up round the road that day, slowly, everywhere, until there was nowhere dry to stand. He lay with his hands flat and his jaw tight and thought about the Old Bear.
+
+She turned over.
+
+She did it all at once, the way she did things she had made her mind up to. The cloak went with her and nearly went off them both. She lay facing him in the dark, close, her breath on his chin, and he saw her eyes come up bright. They lit her face from below, and his. In the gold of them he could see that hers was set, and pink, and very determined.
+
+"Jon," she said.
+
+"Mm."
+
+"Don't you want to anymore?"
+
+He went still. Stiller than still. She felt it; he saw her feel it, a small crease coming between her brows.
+
+"You don't have to," she said quickly. "I'm only asking. I'm not— I wasn't going to, I was going to let you—" She stopped and started again. "You held still. Last night, and the night before. Like at the barrow. I could feel it, you were holding still the whole time. And this morning you kissed me and then you didn't—" She made a small helpless gesture with the hand that was not trapped under her. "So I'm asking. Because I always ask. You know I always ask."
+
+"I know."
+
+"So. Don't you?"
+
+He looked at her face in the light of her own eyes, a hand's breadth from his. He thought about lying to her. He had never once lied to her. He was not going to start on a hump of dry ground in a marsh with the frogs shouting.
+
+"I want to," he said. His voice did not come out right. "Every night. Every hour of the day, riding beside you. Gods, Aviel. Today I wanted to pull you off that beast in the middle of the road."
+
+The crease between her brows went deeper. "Then *why*—"
+
+"Because nothing's changed."
+
+He made himself say it, and then he made himself go on, because she was looking at him and she would not stop looking until he did.
+
+"You said *not till you can ask me*. I can't ask you." He heard his own voice going hard and rough, and could not stop it. "I've nothing to ask you with. A bastard's name. A cloak waiting for me at the Wall, and an oath to the Old Bear that I'll go back and stand in front of him and tell him what I am. Two horses that are Robb's. That's all of it. That's everything I have in the world." He swallowed. "You gave me— that night was the best thing anyone's ever given me. In all my life. And I've nothing to give you back for it. Not a name. Not a roof. Not even a morning I can promise you'll have me in it."
+
+She opened her mouth. He went on before she could.
+
+"I took it anyway. And if I keep taking it every night, all the way down to Riverrun, and then I ride north and kneel in that grove…" He stopped. In the dark his hand had found her arm, and he was holding it too hard. He made himself let go. "Thorne said a thing about you once. In the yard. Before the whole Watch. You know what he said."
+
+"Yes," she said quietly. "Grenn told me."
+
+"I'll not make him right. Not ever. Not even in my own head." He breathed out. "So I hold still. It's the only thing I've got to give you. So I'm giving you that."
+
+The frogs went on and on. Somewhere out in the reeds a fish jumped, or Ghost took something. The fire was almost out. The only real light on the hump of ground was the light of her eyes on his face, unblinking, gold as a forge.
+
+She looked at him for a long time without saying anything. He could not tell what she was thinking. He never could, with her. Her face was the plainest face he had ever known, and he still could not.
+
+Then she took a breath. He saw her take it, a big one, her shoulders going up and down under the cloak, the way she had across the fire in the alder hollow four nights ago. She opened her mouth to answer him.
+
+---
+
+((Chapter 009 · turn 7 of about 8–12 · day 208, 2nd moon, 28th day))
+
+<!-- /exchange 0213 -->
+
+<!-- session resumed at 2026-12-04T22:20:40Z | marker-id: resume:c9a3dbe0-6e40-43c6-8b3b-3714a95850ce | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
