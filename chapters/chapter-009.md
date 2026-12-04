@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0197, 2026-12-04T17:06:51Z
+- **Last checkpoint:** Exchange 0198, 2026-12-04T17:23:25Z
 - **Gaps:** none
 
 ---
@@ -2065,6 +2065,25 @@ This is recorded in `campaign/state.md` so a new session follows it.
 <!-- /exchange 0197 -->
 
 <!-- session resumed at 2026-12-04T17:06:35Z | marker-id: resume:9147640d-d234-4beb-ae84-514dbac74405 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0198
+<!-- exchange: 198 | id: 2a5313e6-c838-4888-a0b3-9e8f2fae41c0 | kind: transcribed | label: captured | sha256: 13088eb01f5e397b70663107fe9c04042f246b274532a56af4844e69e1a833e3 | time: 2026-12-04T17:06:58Z -->
+
+**Player:**
+
+> Correct all as recommended
+
+**GM:**
+
+((OOC))
+
+Done. I've applied H11–H22 as recommended: H15 and H19 are adopted, and the rest use the corrected wording I gave. They're logged in `campaign/state.md` with each original line and its corrected reading. At the chapter's end they'll go into the end-of-chapter notes and `world/canon.md`, along with the earlier sets (P1, G1–G7, T1, J1, H1–H10). Committed and pushed.
+
+Chapter 009 is at turn 4 of about 8–12. Next is first light on day 199: the goodbyes at Winterfell, then the road south toward the Neck. Say when.
+
+<!-- /exchange 0198 -->
+
+<!-- session resumed at 2026-12-04T17:19:05Z | marker-id: resume:a1f41643-b383-4fec-88cd-95e3f854e81e | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
