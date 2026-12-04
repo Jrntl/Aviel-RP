@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0205, 2026-12-04T20:34:44Z
+- **Last checkpoint:** Exchange 0206, 2026-12-04T20:39:07Z
 - **Gaps:** none
 
 ---
@@ -2913,6 +2913,278 @@ I've queued one more item for that proposal, and it needs your explicit yes then
 The scene in the alder hollow is still paused where Jon reaches for the laces of her skirt. You can give me a steer from there or paste the text from the other app.))
 
 <!-- /exchange 0205 -->
+
+#### Exchange 0206
+<!-- exchange: 206 | id: 25cd0976-6c81-4477-ba9e-f5c98646ac2b | kind: transcribed | label: captured | sha256: a33e1359f0e7e4bdaa88860a1dce8fb2eb95b4c491935e098bb32b8d3096f5cc | time: 2026-12-04T20:34:52Z -->
+
+**Player:**
+
+> We cut the scene a little. To where he has his hand on her shirt. Attached is the text. Have an agent read it an analyze the new discoveries of their personalities from their encounter
+>
+> <pasted_content id="eb91">
+> document:
+>
+> He slid his hand higher under her shirt, palm flat against the warm skin of her waist, then higher still until his fingers found the soft underside of her breast. She arched into the touch with a sharp little intake of breath, her hands fisting tighter in his shirt. The firelight caught the gold of her eyes as they went wide.
+>
+> “Jon—”
+>
+> “Tell me if you want me to stop,” he said, voice low and rough. His thumb brushed the edge of her nipple through the thin linen and she jerked, a quiet sound catching in her throat. “Or if you want something else. Anything. You only have to say it.”
+>
+> He stayed there, waiting, the pad of his thumb resting light against her, feeling her heartbeat hammer under his hand.
+>
+> Her face burned hotter than the fire. She could feel it all the way to the roots of her hair. His thumb rested just beside the tight peak of her nipple and every breath made the thin linen shift against it. She wanted to hide her face in his shoulder and she wanted him never to move his hand and she could not choose which want was bigger.
+>
+> “I don’t—” She stopped. The words tangled. She had decided. She had decided for three days and she was not going to fail again because the words would not line up. Her fingers curled hard in his shirt. “Don’t stop. I want— I want you to touch me. There. Please.”
+>
+> The last word came out small. She made herself look at him anyway, chin up, even while her whole body tried to curl away from how bare the wanting felt.
+>
+> Jon’s breath left him in a shaky rush. He had never done this. His hand shook as he shifted it the last fraction higher and closed his palm over her breast. She was soft and warm and the peak of her nipple pressed into the center of his hand. He brushed his thumb across it, once, carefully, and she made a startled sound that went straight through him. He did it again, slower, and her back arched off the moss.
+>
+> “Like that?” he asked, almost a whisper.
+>
+> She nodded, fast, then remembered she was supposed to be stubborn. “Yes. More. I want—” She bit her lip. The shyness rose up hard and she pushed through it the same way she had pushed through the sheep and the horses and every other failed attempt. “Take the shirt off. I can’t— the laces are stupid and I want to feel you.”
+>
+> Her hands were already tugging at the hem of his shirt, clumsy and determined. The fire cracked. The stream ran on over the stones. Somewhere beyond the alders Ghost moved, a pale shape in the dark.
+>
+> He sat up enough to pull his shirt over his head and toss it aside. The night air hit his bare skin and raised gooseflesh; then her hands were on him and the cold vanished. She spread her palms over his chest as if she were learning the shape of something new and precious, tracing the old scar along his ribs, the ridge of muscle, the place where his heart beat hard enough that she could feel it. Her touch was light and wondering and a little clumsy, and it made the hunger coil tight and low in his belly.
+>
+> “Yours too,” he said, voice rough. “If you still want.”
+>
+> She nodded, fierce and scarlet, and lifted her arms. He eased the linen up and off her, careful not to snag her hair. For a moment she stayed with her arms crossed over her chest, the shyness flooding back so strongly he could see it. Then she set her jaw the way she did when she had decided a thing, and lowered them. The firelight washed gold across her skin. Her breasts were small and high, nipples drawn tight in the warm air. She watched his face as if she were waiting for him to say she had done it wrong.
+>
+> He did not speak. He could not. He only leaned down and kissed the hollow of her throat, then lower, until his mouth found the soft slope of one breast. She gasped his name. When he closed his lips around the peak and drew on it, gentle and slow, her hands flew to his hair and held on. The sound she made was half surprise and half something deeper, and it went through him like a blade. He stayed there, learning the taste of her, the way she arched when he used his tongue, the way her thighs shifted restlessly against his. Every careful touch fed the hunger and every soft, involuntary noise she made made it harder to keep his hands from shaking.
+>
+> He lifted his head. Her lips were parted, her eyes molten and dazed, but she still looked at him as if she were bracing for the next step and refusing to flinch from it.
+>
+> “Tell me,” he said quietly, one hand resting warm and still on her ribs, just under her breast. “What do you want next? Or if you want me to keep doing this. I need to hear it.”
+>
+> The stream ran on. The fire settled. She was trembling under his palm, but her chin stayed up.
+>
+> She stared up at him, chest rising and falling fast under his hand. The words crowded up and stuck. She had practiced this in her head for three days and still none of the practiced ones would come.
+>
+> “I want—” Her voice cracked. She swallowed and tried again, stubborn. “I want you to keep doing that. With your mouth. It feels— good. Better than good. And I want—” She bit her lip, face blazing, but she did not look away. “I want to touch you too. Not just your chest. Lower. I want to know what you feel like. I’ve never— but I want to. With you.”
+>
+> Her fingers flexed against his scalp as if she were afraid he might pull away. The determination sat bright and shaky in her gold eyes.
+>
+> “Please,” she added, small and fierce. “Don’t make me say it nicer. I’m not good at that. Just— yes. That. And more of what you were doing.”
+>
+> Jon’s throat worked. The hunger was a live thing under his skin, but he kept his hand gentle on her ribs.
+>
+> “All right,” he said, low. “We’ll go slow. Tell me if anything’s too much.”
+>
+> He bent his head again, mouth returning to her breast, tongue circling the tight peak while his free hand slid down to the laces of his own breeches, working them open enough that she could reach. The firelight flickered over them both. Her hand hovered, trembling, then settled warm and curious against the front of him through the loosened cloth.
+>
+> Her hand pressed lightly against the hard length of him through the cloth and stayed there, as if she were testing the warmth of a stone by the fire. Jon’s breath caught against her breast. He did not move, did not push into her palm, only let her feel the shape of him while his mouth worked slowly over her nipple, tongue soft and deliberate. Every careful stroke of her fingers made the hunger flare hotter, but he kept his hands where they were: one cradling her breast, the other resting open on her hip, waiting.
+>
+> She shifted her grip, curious, tracing the outline from root to tip with the pads of her fingers. A quiet, wondering sound left her. “You’re warm,” she murmured, almost to herself. Then, braver: “Can I— under? I want to feel your skin.”
+>
+> He lifted his head just enough to meet her eyes. They were wide and gold and determined, though her face was scarlet to the hairline.
+>
+> “Yes,” he said, rough. “If you want.”
+>
+> He helped her with the loosened laces, pushing the breeches and smallclothes down enough that she could reach. Cool air touched him for a moment before her hand closed around him, bare. She made a small startled noise at the heat and the weight of him in her palm, then held still, learning. Her grip was light, almost careful enough to ache. He kissed the soft place under her ear and felt her shiver.
+>
+> “Like this?” she whispered, and moved her hand once, slow and uncertain, from base to tip.
+>
+> Jon’s forehead dropped to her shoulder. A low sound escaped him, half groan, half her name. “Aye. Just like that. Slow is— good.”
+>
+> She did it again, a little surer, watching his face the way she watched bread rise, by feel and by the small changes. Her other hand stayed tangled in his hair. The firelight moved over them. Somewhere beyond the alders the stream kept running, steady and soft.
+>
+> He kissed his way back to her mouth, deep and hungry, while her hand kept its careful, curious rhythm. When he finally broke the kiss he was breathing hard.
+>
+> “I want to touch you too,” he said against her lips. “The same way. Only if you want it.”
+>
+> Her hand stilled on him, but did not pull away. She looked at him for a long moment, shy and stubborn and already decided.
+>
+> She nodded, fierce and dazed, the flush already burning from her chest to the roots of her hair. Her hand stayed curled warm around him, but she shifted her hips a little closer on the moss, the motion small and determined.
+>
+> “Yes,” she managed, voice thin. “I want you to. I want to know what it feels like when it’s you.”
+>
+> Jon kissed her once more, soft and deep, then drew back enough to watch her face. His hand left her hip and slid lower, over the soft skin of her belly, pausing at the waist of her breeches. He waited until she nodded again, sharper this time, before he worked the laces open with careful fingers. She lifted her hips to help him, still flushed and trembling, and he eased the cloth down just far enough.
+>
+> The night air touched her and she shivered. Then his hand was there, gentle, the pad of one finger tracing the warm, slick center of her. She gasped, sharp and startled, her free hand flying to his wrist as if to steady herself. He stilled at once.
+>
+> “Too much?” he asked, low.
+>
+> “No,” she said at once, stubborn even through the daze. Her grip on his wrist eased but did not let go. “It’s— good. Do it again. Please.”
+>
+> He did, slow and careful, learning the shape of her the way she was learning him. When his finger circled the place that made her thighs jump, she made a broken sound against his mouth and her hand tightened around him in answer. They stayed like that, firelight moving over bare skin and moss, trading careful touches and quiet, unsteady breaths, neither of them quite believing the other was real and both of them too far gone to stop.
+>
+> Her eyes stayed locked on his, molten and wide, every new sensation written plain across her flushed face.
+>
+> The heat of her under his hand was almost too much. Soft and slick and trembling, and every small circle of his finger drew another broken sound from her throat that went straight down his spine. He had never touched anyone like this. The reality of it—of her—sat heavier than the hunger. His cock ached in the careful grip of her palm; every slow stroke she gave him made his hips want to push forward, and he held them still by force of will, terrified of startling her or of going too far too fast.
+>
+> Emotionally it was worse, and better. He had spent three days (and longer, if he was honest) trying not to want this. The old vow sat in the back of his mind like a stone: never father a bastard. He had meant it. He still meant it. But the rest of him—the part that had sat awake all night in the fog with her warm weight in his lap, the part that had watched her hand out honey cakes to frightened men and felt something crack open in his chest—wanted her with a ferocity that made his hands shake. She was looking at him as if he were the only solid thing in the world, flushed and dazed and stubbornly present, and the trust in that look undid him more thoroughly than any touch.
+>
+> He pressed his forehead to hers, breathing hard. The scent of her skin, the little hitch in her breath when his finger slid lower and found more wetness, the way her hand tightened instinctively around him—it all blurred together into one overwhelming fact: she wanted this. She had chosen it. Chosen him.
+>
+> “Aviel,” he managed, voice cracked. His finger moved again, slow and careful, tracing her until her hips lifted helplessly into the touch. “You feel— gods. You’re so warm. I didn’t know it would be like this.”
+>
+> His free hand cupped her face, thumb brushing the hot flush on her cheekbone. He was terrified of hurting her, of disappointing her, of losing the last thread of control and doing something they could not take back. And underneath all of that, pure and bright and almost painful, was the simple, stunned joy of being allowed to touch her at all.
+>
+> The thought came unbidden and hit him like a blow: what she would taste like. Not only her mouth, which he already knew, but the rest of her—the soft skin of her throat, the salt at the hollow of her collarbone, and lower, the slick heat his fingers were learning. The urge rose so sharp and sudden he had to close his eyes against it. He wanted to put his mouth where his hand was, to find out if she was as sweet there as she sounded when she gasped his name. His cock twitched hard in her grip at the image. He did not move. He kept his finger slow and careful against her and pressed his forehead harder to hers, breathing through the want until it settled into something he could hold.
+>
+> Under him, Aviel felt the change in his breathing and the way his hand trembled, but she could not name it. Everything was too new. Physically she was strung tight and melting at once: the steady, gentle stroke of his finger made heat pool low in her belly and her thighs shake; every time he circled that one place her hips jerked without her permission and a sound she did not recognize left her throat. She was wet—she could feel it, slick against his skin—and the knowledge embarrassed her and thrilled her in equal measure. Her hand kept moving on him because stopping felt impossible; the heat and weight of him in her palm, the way he pulsed when she stroked, anchored her even as the rest of her threatened to come apart.
+>
+> Emotionally it was larger. She had spent her life walking around the looks men gave her, treating them like weather. This was the first time she had chosen to step into one. The choice sat bright and terrifying in her chest. She was shy enough that her face burned and her free hand wanted to cover herself, yet the stubbornness that had carried her through three days of failed words would not let her retreat. He was being so careful. He kept asking. He had not taken anything she had not offered, and that made the wanting safer and sharper at once. She felt precious and exposed and desperately glad it was him.
+>
+> Her eyes fluttered open. They were glassy with sensation, still fierce.
+>
+> “Jon,” she whispered, voice unsteady. “You’re shaking.”
+>
+> She did not know if she meant his hand or the rest of him. She only knew she did not want him to stop.
+>
+> Do you want her to notice the hunger in his face more clearly, or should the focus stay on what his careful touch is doing to her?
+>
+> She felt the tremor in him where their bodies touched: the fine shake in the hand between her legs, the uneven pull of his breath against her mouth, the way his cock jumped in her fist when she stroked him just so. It made her chest ache in a way that had nothing to do with shyness. He was holding himself so carefully, as if she might break, and the care itself fed the heat low in her belly until she could hardly think.
+>
+> Physically every pass of his finger unraveled her a little more. She was slick enough now that the movement was easy, almost slippery, and the sound of it—soft, wet, unmistakable—made her face burn hotter. When he circled the tight, aching place at the top of her sex her hips lifted off the moss of their own accord and a thin, helpless sound escaped her. Her thighs trembled. Her hand on him faltered, then tightened, moving again because the rhythm of it was the only thing keeping her from flying apart. She had never felt anything like this. It was too much and not enough, and she wanted more of it with a fierceness that frightened her.
+>
+> Emotionally the wanting sat right beside the old instinct to hide. Part of her still wanted to pull his hand away and cover herself and pretend she had never asked. The larger part—the stubborn part that had decided three days ago and had not moved since—refused. This was Jon. He was looking at her like she was something rare. He had not taken a single thing she had not given him. The safety of that made the exposure bearable, almost sweet.
+>
+> She searched his face in the firelight. His eyes were dark and hungry and a little wild, and for the first time she understood, clearly, that he was fighting himself as hard as she was fighting her own shyness.
+>
+> “I can feel how much you want me,” she said, quiet and unsteady, the words clumsy but true. Her thumb brushed the head of him, slow. “It’s all right. I want you too. Don’t— don’t hold back so much. Not with the touching. I like it when you shake.”
+>
+> Her free hand came up to cup his jaw, thumb tracing the tense line of it. She was flushed to the roots of her hair, dazed and determined, hips still shifting into the careful stroke of his finger.
+>
+> Her free hand left his jaw and wandered, slow and wondering. Fingertips traced the sharp line of his cheekbone, the tense muscle there, then slid back into his hair, combing through the dark strands before settling at the nape of his neck. She held him there, warm and steady. The simple fact of it—his skin under her palm, his breath against her throat, his careful finger still moving between her legs—struck her all at once as impossible and real. They were doing this. She was letting him touch her, and he was letting her touch him, and neither of them had run. A bright, startled happiness rose in her chest, cutting through the shyness and the heat. She smiled, small and dazed, and the smile stayed.
+>
+> “This is real,” she whispered, almost laughing with the wonder of it. “We’re really— Jon. I’m happy. I’m so happy it’s you.”
+>
+> He leaned into the touch like a man starved for it. The hand at his nape, the gentle drag of her fingers through his hair, the open joy in her voice—he turned his face into her palm and pressed his mouth to the center of it, eyes closing for a moment. The hunger did not leave him. If anything it sharpened. The thought of tasting her returned, stronger: the salt of her throat, the softness lower down, the slick heat his fingers already knew. He wanted it badly enough that his hand shook again. Still he did not rush. He only shifted lower, mouth leaving her palm to find the side of her neck.
+>
+> He kissed her there first, open and slow, just under her ear where her pulse beat hard. Then lower, along the line of her throat, lips and the barest edge of teeth, lingering where she was warmest. Each kiss was careful and hungry at once. His finger never stopped its gentle rhythm against her, and when she gasped and tilted her head to give him more of her neck, the sound went through him like fire.
+>
+> He stayed there, mouth on her throat, breathing her in, the want to go lower coiled tight and bright inside him, held in check only by the need to feel her stay happy and sure beneath his hands.
+>
+> She did not know the shape of what she wanted next. The wanting itself was simple and huge: she did not want him to stop. She wanted him to have her, all the careful, hungry ways that still left his promise whole. The not-knowing made her restless. Her hips shifted under his hand in small, helpless rolls she could not control. Soft sounds kept escaping her—little whimpers, thin and broken, each one startled out of her when his finger circled just right or his mouth found a new place on her throat. She clutched at his hair and his nape and could not stay still.
+>
+> Jon heard every one of them. They went through him like light through cracks. Those sounds were his. No one else had ever drawn them from her; no one else ever would, if he had any say. Her face above him in the firelight—flushed, eyes half-closed and molten, lips parted around another quiet whimper—was his. The warm, restless body under his hands, the way she arched and trembled and opened for him, was his. The knowledge settled deep and fierce in his chest, brighter than the hunger and tangled up with it.
+>
+> He pressed his mouth harder to the side of her neck, tasting salt and the frantic beat of her pulse, and let the sounds wash over him. Each whimper made his cock throb in her loose grip and made the urge to taste her lower flare hotter. Still he held the line he had drawn. His finger stayed gentle, circling, sliding through her slickness without pushing inside, giving her the pleasure she was chasing while leaving the promise intact. He was shaking with how much he wanted more, and he loved the shaking because it was hers too.
+>
+> “Aviel,” he breathed against her throat, voice rough with it. “Those sounds— gods. Keep making them. They’re mine. You’re—” He broke off, forehead pressing to her shoulder, breathing her in while his hand kept its slow, careful rhythm and her whimpers answered him in the warm dark.
+>
+> The unfairness of it struck her all at once, sharp and clear through the haze. She was the only one making those soft, helpless sounds. Every whimper that left her felt loud in the quiet hollow, while he stayed mostly silent except for the rough catch of his breath and the occasional low murmur of her name. That would not do. She had decided to do this with him; she was not going to be the only one undone.
+>
+> Her hand tightened around him, stroking with more purpose now, still careful but no longer quite so tentative. She watched his face the way she watched anything she meant to understand. When her thumb swept over the head of him and he jerked, a strained sound catching in his throat, she felt a bright, stubborn satisfaction.
+>
+> “You’re too quiet,” she said, voice unsteady but direct. The flush was still high on her cheeks, her eyes glassy, but her chin was up. “I want to hear you. It’s not fair if it’s only me. I want— I want to know what you sound like when it feels good. Make the noises. Please. I need to learn you too.”
+>
+> She stroked him again, slower, firmer, learning the way his hips wanted to follow her hand. Her free hand slid from his nape to the side of his throat, feeling the way he swallowed hard.
+>
+> “And I keep thinking—” She broke off, bit her lip, then pushed through the shyness the same way she always did once she had chosen a path. “I keep thinking about tasting you. Like you must be thinking about me. I don’t know how. I’ve never— but I want to. I want to put my mouth on you and find out. Is that— can I? Within the promise. I just want to learn what you taste like. All of you.”
+>
+> The words came out clumsy and fierce and completely certain. Her hand never stopped its careful rhythm. She was trembling, inexperienced and obvious about it, but the desire sat plain on her face and in the way she looked at him, waiting, already half-decided that she would do it if he said yes.
+>
+> Jon’s breath left him in a ragged rush. The image her words painted—her mouth on him, curious and determined—hit so hard his cock throbbed in her grip and a low, broken sound escaped him before he could stop it. Exactly the kind of sound she had asked for. He pressed his forehead to her shoulder again, shaking, the hunger roaring now that she had named the same want he had been holding back.
+>
+> “Aviel,” he managed, voice cracked open. “Gods. Yes. You can. Anything you want to learn. I’ll— I’ll tell you if— just go slow. And I’ll make the noises. I want you to hear them. They’re yours.”
+>
+> He turned his head and kissed her throat again, open-mouthed, letting another rough sound vibrate against her skin when her hand tightened. The need to taste her was still there, bright and sharp, but her stubborn honesty had shifted something. She wanted to learn him. She wanted his sounds. She wanted his taste. And she was asking, direct and flushed and immovable, the way she did when she had made up her mind.
+>
+> He lifted his head enough to meet her eyes, his own dark and hungry and a little wrecked.
+>
+> “Tell me how you want to start,” he said, low. “Or if you want me to keep touching you while you do. I need to hear it.”
+>
+> The fire had burned lower. The stream ran on. She looked at him, restless and sure, her hand still moving, already leaning toward the next thing she had decided to learn.
+>
+> She did not think. The wanting was too bright and the decision already made, so her body simply moved. One moment she was beside him on the moss, hand still curled around him; the next she had pushed at his shoulder, urgent and clumsy, until he went onto his back. She swung a leg over and settled astride his chest, facing his feet, the new angle sudden and stark. Her breeches were still shoved down around her thighs. The position left her open above him, the slick heat of her only a short distance from his mouth, while her own mouth hovered, startled, over the hard length of him.
+>
+> The firelight made everything plain. She froze.
+>
+> Heat flooded her so fast she felt dizzy with it. She could see all of him, and he could see all of her, and the explicitness of what she had just done crashed over her in a wave of pure embarrassment. A small, mortified sound escaped her. She started to shift, to climb off, hands bracing on his hips as if she could undo the last few seconds.
+>
+> “I— wait, that’s— I didn’t mean to—” Her voice cracked, high and flustered. “It’s too— Jon, I can move, I didn’t think—”
+>
+> His hands caught her thighs before she could finish the retreat. Not hard, but firm, palms warm and steady against her skin. The sound he made was low and rough and unmistakably pleased.
+>
+> “Stay,” he said, and the single word came out darker than anything she had heard from him yet. His thumbs stroked once along the soft inner skin of her thighs, possessive and careful at once. “Gods, Aviel. Look at you.” His voice was thick with it. “I like this. I like seeing you like this. All of you, right here.” He pressed a kiss to the inside of one thigh, open-mouthed, and felt her shiver. “But if you want to move, we move. Say it and I’ll help you. Otherwise—” Another kiss, higher, closer to where she was wet and trembling. “Stay. Let me taste you while you learn me. Or just let me look. I don’t care. I just want you here.”
+>
+> He was breathing hard. The hunger was naked in the way his hands held her open, in the way his cock jerked when her breath ghosted over him, but he did not pull her down. He waited, dominant in the set of his grip and the heat of his words, passionate and clear, and still leaving the choice entirely hers.
+>
+> She hovered there, scarlet and shaking, caught between the urge to hide and the stubborn pull of how much she still wanted this. His mouth was so close. Her own was so close. The position was mortifying and perfect and she could not decide which feeling was louder.
+>
+> The plainness of his want undid the last of her retreat. She felt it in the firm hold of his hands on her thighs, heard it in the rough edge of his voice, saw it in the way he looked at her—open, hungry, certain. The embarrassment did not leave. It burned hot across her skin, sharp and dizzying. But it folded under something softer and larger: the sudden, melting certainty that she could stop deciding and simply let him have what he had asked for.
+>
+> She went still. Then, slowly, she lowered herself. Not all the way onto his mouth—she was not that brave yet—but down until she lay along his body, tame and open, her cheek resting against the tense muscle of his thigh. The position left her spread above him, vulnerable and offered, while her mouth hovered a bare inch from the flushed length of him. Her breath stirred against his skin. She was shaking, shy and scarlet, but she did not pull away. One hand rested lightly on his hip, the other curled near his knee, and she waited, pliant, for whatever he chose to do.
+>
+> “All right,” she whispered, the word small and wrecked and sure. “I— I’m not moving. You can… do what you want. I want you to.”
+>
+> Jon’s breath left him in a harsh rush. The sight of her like that—laid out along him, thighs parted under his hands, mouth so close he could feel the warmth of every exhale—hit him harder than anything yet. He stroked his thumbs along the soft skin high on her thighs, spreading her a fraction wider, gentle and possessive. A low, hungry sound rumbled out of him, unhidden.
+>
+> “Good,” he said, voice dark and warm and a little ruined. “Just like that. Gods, you’re perfect.” He pressed an open-mouthed kiss to the inside of her thigh, then another, higher, tasting salt and the faint sweetness of her skin. His cock twitched hard when her breath hitched against him. “Stay open for me. Let me have you.”
+>
+> He did not rush to her center. He mapped the tender skin with slow kisses and the careful drag of his tongue, learning the way she trembled, the soft helpless sounds she could not keep in. One hand stayed firm on her thigh; the other slid up to rest warm and heavy at the small of her back, holding her there, tame and his. Every inch closer made the hunger coil tighter, but he kept the pace deliberate, savoring the way she had melted, the way she offered herself even while the embarrassment still flushed her skin.
+>
+> Her mouth remained next to him, close enough that he felt every shaky breath, close enough that if she turned her head she could taste him too. He let her feel the weight of his want in the grip of his hands and the rough praise against her skin, and waited to see what she would do with the nearness.
+>
+> All of her focus had narrowed to the places he touched her. The careful drag of his mouth along her inner thigh, the warm weight of his hand at the small of her back, the way his thumbs kept her open—those were the only things that existed. She was dripping, slick and swollen and so sensitive that the light night wind moving across her exposed skin sent sharp little jolts of pleasure racing up her spine. Each one pulled a soft, broken sound from her. She did not notice how close her mouth was to him. She did not notice anything except the next kiss, the next stroke, the building heat that made her hips twitch helplessly in his hold.
+>
+> Jon felt every tremor. He felt how wet she was when his mouth finally reached the crease of her thigh, the slickness already coating her skin, the way she pulsed under the barest brush of his lips. The scent of her arousal hit him and the hunger roared up so hard his hands tightened on her without thinking. He had never wanted anything the way he wanted to close the last distance and taste her properly. His cock ached, untouched except for the accidental brush of her shaky breaths, and still most of his attention stayed fixed on her—on the way she had gone tame and open, on the helpless sounds she made when the wind or his mouth found her, on the stunning fact that she was letting him have this.
+>
+> He pressed his forehead to her thigh for a moment, breathing her in, shaking with it. Then he turned his head and licked a slow, deliberate stripe through her folds, finally tasting her. She was sweet and salt and heat, and the flavor went straight to his head. A low, rough groan tore out of him against her skin. He did it again, broader, learning her with his tongue the way his fingers had, careful even while the need to devour her clawed at him. His hands held her steady, spreading her for his mouth, and every soft jolt that ran through her body, every fresh rush of wetness, felt like something he had been given and would not waste.
+>
+> “Aviel,” he rasped against her, the word muffled and reverent and dark with want. He licked her again, slower, circling the place that made her whimper and drip against his tongue. “You taste— gods. Stay just like this. Let me.”
+>
+> He was lost in it: the taste, the sounds, the way she trembled open under his hands, the fierce possessive joy of knowing those reactions belonged to him alone. The promise still held him back from more, but this—this he could have, and he intended to.
+>
+> He was lost in the slow work of tasting her—long, unhurried licks that gathered her slickness on his tongue, soft circles around the swollen peak that made her drip and tremble—when she shifted. It was only a small restless movement, hips twitching under his hands, but it brought her face down against him. The sudden warm press of her cheek, then her lips, along the rigid length of his cock jolted through the haze. She went still for half a heartbeat, reminded, and then her mouth opened over him.
+>
+> The first wet heat of her lips closing around the head tore a broken sound out of him that he barely recognized as his own. Pleasure slammed through him in a blinding wave, so intense his whole body locked. He had never felt a mouth on him before. The soft, inexperienced suction, the tentative flick of her tongue, the knowledge that it was Aviel—Aviel, spread open above him, the woman whose taste was still flooding his mouth, the woman he loved—nearly undid him on the spot. His cock pulsed hard against her tongue. His hips jerked once, helpless, before he forced them still. He was shaking, forehead pressed hard to her thigh, every muscle drawn tight with the effort of not spending right then.
+>
+> A raw, wrecked groan vibrated against her as he fought it. He kept licking her because stopping felt impossible, but the rhythm stuttered, turned uneven, his tongue stroking her in shaky passes while he breathed through the overwhelming urge to thrust into the careful heat of her mouth and let go. His hands gripped her thighs harder, not to pull her down, just to hold on. The taste of her, the feel of her mouth, the love and the hunger and the sheer newness of it all crashed together until he was trembling on the edge, held back by nothing but will.
+>
+> “Aviel—” Her name came out strained, almost desperate, muffled against her skin. He licked her again, slower, deeper, trying to anchor himself in her pleasure while his own threatened to break him. “Gods— your mouth— I can’t— I’m going to—” He cut off with another rough sound, hips twitching despite himself, cock throbbing on her tongue as he clung to the last threads of control.
+>
+> She was still shy in the way her mouth moved, careful and learning, but she did not pull away. And he stayed where he was, face buried against her, tasting her while he fought not to come, the pleasure so sharp it bordered on pain and so perfect he never wanted it to end.
+>
+> The realization flickered through her like a spark catching dry tinder. She had him shaking. She had drawn that raw, desperate sound from him, felt the way his whole body locked and his cock pulsed hard against her tongue the moment her mouth closed around him. A small, bright thrill of power moved through her chest—sharp and unexpected and deeply pleasing. She was the one doing this to him. Careful and inexperienced as she was, she held him on that edge.
+>
+> Then his tongue stroked over her again, slow and firm and perfect, and the thrill inverted. Pleasure lanced up her spine so intensely her thighs trembled in his grip and a broken whimper vibrated around him. He held just as much power. More, maybe. Every pass of his mouth reminded her that she was spread open for him, dripping, shaking, completely at the mercy of the careful, hungry way he tasted her. The two truths tangled together until she could not tell them apart: she undid him, and he undid her, and both facts felt enormous.
+>
+> She was trembling now, fine and constant, balanced on the edge of something she had never felt before. It built low and tight with every lick, every soft circle of his tongue, every time he groaned against her and the sound traveled straight through her. Her hips twitched helplessly. Her mouth moved on him in shaky, instinctive pulls because stopping felt impossible, but most of her awareness had narrowed to the devastating pleasure coiling tighter and tighter between her legs. It felt fantastic—bright and overwhelming and so good she thought she might fly apart from it. She had no name for what was coming, only the certainty that she wanted it, that she was going to reach it if he kept going, and that the thought of him feeling her come undone while she still had him in her mouth made the edge burn even hotter.
+>
+> Her free hand clutched at his hip. She was shaking too hard to be graceful, shy and wrecked and open, caught between the power she held and the power he wielded over her, racing toward a peak she had never known.
+>
+> He drew back just far enough to look at her. In the low firelight her folds glistened, swollen and slick from his mouth, and her entrance fluttered helplessly around nothing—small, rhythmic clenches that betrayed how close she was. Pure want and curiosity overrode thought. He circled one finger through the wetness, then pressed it slowly inside her while his tongue returned to the tight peak above. She was hot and soft and impossibly tight; the feel of her gripping his finger made a rough sound tear out of him against her skin. He worked the finger deeper, careful but sure, curling it as he licked her in steady strokes.
+>
+> The dual sensation shattered her. Pleasure crashed through her in a bright, overwhelming wave and she came completely undone above him—thighs shaking, back arching, a muffled cry vibrating around his cock as every muscle seized and then, all at once, let go. She went soft and boneless, the tension flooding out of her in helpless pulses he could feel rippling around his finger. In that sudden yielding her mouth slid down, taking him fully, all the way into the tight heat of her throat.
+>
+> The shock of it destroyed the last of his control. He felt her climax gripping his finger in rhythmic, involuntary squeezes, felt the tremors running through her whole body, and at the same moment the wet, swallowing tightness of her throat closed around him. Pleasure detonated, too vast and sudden to fight. A broken groan ripped out of him as he spent hard, pulsing deep in her mouth and down her throat in thick, helpless spurts, hips jerking despite himself. He could not warn her. He could not stop. The taste of her still on his tongue, the feel of her coming around his finger, the impossible heat of her throat—all of it fused into one blinding release that left him shaking and gasping against her thigh, cock throbbing as he emptied himself inside her mouth.
+>
+> He stayed there, wrecked, finger still buried in the soft aftershocks of her climax, mouth open against her skin, completely undone by the woman he loved.
+>
+> She swallowed without thinking. It was instinct more than decision—the warmth flooding her mouth, the need to clear it—and then the taste registered. Salt and something sharper, unfamiliar, coating her tongue. She lay boneless along his body, cheek still resting against his thigh, and wondered at it with a dazed, innocent curiosity. It was not unpleasant. Strange, thick, distinctly him. Her throat worked again, smaller this time, chasing the last of it while soft aftershocks still rippled through her.
+>
+> Jon surfaced a second too late. The pleasure had blanked everything; he was still gasping against her skin, vision spotted, cock sensitive and spent in the wet heat of her mouth, when the realization struck. He had come down her throat. No warning. He felt the gentle pull of her swallowing around him and a fresh tremor ran through his spent body. Guilt and stunned awe tangled in his chest. He had never felt anything like that release, and neither, he knew, had she.
+>
+> She had not moved. She remained draped over him, completely soft, trembling in fine, continuous shivers. Around his finger—still buried inside her—she pulsed in helpless little flutters, the aftershocks of her climax gripping him rhythmically even as the rest of her stayed limp and open. Each clench sent a faint echo of pleasure up his arm. He could feel how thoroughly undone she was, how she had simply let go and stayed there, trusting and wrecked.
+>
+> He turned his head enough to press a shaky, open-mouthed kiss to the inside of her thigh, breathing hard. His f
+> </pasted_content id="eb91">
+
+**GM:**
+
+((The agent is reading your scene now, set against her dossier, Jon's record and the lead-up in turn 6. I'll bring its analysis when it finishes.
+
+**What I've already recorded, in plain terms only:**
+- **Your text is saved as your input,** word for word, and adopted as continuity by retcon.
+- **The cut (X1 in the GM Notes).** My reading of where your text joins turn 6:
+  - Turn 6 stands through "He found the hem of her shirt. He stopped there, with his hand on the warm skin of her waist".
+  - Everything after that is struck: him looking down at her, her shirt coming off, "Don't stop", and the laces of her skirt.
+  - Your text picks up from "He slid his hand higher under her shirt…". Tell me if you meant the cut to fall somewhere else.
+- **State and Jon's record now say:** they were intimate short of intercourse, each asked the other before every step, neither had done this before, and his promise held.
+- **Turn count:** your text doesn't count as a narrative turn, because only my narrations do. The next story narration is still turn 7, and it picks up from where your text ends.
+
+**Two things I noticed myself:**
+- **The text breaks off mid-word at "His f".** Is there more, or should turn 7 start from that kiss on her thigh?
+- **A stray line from the other app** is in the middle of the text: "Do you want her to notice the hunger in his face more clearly, or should the focus stay on what his careful touch is doing to her?" I'll recommend striking it.
+
+The agent is also running a continuity check: her **breeches** against the grey wool **skirt** in her records, an **old scar along Jon's ribs**, **Ghost** nearby, and **gooseflesh** on a warm night. I'll put all of it to you together with the analysis.))
+
+<!-- /exchange 0206 -->
 
 ---
 
