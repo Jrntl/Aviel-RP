@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0200, 2026-12-04T18:08:39Z
+- **Last checkpoint:** Exchange 0201, 2026-12-04T18:13:19Z
 - **Gaps:** none
 
 ---
@@ -2385,6 +2385,36 @@ The turn's records are updated and pushed. Among them:
 "Correct all as recommended" settles H23–H26. Chapter 009 is at turn 5 of about 8–12. It's dawn on day 202, about seventeen days from the Twins by Luwin's reckoning.
 
 <!-- /exchange 0200 -->
+
+#### Exchange 0201
+<!-- exchange: 201 | id: 77b1601d-fb4d-4c20-9c40-11cd85b8e6af | kind: transcribed | label: captured | sha256: e9a7a6ccc09fbb94f059ce98facc3f8c9805475d0d1aad43357f6a0233f87025 | time: 2026-12-04T18:08:49Z -->
+
+**Player:**
+
+> Strike "the face of lust is the one face she reads well"
+>
+> Not read, just grown used to. Something that is normally always there. In a shape of form. Which actually almost makes her blind to it
+>
+> Like having your brain ignore your nose because it is always there
+
+**GM:**
+
+((OOC))
+
+Struck and revised. I see the distinction: she doesn't read men's desire; it has been around her so constantly that she has stopped seeing it, the way you stop noticing your own nose. The revision is in `campaign/state.md` and the Continuity Sheet, and it's committed and pushed.
+
+**Here is how I've read it with Jon.** Your first note said she could see some of it in his face, and that it's different with him. So I've kept that: with everyone else she's nearly blind to it, but on him it stands out because it's him. Her "Oh" at dawn still reads that way. If you meant she misses it with Jon too, say so and I'll change it.
+
+**The revised wording for her character file:**
+> **Desire and intimacy (player, 2026-12-04):** She knows about intimacy. Men have desired her since she was young, and lust has always been there around her in one shape or another, so constant that she has grown used to it and is almost blind to it, the way you stop noticing your own nose; she does not read it in faces. She is naive and slow, but not stupid, and she has desires of her own; they do not often cross her mind. With Jon it is different, because of who he is, what he means to her and what she would like to do with him: on him she can notice something of that look, and it does not put her off. When she realizes her own desire, she is shy, but stubborn, direct and innocent, as always. Jon makes the first moves and she does not start things in ordinary moments; once she knows what she wants, she says so.
+
+**Waiting on you:**
+- the wording above: say "approve", or change it;
+- slips H23–H26 from turn 5: "Correct all as recommended" settles them.
+
+Then we go on from dawn on day 202.
+
+<!-- /exchange 0201 -->
 
 ---
 
