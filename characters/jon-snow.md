@@ -198,6 +198,7 @@ House Stark; Robb above all.
 | Knows | Days 203–204: she began twice to tell him something and said 'The horses are drinking', then 'at the barrow— there was a sheep' | Ch. 009, exch. 0203 | 2 |
 | Knows | Day 205: Torgan, serjeant to Lord Hornwood, with forty or fifty late levies going south to Lord Halys; Jon told him Robb crossed at the Twins and goes to Riverrun; she gave out the honey cakes; Torgan: 'I don't know what I'll tell him I met' | Ch. 009, exch. 0203 | 2 |
 | Knows | Night 205, the alder hollow: she saw the look on him at the barrow and wants him to; she knows what men and women do, grew up in a tavern, never wanted it with anybody before; 'Not the baby part. Not till you can ask me… There's lots of other things'; 'I've been sure for three days. I'm very stubborn.' He told her of his promise never to father a bastard. He gave way (roll 45) | Ch. 009, exch. 0203 | 2 |
+| Knows | Night 205, the alder hollow (player-supplied text, adopted): they were intimate short of intercourse; she asked plainly for each step and for him to be less quiet ('It's not fair if it's only me'); neither had done this before; she: 'I'm so happy it's you'. His promise held | Ch. 009, exch. 0206 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 

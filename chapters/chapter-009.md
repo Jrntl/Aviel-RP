@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0204, 2026-12-04T20:29:23Z
+- **Last checkpoint:** Exchange 0205, 2026-12-04T20:34:44Z
 - **Gaps:** none
 
 ---
@@ -2889,6 +2889,30 @@ You are continuing a scene from a long-running, novel-style story set in George 
 <!-- /exchange 0204 -->
 
 <!-- session resumed at 2026-12-04T20:29:04Z | marker-id: resume:48254a36-6d88-4e65-9765-b3edf5891181 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0205
+<!-- exchange: 205 | id: 58f73f95-87cf-4cea-84df-5b9585284831 | kind: transcribed | label: captured | sha256: 5553da8476912716f08d115fe76561f5b1c1573b818fb1bce5390493d89f6b3a | time: 2026-12-04T20:29:32Z -->
+
+**Player:**
+
+> Correct all as recommended
+
+**GM:**
+
+((All four turn-6 fixes are recorded as ruled, and the change is saved and pushed. The exact replacement texts are in `campaign/state.md` under GM Notes. They will go into the chapter 009 End-of-Chapter Notes and `world/canon.md` when the chapter closes.
+
+- **H27:** the levy is called "*Tom*".
+- **H28:** "red, all over, as though she had been sitting much too close to the flames".
+- **H29:** Sarro is struck from the list of men who looked at her that way.
+- **H30:** the Hornwood levies come in from the east on a side track and turn south onto the road ahead of them. Jon passes them going south, and "until the birches were well behind them".
+
+I've also queued three details of her past for the dossier proposal at the chapter end: the spice merchant's copper when she was thirteen, the young lord with gold rings and the Cook's ladle, and the stable-boy and scullery maid in the hay.
+
+I've queued one more item for that proposal, and it needs your explicit yes then: that she has never lain with anyone. It's in the prompt, and you didn't object, but I'm treating silence as not yet approved.
+
+The scene in the alder hollow is still paused where Jon reaches for the laces of her skirt. You can give me a steer from there or paste the text from the other app.))
+
+<!-- /exchange 0205 -->
 
 ---
 
