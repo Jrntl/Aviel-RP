@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0199, 2026-12-04T18:04:44Z
+- **Last checkpoint:** Exchange 0200, 2026-12-04T18:08:39Z
 - **Gaps:** none
 
 ---
@@ -2344,6 +2344,47 @@ Jon sat where she had left him, with the warmth of her going slowly out of his c
 <!-- /exchange 0199 -->
 
 <!-- session resumed at 2026-12-04T18:02:27Z | marker-id: resume:15a788a2-b98b-4a69-9cda-998356ee5ea9 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0200
+<!-- exchange: 200 | id: 05b6712e-f72b-48b0-9bdc-4d38753a467b | kind: ooc | label: captured | sha256: f99980cc17f7f94f0c59a16f45b2c62e3f968b9db0175d8e1c24ae326e05f330 | time: 2026-12-04T18:05:04Z -->
+
+**Player:**
+
+> ((Aviel knows about intimacy. She is extremely beautiful. Men have desired her since she was young. She is naive and slow, but not stupid and without desire of her own. She has told Jon she wants to marry him, and Jon has said that were it not for the Night's Watch, he would ask her. It is not a thought that crosses her mind often. But when she realizes her desires, she will be shy, but incredibly stubborn, direct and innocent like she always is
+>
+> She doesn't read faces well. But lustful men have always been present in her life, she knows the face well, she would be able to see some of it in Jon's face, but it is different with him. Because of who he is, what he means to her and what she would like to do to him. She might even have the stray thoughts of "I wish he would do whatever he is thinking and not doing"))
+
+**GM:**
+
+((OOC))
+
+Understood. This is your call to make, since her inner life and her past are yours. I've recorded it as a standing rule for how I write her, effective now, in `campaign/state.md` and the Continuity Sheet, so a new session will follow it too.
+
+**How I'll write her from now on:**
+- **She knows about intimacy.** Men have wanted her since she was young. She is naive and slow, but not stupid, and she has desires of her own, even if they don't often cross her mind.
+- **Lust is the one face she reads well.** She will see some of it in Jon's face. With him it doesn't put her off, because of who he is and what she wants with him.
+- **Once she realizes what she wants, she says so.** She'll be shy about it, but stubborn, direct and innocent, as she always is. Stray thoughts like *"I wish he would just do whatever he's thinking and not doing"* fit her.
+- **"Leave it to Jon" still holds, with an exception.** Jon makes the first moves, and she doesn't start things in ordinary moments. But once she knows her own desire, she'll tell him plainly what she wants.
+
+**How this fits turn 5.** Jon's thought that "he did not know what she knew" is his own belief, and it was wrong; that's allowed, since characters can misjudge each other. Her "Oh" at dawn, studying his face, now reads as her seeing it. She knew that look, and on him it was different. I'll carry it forward from there.
+
+**Proposed wording for her character file.** It changes only with your approval. Tell me if you want different words; otherwise I'll add it at the chapter's end, or now if you say "approve".
+> **Desire and intimacy (player, 2026-12-04):** She knows about intimacy. Men have desired her since she was young, and lustful men have always been about her, so the face of lust is the one face she reads well. She is naive and slow, but not stupid, and she has desires of her own; they do not often cross her mind. With Jon it is different, because of who he is, what he means to her and what she would like to do with him: she can see something of that look in his face, and it does not put her off. When she realizes her own desire, she is shy, but stubborn, direct and innocent, as always. Jon makes the first moves and she does not start things in ordinary moments; once she knows what she wants, she says so.
+
+**Four slips from turn 5.** I found these checking it against the records; they're waiting for your ruling:
+- **H23:** She lit the fire with light from her palms. Her *light* cantrip gives light, not heat, so that gave her a power her record doesn't have. Read: *"she knelt beside him and bent over the tinder, sheltering it from the wet with her body and her hair, while he struck again and again, until a spark held and the kindling caught."*
+- **H24:** The wind was "the first in a day and a half". I didn't count that. Read: *"the first since the fog came."*
+- **H25:** She remembered "Jon's hand on her arm" in the tunnel, but Jon wasn't in the tunnel. In chapter 004 she woke riding through it with his kiss from the gate still on her mouth. Read: *"the tunnel under the Wall at dawn, days earlier, riding, with Jon's kiss from the gate still warm on her mouth."*
+- **H26:** The fog was "the first real cold since the Wall", but the rain on days 194–195 was cold too. Read: *"It was colder than the rain had been."*
+
+The turn's records are updated and pushed. Among them:
+- Old Nan's request, which was off the page: *"You bring the boy home, sweetling."* She promised.
+- Her promise to write to Bran.
+- The barrow beside the road.
+
+"Correct all as recommended" settles H23–H26. Chapter 009 is at turn 5 of about 8–12. It's dawn on day 202, about seventeen days from the Twins by Luwin's reckoning.
+
+<!-- /exchange 0200 -->
 
 ---
 
