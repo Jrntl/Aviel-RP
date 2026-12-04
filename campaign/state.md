@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 008 closing
 **Last updated:** 2026-12-04
 **Last chapter played:** Chapter 008 (closing); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0181, 2026-12-04T03:09:58Z
-**Last saved exchange:** 181
+**Last checkpoint:** Exchange 0182, 2026-12-04T03:25:06Z
+**Last saved exchange:** 182
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
