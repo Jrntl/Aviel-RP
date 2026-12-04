@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0198, 2026-12-04T17:23:25Z
+- **Last checkpoint:** Exchange 0199, 2026-12-04T18:04:44Z
 - **Gaps:** none
 
 ---
@@ -2084,6 +2084,266 @@ Chapter 009 is at turn 4 of about 8–12. Next is first light on day 199: the go
 <!-- /exchange 0198 -->
 
 <!-- session resumed at 2026-12-04T17:19:05Z | marker-id: resume:a1f41643-b383-4fec-88cd-95e3f854e81e | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0199
+<!-- exchange: 199 | id: 7be5aeb9-0606-4152-a642-f894dbed1c90 | kind: transcribed | label: unverified | sha256: bce0d78fc003fef14590d4973da770f32db896662a868f7b1a23b47744d27f24 | time: 2026-12-04T17:25:26Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**Rolls (open)**
+- Rickon at the farewell: d100 **55** (1–50 he comes down to say goodbye; 51–100 he stays away). **He stays away.**
+- The road, days 199–202 (several days of travel; an event on 70 or less): d100 **52**, an event. Type, d6 **1**: **weather**.
+- Jon, on the night it comes to him: d100 **48** (1–30 he acts on it; 31–100 he holds back). **He holds back.**
+
+---
+
+**JON**
+
+The yard was grey and wet with dew when they brought the horses out, and half of Winterfell was standing in it.
+
+Jon had not expected that. He had expected Ser Rodrik, who would see them to the gate because it was his duty, and Luwin, because Luwin would want to be sure of the letters, and Bran. He had not expected the washerwomen in a row by the laundry door with their arms wrapped in their aprons against the chill, nor the stableboys, nor Mikken in his leather apron with his arms folded, nor the two old men from the well. The fat woman with the eggs was there. So was the girl who had dropped the linen. They stood about the edges of the yard in the half-light as if they had all happened to be passing, and none of them was looking at Jon.
+
+They were looking at her.
+
+She came out of the guest house with her pack on her back and Lady Catelyn's grey cloak pinned up at the hem, her hair tied back in a cloth that had already lost the battle. She stopped on the step when she saw them all. Jon watched her look from face to face, puzzled, the way she looked at anything she did not understand. Then she smiled, the whole of her face at once, and lifted her hand and waved to them, as if they were old friends across a market square. Half the washerwomen waved back before they could stop themselves.
+
+Gage came out of the kitchens with a sack over his shoulder that would have bowed a smaller man. He set it down on the cobbles by the dun mare with a thump.
+
+"Bacon," he said. "Cheese. Onions. Oats for the beasts, not that *that* one eats oats." He jerked his chin at the ki-rin, who stood by the well, gold in the grey, with the stableboys keeping their careful distance. "Hard bread. It'll keep. Don't let it get wet."
+
+"Thank you, Gage," she said, and put her arms round him.
+
+Gage stood there with his great red arms hanging at his sides and his bald head shining, like a man who has been embraced by a sudden squall of weather and is waiting for it to pass. When she let go he said, "Hm," and went straight back into the kitchens without another word. But Jon saw him pause in the doorway. Osha was there, in the shadow beyond it, with her chain at her ankles and a pot in her hands. The cook stepped round her and was gone. Osha stayed. She did not come out. She only lifted her chin, a little, toward the girl across the yard.
+
+"I'll tell him!" the girl called to her, quite loudly, so that every head in the yard turned. "I promise!"
+
+Osha's mouth moved. It might have been a smile. Then she was gone too.
+
+Ser Rodrik gave Jon his hand, and then a grip on the shoulder that was meant to be brief and was not. "Give Lord Robb my duty," he said. "Tell him Winterfell holds. Tell him the boy rides every day." He paused. "Tell him the boy flew. He'll not believe it. Tell him anyway."
+
+"I will, ser."
+
+The old knight turned to the girl. "My lady."
+
+"Thank you for letting Bran fly," she said.
+
+"Don't thank me for that." Ser Rodrik's whiskers worked. "I've not slept." But he bowed to her, an old man's stiff, correct bow, and when he straightened he did not say anything more.
+
+Maester Luwin did not bow. He put his small dry hand on her arm and looked up at her, with his chain clinking at his throat and his stick under his other arm.
+
+"The gods keep you, my lady," he said. "Whichever ones keep you."
+
+"I don't know which ones do," she said, seriously. "But thank you. I'll tell them you asked."
+
+Old Nan was in the doorway of the Great Keep, wrapped to the chin in a shawl, too frail to come down the steps. She lifted a hand like a bundle of twigs, and the girl went up to her at once and knelt on the top step so that their faces were level. Jon could not hear what the old woman said. He saw her mouth move, and the girl listen, and then nod. "Yes," she said, clear enough to carry. "I will. I promise."
+
+Then there was Bran.
+
+Hodor had carried him down in the basket, and Summer stood at Hodor's knee. Bran had wanted to ride Dancer to the gate, but Ser Rodrik had said no, and that one Bran had not fought. He looked very young in the basket in the grey light, younger than fourteen, with his thin legs hanging and his blue eyes too big.
+
+Hodor knelt, as he had the first day, without being asked.
+
+"Write to me," Bran said to her. "From the south. Maester Luwin will read it to me if I can't make it out."
+
+"I will," she said. "Every time there's a maester. I'll spell 'saddle' right this time."
+
+"Don't," said Bran. "I like it wrong."
+
+She laughed. Then she leaned in and kissed him on the cheek, quickly, the way she might have kissed Rickon, or Arya, or any child she was fond of. She drew back and smiled at him.
+
+Bran went red to his ears.
+
+It went up from his collar all at once, like wine poured into water. In a breath his whole face was scarlet, his ears burning, and he looked fixedly at the cobbles beside Hodor's knee as if there were something written on them he was trying very hard to read. She did not notice. She had already turned to rub Summer's ears. Hodor noticed; Hodor beamed. Jon noticed. He felt something odd go through him at the sight: half laughter, and half something with no laughter in it at all, because he knew exactly where his brother was standing. He had stood there himself.
+
+He bent down to the basket. "Brother," he said.
+
+Bran looked up at him, still crimson, and fierce. "Bring Robb back. And you come back. Come back this way."
+
+"I'll come back this way," said Jon. "I have to go back to the Wall. It's the only road."
+
+"Promise."
+
+"I promise."
+
+Bran nodded, as though that settled it. Then he looked past Jon at the windows of the Great Keep, and the wall-walks, and the kitchen door, and his mouth went tight.
+
+"Rickon won't come," he said. "I asked him. He says if he doesn't say goodbye then you're not really gone." He looked back at Jon. "He's stupid. He's nine."
+
+Jon looked up at the windows. They were blank and grey. The wall-walks were empty except for the guards. Nowhere in all that grey stone was there a small furious boy, or a black wolf.
+
+"He's not stupid," said Jon. "Tell him I said so."
+
+He mounted the bay. She swung up onto the ki-rin, light and quick, and gathered a fistful of gold mane. Ghost came out from under the stable eaves and fell in at the bay's heels. The great gate was open, and the drawbridge down, and the morning was coming up pale over the wolfswood.
+
+They rode out of Winterfell together, and nobody in the yard said anything at all. In the half-light Jon could hear the hooves on the bridge planks, the bay's and the dun mare's behind on her lead rein, and the ki-rin's, which made almost no sound. Then the soft thud of the road beyond.
+
+At the last house of Wintertown, he turned in the saddle and looked back.
+
+The walls were there, grey on grey, with the towers above them and the banner over the gate too small to make out. And on the wall-walk above the gatehouse, small and dark against the sky, there was something. A boy, maybe. A boy with something black beside him, standing very still.
+
+Jon raised his hand. He held it up for a long moment.
+
+Nothing on the wall moved.
+
+He lowered his hand and turned the bay south.
+
+---
+
+**AVIEL**
+
+The kingsroad went south through a country of long low hills and short grass and stone, where the wind came over the tops of the rises and pressed the grass flat in silver waves. There was nobody on it. Sometimes they saw smoke a long way off, or sheep on a hillside, or a holdfast on a rise with its gate shut, but nobody came out to the road, and the road did not go near them. Jon said the North was like that. He said it was as big as all the rest of the kingdoms put together, nearly, and had fewer people in it than one of the southern cities.
+
+Aviel thought about Rickon.
+
+She thought about him the first day and all through the second, riding on Aurael beside Jon's bay with the wind in her hair. She thought about his kick, which had been very hard and had left a bruise on her shin the size of a plum. She did not mind the bruise. It was a good, honest bruise. She thought about his face when he said *bring Father back*, and how sure he had been that she could, and how she had stood there in the yard with the basket on her arm and not been able to.
+
+*You can,* he had said. *You can.*
+
+She could not. That was true. She had told him the truth.
+
+But there was the other thing.
+
+She had died. She knew she had. She had died in the hollow, in the snow, with the dead closing round her, and the cold, and then the white roots going past her fast, and then the tunnel at dawn, days earlier, with Jon's hand on her arm and nobody remembering anything. Not Jon. Not Benjen. Not the rangers. Only her. She had come back. The water had gone round and round her and come back.
+
+*She is a knot,* the crow had said to Bran. *In the river.*
+
+She did not know what a knot in a river was. She had told Bran so, and it was true. But she thought now, riding south with her hand in Aurael's warm mane, that perhaps she did know a little. Perhaps a river could have a knot in it, if it was a strange enough river. Perhaps the water could go round and round one place, and come back, and come back, and the place in the middle would be the only thing that knew.
+
+She did not say any of it. She could not. She had tried once, in the beginning, and the roots had come up through her heart like cold white fingers, and the words had died in her mouth. She did not try again. She knew she was not allowed. She did not know who did not allow it, or why. She had stopped asking.
+
+And it would not have helped Rickon anyway. Whatever it was, it was only for her. It had never once worked on anybody else. She did not know how it worked even for her. She could not give it to a boy in a yard for his father.
+
+*I'm sorry,* she thought, to Rickon, wherever he was. *I'm so sorry.*
+
+Beside her Jon was riding with his head down against the wind, his dark hair blowing, his long face set and thoughtful. He had been quiet since Winterfell. He was often quiet; she did not mind. She liked it when he was quiet beside her, the way she liked a fire in another room. She looked at him for a while. He felt her looking, and looked back, and something in his face changed.
+
+She did not know what it was. She never did. She only knew that when he looked at her like that, the bruise on her shin stopped mattering, and the knot in the river stopped mattering, and the dead in the hollow, all of it, for as long as he went on looking.
+
+So she smiled at him. And after a moment, he smiled back.
+
+---
+
+**JON**
+
+The fog came on the third day.
+
+They saw it first as a whiteness lying in the low places between the hills, the way milk lies in the bottom of a bowl, while the sun was still warm on the tops. By noon it had filled the hollows to the brim. By midafternoon it had come up over the rises too, soundless and grey and wet, and swallowed the road ahead and the road behind and the hills on either side. They were riding in a room with white walls ten yards away, and the walls moved with them.
+
+It was cold. It was the first real cold since the Wall. Not a winter cold, nothing like the bite on the top of the ice. It was the sly wet cold of a northern fog, which got in under a man's cloak and stayed there. The bay's mane beaded with it. Jon's cloak was dark and heavy with it before an hour was out, and his hands went stiff on the reins, and his breath smoked.
+
+Her hair was soaked too. It hung down her back in dark wet ropes, beaded silver with droplets, and the grey cloak clung to her shoulders, and water ran off the end of her nose. She wiped it away with the back of her hand now and again, cheerfully. She was not cold. She never was. He had stopped being surprised by it long ago.
+
+By late afternoon he could not see the road at all.
+
+It was there under the horses' feet, he thought: a little harder, a little stonier than the turf on either side. But twice he found the bay wandering off it onto soft ground, and once he did not know for a long minute which way was south. A man could ride off the kingsroad in a fog like this and spend three days going round in circles on the moors, and he had heard of men who had. He did not mean to be one of them.
+
+"We stop," he said. "Here. Before we lose it."
+
+There was an old barrow a little off the road on the western side, a long grassy mound with a few great grey stones half-sunk at one end like the knuckles of a buried fist. Who was under it, nobody knew. Some king of the First Men, Old Nan would have said, with his sword and his horse and his wives. Jon did not much like camping beside it. But it gave them a lee against the drift of the fog, and there was nothing else in that whole white world that did.
+
+The fire would not take. He tried for an hour with flint and steel and the driest kindling from his pack, and got nothing but smoke and a few sullen sparks that the wet put out at once. In the end she knelt beside him and held her hands over the tinder. A little warm light came out of her palms, rose and gold, and steadied there, and the kindling caught and burned. It was not much of a fire. It was enough to cook the bacon on.
+
+They ate with their backs to the barrow and their shoulders touching. The ki-rin lay in the fog a few yards off, gold dimmed to a glow, the beads of wet standing on her coat. Ghost had gone off into the white an hour since, hunting, and not come back. There was no sound anywhere. Not a bird, not a beast, not the wind. Only the little fire hissing, and the drip of the fog off the great stones.
+
+Jon could not stop shivering.
+
+He tried to hide it, and could not do that either. His cloak was soaked through. His fingers had gone white at the tips. When he went to wrap himself in his blanket it was damp too, and smelled of horse.
+
+She watched him for a while with her head on one side. Then she said, "You're cold."
+
+"A little."
+
+"You're shaking." She frowned at him, as though his shaking were a problem in her sums that she meant to solve. "I can warm you. If I touch you. Like your hands, at the Wall. Can I?"
+
+He had never been able to say no to her when she looked at him like that. He did not try now.
+
+She moved round in front of him and sat down in his lap.
+
+She sat sideways, with her knees drawn up and her side against his chest. Then she took the damp blanket from him and put it round both of them, and put her arms inside his cloak and round him, and laid her wet head on his shoulder. And the warmth came into him. It came the way it always did with her: not like a fire, that warms the front of you and leaves your back freezing, but from everywhere she touched him at once, and then deeper, through his ribs and into the middle of him, until his teeth stopped chattering and his hands stopped aching and the fog seemed to draw back a foot from the fire.
+
+"There," she said, into his collar, satisfied. "That's better."
+
+"Aye," said Jon. "That's better."
+
+She was quiet after that. The fire burned low. The fog pressed close all round them, white and blind, and the world shrank to the red glow of the embers, the dark bulk of the barrow, and the weight and the warmth of her in his arms.
+
+He became aware of her.
+
+He had always been aware of her. Since the first day, since the heart tree in the wolfswood and her eyes coming open, he had never once been in a room with her and not known exactly where she was in it. But this was a different thing. Her hip was in his lap. Her breast was against his ribs, through her wet shirt and his, soft and warm and rising and falling with her slow breathing. Her breath was on his throat. One of her hands had found its way under his jerkin to his back, flat against his shirt over his spine. Her wet hair lay across his chest, and it smelled of rain and of her, and he could feel her heart beating, quite slow, quite calm, against his own, which was not slow and not calm at all.
+
+He thought of the promise he had made himself when he was a boy at Winterfell.
+
+*I will never father a bastard.* He had made it when he first understood what he was, and he had kept it all his life since. He had kept it at the Wall when half the Watch went down to Mole's Town of a night to dig for buried treasure, and he had kept it in his own head, in the dark, more nights than he would have liked to admit. He had thought that was the end of it. Kisses, and no more. Her hand in his, and her head on his shoulder, and nothing past that, not until — not ever, maybe. Not unless he had a name to give her.
+
+And then, in the fog, with her warm in his lap, it came to him. It came all at once, the way the answer to a riddle comes once you stop looking for it.
+
+*Never father a bastard.* That was the promise. That was all of it. Not *never touch her*. Not *never*. Only the one thing.
+
+He had heard the talk, all his life. In the barracks at Castle Black, in the dark after the candles were out, men had talked of women, and what women did, and what they did to women, and he had lain on his cot with his face hot and tried not to listen, and listened. He had heard it in the yard at Winterfell, from Theon mostly, who had always talked too much and laughed too loud. He had not thought of any of it in connection with her. It had seemed to belong to another world, a dirty, sniggering, lamplit world, a world of Mole's Town and Theon's boasting, nothing to do with her at all.
+
+But it was not all dirty. Not all of it. Some of the men in the dark had not been laughing. Some of them had spoken of it low and slow, the way a man speaks of a thing he misses, a thing that was good. There were ways a man and a woman could be with each other, close, closer than kissing, a great deal closer, and no child would come of it. He knew that. He had always known it. He had simply never once let himself put the knowledge and her in the same thought.
+
+Now he had. And now it was there, and it would not go away.
+
+The heat went through him all at once, from his face down. He was suddenly, acutely aware of everything: the curve of her hip in his lap, and her breath on his throat, and her hand on his back, and what it would be to put his own hand under the wet shirt and feel her skin, and how far he could go, how much there was that the promise did not touch. He thought of her mouth under the heart tree, the small pleased sound she had made. He thought of what other sounds she might make. The thought was so vivid, so sudden, that his arms tightened round her before he knew what they were doing, and she made a small drowsy sound against his collar, and burrowed closer.
+
+*Gods,* thought Jon. *Seven hells.*
+
+He made himself hold still.
+
+It was not easy. It was one of the hardest things he had ever done, harder than standing in front of Thorne with the bruises coming up on his arms. He held still, and breathed, and looked into the fog over her head. And he made himself think.
+
+She trusted him. That was the first thing, and the biggest. She had climbed into his lap because he was cold and she could make him warm, and for no other reason in the world. She was half asleep in his arms because she was safe there. She thought of him, he was sure, as the one place in all of this strange cold country where nothing bad could happen to her. And he did not know what she knew. She was twenty-two and a woman grown, and she had lived in a city, and worked in a tavern, and she was not a child, whatever she seemed. But she did not read faces. She did not hear the thing under the thing that people said. And he did not know, he truly did not know, whether she had ever once thought of any of this, of him, in the way he was thinking of her now. If he put his hand under her shirt in the dark, in a fog, beside a dead king's barrow, would she understand what he was doing? Or would she only think he was cold?
+
+He would not have her not understand. He would not have that.
+
+And there was Father. There was the empty niche in the crypt and the block of grey stone with no face, not five days behind them. And the Old Bear, and his promise to come back and say what he was. And the war at the end of this road, and Robb, and the letters in his saddlebags.
+
+And there was something else, under all of that, that he did not have words for. It was a feeling that he wanted it to be right when it came. Not in a fog. Not with his teeth chattering and his cloak soaked and a dead king listening. Not with her half asleep and thinking only of his cold hands. He wanted her to know. He wanted her to look at him with those gold eyes, awake, and *know*, and say yes.
+
+Until then he would hold still.
+
+So he held still. He sat with his back to the barrow and her warm in his arms. He looked into the white fog and thought of all the things a man and a woman could do that the promise did not touch, one after another, in great and terrible detail, for a long time, and did not do any of them.
+
+She slept. Somewhere in the fog, Ghost came back, padded once round the fire and lay down against Jon's leg, warm and damp and smelling of rabbit. The ki-rin breathed. The embers died down to red, and then to a dull glow, and the fog dripped off the great grey stones of the barrow with a sound like a slow clock.
+
+Jon did not sleep at all.
+
+---
+
+The fog went in the hour before dawn.
+
+He felt it go before he saw it. There was a stirring in the air, a breath of wind on his cheek from the west, the first in a day and a half. Then the white round them began to thin and tear and drift, grey to pearl, pearl to silver, and the shapes of things came up out of it: the long side of the barrow, the half-sunk stones, the ki-rin lying gold and patient with her head up and her ears pricked. The dun mare and the bay, hobbled, steaming. The short grass silvered with wet, every blade of it.
+
+And the kingsroad. It ran straight and pale across the moor not twenty yards from where they sat, so close he could have thrown a stone onto it, going away south into the rising light.
+
+She woke when the wind touched her. She lifted her head off his shoulder and looked about, blinking, with the print of his cloak's seam pressed red into her cheek and her hair dried into a wild, crushed, tangled mass. She looked at the road, and at the sky going gold in the east, and then up at him.
+
+"You didn't sleep," she said.
+
+"No."
+
+"Were you cold?"
+
+"No," said Jon. "I wasn't cold."
+
+She studied his face, the way she studied things she did not understand. He did not know what she saw there. He did not look away.
+
+"Oh," she said at last. She did not ask anything else. She only looked at him a moment longer, a small crease between her brows. Then she climbed off his lap and stretched in the cold gold light, arms up, the whole slight length of her, with a little sound of contentment. She went to see about Aurael.
+
+Jon sat where she had left him, with the warmth of her going slowly out of his chest. He watched her go, and he went on watching.
+
+---
+
+((Chapter 009 · turn 5 of about 8–12 · day 202, 2nd moon, 22nd day))
+
+<!-- /exchange 0199 -->
+
+<!-- session resumed at 2026-12-04T18:02:27Z | marker-id: resume:15a788a2-b98b-4a69-9cda-998356ee5ea9 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

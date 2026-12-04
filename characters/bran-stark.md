@@ -61,6 +61,7 @@ House Stark (and per book canon).
 | Knows | Day 198: rode Dancer round the yard for her; asked to fly; Aurael agreed ('you look like you'd be good at it'); Rodrik gave way on terms (Bell Tower height, inside the walls, three turns, her arms round him) | Ch. 009, exch. 0196 | 2 |
 | Knows | The flight: her 'Hold on with both hands' — the same words as the voice in his falling dream; Aurael's voice in his mind: 'Look up, little lord. Not down. Up, and out'; the castle and the North from above; he did not like the broken tower's high window and does not know why; he cried; his hands would not open after; she: 'You held on with both hands. Just like you promised' | Ch. 009, exch. 0196 | 2 |
 | Believes | 'Let them look. I've flown' (of the Frey wards to come) | Ch. 009, exch. 0196 | 2 |
+| Knows | Day 199: she promised to write every time there's a maester ('I like it wrong'); she kissed his cheek; Jon promised to come back this way; Rickon would not come down | Ch. 009, exch. 0199 | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 

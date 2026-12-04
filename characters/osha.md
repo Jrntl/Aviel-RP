@@ -43,6 +43,7 @@ Free folk; owes her life to Robb's mercy in the wolfswood.
 | Knows | Aviel: 'We burned thirteen at the gate. They were very sad… one of the Others talked to me. In the snow. It said the cold will come.' Osha told her to go south, over the sea; she: 'I'm going south… the day after tomorrow, I think. But I'm coming back… I promised' | Ch. 009, exch. 0191 | 2 |
 | Suspects | The girl is either mad or 'a god's own'; cannot tell which | Ch. 009, exch. 0191 | 2 |
 | Knows | Day 198: asked her to tell Mance 'Osha's alive… she ran south when the cold came, and she was right to'; she promised. To Jon: 'Crow' — 'I'm not sworn' — 'You will be, or you'll be dead'; 'She talks to them. The cold ones. You know that?' — 'I know' | Ch. 009, exch. 0196 | 2 |
+| Knows | Day 199: at the kitchen door; she called 'I'll tell him! I promise!' | Ch. 009, exch. 0199 | 2 |
 
 ## Relationship to the PC
 
