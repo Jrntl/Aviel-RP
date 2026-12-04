@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0201, 2026-12-04T18:13:19Z
+- **Last checkpoint:** Exchange 0202, 2026-12-04T18:16:54Z
 - **Gaps:** none
 
 ---
@@ -2415,6 +2415,25 @@ Struck and revised. I see the distinction: she doesn't read men's desire; it has
 Then we go on from dawn on day 202.
 
 <!-- /exchange 0201 -->
+
+#### Exchange 0202
+<!-- exchange: 202 | id: 12a1749e-b497-4474-8ef1-65fda8fb37ec | kind: transcribed | label: captured | sha256: fc49cba0e9589892127709a35a6f8f40744d834b6f3c20f5f6ebeed67a6b0af4 | time: 2026-12-04T18:13:27Z -->
+
+**Player:**
+
+> Approve and correct all as recommended
+
+**GM:**
+
+((OOC))
+
+Done, and committed and pushed:
+- **Her character file:** the "Desire and intimacy" passage you approved is now in her voice notes, word for word as shown, beside the note on how she is with Jon.
+- **H23–H26:** corrected as recommended. They're logged with the other chapter 009 corrections and will go into the end-of-chapter notes and `world/canon.md` when the chapter closes.
+
+Chapter 009 is at turn 5 of about 8–12. It's dawn on day 202 on the kingsroad south, the fog just lifted, about seventeen days from the Twins. Say when.
+
+<!-- /exchange 0202 -->
 
 ---
 
