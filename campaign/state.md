@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
 **Last updated:** 2026-12-04 (exch. 0184 checkpoint)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0187, 2026-12-04T14:12:38Z
-**Last saved exchange:** 187
+**Last checkpoint:** Exchange 0188, 2026-12-04T14:21:34Z
+**Last saved exchange:** 188
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -75,6 +75,30 @@
 ## Pending Player Decision
 
 **Now:** day 197, a little after noon: riding down to Winterfell's gate. Winterfell is a stop on the road to Robb (player, OOC after 0185): a short stay, then south.
+
+## Continuity Sheet (read before every turn)
+
+> Built 2026-12-04 from a survey of all 355 corrections in chapters 001–009 (player decision, OOC after exch. 0185). The biggest sources of slips: elapsed time (about 21%, nearly always too long and in round units), misquoting earlier on-page lines, who-knows-what, and book canon misremembered. **Check a fact here or in its file; never write it from memory.** Facts here yield to their source files.
+
+**Time.** Count the days; never write "a fortnight", "a moon" or "N moons" without doing the arithmetic. 30-day moons; day 1 = 298 AC, 8th moon, 1st; days 31/61/91/121 = 9th/10th/11th/12th moon 1st; **day 151 = 299 AC, 1st moon, 1st**; 181 = 2nd moon 1st; 211 = 3rd moon 1st. New moons about days 150/180/210. **Season: late summer; the summer has lasted about nine years** (no "last winter", "last spring", "in the spring").
+
+**Key days.** 1 found under the heart tree · 4 Gared; the pups · 31 the court arrives · 33 Bran falls · 35 Sarro; the library tower fire · **36 Jon's first kiss (kitchen step)** · 39 Catelyn's cloak ("*Look after him*" — "*I will, my lady. I promise*") · 40 north · 45 Hake's knife · 53 Castle Black; Mormont's law · 55 the gate kiss (Jon) · 59 the hollow · 61 Gerta (two days out) · **63 home; her kiss before the Watch** · 63–64 Aemon sees · 65 Bran wakes · 88 the King's offer · 90 Jon's lashes · **93 "I want to marry you" / "If I weren't going to kneel… I'd ask you"** · 117 Morrec burned · 122 Aurael · 127 thirteen dead at the gate · 151 first crossing (22) · 152–153 Robert dies · 153 her kiss at his stirrup · 154 Ned taken · 171 Ned beheaded · 180 second crossing (16; 38 in all); the watcher speaks · 181 Mance · 187 south · 189 Queenscrown: his kiss, "the only thing in the world that was ever mine first" / "But yes" · 192 Conwy's column · 195 the ford · **197 Winterfell**.
+
+**Campaign ages (never book ages)** [`world/canon.md` age roster]. Aviel 22 · Jon 21 · Robb 21 · Theon 21 · Sansa 18 · Arya 15 · **Bran 14** · **Rickon 9** · Joffrey 18 · Myrcella 14 · Tommen 13 · Daenerys 18 · Catelyn about 35 · Cersei and Jaime about 32 · Tyrion about 24–25 · Aemon about 100 · Lark 17 · Dormund 11. **No recorded age** (state none; record one if needed): Ser Rodrik, Luwin, Hodor, Old Nan, Osha, Mormont, Grenn, Pyp, Sam; Benjen "thirties".
+
+**Spans and service.** Ned and Catelyn married 15 years; Jon at Winterfell about 14 years; Theon a ward 9 years (since 289); Cersei married about 14 years. Aemon 65 years at the Wall (blind from 35 until night 63–64); Mormont Lord Commander 11 years; Thorne 15; Hobb 20; Clydas about 20; Benjen took the black at 17 (Ned 14, Benjen 10 when their mother died).
+
+**Her body and nature** [`player/character.md`]. 155 cm; petite but a woman; extreme, soft, angelic beauty (a focal point, never muted); wild pink-gold curls to her hips that no braid holds; molten-gold eyes that brighten when she is moved; small warm hands with sword calluses. **Rain, snow and wind wet and reach her like anyone; she never feels cold** (immune to cold and fire; **she does not know fire cannot burn her**). Her clothes and gear can burn, soak or freeze. She warms people only by touch. She senses the dead only as a great mass; her sense of an Other is faint and cannot tell one from another. **She does not read faces or subtext.** Jon's wooden direwolf is in her bag, wrapped in cloth; the grey cloak is Catelyn's, hem pinned up.
+
+**Others' looks.** Jon: dark hair, dark grey eyes, long solemn face · Robb and Catelyn: auburn hair, blue eyes · **Bran: Tully blue eyes** · Aurael: **one horn**, amber eyes · Tormund: white beard.
+
+**Quotes most often misquoted.** Catelyn: "*Look after him*" — "*I will, my lady. I promise*" · Tyrion: "*My sister is not kind*" · "*The queen was nice to me once. When I took her the cakes.*" · Brask took her into the crypts under the Outer City **twice** · old **Garret** (not Garrick).
+
+**Distances.** Mole's Town 1 mile south of Castle Black · Queenscrown the second day south · the ford 2 days north of Winterfell · Castle Black ↔ Winterfell 10 days for two riders, 13 with Benjen's party · the weeping grove about a day west of Winterfell · the Wall 700 feet high, 300 miles long; the stair incidents 200 feet up · Shadow Tower half the Wall west · the Nightfort some days west · the Fist 4 days north-west · Gerta's valley 2 days from the Wall · the south: "hundreds of leagues".
+
+**Canon traps.** Jory rode south with Ned in the war (not at the Tower of Joy) · Catelyn found Jon already in the nursery · Jon sat at the end of the high table until the royal visit (not "below the salt") · "the cells under the First Keep" at Winterfell; "the ice cells" at Castle Black · no show lines ("Not today", "you have my blood").
+
+**Never.** Flash-forwards or "afterward" look-backs · new past events invented in narration without checking · dog/hound similes · "gut a fish" · "face like a shut door" · "face did nothing at all" · "Gods. Gods" · "carrying something heavy" · "a hard question about a root" · a brother on the Wall stopping on his round · "light as a cat" · bow/bowstring · "the way snow turns in the wind" · "the colour of a bruise" · "asleep in a quarter of an hour" · "did not look back until the road bent" · "scarlet to the roots of her hair" · "small red hands" · "hands pressed together" · "He did not have to." · Latin words.
 
 ## Thread Register
 

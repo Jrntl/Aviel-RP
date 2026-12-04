@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0187, 2026-12-04T14:12:38Z
+- **Last checkpoint:** Exchange 0188, 2026-12-04T14:21:34Z
 - **Gaps:** none
 
 ---
@@ -836,6 +836,43 @@ I can start 1 and 2 now, and 3 at this chapter's end, without changing any rules
 You still have the seven slip rulings from my last message pending ("Correct all as recommended" settles them).
 
 <!-- /exchange 0187 -->
+
+#### Exchange 0188
+<!-- exchange: 188 | id: afd82235-4349-4d8a-8a09-6848f56ecc7a | kind: ooc | label: captured | sha256: f82783587b02694171db42ae5ab19e1c5724cd1af41009c9b3ebdccbda9cd0e5 | time: 2026-12-04T14:12:50Z -->
+
+**Player:**
+
+> ((I shall doa  few of these first and gl from there
+>
+> 1. Run an agent to see what the most often corrections have been throughout the whole story so far and make the continuity sheet based on those results
+>
+> 2. With the only caveat that it won't affect the narration or continuity. If there is a chance of it being affected. I rather you keep the bookkepping as is for now
+>
+> 3. I could do this. But I always notice that when I switch sessions there is a change in narration and in commands or the way you process things. That is thereason why I was trying to keep everything on one session
+>
+> 4. Can do this. I would like for a way to keep track of how many worthy exchanges have already happened through the chapter. Maybe a little OOC note at the end of each passage with the stats
+>
+> 5. Only if it would INCREASE the quality of narration and accuracy. If it is only for time. Keep it as is))
+
+**GM:**
+
+((OOC))
+
+The survey agent is still running. I asked for it to run in the foreground, but it went to the background, as happened in chapter 008. That means its report will probably be saved into the transcript as if it were a message from you. I'll note it in the chapter's end-of-chapter notes, as we did for 0179, 0180 and 0182. When the report comes in, I'll build the continuity sheet from it and show it to you before using it.
+
+**What I've recorded from your answers** (in `campaign/state.md` now; it goes into `world/rules.md` by proposal at chapter end):
+
+1. **Continuity sheet:** built from the agent's survey, read before every turn.
+2. **Bookkeeping stays as is.** Lightening it carries a real risk: the records would lag behind the story, and my pre-turn check would be reading stale files. Given your condition, that settles it.
+3. **One session.** Agreed. A new session starts with only the files and none of the conversation, which is why the voice and procedure shift when you switch. Long sessions still get compacted now and then, but you keep the continuity.
+4. **Shorter chapters, with a stats footer.** About 8–12 narrative turns per chapter. Each narration will end with a short line like this:
+   *((Chapter 009 · turn 3 of about 8–12 · day 197, 2nd moon 17th))*
+   Only story turns count; OOC exchanges like this one don't. Chapter 009 so far: 0184 was turn 1 and 0185 was turn 2. I'll suggest a closing beat when we're near the end of the range.
+5. **Turn length stays at 4,000–6,000 words.** Shorter turns would save time, but they wouldn't clearly improve quality or accuracy. Slips scale with how much gets written, not with how long each turn is, and the depth you want needs the length.
+
+Still pending from before: the seven slip rulings, G1–G7 in my message two back. "Correct all as recommended" covers them.
+
+<!-- /exchange 0188 -->
 
 ---
 
