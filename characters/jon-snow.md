@@ -5,7 +5,7 @@
 - **Canon or original:** Canon
 - **Age:** 21 (campaign age, `world/canon.md`)
 - **Status:** Alive
-- **Current location:** the kingsroad, about five days' ride south of Castle Black (morning day 192), riding south with her to Winterfell and Robb
+- **Current location:** an alder hollow half a league west of the kingsroad, about seven days' ride south of Winterfell (night 205), riding south with her to Robb
 - **First appeared:** Chapter 001
 - **Last appeared:** Chapter 009
 
@@ -195,6 +195,9 @@ House Stark; Robb above all.
 | Knows | Day 199: the farewell (Gage's sack; Rodrik: 'Tell him the boy flew'; Luwin; Old Nan spoke to her and she promised; Bran: 'Write to me'; she kissed Bran's cheek and he went red to his ears, and Jon knew where his brother stood); promised Bran to come back this way; Rickon stayed away; a small figure and a black shape on the gatehouse wall did not answer his raised hand | Ch. 009, exch. 0199 | 2 |
 | Knows | Night 201, the fog by the barrow: realized his promise (never father a bastard) rules out only one thing; held back (roll 48). **Believes (possibly false):** he does not know what she knows of such things; she may think only of his cold hands | Ch. 009, exch. 0199 | 2 |
 | Knows | Dawn 202: 'You didn't sleep… Were you cold?' — 'I wasn't cold'; she studied his face and said 'Oh' | Ch. 009, exch. 0199 | 2 |
+| Knows | Days 203–204: she began twice to tell him something and said 'The horses are drinking', then 'at the barrow— there was a sheep' | Ch. 009, exch. 0203 | 2 |
+| Knows | Day 205: Torgan, serjeant to Lord Hornwood, with forty or fifty late levies going south to Lord Halys; Jon told him Robb crossed at the Twins and goes to Riverrun; she gave out the honey cakes; Torgan: 'I don't know what I'll tell him I met' | Ch. 009, exch. 0203 | 2 |
+| Knows | Night 205, the alder hollow: she saw the look on him at the barrow and wants him to; she knows what men and women do, grew up in a tavern, never wanted it with anybody before; 'Not the baby part. Not till you can ask me… There's lots of other things'; 'I've been sure for three days. I'm very stubborn.' He told her of his promise never to father a bastard. He gave way (roll 45) | Ch. 009, exch. 0203 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 

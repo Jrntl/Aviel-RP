@@ -100,3 +100,4 @@
 | Conwy | conwy.md | Night's Watch (wandering crow) | Alive | 009 | 009 | Canon (minor) |
 | Haggo the Weasel (GM-only) | haggo-the-weasel.md | the three hundred; the Queen's man | Alive | 008 | 009 | Original |
 | Osha | osha.md | free folk; captive at Winterfell | Alive | 009 | 009 | Canon |
+| Torgan | torgan.md | House Hornwood (serjeant) | Alive | 009 | 009 | Original |

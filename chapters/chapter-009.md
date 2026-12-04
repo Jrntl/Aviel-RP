@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0202, 2026-12-04T18:16:54Z
+- **Last checkpoint:** Exchange 0203, 2026-12-04T18:45:05Z
 - **Gaps:** none
 
 ---
@@ -2434,6 +2434,262 @@ Done, and committed and pushed:
 Chapter 009 is at turn 5 of about 8–12. It's dawn on day 202 on the kingsroad south, the fog just lifted, about seventeen days from the Twins. Say when.
 
 <!-- /exchange 0202 -->
+
+#### Exchange 0203
+<!-- exchange: 203 | id: 36e7ca40-5110-411b-b059-5b2a783efb52 | kind: transcribed | label: unverified | sha256: 66fd3379b253458c9a1ca9baffd05f1fbb39f14db0f5b82ae35b0a89d26531a0 | time: 2026-12-04T18:18:27Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**Rolls (open)**
+- The road, days 202–205 (several days of travel; an event on 70 or less): d100 **28**, an event. Type, d6 **5**: **men on the road**.
+  - Who, d6 **4** (1–2 deserters going home; 3–4 late levies going south to the host; 5 outlaws; 6 men coming north with news): **late levies, going south.**
+  - Their manner, d100 **36** (1–30 hostile; 31–70 wary; 71–100 friendly): **wary.**
+  - The day, d4: **day 205.**
+- Jon, when she tells him: d100 **45** (1–25 he still holds back; 26–100 he gives way). **He gives way.**
+
+---
+
+**AVIEL**
+
+She knew that look.
+
+She thought about it all the morning after the fog, riding on Aurael with the wet sun coming up gold over the moor and the kingsroad going away south ahead of them, pale and straight. She did not think about it in words, at first. She was not good with thinking in words. She thought about it the way she thought about bread rising: by feel, by turning it over and over, by poking at it to see what it did.
+
+She knew that look. She had always known it. She had grown up with it.
+
+It had been on the face of the fat spice merchant who came to the tavern every tenday when she was thirteen and tried to give her a copper to sit on his knee. It had been on the faces of the dockhands, and the Flaming Fist recruits she watched drilling at dawn, and the young lord with the gold rings who came into the kitchen once by mistake and stood in the doorway looking at her until the Cook threw a ladle at him. It had been on the faces of the sellsword in Bran's room with his knife, and on Thorne's men in the barracks yard, and on half the men of Mole's Town coming up out of the ground. It had been on nearly every man's face she had ever met. It was always there, in one shape or another. Sometimes ugly, sometimes only hungry, sometimes so polite it hid behind bows and *my lady*s. But always there.
+
+So she did not see it. That was the funny thing. It was like her own nose. It was always in the middle of everything, so she never looked at it at all. Men looked at her like that, and she smiled at them and handed them bread, and thought about the bread.
+
+But this morning she had seen it.
+
+She had woken with her head on Jon's shoulder and her body in his lap and the wind on her face, and looked up at him, and there it was. In his eyes, and in his mouth, and in the way he held his hands very still on his knees, as if they did not belong to him. She had looked at it a long time, because she was not sure, because it was Jon. And then she was sure. And she had said *oh*, because she could not think what else to say.
+
+It had not looked ugly on him, or hungry, or polite. It had looked like he was in pain. Like he had been in pain all night and had not moved and had not said anything about it.
+
+He had been thinking about her. About doing things. With her, to her. She knew what things. She was not a child, whatever people thought; she had grown up in a tavern in the Lower City. She had heard everything, and seen a fair bit, and had once had to step over the stable-boy and the second scullery maid in the hay to get to the eggs. She knew what men and women did. She had simply never once thought of it as a thing *she* might do. It had always been like the merchant's copper: something other people wanted from her, that she did not want to give, and walked round.
+
+But it was Jon.
+
+And he had sat there all night with her in his lap, thinking about it, and he had not done any of it.
+
+She found, riding along in the sun, that she was cross about that.
+
+It surprised her so much that she nearly fell off Aurael. She sat up very straight and gripped the gold mane and went pink, all by herself, with nobody looking. She was *cross*. She was cross that he had thought about doing things and then had not done them. She did not know why he hadn't. She wished, quite clearly and suddenly and with her whole heart, that he would stop thinking about whatever he was thinking about and *do* it.
+
+*Oh,* she thought again, and went pinker.
+
+Aurael turned her great head a little, and an amber eye regarded her.
+
+*You are very warm today,* said the ki-rin in her mind, mildly.
+
+"Shush," said Aviel aloud, and Jon looked round at her from the bay, puzzled, and she looked away fast at a sheep on a hillside that was not doing anything at all.
+
+---
+
+She tried to tell him the second day.
+
+She had thought about it all night: what she would say, and how. In the end she decided the best way was to say it plainly, because that was the only way she knew how to say anything. So when they stopped at noon by a stream to water the horses, and he was crouched at the edge filling the skins, she went and stood beside him and said, "Jon."
+
+He looked up. His hair was in his eyes. His sleeves were pushed up and his forearms were wet, and there was a drop of water running down the side of his jaw.
+
+"Aye?"
+
+She opened her mouth.
+
+Nothing came out of it. Not one word. All the words she had got ready went out of her head at once, like birds off a fence, and she stood there with her mouth open and her face going hotter and hotter until she thought her hair must be smoking.
+
+"What is it?" said Jon.
+
+"The horses are drinking," said Aviel.
+
+He looked at the horses. They were drinking. He looked back at her. "Aye," he said slowly. "They are."
+
+"Good," she said. "That's good." And she went away up the bank and stood behind Aurael, where he could not see her, and put her hot face against the ki-rin's warm flank, and wanted to die.
+
+*That was not what you meant to say,* said Aurael.
+
+"I *know*."
+
+She tried again the third day, in the evening, and did worse. She got as far as "Jon, at the barrow—" and he looked at her, quick and sharp, with something in his face. She lost her nerve entirely, and finished, "—there was a sheep," which was not even true. Jon said, "Was there?" very carefully. She said "Yes," and went to see to the bacon. She burned it.
+
+But she did not stop deciding to tell him. She was not made that way. Once she had decided a thing, nothing in the world could move her off it. The more she failed, the more she decided. By the fourth morning she had decided so hard that it sat in the middle of her chest like a stone, and the only way to get it out was to say it. She would say it. She would say it tonight if it killed her.
+
+---
+
+**JON**
+
+They came on the levies a little before noon on the fourth day out of the fog.
+
+The road had begun to change. The long bare hills had given way to a country of scrubby woods and wet bottoms, where alder and willow crowded the streams and the kingsroad ran up on a raised bank of old stone to keep it out of the mud. Jon heard them before he saw them: a tramp of many feet, out of step, and a cart creaking, and somebody singing badly, round a bend where the road went down through a stand of birch.
+
+He reined in and put up a hand. She stopped Aurael beside him. Ghost, who had been ranging out on the left, came back in and stood at the bay's shoulder with his ears forward.
+
+They came round the bend in a long straggle. There were forty of them, perhaps fifty: smallfolk spearmen in boiled leather and quilted jacks, a few with steel caps and most without, carrying spears on their shoulders and shields slung on their backs. There was a cart behind with barrels in it, two mules pulling, and three men on shaggy horses riding at the front. Over the riders a banner hung limp on a pole in the still air. Jon had to wait for it to stir before he could see it: brown on orange. A bull moose.
+
+*Hornwood*, he thought.
+
+The singing stopped. The whole column stopped, raggedly, the men at the back walking into the men in front. Forty faces stared up the road at the bastard on the bay, and the great white wolf beside him. And then, every one of them, at the ki-rin.
+
+Spears came down off shoulders. Not all of them, and not fast, but enough. A ragged line of points, levelled up the road, wavering. Somebody at the back made a sign against evil. Somebody else said, loud enough to carry, "*Seven save us.*"
+
+"Steady," said one of the riders at the front, and kicked his horse a few paces forward. He was an old man, or near it: grey-bearded, broad, with a face like a knot of oak and two teeth missing in front. He had a sword at his hip that had seen a great deal of use, and a leather jerkin with the moose badly stitched on its breast. He did not draw the sword. But he sat his horse squarely in the middle of the road, looking from Jon to the ki-rin and back.
+
+"Who are you?" he said. "And what's that?"
+
+"Jon Snow," said Jon. "Lord Eddard Stark's son. I ride to my brother Lord Robb, as envoy of the Night's Watch, with the Lord Commander's letters." He kept his hands easy on the reins. "This is the lady Aviel. And that is hers."
+
+"Eddard Stark's bastard," said the old man. It was not an insult, quite. It was a man getting the facts straight. "I'd heard of you. You went to the Wall."
+
+"I did. Now I go south."
+
+"Hm." The old man looked at the ki-rin again, a long hard look. "And I've not heard of *that*. Not in sixty years on this earth." He looked at the girl. "Is it tame, my lady?"
+
+"She's not tame," said the girl. "She's a person. But she won't hurt anybody." She considered. "Unless they hurt somebody."
+
+The old man digested this. Behind him the spears wavered and did not come up.
+
+"Torgan," he said at last, gruffly, as though she had asked. "Serjeant to Lord Hornwood. These are his levies. We're for the host. Lord Halys rode with Lord Robb when the banners were called. The steward held us back for the harvest, and now we're late, and his lordship will have my hide when we come up." He spat over his horse's shoulder. "If we come up. My lads have never been farther from home than the next village. And now there's beasts with horns on the kingsroad."
+
+"Lord Robb crossed at the Twins," said Jon. "Some days back. He goes to Riverrun."
+
+Torgan's eyes sharpened. "You know that?"
+
+"I had it from Winterfell. From his own letter." Jon nodded down the road behind the column. "If you push on, you'll find him in the riverlands. Ask at the Twins."
+
+He saw the old man weigh it: the news, the bastard, the beast, the wolf, the girl. Weigh it all and not like any of it much, and decide he had no choice.
+
+"Ground spears," Torgan said over his shoulder, without turning. "Let 'em by."
+
+The spears came up off the level, slowly, one by one. The column shuffled itself to the sides of the raised road, half on the stones and half in the mud of the verge. Forty men stood in two ragged lines with the spears upright, watching.
+
+Jon started the bay forward at a walk. He did not like riding between them. He did not like the way the men looked at her as she went by, half fear and half the other thing, the thing he knew too well, the thing he had been fighting in himself for three days. A boy of no more than sixteen, near the front, had his mouth open and could not shut it. A big man with a broken nose said something low to the man next to him, and the man next to him laughed.
+
+She did not seem to see any of it. She never did. She rode down the middle of the road between the spears as if they were apple trees in an orchard, smiling. Halfway along she stopped Aurael. She reached back into the saddlebag on the dun mare, which Jon was leading, and took out the basket of honey cakes.
+
+"Here," she said, and held one down to the open-mouthed boy. "It's a honey cake. They're sun ones. For the road."
+
+The boy stared at the cake. Then at her. Then, very slowly, he put out his hand and took it, and held it as though it might burn him.
+
+"*Jeyne*," hissed the man beside him. "Don't you eat that. She's a—"
+
+"Leave it," said Torgan, sharp, from his horse at the back.
+
+She was already going along the line, holding out cakes. Some men took them. Some did not. The big man with the broken nose took one and looked at her and did not laugh again. One old spearman with a white beard took off his steel cap to take his, and said, "Thankee, m'lady," and then looked about as if somebody else had said it. She ran out of cakes before she ran out of men. She looked at the empty basket with real distress.
+
+"I'm sorry," she said to the men who had none. "I only made enough for Robb."
+
+Torgan, at the end of the line, had taken nothing. He sat his horse with his gnarled hands crossed on the pommel, and watched her come. When she drew level he said, "*Robb*."
+
+"Lord Robb," she said, and went pink. "I'm sorry. Lord Robb. I forgot."
+
+The old serjeant looked at her a long time. Then he looked at Jon.
+
+"I'll tell his lordship we met you," he said. "If we come up. I don't know what I'll tell him I met."
+
+"Tell him the truth," said Jon.
+
+"Aye," said Torgan, sourly. "That's what I'm afraid of."
+
+They rode on. Jon did not urge the bay to a trot until the bend was well behind them and the tramp of the levies had died away into the birch. He did not look back. When he finally glanced across at her, she was looking straight ahead down the road with her chin up and her face set in an odd, determined way he had never seen on her before. She looked like a girl walking toward a cold river she meant to jump into.
+
+He wondered what she was thinking about.
+
+He did not ask.
+
+---
+
+They made camp that night well off the road. Jon wanted half a league between them and fifty spears. He found a place in a hollow among alders, where a stream came down over flat stones and made a small round pool before it went on. There was a bank of moss and ferns above it, and old trees leaning over that shut out most of the sky. The night was warm, close and still, late in the summer. The midges were bad by the water until the fire was going, and then they went away.
+
+He saw to the horses. She saw to the supper. Ghost went off into the dark to hunt. The ki-rin lay down a little way off among the alders, as she always did, and laid her head on her forelegs, and the gold of her went dim and soft, like a lamp turned low.
+
+They ate. Jon said something about the levies, and about Torgan, who had been at the Trident, he thought, from the look of him. She said yes. He said they might reach Moat Cailin in five or six days if the road held. She said yes. He said something else, he did not afterward remember what, and she did not answer at all.
+
+She was sitting on the moss across the fire from him with her knees drawn up and her arms wrapped round them. She was looking at the fire. Her face had that set, determined look again. And she was red. Not pink: red, all over, from her collar to the roots of her hair, as though she had been sitting much too close to the flames.
+
+"Are you well?" said Jon.
+
+"Yes," she said. "No. Yes."
+
+He put down his bowl.
+
+She took a breath. He saw her take it: a big one, her shoulders going up and down. She let go of her knees and put her hands flat on the moss on either side of her, as if the ground might move. Then she lifted her eyes from the fire and looked straight at him across it. Her eyes had gone so gold and so bright that he could see them burning in the dark like two coals.
+
+"At the barrow," she said. "In the fog. You were thinking about doing things. With me."
+
+Jon went very still.
+
+"I know you were," she said. Her voice shook a little, and she made it stop shaking. "I know that look. I've seen it all my life. On everybody. On the merchant and the dockhands and Thorne's men and those men today. It's always there, so I don't see it, ever, I just — I don't see it. But I saw it on you." Her face was burning. She did not look away. "I *saw* it. And you didn't do any of them. You just sat there all night and didn't do anything."
+
+"I—" said Jon.
+
+"I want you to," she said.
+
+The fire cracked. Somewhere out in the dark, the stream went on running over its stones.
+
+Jon could not speak. He could not think. He sat on the moss across the fire from her and stared at her, and felt his whole body go hot, and then cold, and then hot again.
+
+"I'm not a child," she said, into his silence. She said it fast now, before her courage could run out. "I know what men and women do. I grew up in a tavern. I'm *not* stupid. I'm just slow. I know what it is. I never wanted it before. Not with anybody. It was just a thing other people wanted from me that I didn't want to give." She swallowed. "But I want it with you. I've been wanting to tell you for three days and I kept saying things about sheep."
+
+"Aviel," said Jon. His voice came out strange. "I can't— I swore. When I was a boy. I swore I'd never father a bastard. Never. Not on anyone." He made himself say it. "Not on you."
+
+She looked at him. A small crease came between her brows, the way it did when she was working out sums.
+
+"I know," she said. "I mean, I didn't know you *swore* it. But I know." She said it as simply as she said everything. "I don't mean that. Not the baby part. Not till you can ask me." Her face went even redder, impossibly. "There's lots of other things."
+
+Jon laughed.
+
+He could not help it. It came out of him helpless and cracked, half a laugh and half something else entirely, and he put his face in his hands. She sat across the fire and watched him with her burning gold eyes, anxious, as if she thought she had said it wrong.
+
+"Did I say it wrong?" she said.
+
+"No," said Jon, through his hands. "No. You didn't say it wrong."
+
+He took his hands away from his face. He looked at her across the fire for a long moment. She looked back at him, scarlet and shaking and absolutely immovable, her chin up, waiting.
+
+Then he got up, came round the fire, and knelt down on the moss in front of her.
+
+"Are you sure?" he said. "You have to be sure. I'll not—" He stopped. "You have to be sure."
+
+"I've been sure for three days," she said. "I'm very stubborn."
+
+He kissed her.
+
+It was not like any of the other times. Not like the kitchen step, or the gate, or the inn at Queenscrown, or the heart tree. Those times he had held himself back, without ever quite knowing he was doing it, a hand always on the reins. This time he let go of the reins. He took her face in his hands and kissed her open-mouthed and hungry and deep, and felt her gasp against his lips. Then she was kissing him back the same way, her hands fisted in the front of his jerkin, pulling him down. She made a sound in her throat, low and wordless, that went through him like a spear.
+
+They went down onto the moss together.
+
+Her hair was everywhere: under his hands, across his face, spread out round her on the dark green moss like a sunrise spilled on the ground. He kissed her mouth, and her jaw, and the soft hot place under her ear that made her gasp his name. He kissed down the side of her throat, where her pulse was beating fast and hard against his lips. She was warm. She was so warm. It came up into him everywhere they touched, through his clothes and hers, and into the middle of him, until he was burning with it.
+
+Her hands were at his jerkin. She was fighting with the laces, impatient, frowning, tugging at them, and she said, "These are *stupid*." He laughed again into her throat and helped her. The jerkin went somewhere; he did not see where. Her small warm hands were on his shirt and then under it, flat on his bare back, on his ribs, on his chest, the calluses rough and the palms soft, everywhere. He heard himself make a sound he had never made in his life.
+
+He found the hem of her shirt. He stopped there, with his hand on the warm skin of her waist, and lifted his head, and looked down at her.
+
+She was looking up at him in the firelight with her lips parted and swollen and her chest rising and falling fast. Her eyes were molten, blazing, lighting the moss round her head in a soft gold ring. Her face was flushed. Her hair was wild. She was the most beautiful thing he had ever seen in his life, or ever would.
+
+"Yes," she said, before he could ask. "Yes. *Jon.*"
+
+He drew the shirt up and over her head, and she lifted her arms to let him. In the firelight, in the warm close dark of the alders, with the stream running and the stars shut out overhead, she lay back on the moss under him, bare to the waist, and reached up for him.
+
+He bent his head to her skin. She gasped, and her fingers went into his hair and held on, and her back arched up off the moss toward him. She said his name again, and then she was not saying anything at all, only breathing, quick and broken, a small high sound at the end of every breath that he would remember all his life. He moved lower, his mouth on her warmth, tasting salt and smoke and something sweet that was only her, and felt her whole body tremble under his hands. Her fingers tightened in his hair. Her knees came up on either side of him.
+
+"Don't stop," she whispered. "Please. Don't stop."
+
+Jon reached for the laces of her skirt.
+
+---
+
+((Chapter 009 · turn 6 of about 8–12 · day 205, 2nd moon, 25th day · stopped here under the Sexual encounters rule; steer from this point, or bring back text))
+
+<!-- /exchange 0203 -->
+
+<!-- session resumed at 2026-12-04T18:38:06Z | marker-id: resume:788d6bdb-41d7-4fa9-b090-4c5d29885297 | machine restarted (boot id changed); the capture hook kept recording -->
+
+<!-- context compaction (auto) at 2026-12-04T18:39:37Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T18:39:37Z | later exchanges were captured by hook, not copied from context -->
 
 ---
 
