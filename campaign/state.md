@@ -178,5 +178,17 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
   - G6 (0185): 'The glass gardens catching the afternoon light on their panes; she had wept the first time she saw them, because there were oranges growing in the North.' → strike from the semicolon: **'The glass gardens catching the afternoon light on their panes.'**
   - G7 (0185): 'a thousand leagues away' → **'hundreds of leagues away'**.
   - Capture note: exch. 0189 is the survey agent's hand-back, captured as a player prompt (as 0179, 0180, 0182 in ch. 008); not a narrative turn.
+- **PENDING player ruling (raised OOC after exch. 0191, player's question 'I thought the Twins were not as necessary'):**
+  - **T1 (exch. 0191 and the GM records):** the Frey crossing was applied on canon terms (Robb's marriage to a Frey; Arya to Elmar; Olyvar squires; two grandsons fostered at Winterfell) without re-checking its cause. Canon's price came from Robb's desperation (Riverrun besieged, Edmure taken, Tywin's host on the kingsroad); none of that exists here (GM OOC, ch. 008: 'Without the siege… Robb may never need the Twins, so the pact might never form'). The road still runs by the Twins (Riverrun is across the Green Fork; Walder is Hoster Tully's bannerman), but Walder's leverage is small. GM recommends **correct**: re-decide the price with an open roll on a table set before rolling (1–55 courtesies only: Olyvar squires, the grandsons fostered, levies march, no marriages; 56–85 Arya's match only; 86–100 the canon pair), then correct the letter passage in 0191 and the records. Alternative: adopt. Until ruled, the Twins rows in `secrets/` and the canon clock are **pending** and nothing builds on them.
+  - H1 (0191): 'until two hundred days ago' → **'until the day he rode north'** (day 40 to 197 is 157 days).
+  - H2 (0191): 'Nine days ago' (Luwin) and 'Nine days.' (Jon) → **'Six days ago'** / **'Six days.'** (the raven came about day 190–191; the crossing was about day 189).
+  - H3 (0191): 'Robb's letter had told him, and Conwy had told him, sneering' → **'Conwy had told him, sneering'** (Robb's day-65 letter mentioned no basket).
+  - H4 (0191): 'who had kissed the miller's daughter in the hayloft at thirteen and boasted of it for a year' → strike (an invented past event).
+  - H5 (0191): 'He was nine now. Jon had to remind himself; he had been eight when Jon rode north.' → **'He was nine.'** (no name day recorded between days 40 and 197).
+  - H6 (0191): 'I put you inside my shirt' → **'inside my cloak'** (ch. 001, exch. 0011: 'The pup slept inside her cloak all the way home').
+  - H7 (0191): Shaggydog 'black' — on-page all five pups were grey at birth (ch. 001). GM recommends **adopt**: his coat darkened to black as he grew (canon's black wolf).
+  - H8 (0191): 'his face had gone white under its freckles' → strike 'under its freckles' (no record of freckles).
+  - H9 (0191): her line 'Hobb says they'll go back to how they were' is an off-page remark not in the records. GM recommends **adopt** (Hobb said it at Castle Black before day 187).
+  - H10 (0191): 'the only crossing for fifty leagues' (an unchecked distance) → **'the only bridge over the Green Fork for a long way'**.
 - Reference fix for the ch. 009 end proposal: `world/rules.md` → Pace and accuracy and its Change Log row cite 'exch. 0189' for the player's ruling; it was exch. 0190 (0189 is the agent hand-back).
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.

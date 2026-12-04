@@ -32,3 +32,12 @@ Book canon: double granite walls, towers, the Great Keep, the Broken Tower, the 
 - The kingsroad north: a ford over a wide stony stream two days' ride north of Winterfell (ankle-deep in late summer, day 42; in flood after rain, day 195).
 - Castle Black to Winterfell: ten days' ride for two riders (days 187–197, with a storm day and two days of rain); thirteen days northbound with Benjen's party (days 40–53).
 - Held (day 197) by Ser Rodrik Cassel as castellan, with Maester Luwin, for Bran (the Stark in Winterfell) and Rickon; Osha serves in the kitchens in irons (wolfswood ambush, about day 85, off-screen).
+- To the Twins with good horses: about twenty days 'if the causeway is kind'; four or five more to Riverrun (Luwin, day 197, exch. 0191).
+
+## Established in ch. 009 (exch. 0191)
+
+- Day 197: the castle half emptied by Robb's host: stables half empty, a dozen spears in the racks by the armoury; about sixty at supper in the Great Hall, half the torches unlit to save pitch.
+- Aurael stays in the godswood (Bran's leave: 'It's allowed. I'm the lord').
+- Jon's old room: by a stair, his since he was small.
+- The crypts: the newest tombs at the far end are Lord Rickard, Brandon and Lyanna (white stone, a garland of stone flowers; dried blue winter roses laid there). Beyond Lyanna the masons have cut a new niche for Lord Eddard, with a man-high granite block on rollers before it, only roughed out; chisels in a box.
+- Bran sits the lord's seat at supper on cushions, strapped in; Hodor carries him in a wicker basket on his back.
