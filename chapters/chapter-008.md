@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0175, 2026-12-04T00:04:53Z
+- **Last checkpoint:** Exchange 0176, 2026-12-04T01:12:46Z
 - **Gaps:** none
 
 ---
@@ -2447,6 +2447,226 @@ Say "Continue" when you're ready, and I'll go on to Mance.))
 #### Exchange 0175 — control command, not transcribed
 <!-- exchange: 175 | id: c2532062-d0e4-4af8-a406-c8adae9e58a4 | kind: control | label: captured | sha256: | time: 2026-12-04T00:03:50Z -->
 <!-- /exchange 0175 -->
+
+#### Exchange 0176
+<!-- exchange: 176 | id: 1320a85a-1dd0-42b0-b507-64bb0b339596 | kind: transcribed | label: captured | sha256: d548c5fcb43115f877ae9d398765297b96f19f97c7fb3c07dd115aa7f99dfdc4 | time: 2026-12-04T00:07:15Z -->
+
+**Player:**
+
+> My bad, we will end chapter right before they leave. Once everything north is settled 
+>
+> Continue
+
+**GM:**
+
+((Rolls, shown openly:
+
+**The flight to Mance and back** (a full day, in danger)
+- Does something happen? d100 40 vs 60%. **Yes.** What, d6 2: **Others seen.**
+
+**Mance**
+- How he takes her leaving: d100 **26**. On 1–55 he accepts and asks something of her; 56–85 he accepts uneasily and the chiefs are angry; 86–100 he is angry. **He accepts, and asks something of her.**
+
+**The goodbyes** (days 182–188: several days, travelling and at busy castles)
+- Does something happen? d100 86 vs 70%. **No.**))
+
+---
+
+**JON**
+
+She went at dawn. Alone.
+
+He had known she would. He had argued anyway, in the grey cold of the yard with the ki-rin kneeling in the snow beside them, because he could not help it. *Mance Rayder has thirty thousand wildlings. Some of them hate crows more than they fear the dead. Styr of the Thenns. The skinchanger. You told me yourself, three of the chiefs wouldn't give a child.* She had listened to all of it, with her hands pressed together and her face turned up to his. Then she had said, *Yes. That's why you're not coming.*
+
+"I'm the Watch's envoy," Jon had said. "Mance Rayder's the King-beyond-the-Wall. If anyone ought to—"
+
+"Mance asked for me," she said. "At the Fist. Not for a crow. If I bring a crow on Aurael's back into the middle of thirty thousand free folk, somebody will throw something. And it'll be at you. And then I'll have to—" She stopped. Her chin came up. "No. I'm going alone. Aurael says she can do it there and back before dark. I'll be back for supper. I'll *make* supper."
+
+*I'll keep her,* said Aurael in his head, as the girl climbed up onto her back. *I have kept her through worse than this. Stand on the Wall and watch for us at sunset.*
+
+So he stood on the Wall and watched for them, all day.
+
+---
+
+**MANCE**
+
+He saw the three of them before she did. That was the thing he kept thinking about afterward.
+
+He had gone up on the long ridge above the camp at noon with Tormund and Jarl to look at the weather. He had a feeling about the weather. And from the top of the ridge, looking north and west along the Milkwater toward the Frostfangs, he saw them. Three riders, on a hill two leagues off, at the edge of the trees. Pale against the snow. On horses that did not move as horses move, and had no breath smoking from them in the cold.
+
+They were sitting their dead horses on the hilltop, looking down at his camp. Thirty thousand free folk spread along the river below them in their tents and their hide shelters and their wagons and their smoke. The three just sat there and looked at it.
+
+"Gods," said Jarl, very quietly.
+
+Tormund said nothing at all, which in all the years Mance had known him had never once happened.
+
+And then the gold thing came over the far ridge out of the south, high and fast, a long blaze of light in the hard blue sky. It turned in a wide slow circle over the hill where the three pale riders sat. Mance saw one of them lift its face to it. Then it came on down the valley toward the camp, lower and lower, and the whole camp came out of its tents to stare, the way it had the first time.
+
+There was a girl on its back.
+
+She slid down off the creature in the trampled snow in front of his tent before it had properly folded its legs, and stood there in her grey cloak with her hair blowing, red-cheeked from the wind and the height, looking round at the free folk who had gathered in a great ring to stare at her. Then she saw Mance, and her whole face lit up.
+
+"Mance! Hello! I'm sorry I didn't send word first. There wasn't time." She was out of breath. She pointed back the way she had come. "There are three of them on that hill. Did you know? On horses. Dead horses. They're watching you. One of them looked up at me."
+
+"Aye, girl," said Mance. "I know."
+
+Tormund had come down off the ridge behind him at a run, red-faced and roaring. He did not stop. He picked the girl up off her feet in a hug that made her squeak, and set her down again, and held her at arm's length.
+
+"*Sister!*" he bellowed. "My long-lost sister! You've come to bring me news of my boy! Has he killed a crow yet?"
+
+"He blacked one's eye," said the girl seriously, when she had got her breath back. "In the yard. On the second day. The man called you a savage. Grenn had to stop them. Dormund follows Grenn everywhere now. He's teaching Grenn the Old Tongue swear words." She thought. "Grenn's not very good at them."
+
+Tormund's laugh went up the valley and rolled back off the hills like thunder, and half the camp laughed with him without knowing why.
+
+---
+
+They talked in his tent, with Dalla by the brazier and Tormund in the door and the golden creature lying outside in the snow like a dragon in a song, with every child in the camp at a respectful distance staring at it.
+
+She told him everything. She did not know any other way to tell things. That Lord Eddard Stark was dead, in the south, his head cut off by the boy king on the steps of a great sept. That Jon was going south to his brother, to the war, and she was going with him. That she could not stay. That the door at the Nightfort would stay open at every new moon all the same. Benjen Stark would keep it, and the Old Bear had promised, and she had taught Benjen's men to bake bread so the children would have something warm. She said it all very fast, as though she were afraid he would be angry and wanted to get to the end before he could be.
+
+Mance had seen Eddard Stark once, from across a great hall full of smoke and noise, the night of the King's feast at Winterfell. A long grave face at the high table, beside a fat red king. He remembered thinking that it was a face that did not lie well. *Dead, then. And the south at war.* He turned that over, and over again, and did not like any side of it. A war in the south meant no men for the Wall. It meant every lord in the North looking south, with his back to the cold. It might mean many things.
+
+"And Ser Benjen keeps the door," he said.
+
+"Yes. He promised. The Old Bear promised. It's in writing." She looked at him anxiously. "Is that all right? I know I said— I promised to ask. And I did ask. And they're coming. Thirty-eight of them, now, through the door. Old Harl's ninety. Lida's baby has a name. And it'll keep happening, every new moon, whether I'm there or not. I made sure. That's what I came to tell you. That it keeps happening."
+
+Mance looked at her a long moment. Then he looked at Dalla, by the brazier, with her hands folded over her belly, and Dalla looked back at him and said nothing, as she always said nothing when it mattered.
+
+"Aye," he said. "That's all right."
+
+The girl let out a breath she seemed to have been holding since the Wall.
+
+"And there's the other thing," she said. "You asked me to ask the cold what it wants. At the Fist. You said nobody had ever asked." She took a breath. "So I asked."
+
+Mance went very still.
+
+She told him. All of it. The pale thing between the pines, night after night. Walking out to it across the snow with her hands empty. *Sleep. For the land. The warm ones will not let it sleep. They burn. The dead are the land's. Returned. As all things are returned.* And at the end, *come to the wood when the white comes. Then we will speak of what you can give.*
+
+When she had finished, nobody in the tent said anything at all. Outside, the golden creature shifted in the snow.
+
+*Sleep,* thought Mance Rayder. *The land wants to sleep, and we keep it awake.* He did not need a girl from the south to tell him what that meant. He had been walking north of the Wall for twenty years. The land slept when nothing moved on it. When the last fire went out. When the last free man stopped breathing.
+
+"And you promised," he said. "To go back. When the white comes."
+
+"Only to listen," she said quickly. "I only promised to listen."
+
+*What can you give,* the thing had said. Mance looked at the girl in his tent, with the light on her hair and her small red hands knotted in her lap, and thought about what a thing like that might want from a girl like this, and did not like any of the answers.
+
+"Don't go alone," he said. "When it's time. Whatever it says. Come to me first. Or Tormund. Or your crow. Don't walk into that wood alone with nothing in your hands."
+
+"I'll try," she said. Then, because she was who she was: "I can't promise. I'm sorry. I might have to. But I'll try."
+
+Mance laughed. He could not help it. It was the first time he had laughed in days.
+
+"There's a thing you can do for me, then," he said. "In the south. If you're going to stand next to the Stark boy in his war, you'll be standing next to the man who owns the Gift. And the New Gift, and every acre of empty land between the Wall and Last Hearth that nobody's farmed in a hundred years." He leaned forward. "Tell him about us. About the door. About Harl and the baby and the bread. Tell him the free folk will stand against the cold beside the North, if the North gives them ground to stand on. Not in the south, not in his war; we don't kneel. But here. At the Wall. Against what's coming." He held her eyes. "He'll not listen to me. He might listen to you."
+
+"I'll tell him," she said at once. "I promise. I'll ask nicely. As many times as it takes."
+
+"I know you will," said Mance. "That's why I'm asking you."
+
+She stayed an hour longer. She ate Dalla's broth and said it needed salt. She held three babies and looked at a man's frostbitten foot and could do nothing for it but bind it. She gave the children of the camp honey cakes out of her bag, which had more honey cakes in it than a bag that size ought to hold. Then she climbed up on the golden creature again in the low afternoon light. The whole camp came out to watch her go, as they had watched her come, and nobody threw anything.
+
+Mance stood a long time in the snow after the light had gone over the southern ridge.
+
+The three pale riders were still sitting on their hill to the north-west, when he looked. Still watching.
+
+He went back into his tent and sat by the brazier with Dalla, and thought, as he had thought every night for three years, of the Frostfangs. Of the old graves of the First Men he had dug in the ice there, one after another, looking for a thing that the songs said was buried in one of them. He had not found it. He had not given up.
+
+---
+
+**JON**
+
+She came back over the Wall at sunset, as the ki-rin had said she would. A long gold blaze out of the north, high over the ice, coming down in a slow spiral into the Nightfort's yard. She slid off before Aurael had stopped, and ran to him across the snow.
+
+"He said yes," she said. "Jon. He said it's all right. The door. Everything." Her face was alight. Then it changed. "And there were three of them on a hill. Watching his camp. On dead horses. I saw them. One of them looked up at me." She took his hands. Hers were warm. "And Mance wants me to tell Robb about the free folk. About the Gift. I promised. Will you help me? I don't know how to talk to a king. If he's a king. Is he a king now?"
+
+"I don't know," said Jon. "He's my brother."
+
+"Then I'll talk to him like he's your brother," she said, as though that settled it, and went in to make supper.
+
+---
+
+They left the Nightfort on the second morning after.
+
+She spent the day between in the Rat Cook's kitchen, teaching Uncle Benjen's ten rangers to bake bread. Jon had not thought it could be done. By noon Black Jack Bulwer had flour in his beard and was swearing at a lump of dough as though it had insulted his mother. By dusk there were nine passable loaves on the long table and one that Dywen said he would use to stop a door. She praised every one of them, even the door-stopper. Bulwer, who had not smiled in Jon's hearing in a year, went red to the ears.
+
+She said goodbye to old Harl, who held her hand in both of his and told her his dead wife would have liked her. She said goodbye to Lida, and the two of them stood a long time in the kitchen door with their foreheads together, not saying anything. Then she held Morning one last time and gave her back. Morning took a fistful of her hair and would not let go, and Lida had to unwind the small fingers one by one. Both women were crying. The baby was not.
+
+And she said goodbye to Uncle Benjen in the yard, in the snow, at the last.
+
+Benjen did not say much. He had never been a man who said much. He took the girl's two hands in his, and looked down at her a long moment, and said only: "Look after him."
+
+"I promise," she said. "Lady Catelyn asked me that too. At Winterfell. I promised her." She swallowed. "I'll keep it. Both times."
+
+Then Benjen turned to Jon. He put his hand on Jon's shoulder, the way he had at the door of the arch, and held it there.
+
+"Your father would have told you not to go," he said. "And then he'd have been proud of you for going. That was Ned." He was quiet a moment. "Come back, Jon. The Wall will be here. I'll be here. Come back and tell me what you are."
+
+"I will," said Jon.
+
+---
+
+Castle Black was harder.
+
+They came into the yard at dusk on the fourth day, and the whole castle came out. Not because anyone told it to. Because word had gone ahead along the Wall from Queensgate that the cook was coming back, and that she was going south in the morning, and it seemed half the Night's Watch wanted to see her before she went.
+
+She said goodbye to all of them. Jon watched her do it. One at a time, in the yard and in the common hall and on the steps of the armoury and in the kitchens. She did not hurry. She did not leave anyone out.
+
+Othor, who had made the broth that needed onion on the first night home from the haunted forest. He knelt down in the mud of the yard in front of her, a big grizzled ranger of forty, and she made him get up and hugged him, and he wept openly and was not ashamed of it. Lark, the young one, who had nearly died on the road from the Fist. Garth, who had called her a witch and stopped. Hake and Jafer and Mallador, who had ridden beyond the Wall with her into the hollow, and come home.
+
+Three-Finger Hobb, in his kitchen, who said gruffly that the bread would be shite again by the end of the week and he supposed he would have to live with it. Then he gave her a little iron knife of his own for the road, with a bone handle worn smooth by thirty years of his hand, and turned away to his pots and would not look at her.
+
+Donal Noye at the forge, who put his one big hand on her head like a blessing and said nothing at all.
+
+Pyp, who did a whole speech about her from atop a bench in the common hall, in five different voices, until she was laughing so hard she had to sit down.
+
+Grenn, at the foot of the maester's stair, at the very end. On the step where he had sat every second night for three moons, keeping watch for her. She sat down beside him on it, and they talked a long time, very low. Jon did not go near. When she got up at last, Grenn's face was wet, and he was smiling. He stood up and said to Jon, quite fiercely, *you look after her*, and then went away up the yard to see to the seven free folk children in the old tower. He would see to them, Jon knew, until the day they went home.
+
+Dormund came down from the tower with the others to say goodbye. He did not hug her. He stood in front of her with his chin up and his fists clenched, very straight, as he had the night he came through the gate. And said: "Tell my father I'm not frightened."
+
+"I already told him," she said. "He laughed so loud they heard it in the Frostfangs."
+
+Dormund considered that, and then nodded, as if it were the right answer.
+
+Sam came up to the maester's tower with them, last of all, because the maester had asked for her. Sam did not say anything all the way up the stair. In the round room the old man was sitting by his fire with his blanket on his knees and his eyes, his good new dim eyes, turned toward the door. He held out his hands as she came in. She went and knelt by his chair and put her face against them.
+
+"Child," said Maester Aemon. "Go with the gods. All of them. Yours and ours." He was quiet a long moment, with her hands in his. "I am a very old man, and I have learned very few things for certain. But I have learned this. What is given freely comes back. Not always to the one who gave it. But it comes back." He bent his head over her hands. "Thank you for my eyes."
+
+Sam wept on the stair afterward, all the way down. She held his hand the whole way.
+
+The Old Bear did not come down to the yard. He sent for them both to the solar, at the end. He looked at them a long time from behind his table, with the raven on his shoulder. Then he got up and came round the table. He took the girl's two hands and held them, as Benjen had, and said gruffly: "Bring him back, girl." And to Jon: "You've got my letters. You'll put them in your brother's hand. And then you'll come and stand in front of me." And then, to both of them, because he was the Old Bear and had never in his life known how to say a soft thing straight out: "Go on. Get out. You'll be late. I've a Watch to run."
+
+"Corn," said the raven, as the door shut behind them.
+
+---
+
+It was full dark by the time they had done. The castle had gone quiet. They ended, without either of them saying so, at the kitchen step behind Hobb's kitchens, where the yard was sheltered from the wind and you could see a strip of the Wall above the roofs, pale under the stars.
+
+She sat down on the step. Jon sat down beside her. Ghost lay down across both their feet. Somewhere in the yard behind them, the ki-rin lay folded in the snow, gold even in the dark, her amber eyes half closed.
+
+They had sat on a step like this every evening at Winterfell, behind Gage's kitchens, in the summer, before any of it. Before the King came. Before the Wall. He had carved her a wolf, sitting on a step like this. It was in her bag now, wrapped in a scrap of cloth. She had shown it to him once at the Wall and said she would never lose it.
+
+"I said goodbye to everyone," she said at last. Very quietly. "I think. Did I miss anyone?"
+
+"Thorne," said Jon.
+
+She thought about it seriously.
+
+"I don't think he'd like it," she said. "I think it would make him sad. So I'll say it in my head instead." She closed her eyes a moment. Then she opened them. "There. Goodbye, Ser Alliser. I hope your hands stop shaking."
+
+Jon looked at her.
+
+"They shake," she said. "In the yard. In the mornings. I've seen them. I don't know why." She leaned her head against his shoulder. "Everything's done, Jon. Everything I could do. The door. Mance. The pale one. Lida. The bread. Everything up here." She was quiet. "And tomorrow we go south. To your brother. And the war."
+
+"Tomorrow," said Jon.
+
+She did not say anything else. Neither did he. They sat on the kitchen step at Castle Black with the wolf across their feet and the Wall pale above the roofs, and the whole of the north behind them, quiet and cold and waiting. And in the morning they would go.
+
+<!-- /exchange 0176 -->
+
+<!-- session resumed at 2026-12-04T01:09:38Z | marker-id: resume:a0930a19-b63f-4279-b4ae-29bf67d572f9 | machine restarted (boot id changed); the capture hook kept recording -->
+
+<!-- context compaction (auto) at 2026-12-04T01:11:14Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T01:11:14Z | later exchanges were captured by hook, not copied from context -->
 
 ---
 

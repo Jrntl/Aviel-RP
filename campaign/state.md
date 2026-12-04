@@ -5,8 +5,8 @@
 **Campaign status:** IN PLAY — chapter 005
 **Last updated:** 2026-12-01
 **Last chapter played:** Chapter 008 (in progress); Chapter 007 *Through a Gate* closed
-**Last checkpoint:** Exchange 0175, 2026-12-04T00:04:53Z
-**Last saved exchange:** 175
+**Last checkpoint:** Exchange 0176, 2026-12-04T01:12:46Z
+**Last saved exchange:** 176
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -73,6 +73,7 @@
 - S11 (0172, Aviel; player-flagged): to the Other's 'You do not burn' she answers '*No… I don't think so*' — knowledge bleed: she has never been tested by fire and does not know. → "*Burn?* She did not understand it. The pale one in the hollow had said that too, the time she died. *I'm not on fire,* she said. *I don't feel the cold, though. I never have.*" Recommend correct.
 - S12 (0172, Aviel): 'Nobody had ever asked her it straight out before' — the Other asked her 'What are you?' as she died in loop 1, and she asked the Still One the same (0085). → **'The pale one in the hollow had asked her that too, as she died. She still did not have a good answer.'** Recommend correct.
 - S13 (0172; player-flagged): she had already given her name to the Still One at the hollow (ch. 004, exch. 0085), with Benjen beside her. Aurael's 'You gave it your name' stands (she was not there). Benjen's 'And it has your name' → **'That's two of them with your name now.'** Recommend correct.
+- S14 (0176, Mance; player-flagged OOC after 0176, pending): 'you'll be standing next to the man who owns the Gift. And the New Gift, and every acre of empty land between the Wall and Last Hearth…' — canon slip: Brandon's Gift and the New Gift belong to the Night's Watch (the Lord Commander holds them), and Mance, a sworn ranger for years, would know it. Recommend correct: Mance says the Gift is the Watch's and the Old Bear can let them stand on it, but a crow's leave won't stop the Umbers, the Karstarks or the mountain clans riding north to burn them out, and all of them answer to the Stark boy; 'if the North gives them ground to stand on' → 'if the North lets them stand there'. Her promise stands (speak for the free folk to Robb: the North's peace for free folk in the Gift). Mormont's 'by his leave… under his seal, so the Karstarks can stop shouting' (0175), Jon's 'on the Gift, by Robb's leave' (0163) and Robb's 'will not oppose' answer stay as politics, not ownership (recommend no change).
 - Gap closed (GM, off-screen): the council where Robert orders Daenerys killed and Ned resigns (AGOT Eddard VIII) was never tracked; recorded about day 132 with Ned reconciled and still Hand (secrets, canon clock).
 - **Records due before the next narration:** knowledge rows for 0157–0159 (the dead at the Wall day 127; departure day 143; the storm; Aurael's flight; the Nightfort crossing day 151 with 22 free folk incl. old Harl, Dormund son of Tormund, Lida and Morning; the watcher leaving; her 'What do you want?'), timeline to day 151, and the year turn to 299 AC.
 
