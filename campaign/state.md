@@ -24,30 +24,29 @@
 ## Current In-World Date
 
 - **Year (AC):** 299 by the campaign's reckoning (30-day moons; the year turned on day 151). The books date these events to 298 AC; the player kept the campaign's reckoning (2026-12-04), noted in `world/canon.md`
-- **Moon / day:** 2nd moon, 12th day (campaign convention: 30-day moons)
+- **Moon / day:** 2nd moon, 17th day (campaign convention: 30-day moons)
 - **Season:** late summer, the long summer ending
-- **Campaign day:** 192
-- **Time of day:** morning, sun after the storm
+- **Campaign day:** 197
+- **Time of day:** a little after noon
 
 ## Current Location
 
-- **Region:** the North, the kingsroad south of the Gift (the Umbers' country ahead)
-- **Place:** the kingsroad, about five days' ride south of Castle Black
-- **Immediate surroundings:** a long shallow valley bright with meltwater; a rise in the road to the south, a wooded hill behind them
+- **Region:** the North, before Winterfell
+- **Place:** the last long rise of the kingsroad above Winterfell
+- **Immediate surroundings:** Winterfell below; a horn blown on the walls; the gate under the direwolf banner opening
 
 ## Present in Scene
 
 | Character | Status / disposition (as outwardly shown) | Notes |
 |-----------|-------------------------------------------|-------|
-| Aviel | On Aurael, riding south; unhurt; rested | Holding Jon's hand across the gap most days since Queenscrown |
-| Jon Snow | On his garron, beside her | The Watch's envoy to Robb, the Old Bear's letters in his doublet; kissed her at Queenscrown (night 189) |
-| Aurael | Carrying her | |
-| Ghost | At the garron's heels | Restless the night of 191, nose to the south |
-| The three hundred (Conwy) | Coming north up the kingsroad, stopped on the rise a mile off | Not yet met; recruits for the Wall |
+| Aviel | On Aurael; unhurt; rested | Lay on Hands 5 used day 192 (restored since) |
+| Jon Snow | On his garron, riding down to the gate | The Watch's envoy; the Old Bear's letters |
+| Aurael | Carrying her | Knows the grey-hooded man ('I would know him anywhere') |
+| Ghost | At the garron's heels | |
 
 ## Current Situation
 
-**Loop 2. Chapter 009 (untitled) opened at dawn day 187.** Anchor-06 set on her waking (after exch. 0183; GM-only). Exch. 0184: they left Castle Black at dawn (Hobb, Grenn and Dormund at a window; she waved at Thorne on the armoury steps and he went inside; the raven cried 'Snow'); Mole's Town (a mile south: bread to the children and the women; a broken-nosed man in the tavern door looked her over, Ghost stared him down); the empty Gift (she would give Lida a holdfast; she asked if Robb could ask the Queen 'nicely' for Sansa; Jon: 'They cut off my father's head… Send her honey cakes?'; she: 'She was nice to me once'; he rode ahead, then came back). Night 187 in a roofless holdfast: Jon lay down behind her and put his arm over her; she held his hand to her heart; nothing said (roll 48). Day 188 Queenscrown; a summer storm held them at the empty inn days 188–190 (roll 7); she said 'Eddard Stark' aloud over bread for him; night 189 he kissed her and told her 'You're the only thing in the world that was ever mine first'; she: 'I'm not a thing… I'm a person… But yes' (roll 82; no proposal). Days 190–191 south through the melt; she holds his hand; the Gift ends. Morning day 192: the three hundred under Conwy stopped on a rise a mile ahead, coming north.
+**Loop 2. Chapter 009 (untitled) opened at dawn day 187.** Anchor-06 set on her waking (after exch. 0183; GM-only). Exch. 0184: they left Castle Black at dawn (Hobb, Grenn and Dormund at a window; she waved at Thorne on the armoury steps and he went inside; the raven cried 'Snow'); Mole's Town (a mile south: bread to the children and the women; a broken-nosed man in the tavern door looked her over, Ghost stared him down); the empty Gift (she would give Lida a holdfast; she asked if Robb could ask the Queen 'nicely' for Sansa; Jon: 'They cut off my father's head… Send her honey cakes?'; she: 'She was nice to me once'; he rode ahead, then came back). Night 187 in a roofless holdfast: Jon lay down behind her and put his arm over her; she held his hand to her heart; nothing said (roll 48). Day 188 Queenscrown; a summer storm held them at the empty inn days 188–190 (roll 7); she said 'Eddard Stark' aloud over bread for him; night 189 he kissed her and told her 'You're the only thing in the world that was ever mine first'; she: 'I'm not a thing… I'm a person… But yes' (roll 82; no proposal). Days 190–191 south through the melt; she holds his hand; the Gift ends. Morning day 192: the three hundred under Conwy stopped on a rise a mile ahead, coming north. Exch. 0185 (day 192): Conwy (hostile, roll 100) called Jon a deserter-in-waiting and her 'the girl'; Jon showed the Old Bear's seal and told the column the dead come to the gate; Conwy told Jon Robb passed a moon ago with Lady Catelyn at his side, and that an old knight, a maester and a crippled boy carried in a basket hold Winterfell. Aurael marked a grey-hooded man who never looked at her, only at her; Jon looked him over ('Hal, m'lord. Just Hal'; calm, measuring eyes) and told Conwy to watch him. She gave the last bread to the chained men and laid one hand on the coughing man in the third wagon in passing (Lay on Hands: cured); 'He said not to lay hands on them. I only laid one.' Rain days 194–195; 'Am I still? Today?' — 'You're still'; the ford in flood (day 195): Aurael carried Jon and her over in one bound, Jon's first flight, and towed the garron. Day 197 a little after noon: Winterfell below; a horn; the gate opening.
 
 **Chapters 005–008 slips and rulings:** all resolved at chapter end and logged in each chapter's End-of-Chapter Notes and `world/canon.md` (ch. 008: S1–S14 and N1–N42, ruled 2026-12-04; texts in the ch. 008 notes).
 
@@ -73,7 +72,7 @@
 
 ## Pending Player Decision
 
-**Now:** day 192, morning: the three hundred on the road ahead. The player steers.
+**Now:** day 197, a little after noon: riding down to Winterfell's gate. Winterfell is a stop on the road to Robb (player, OOC after 0185): a short stay, then south.
 
 ## Thread Register
 
@@ -107,6 +106,7 @@
 | Mance's request: speak for the free folk to Robb (the North's peace for free folk in the Gift; they will stand against the cold beside the North) | 008 | active | Mance, Robb | 008 | 'I'll ask nicely. As many times as it takes' |
 | The watcher at the Nightfort: 'Come to the wood when the white comes… then we will speak of what you can give' | 008 | active | the Nightfort watcher | 008 | She promised to listen and gave it her name; 'You do not burn' (she does not understand it); Mance: don't go alone |
 | Three Others on dead horses watching Mance's host above the Milkwater | 008 | active | the Others, Mance | 008 | One looked up at her (day 181) |
+| The man in the grey hood ('Hal') in Conwy's column, who never looked at the ki-rin, only at her | 009 | active | Jon, Aurael, Conwy | 009 | Jon told Conwy to watch him; Aurael: 'I would know him anywhere'. She heard Jon ask Aurael |
 
 ## Resolved Threads
 
@@ -136,4 +136,5 @@ At the Wall (day 186): King Robert is dead ('his heart, after the boar feast'); 
 
 <!-- Reminders, pacing notes, things to follow up on. No secrets here. -->
 
+- **Ch. 009 slips (flagged OOC after exch. 0185):** P1 (player ruling: correct) 0185 'Hers sat on her as if the rain had decided not to touch her; it came off her in steam' — rain and snow wet her and her clothes like anyone's; she simply does not get cold (dossier note for the chapter-end proposal). GM-flagged, recommended correct: G1 (0184) 'He had kissed her once before, first, at the gate' (he first kissed her on the kitchen step at Winterfell, day 36) and 'She did not know how. That was plain at once'; G2 (0184) the sack 'about as much as Rickon' (Rickon is nine); G3 (0185) the dead at the gate 'four moons back' (night 127: two moons); G4 (0185) Bran 'a boy of ten' (fourteen); G5 (0185) the ford crossed 'in the spring' (late summer, about day 42: five moons back); G6 (0185) she 'wept… oranges' in the glass gardens (not established; strike); G7 (0185) 'a thousand leagues' (hundreds). Also GM OOC 0183 said Jon's tunnel-gate kiss was before she had kissed him at all: his first kiss was day 36.
 - Dossier fix for the ch. 009 end proposal: the wooden direwolf Jon carved is in her bag, wrapped in a scrap of cloth (exch. 0176), not in the belt pouch.

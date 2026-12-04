@@ -176,7 +176,11 @@ House Stark; Robb above all.
 | Knows | Night 187, a roofless holdfast: he lay down behind her and put his arm over her; she woke (her eyes' light on the flagstones), held his hand to her heart; nothing said; Aurael looked at him and closed her eye. In the morning neither spoke of it | Ch. 009, exch. 0184 | 2 |
 | Knows | Days 188–190, Queenscrown: told her Old Nan's story of Good Queen Alysanne; a summer storm held them at the empty inn; he told her of Winterfell, the godswood, Robb, Arya, Father cleaning Ice; she: 'Cook said, when somebody dies, you should eat something warm and say their name out loud' — 'Eddard Stark.' Aurael to him: 'Go inside, wolf. She is waiting with the fire' | Ch. 009, exch. 0184 | 2 |
 | Knows | Night 189, Queenscrown inn: he kissed her (roll 82); then: 'Everything I ever had was somebody else's first… I found you… You're the only thing in the world that was ever mine first.' She: 'I'm not a thing. I'm a person' — 'I know you're a person' — 'But yes.' He did not ask her to marry him; he stopped at kisses | Ch. 009, exch. 0184 | 2 |
-| Believes | Lady Catelyn is at Winterfell ruling it for Robb. **False** (she rides with Robb, roll 48) | His assumption, day 191 | 2 |
+| Believed | Lady Catelyn at Winterfell (his assumption to day 191). Corrected day 192 by Conwy | — | 2 |
+| Knows | Day 192, Conwy's column (three hundred for the Wall; the dozen worst in chains): Conwy, hostile, called him a deserter-in-waiting ('I've hanged three'); Jon showed the Old Bear's seal and swore aloud to go back before the year's out; told the column the dead came to the gate (Conwy: 'Lies to frighten scum'). Conwy: Robb passed south a moon ago with Lady Catelyn at his side; an old knight, a maester and a crippled boy carried in a basket on a halfwit's back hold Winterfell | Ch. 009, exch. 0185 | 2 |
+| Suspects | Aurael (in his mind): a grey-hooded man behind the first wagon never looked at her, only at Aviel. Jon looked him over: narrow pale face, long nose, small even teeth, light eyes, a Flea Bottom voice; 'Hal, m'lord. Just Hal'; his eyes calm and measuring, like Thorne's watchers, like Morrec's. Jon told Conwy to watch him ('I watch all of them'). Aurael: 'I would know him anywhere' | Ch. 009, exch. 0185 | 2 |
+| Knows | Day 192: Conwy forbade her to touch his coughing man; she laid one hand on him in passing and cured him ('He said not to lay hands on them. I only laid one'); Jon laughed till his eyes ran | Ch. 009, exch. 0185 | 2 |
+| Knows | Day 194, under the pines in the rain: 'Am I still? Today?' — 'You're still.' Day 195: Aurael carried him and her over the flooded ford in one bound (his first flight; 'Usually it's higher… That was the nicest one. Because you were there') | Ch. 009, exch. 0185 | 2 |
 
 *Loop 1\*: learned before the loop-2 anchor (dawn, day 55); first on-page in ch. 006.*
 
@@ -185,7 +189,7 @@ House Stark; Robb above all.
 ## Relationship to the PC
 
 - **Attitude:** In love (as `relationships.md`); protective ('I want you safe', night 162); 'If I weren't going to kneel in that grove, I'd ask you' (night 93); unsworn, taking her south with him (dawn day 187)
-- **Basis:** He found her first and went to her without waiting; he kissed her at the tunnel gate (day 55); her kiss before the Watch (day 63); night 93 on the step; he drew steel for her and took twenty lashes (ch. 007); her kiss at his stirrup (day 153)
+- **Basis:** He found her first and went to her without waiting; he first kissed her on the kitchen step at Winterfell (day 36) and again at the tunnel gate (day 55); her kiss before the Watch (day 63); night 93 on the step; he drew steel for her and took twenty lashes (ch. 007); her kiss at his stirrup (day 153)
 - **How they met:** Found her under the heart tree, day 1
 
 ## Secrets (GM-only)

@@ -26,3 +26,9 @@ Book canon: double granite walls, towers, the Great Keep, the Broken Tower, the 
 ## Travel and Communication
 
 - The heart-tree grove in the wolfswood is about a day's ride west (with a litter/packhorse, dawn to sunset).
+
+## Travel notes (ch. 009)
+
+- The kingsroad north: a ford over a wide stony stream two days' ride north of Winterfell (ankle-deep in late summer, day 42; in flood after rain, day 195).
+- Castle Black to Winterfell: ten days' ride for two riders (days 187–197, with a storm day and two days of rain); thirteen days northbound with Benjen's party (days 40–53).
+- Held (day 197) by Ser Rodrik Cassel as castellan, with Maester Luwin, for Bran (the Stark in Winterfell) and Rickon; Osha serves in the kitchens in irons (wolfswood ambush, about day 85, off-screen).

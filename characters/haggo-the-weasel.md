@@ -11,7 +11,7 @@
 
 ## Appearance
 
-Not yet described on-page beyond his name; unremarkable, the kind of man nobody looks at twice (his own reckoning).
+Small, narrow in the shoulder; a narrow pale face, long nose, small even teeth, light eyes; might be twenty-five or forty; grey hood; a soft quick Flea Bottom voice (Jon's eyes, exch. 0185).
 
 ## Personality
 
@@ -26,7 +26,7 @@ Flea Bottom; does not curse aloud; keeps his head down, hood up, hands in his sl
 - **Wants:** the pardon, fifty dragons, a place in the household of the Lord of Casterly Rock.
 - **Fears:** northmen learning he is a Lannister man; Conwy's rope; 'that gold thing'.
 - **Long-term goal:** go home rich.
-- **Current agenda:** (day 192) She is coming south, not at the Wall: 'Not here… A man could find a dark night anywhere along a road that long.' He means to follow her south.
+- **Current agenda:** (night 192) Goes north with the column (roll 44) to take the black falsely and wait at the Wall: Jon swore to return before the year's out, and she goes where he goes. Marked: gave Jon the name 'Hal'. (Earlier, day 192 morning: she is coming south, not at the Wall: 'Not here… A man could find a dark night anywhere along a road that long.' He meant to follow her south.)
 - **Agenda last updated:** Ch 009, day 192
 
 ## Loyalties and Allegiances
@@ -62,4 +62,5 @@ All of it (`secrets/secrets.md` → The cook who pleased the king; Revealed Secr
 | Chapter | Event or change | Cause |
 |---------|-----------------|-------|
 | 008 | Chosen by Ser Meryn from the deepest black cell; marches north with the three hundred | Cersei's plot (exch. 0159) |
+| 009 | Seen by Aurael and Jon; told Jon his name was 'Hal'; decided to go north and wait (night 192) | Exch. 0185 |
 | 009 | Saw her coming south on the kingsroad (day 192); decided to follow | Exch. 0184 |

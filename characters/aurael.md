@@ -44,6 +44,7 @@ Speaks aloud in any tongue and in the mind (telepathy 120 ft); calls her 'child'
 | Knows | Day 181: to Jon, 'I have kept her through worse than this'; flew her to the Milkwater and back before dark; circled the hill where three pale riders sat their dead horses half a league above the camp, and one lifted its face to her (N31); lay outside Mance's tent during the talk (Lord Eddard dead; the door kept by Benjen; the watcher's words; Mance's 'Don't go alone…'; his request and her promise to speak to the Stark for the free folk, S14) | Ch. 008, exch. 0176 (day 181) | 2 |
 | Knows | Days 182–186: the bread lesson at the Nightfort; the ride east; dusk day 186 at Castle Black, she goes south with Jon at dawn | Ch. 008, exch. 0176 | 2 |
 | Knows | Days 187–191: carried her south; lay across the holdfast doorway as a wall (night 187) and saw Jon lie down beside her; lay in the inn yard at Queenscrown through the storm ('I have been colder… Go inside, wolf') | Ch. 009, exch. 0184 | 2 |
+| Knows | Day 192: marked a grey-hooded man in Conwy's column who never looked at her, only at Aviel, and told Jon; 'I would know him anywhere'. Day 195: carried Jon and Aviel over the flooded ford and towed the garron | Ch. 009, exch. 0185 | 2 |
 
 ## Secrets (GM-only)
 
