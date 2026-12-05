@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0216, 2026-12-05T00:01:52Z
+- **Last checkpoint:** Exchange 0217, 2026-12-05T03:12:18Z
 - **Gaps:** none
 
 ---
@@ -4544,6 +4544,372 @@ I've also added records for Moat Cailin and for Harrock, the Karstark captain wh
 <!-- /exchange 0216 -->
 
 <!-- session resumed at 2026-12-05T00:01:21Z | marker-id: resume:da879aa7-2032-439a-bf79-09296b822180 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0217
+<!-- exchange: 217 | id: b86bea93-f7eb-4375-a1a1-d13f083eac12 | kind: transcribed | label: captured | sha256: eba539ad9656d0bf17aea9f7e8bb9f95283a4462e4d9395e23b220de1b91c1d6 | time: 2026-12-05T00:18:06Z -->
+
+**Player:**
+
+> Fix as recommended 
+>
+> Continue
+
+**GM:**
+
+**Rolls (open)**
+- Jon, at the stake line: d100 **14** (1–25 he gives the sword and the letters and bides; 26–60 he gives the sword and keeps the letters; 61–85 he bargains: sword and parole, letters kept, south with Harrock's rider; 86–100 he refuses and turns away). **He gives both, and bides.**
+- Harrock and the letters: d100 **30** (1–75 kept sealed in his keeping; 76–100 he breaks one seal to know what he holds). **Kept sealed.**
+- The days at the Moat (a week or more, busy; an event on 80 or less): d100 **27**, type d6 **1**. **Weather: a storm.**
+- Fever in the garrison: d100 **48** (1–55 marsh fever, men down). **Yes:** d4+1 **2** men. By day 214, d100 **62** (1–35 one near death; 36–100 bad, likely to live). **Likely to live.**
+- Harrock, asked to let her tend them (day 211): d100 **27** (1–40 forbids; 41–100 lets her). **Forbids.**
+- Jon, when Harrock forbids it: d100 **46** (1–60 asks her to wait and give Harrock time; 61–100 backs her). **Asks her to wait.**
+- Torgan's levies: d4 **2** (days 212–215). **Day 213.** Torgan to Harrock: d100 **16** (1–50 vouches plainly, and Harrock eases to wary; 51–100 no change). **Vouches; Harrock eases.**
+- Harrock, asked again after Torgan: d100 **3** (1–50 still forbids; 51–100 lets her). **Still forbids.**
+- The spearman who spoke of her: d100 **74** (1–25 trouble with Jon; 26–100 looks only). **Looks only.**
+
+---
+
+**JON**
+
+He thought about it for as long as it took the bittern to boom again.
+
+He could say no. Aurael could carry the two of them over the stakes, the tower and the whole black length of the causeway in one bound, before a man on the stones had found his trigger. He had felt her do it at the ford. And then what? Then he was the crow who had run from Robb's own garrison on a horned beast with a witch behind him. Harrock's rider would carry *that* south instead, and it would be the first thing Robb heard of him in this war. Lord Karstark would hear it at the same table. Every lord who had called the Old Bear mad would have it proved for him, and Mance's people would pay for it.
+
+And these were Robb's men. Whatever Harrock was, he held Robb's road on Robb's orders. Jon would not draw on Robb's men on Robb's road. Not for his pride. Not for half a moon.
+
+*I would have my brother with me,* Robb had written to Winterfell. Jon had that much, if he had nothing else. Robb would send for him. It would cost half a moon, and the cost was his to pay.
+
+He unbuckled his sword belt.
+
+He did it slowly, so that no one on the stones would mistake it. He wound the belt round the scabbard and held it out across the stakes, hilt first, as he had been told. Harrock took it without a word and weighed it in his hand. He drew a hand's length of the blade, looked at it, and slid it home again.
+
+"The letters," said Harrock.
+
+Jon swung down. He felt every eye on the stones follow him to the dun mare. He unbuckled the saddlebag and took out the oilcloth packet from where it always rode: three letters under the Lord Commander's seal, and Maester Luwin's packet for Robb, tied with cord, with Bran's own letter folded somewhere inside it. He stood a moment with the packet in his hands.
+
+"These are for Lord Robb's hand," he said. "The seals are the Lord Commander's. I want your word they stay whole till he says otherwise."
+
+"You'll have it." Harrock held out his hand again. "A Karstark's word's as good as a Stark's, bastard, whatever they teach you at Winterfell."
+
+Jon gave him the packet. Harrock passed it back to the man behind him without looking at it, and that was that. Jon's hands felt very light and very empty, and he did not know what to do with them.
+
+"The beast stays outside the stones," Harrock said. "My lads won't sleep with that inside."
+
+*I would not sleep inside those stones if they begged me,* Aurael said, to Jon alone. She turned from the stakes without being asked, walked a little way back up the road and lay down among the fallen blocks on the north side, folding her legs under her. Her light went down until she was only a faint gold shape in the dusk. Up on the stones, a score of crossbows turned to follow her and stayed turned.
+
+"And the wolf?" Jon said.
+
+Harrock looked at Ghost. Ghost looked back.
+
+"The wolf stays with you," Harrock said at last. "If it bites one of my men I'll have its skin."
+
+Aviel had come down off Aurael's back and was standing at Jon's shoulder. She had said nothing while he gave up the sword. He had felt her watch it go. He had not looked at her, because he had not trusted his face. He looked at her now. Her eyes were bright in the dusk and fixed on him, and her mouth was pressed tight, the way it went when she was holding something in by main force.
+
+She did not say anything. She put her hand on his arm once, and took it away again.
+
+---
+
+Harrock's men called the squat tower the Gatehouse.
+
+Inside it was black stone and smoke and the smell of wet wool. The ground floor was a long guardroom with straw on the flags and a fire at one end that did not reach the other. Forty or fifty men were eating there, or dicing, or lying in the straw. They all stopped when she came in, and went on stopping.
+
+"Beds," Harrock said, jerking his head at the straw. "Of a sort. It's dry, mostly."
+
+"She'll want a room with a door," said Jon.
+
+Harrock turned and looked at him.
+
+"A door."
+
+"Aye."
+
+Somebody laughed. Harrock did not. He looked at Jon for a long moment, with the firelight on one side of his broken face.
+
+"Afraid my lads'll get at her, crow?" he said. "Or afraid of what they'll say?"
+
+"Both," said Jon.
+
+Something moved in Harrock's face and was gone before Jon could put a name to it. He grunted.
+
+"Up the stair," he said. "Second turn. There's a room we keep the salt fish in. It's got a door." He turned away. "Mind the rats."
+
+The room was small and windowless and smelled powerfully of salt cod. There were barrels against one wall and a sack of something against another, and a door of grey planks with a bar on the inside. She looked round it by the light of a tallow stub Jon had begged from a man on the stair. Then she looked at him and said, "Oh, it's *lovely*," and as far as he could tell she meant it.
+
+He waited until she had her blanket down between the barrels. Then he went out, pulled the door to behind him and lay down across the threshold on the bare stone of the stair, in his cloak, with Ghost along his legs.
+
+The door opened again almost at once.
+
+"Jon. Why are you in the passage?"
+
+"So nobody can say anything."
+
+She looked down at him. He watched her work it out.
+
+"Oh," she said. "The name part."
+
+"Aye."
+
+She went back in. He heard her moving among the barrels and thought that was the end of it. Then she came back with her blanket. She spread it on her side of the threshold, lay down on it with the door standing wide open between them, and put her hand out across the sill, palm up, on the stone by his face.
+
+"Is this allowed?" she asked.
+
+He looked at the small warm hand on the stone. He thought of the men in the guardroom below, and of the man at the stakes, and of everything he had told her on the hump of dry ground with the frogs shouting.
+
+"Aye," he said. "This is allowed."
+
+He put his hand in hers. She closed her fingers round it.
+
+"Good." She settled, with her cheek on her other arm. "It's the dark of the moon tonight. Benjen'll have the door open at the Nightfort. Maybe now. Right now."
+
+"Maybe."
+
+"I hope there are lots."
+
+"So do I."
+
+She fell asleep a little after that, with the salt fish all round her and her hand in his across the sill. Jon lay awake on the stone. Down the stair the dicing went on, and a man laughed: a high, braying laugh he had already heard once that evening, when he asked for a door. Ghost lifted his head at it and put it down again.
+
+Jon did not sleep for a long time. His hip, where his sword should have hung, felt like a missing tooth.
+
+---
+
+**AVIEL**
+
+The rider went at first light.
+
+She watched him from the arrow slit on the stair, with her chin on the cold stone sill: a lean man on a lean grey horse, going down off the end of the road onto the causeway at a canter. The mist lay so thick on the Neck that he was gone into it before she could count to twenty. Then there was only the causeway going away into the white, and the black trees standing up out of the water on either side like the legs of something.
+
+*Eight days there,* she thought. *Eight days back.* She counted it on her fingers on the sill. It came out the same as Harrock had said, which was a disappointment.
+
+Then she went down to find Harrock, because she could not abide doing nothing, and there was nothing to do in the salt fish room.
+
+He was in the yard between the towers, if it could be called a yard: a stretch of trampled mud and old paving among the fallen blocks, with cookfires in it and men round the fires. He watched her come across it the way the crossbowmen watched Aurael.
+
+"You said I could cook," she said.
+
+"I said you *said* you could."
+
+She considered that. "Can I?"
+
+Harrock looked at her for a while. Then he jerked his head toward the biggest of the fires, in the lee of the Gatehouse wall. A one-eyed man with a burned and twisted hand was stirring something in a great black iron pot there.
+
+"Ask Pots," he said, and turned his back.
+
+Pots did not care who cooked, it turned out, as long as it was not Pots. He gave her the pot and the stores: barley, oats, salt pork, the salt cod from her room, and a big basket of eels the men had pulled from the traps in the bog that morning, still moving. Then he sat down on a stone and watched her with his one eye, as though she were a mummer's show.
+
+She did the eels first, because they were the worst, and then they weren't. She made a barley stew with the eels and the pork in it, thick enough to stand a spoon in. There was no oven, so she made flatbread on a hot stone in the coals, and the smell of it went across the yard and fetched men out of the towers who had not been hungry a moment before. They stood in a line with their bowls, the way the brothers did at Castle Black, and looked at her, and looked away, and looked back.
+
+She knew that look. It was the look people gave her when they did not know what she was. She smiled at all of them and gave them stew.
+
+One of them was the man from the stakes. He was tall and thin, with a gap in his teeth you could have put a finger through, and he stood in front of her a long time with his bowl while his eyes went up and down her. Jon was up on the stones above the fire. She could feel him there without looking, the way you feel a fire at your back.
+
+The man was very thin. She gave him extra.
+
+"There," she said kindly. "You look like you need it."
+
+The man behind him snorted. The thin man went red, for some reason, took his bowl and went off without a word. The man behind him snorted again and could not stop. She did not know what was funny. She gave him extra too, in case.
+
+When the line was done she counted the bowls. She always counted bowls, so she would know what to make tomorrow. There were two too many.
+
+"There were more of you last night," she said to Pots.
+
+Pots scratched his beard with his good hand. "Gerren and Tobbin," he said. "The shakes. They're in the Drunkard." He nodded across the yard at the leaning tower. "Every summer in the Neck somebody takes the shakes. The fever comes, then the cold, then the fever again. Some get up." He shrugged. "Some don't."
+
+She put down the ladle.
+
+---
+
+Harrock was on the Gatehouse stair. She went up to him with her hands still smelling of eel.
+
+"There are two men sick in the leaning tower," she said. "I can help them. Can I go and see them, please?"
+
+"No."
+
+She had expected him to say *what*, or *how*, or something else she could answer. "I can, though. I've done it lots. I—"
+
+"I know what you can do. I heard at Winterfell." He came down two steps, so that he was looking at her from much closer, and his voice did not change at all. "No witchcraft on my men. Not while I hold this place."
+
+"It isn't witchcraft. It's—" She stopped. She did not know a word for it in this language that he would let mean what it meant. "It's my hands."
+
+"Then your hands can stay in Pots's pot."
+
+Somebody was coming down the stair above them. She knew the step. Jon came round the turn, stopped, and looked at Harrock, then at her.
+
+"He won't let me go to them," she said. "They're shaking, Jon. They're cold, and then they're hot, and then they're cold again."
+
+Jon looked at her for a long moment. Then he looked at Harrock and back at her, and she saw him make up his mind.
+
+"Give him time," Jon said quietly. "He's got my sword and the Old Bear's letters, and we're here on his say. Let him see you're no harm first."
+
+She looked at him. She thought of the two men in the leaning tower, in the cold and the hot and the cold. She thought of her hands.
+
+"All right," she said.
+
+It was harder than the other times. It was a great deal harder. She went back down the stair before she could change her mind, and her eyes were stinging, and she did not let anybody see.
+
+But on the way down she thought of something.
+
+---
+
+She made broth in the afternoon. She boiled the eel heads and tails and the bones she had saved, with barley and a little salt pork, for a long while, the way you made it for anybody who could not keep food down. She skimmed it and strained it through a clean cloth into a crock. Then she gave the crock to a boy who carried water for the garrison, and asked him to take it to the leaning tower and see that Gerren and Tobbin drank all of it, every drop, a little at a time.
+
+Harrock watched the boy cross the yard with the crock. Then he came over to the fire.
+
+"What's that?"
+
+"Broth."
+
+He gave her a long, hard look. She looked back. She did not know how to look any other way.
+
+He grunted and went away again.
+
+"He said no witchcraft," she told Jon that night, on her side of the threshold, with her hand in his across the sill. "He didn't say no soup."
+
+Jon laughed so suddenly that Ghost got up and moved.
+
+---
+
+The storm came the next day.
+
+It came in from the east in the afternoon, over the Bite: a wall of black cloud with the light gone green and strange beneath it, and the wind running ahead of it through the reeds so that the whole bog leaned and hissed. Then the rain came down all at once, as though someone had overturned it. The men ran in from the fires. Thunder broke right overhead and went rolling away down the causeway, and the Gatehouse shook with it, or seemed to.
+
+She went up to the arrow slit on the stair, because she wanted to see Aurael.
+
+The ki-rin was standing on the tallest of the fallen blocks on the north side, in the open, in the full of it. The rain sheeted off her in silver. Her mane streamed straight out in the wind like a banner. Every time lightning came down into the bog her horn caught it and burned, and her scales went rose and gold and back again. She held her head up into the wind with her eyes half closed, the way a cat lies in the sun.
+
+Aviel could hear the men at the slits below her. Nobody was dicing now.
+
+*Are you all right?* she asked.
+
+*I like it,* said Aurael.
+
+So she went and sat on the stair outside the salt fish room with Jon, with the door open and the storm going on outside, and taught him the chorus of the rowing song again. He got it wrong, the way he always did. She sang it through for him three times, louder each time to be heard over the thunder. Down in the guardroom the talk went quiet the first time and stayed quiet. When she stopped after the third time, nobody said anything for a while.
+
+Then somebody down there sang the chorus back. Badly, and wrong, the way Jon did. Somebody else told him to shut up. Somebody else laughed.
+
+Jon was looking at her, with the green storm light from the slit on one side of his face.
+
+"What?" she said.
+
+"Nothing," said Jon. He did not look away.
+
+---
+
+**JON**
+
+Torgan came on the third day, a little after noon, out of a washed blue sky with the bog still steaming.
+
+Jon saw them first from the top of the Gatehouse. Harrock had begun to let him go up there, without ever saying so. A straggle of men was coming down the road from the north under the brown moose on orange, mud to the thigh from the storm, a cart lurching behind them, and at the back a grey-bearded man on a shaggy horse cursing them along. The horn blew. The crossbows went up onto the stones. Then somebody shouted *Hornwood*, and they came down again.
+
+Jon went down to the stakes. He did not go to the front. He stood a little way back, without his sword, and let Torgan see him there.
+
+Torgan saw him. The old serjeant reined in at the gap and looked from Jon to the bare place at his hip, then up the yard to where she stood at Pots's fire with a ladle, then out to where Aurael lay among the fallen stones on the north side. Then he turned his head, spat over his horse's shoulder and looked down at Harrock.
+
+"That's Lord Eddard's bastard," Torgan said. "Or I'm a Frey."
+
+"So he says," said Harrock.
+
+"So he said to me, eight days back on the road, with the Old Bear's letters in his saddlebag and that white wolf at his knee. He told me Lord Robb had crossed at the Twins and was for Riverrun. He had it from Winterfell, he said. I've just had it from your own lads at the stakes that Lord Robb's at Riverrun." Torgan shifted in his saddle. "And she fed my boys honey cakes on the kingsroad till she ran out. If she's a witch, she's a poor one. She ran out."
+
+Harrock said nothing for a while. The Hornwood levies stood in the road in their mud and looked at the ki-rin, and at the girl with the ladle, and at the towers.
+
+"I'll grant you he's who he says," Harrock said at last, to Torgan, not to Jon. "He waits on Lord Robb's word all the same. I gave mine."
+
+"Never said he didn't," said Torgan.
+
+That was all. But that evening the crossbows on the north side came down off the stones and went back to looking south, where they belonged. When Aurael got up, walked in among the fallen blocks and lay down in the yard by the fire where Aviel was baking, nobody stopped her. The men round that fire got up and went to sit at another one. They did it slowly, and kept looking over their shoulders, but they went.
+
+Torgan sat on his heels at Pots's fire and watched her bake.
+
+She was making honey cakes. She had got the honey out of her bag, the bag that held more than it should, and she had fought Pots for the flour and won. The Hornwood boys stood round her in a ring with their mouths open, and when the first cakes came off the stone she gave them out one by one. She knew some of them by name. Jon did not know how; he had not heard her ask.
+
+"Sun ones," she told them. "For the road. I made enough this time."
+
+When she came round to Torgan, he took one.
+
+He looked at it in his gnarled hand for a while, as if he did not know how it had got there. Then he ate it.
+
+"Huh," he said.
+
+She beamed at him.
+
+Later, when the fires had burned down and the Hornwood men were asleep in rows in the guardroom straw, Jon sat with Torgan on the Gatehouse step and asked him for the one thing he could.
+
+He had written it on a leaf from her bag with her pen, by her light, kneeling on the stair, and folded it small. It was not long. He had started it four times.
+
+*Robb. I am at Moat Cailin with the Lord Commander's letters and his charge to you. Harrock holds the letters and me until your word comes, and he keeps his orders. Send for me. Aviel is with me. Jon.*
+
+"Lord Halys is with the host," Jon said. "If you'd put this in my lord brother's hand, or have your lord do it—"
+
+Torgan took it and turned it over. He could not read it; Jon saw that in the way he held it.
+
+"Your Karstark's rider will be there long before my lads," he said.
+
+"I know."
+
+"Then why?"
+
+Jon looked out at the yard: at the gold shape of Aurael lying by the embers with her light turned down, and the small dark shape curled against her flank. She had gone out to say goodnight to the ki-rin and fallen asleep there, and none of the men had gone within twenty feet of her.
+
+"So he hears it from me," Jon said. "Not only from Harrock."
+
+Torgan put the letter inside his jerkin, against the stitched moose.
+
+"Aye," he said. "That I'll do."
+
+---
+
+The Hornwood men went at dawn on the fourth day, down onto the causeway and into the white. She stood at the stakes and waved till the last of them was gone, and some of the boys waved back.
+
+The broth went across to the Drunkard every day. Pots said Gerren had sat up and cursed him. Tobbin was still bad, shaking in his blankets in the mornings and burning in the afternoons, but he had kept the broth down. Every day she asked Harrock whether she could go and see them: on the stair, in the yard, at the fire, very politely, once in the morning and once at night.
+
+Every day he said no.
+
+"I'll ask again tomorrow," she told him on the fourth evening.
+
+"Then I'll say no tomorrow."
+
+"I'll ask lots."
+
+"Then I'll say it lots."
+
+She considered him. He considered her. Neither of them looked away. Jon, at the top of the Gatehouse stair, thought that Harrock had perhaps never in his life met anyone as stubborn as himself, and did not know what to make of it.
+
+That night she came up onto the top of the Gatehouse to find him.
+
+The roof was flat, with a broken parapet round it and a crossbowman at each corner looking south. The new moon was a thread of silver low in the west, going down after the sun. To the south the Neck lay black under the stars, and somewhere a long way beyond it were Riverrun, and Robb, and a war. Behind them the yard glowed with banked fires, and Aurael lay among them, a soft gold light with the shapes of sleeping men round her at a careful distance.
+
+She came and stood beside him at the parapet.
+
+"Thirteen more days," she said. "Maybe more."
+
+"Maybe."
+
+"I don't mind," she said. Then, being honest: "I mind a bit. Because of Tobbin."
+
+"I know."
+
+She was quiet a while, looking south.
+
+"Can we hold hands up here?" she asked. "Or is that the name part? Everyone can see."
+
+Jon looked at the crossbowman at the nearest corner, who was very carefully looking at the Neck. He thought of the man at the stakes, of the laugh in the guardroom, and of what men said at fires. He thought of the hollow, and the hump of dry ground, and everything he had told her about men always knowing.
+
+Then he thought that there were things men ought to know. There was a difference between what was done in the dark and what a man would stand behind in the open, under the sky, with a crossbow at every corner.
+
+He held out his hand.
+
+She looked at it. Then she looked at him, surprised, her eyes coming up slowly bright in the dark.
+
+"Let them see," said Jon.
+
+---
+
+((Chapter 009 · turn 9 of about 8–12 · day 214, 3rd moon, 4th day))
+
+<!-- /exchange 0217 -->
+
+<!-- session resumed at 2026-12-05T03:11:49Z | marker-id: resume:7e84d626-d924-41b3-b067-3f8041e75430 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
