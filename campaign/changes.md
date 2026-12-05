@@ -76,3 +76,4 @@
 | 2026-12-04T16:13:33Z | `world/rules.md` | 3ac7051538f1 |
 | 2026-12-04T18:13:16Z | `player/character.md` | f4d6e7c45d9c |
 | 2026-12-04T21:06:38Z | `player/character.md` | e0db6eed66ff |
+| 2026-12-05T06:17:54Z | `world/rules.md` | 23c33c8b5496 |
