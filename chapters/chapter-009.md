@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0217, 2026-12-05T03:12:18Z
+- **Last checkpoint:** Exchange 0218, 2026-12-05T03:18:22Z
 - **Gaps:** none
 
 ---
@@ -4910,6 +4910,42 @@ She looked at it. Then she looked at him, surprised, her eyes coming up slowly b
 <!-- /exchange 0217 -->
 
 <!-- session resumed at 2026-12-05T03:11:49Z | marker-id: resume:7e84d626-d924-41b3-b067-3f8041e75430 | machine restarted (boot id changed); the capture hook kept recording -->
+
+#### Exchange 0218
+<!-- exchange: 218 | id: 2c26bb6d-e1c4-452d-82f9-29c383f05934 | kind: ooc | label: captured | sha256: 64558c8c1240d49a9ed4271e4d23c4cfef770ec40c82a7f06e5e72cf475efd9a | time: 2026-12-05T03:12:57Z -->
+
+**Player:**
+
+> ((Hypothetical, how would Aviel fare in Essos with the dothraki?))
+
+**GM:**
+
+((OOC. This is only a hypothetical. Nothing here is decided or set in motion, and anything to do with her secrets stays GM-only.
+
+**In short:** she would be safer than almost any other foreign woman in Essos, and in more trouble than almost any of them. Aurael and her gift of tongues would protect her. Her oath would put her on a collision course with how the Dothraki live.
+
+**What works for her**
+- **Aurael.** The Dothraki revere horses above everything and worship the Great Stallion. A golden, horned mare who flies would cause awe, fear and immediate talk of omens. The crone priestesses of Vaes Dothrak would want to see her. Any khal would want the mare for himself. Aurael is her own person, so a khal who tries to mount her would get the lesson of his life.
+- **The gift of tongues.** The first time a rider shouts at her in Dothraki, she answers in perfect Dothraki without noticing. That alone would make them treat her as something other than plunder, as either a sign or a witch.
+- **Healing.** This is the big one. Dothraki wounds go bad and kill strong men. Lay on Hands, *cure wounds* and *lesser restoration* could stop a festering wound in its tracks. If she were near Drogo when he was cut, the course of the books could change completely, with no need for Mirri Maz Duur.
+- **Their bluntness suits her.** The Dothraki say what they mean, which she handles far better than courtly subtext. She would cook horse with the women and be loved for it.
+- **Daenerys** (18 here) would very likely become a friend. Both are kind to the weak, and both are strangers among the Dothraki.
+
+**What works against her**
+- **Her oath against their way of life.** Raids, slave-taking, and what is done to captive women after a battle are exactly the things her Oath of Redemption cannot stand by for. Dany sheltered the Lhazareen women by claiming them. Aviel would step in front of the riders. To a Dothraki warrior, a woman who tells him no in public is an insult that gets answered with an arakh.
+- **Numbers.** At level 6 she can beat a handful of riders, and she has her aura and Aurael. She cannot beat a khalasar of forty thousand, or a flight of arrows. Return by Death would very likely come into play.
+- **"Maegi."** A healer is revered until a patient dies, and then she is a witch. Qotho-types already hate sorcery. Her wings would settle the question one way or the other.
+- **Faces.** She would not see through Viserys's menace, Jorah's secret, or a bloodrider's grudge until it was too late.
+- **Fire.** She doesn't know fire can't burn her. Among people who burn their khals on pyres, that is a revelation waiting to happen.
+- **Her beauty.** Among the Dothraki it is a claim waiting to be made. It wouldn't make her safe; it would make her contested.
+
+**Verdict:** she would most likely end up either under a khal's or a khaleesi's protection as a living omen with healing hands, or dead early as a maegi. Which one would depend on her first few choices and the dice. Her best chance is through Daenerys.
+
+**In this campaign:** it is a long way off. She is at Moat Cailin, tied to Jon by the standing steer that she goes where he goes, and to Robb's war and Mance's request. Getting to Essos would mean a ship from White Harbor or Gulltown, Pentos, and a ride east, which is moons of travel. In the books Drogo's wound falls around the time of Robb's early war, so in practice it would probably be too late. I won't say where the khalasar stands in this campaign, because that's GM-only. Your hope that she goes among the Dothraki before Drogo dies (OOC 0136) is on record as a hope, not a commitment. It would need a cause in play.
+
+Turn 9 is saved. The story is at night on day 214, on the Gatehouse roof: "Let them see."))
+
+<!-- /exchange 0218 -->
 
 ---
 
