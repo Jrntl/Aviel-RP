@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0218, 2026-12-05T03:18:22Z
+- **Last checkpoint:** Exchange 0219, 2026-12-05T03:38:16Z
 - **Gaps:** none
 
 ---
@@ -4946,6 +4946,52 @@ She looked at it. Then she looked at him, surprised, her eyes coming up slowly b
 Turn 9 is saved. The story is at night on day 214, on the Gatehouse roof: "Let them see."))
 
 <!-- /exchange 0218 -->
+
+#### Exchange 0219
+<!-- exchange: 219 | id: 43f57692-87f1-4d1a-bf29-2a6b4bd38a5d | kind: ooc | label: captured | sha256: 3f6784b4c8d3e24bff01de2c620a68bb5d9eaf153c9d3dd743594b55c0a9c2e4 | time: 2026-12-05T03:18:40Z -->
+
+**Player:**
+
+> ((I have started to watch the show again and it is making me want to begin a new role play. I think I messed up when introducing Aurael. She is too busted. Too magical. Too outside of what ASOIAF universe is used to.
+>
+> I also want her on a different environment. Her beauty causing more problems. More danger. More passion as well))
+
+**GM:**
+
+((OOC. I agree about Aurael, and it isn't only Aurael.
+
+**Why she breaks the setting.** In ASOIAF, magic is rare, costly and uncertain, and the only flying mounts are dragons, which reshape the world. A CR 12 celestial that flies, talks in people's heads and stands in lightning settles travel, scouting, river crossings, sieges and every standoff, as Moat Cailin just showed: Jon gave up his sword only because he chose not to use her. Her healing does the same thing on a smaller scale: Bran's bones, Aemon's eyes, fevers cured by touch. Return by Death fits the setting better than anything else she has, because it is hidden, costly and personal.
+
+**If you start fresh, I'd suggest a magic budget:**
+- **One great secret power.** Return by Death, or whatever you choose.
+- **Everything else small and deniable.** Healing that looks like skill, luck or the gods. Warmth. The gift of tongues.
+- **An ordinary horse she loves.** It can have a faint strangeness: it never spooks, it always finds her, its eyes are too knowing. But it can still die.
+
+**Settings where her beauty is dangerous and passionate:**
+- **King's Landing, at court.** Robert's lust, Cersei's jealousy and the prophecy, Joffrey's cruelty, Littlefinger's appraisal, Varys's interest. This is the most political kind of danger.
+- **The Dothraki sea.** The rawest kind: she's a prize, a khal or a bloodrider claims her, and passion and danger are the same thing. It suits a healer, as we just discussed.
+- **Lys, Volantis or Pentos.** Pleasure houses, slavers and magisters; there, beauty is something to buy and sell.
+- **Dorne.** Desire is spoken openly and paramours are honourable, so you'd get more passion and less menace, with a Martell intrigue underneath.
+- **The Riverlands at war.** Gregor's men, the Brave Companions, outlaws. Survival is the story, and any passion would be a fugitive one.
+
+**Show or books?** This campaign uses book canon only. Since the show is what's drawing you back, a new campaign could adopt show canon, or a blend: show casting and events where the two differ, say. That's a Session Zero choice, and it changes a lot: ages, Talisa, Dorne, and which characters exist at all.
+
+**On passion:** the content limit stays as it is here. I write desire, tension and intimacy in full sensual detail up to the literary line, and you can bring your own text, as you did in chapter 9.
+
+**What happens to Aviel-RP:**
+1. **Pause it.** Everything is saved through turn 9. PAUSE prepares a pull request into `main`, which you merge, and the campaign keeps for whenever you want it back.
+2. **Fix Aurael here.** For example, she withdraws to wherever her true existence is and leaves a mundane horse. Done mid-campaign that's a big retcon, so a fresh start is cleaner.
+3. **Start a new campaign in its own repository,** like Aeralith-RP and Raya-RP. If you ask, I can create a private repo and copy over the engine (save and capture scripts, hooks, rules, templates) with no campaign content, then run Session Zero.
+
+**A few questions to start shaping it:**
+- Is it Aviel again with a different setup, or a new character?
+- Where and when does it start?
+- Book canon, show canon, or a blend?
+- Is there a love interest you have in mind, or should the story find one?))
+
+<!-- /exchange 0219 -->
+
+<!-- session resumed at 2026-12-05T03:37:51Z | marker-id: resume:6467a62f-ee58-47ec-8fc2-41b0606edd6a | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 

@@ -2,11 +2,11 @@
 
 > Current snapshot of the campaign. Update at every checkpoint and chapter end so it always reflects **now** (`CLAUDE.md` §8–§9). History belongs in `chronicle/`. Off-screen truths belong in `secrets/secrets.md`, not here.
 
-**Campaign status:** IN PLAY — chapter 009 (title to come from the player), capture on
-**Last updated:** 2026-12-05 (exch. 0217: turn 9, sunset day 210 to night 214, Moat Cailin)
+**Campaign status:** PAUSED — chapter 009 open (title to come from the player), after turn 9 (exch. 0217)
+**Last updated:** 2026-12-05 (paused after exch. 0219)
 **Last chapter played:** Chapter 008 *Come When the White Comes* (closed 2026-12-04)
-**Last checkpoint:** Exchange 0218, 2026-12-05T03:18:22Z
-**Last saved exchange:** 218
+**Last checkpoint:** Exchange 0219, 2026-12-05T03:38:16Z
+**Last saved exchange:** 219
 **Session Zero:** Complete (2026-11-30) — see `world/rules.md` → Session Zero
 
 > This is a fresh campaign. Nothing from any other campaign (including Aeralith-RP, Raya-RP) is campaign continuity here (`world/canon.md` → Campaign Baseline). All fields below stay blank until Session Zero decides them or play establishes them.
@@ -92,6 +92,8 @@
 ## Pending Player Decision
 
 **Now:** night 214, the Gatehouse roof at Moat Cailin: Jon has held out his hand to her in sight of the crossbowmen ('Let them see'). Harrock (wary since day 213) holds Jon's sword and the sealed letters till his rider returns from Riverrun (about day 227); he forbids her to tend the two fever men (asked again and again). Torgan's levies went south day 214 with Jon's own letter to Robb.
+
+**Paused (2026-12-05, after OOC exch. 0218–0219):** play stopped after turn 9 (exch. 0217), with Jon's 'Let them see' on the Gatehouse roof, night 214. The next story narration is turn 10. OOC after it: a hypothetical on Aviel among the Dothraki (0218); the player feels Aurael is too powerful for ASOIAF and is considering a new campaign (different setting, her beauty causing more danger and passion; possibly show canon) (0219). Nothing about Aurael in this campaign has been changed; options offered: keep it paused, retcon Aurael here, or start a new campaign in its own repository. Awaiting the player's choice.
 
 ## Continuity Sheet (read before every turn)
 
