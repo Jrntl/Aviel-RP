@@ -10,7 +10,7 @@
 ## Transcript Status
 
 - **Status:** in progress
-- **Last checkpoint:** Exchange 0215, 2026-12-04T23:02:09Z
+- **Last checkpoint:** Exchange 0216, 2026-12-05T00:01:52Z
 - **Gaps:** none
 
 ---
@@ -4187,6 +4187,363 @@ Everything is saved. Say **Continue** for turn 8.))
 <!-- session resumed at 2026-12-04T22:40:46Z | marker-id: resume:850d3a83-966e-4ac5-847b-b1cda45f628b | machine restarted (boot id changed); the capture hook kept recording -->
 
 <!-- context compaction (auto) at 2026-12-04T22:43:46Z | marker-id: compaction:d51c5fa9-d565-5f32-a8e4-1c51c4aa2c78:2026-12-04T22:43:46Z | later exchanges were captured by hook, not copied from context -->
+
+#### Exchange 0216
+<!-- exchange: 216 | id: ea6af074-2763-478f-9f37-b84b2808e07d | kind: transcribed | label: unverified | sha256: e0e0bad3dc1ca9e1c8eff3ba335e911e9039c1a68508b4b080a760adab06d949 | time: 2026-12-04T23:03:23Z -->
+
+**Player:**
+
+> Continue
+
+**GM:**
+
+**Rolls (open)**
+- Jon, after her answer: d100 **29** (1–50 he holds his line: he holds her and kisses her, nothing more; 51–100 he gives way). **He holds his line.**
+- The road, days 209–210 (several days of travel; an event on 70 or less): d100 **76**. **No event.**
+- Reaching Moat Cailin: d6 **2** (1–3 the evening of day 210; 4–6 midday on day 211). **Evening, day 210.**
+- The garrison's manner: d100 **21** (1–30 hostile; 31–70 wary; 71–100 friendly). **Hostile.**
+- News from the south at the Moat: d6 **3** (1–2 only that Robb reached Riverrun; 3–4 Riverrun, and the Lannisters coming east; 5–6 both, and talk of a king). **Riverrun, and the Lannisters coming east.**
+- The captain's terms: d6 **1** (1–2 Jon's sword and the letters given up, both held till word comes back from Riverrun; 3–4 the letters sent on by his own rider, Jon to wait; 5–6 Jon may pass, she and the ki-rin may not). **Sword and letters, held till word from Riverrun.**
+- Off-screen (GM-only): rolled and recorded in `secrets/`.
+
+---
+
+**JON**
+
+"You're wrong," she said.
+
+She didn't say it crossly. She said it the way she told Gage the stew wanted salt: as a plain fact that somebody had to mention.
+
+Jon said nothing. He wasn't sure he could have.
+
+"You said you've got nothing." Her eyes were a hand's breadth from his, and their light lay gold across his face. "That's wrong. You've got me."
+
+She frowned, as if that had come out too small, and tried again.
+
+"All of me. Not a bit of me. All of it. You've had all of me since—" She stopped and thought about it honestly, the crease back between her brows. "I don't know since when. Since the Wall. Before the Wall. It doesn't matter since when. You can't lie there and say there's nothing in the whole world that's yours when I'm right *here*. It isn't true. And I don't let people say things that aren't true. Not about you."
+
+The frogs roared. He lay under the cloak and looked at her.
+
+"And it wasn't a trade," she said. She was going on now, the way she did once she'd started, as if the words had been stacked up behind her teeth for three days and somebody had pulled out the bottom one. "You said *give back*. Like I gave you something and now you owe me for it. Like it was bread at the market and you hadn't got the coin. It wasn't like that. I didn't give you anything. We *did* it. Both of us. I wanted to. I said so." The colour came up in her face; he felt its warmth on his chin before he saw it. "I said so lots of times. You know I did."
+
+"I know."
+
+"So you can't owe me. You can't owe somebody for a thing they wanted." She seemed pleased with that, like a sum that had come out even. Then her face changed again.
+
+"And Ser Alliser doesn't decide what I am."
+
+It was the same plain voice, but it had gone low and steady, and her chin had come up.
+
+"He doesn't. He isn't allowed. Nobody is. I'm not a thing, Jon. I told you. I'm a person." She took another breath. "Rickon says I'm a witch. Conwy on the road said my bread was witch-bread. Ser Alliser said the other word. And I'm still not any of them. Saying a thing doesn't make it so. If it did, I'd be a witch by now. Rickon's said it ever so many times."
+
+He almost laughed. It caught somewhere in his chest and stayed there.
+
+"And anyway, he's wrong about the other part too." She lowered her voice, though there was nobody within a league but the frogs and a few herons. "We didn't do the baby part. So I'm still a maid." She paused, and a little doubt crept into her face, because she was honest even with herself. "Aren't I?"
+
+"Aye," Jon said. It didn't come out right at all.
+
+"There." She nodded against his arm, satisfied. "And nobody knows anything but us." She thought again. "And Aurael. And Ghost. But they won't tell."
+
+---
+
+*Still a maid.*
+
+He lay with that and looked past her at the black shapes of the thorn trees against the stars. There was no moon.
+
+By the septons' reckoning, she was. By the reckoning of every lord in the Seven Kingdoms who had ever counted such things on his daughters' behalf, she was a maid, and would be one on her wedding night, whoever she wed. It was a narrow thing to hang a woman's name on. But it was what the world hung it on, and they had kept it between them. He had kept it.
+
+And by the reckoning of any man who had seen them in the alder hollow, she would be the word Thorne had used, and no septon living would argue with him.
+
+That was the thing. He had known it all along without putting it into words, the way you know there's a step in the dark before your foot finds it. A maid's name wasn't only a thing of her body. It was a thing that was *said*. A highborn girl had a lord father to say it for her, and brothers with swords to make men unsay the rest. Sansa had that. Arya had it. If any man in Winterfell had said of his sisters what Thorne had said of Aviel, Robb would have broken his teeth for him, and Jon would have held the man's arms while he did it.
+
+Aviel had no father. No brothers. No house, and no name but the one she had told him by the fire that first night: *just Aviel*. At the Wall the Old Bear had made a law that any man who laid a hand on her without her leave would hang for it. There was no Old Bear here. There was a road, and a war at the end of it, and camps full of men who had never heard of his law and wouldn't have cared if they had. What was said of her was all she had to stand on. It was all the dower she would ever bring to anyone.
+
+And the only man in the world to speak for it was a bastard. A man whose own name was a thing that had been said about a woman.
+
+The thought came, and for once he didn't turn his face from it. *Snow.* His mother had been somebody's daughter once, whoever she was. His father had never spoken of her: not her name, not her house, not whether she lived. Jon couldn't remember a time when somebody hadn't been guessing at her. A fisherman's girl. A tavern wench. A lady of some house that ought to have known better. He had heard every guess there was, and he had heard what men called her in between the guesses.
+
+He would not make Aviel into that. Not with a babe, and not with talk. Not on this road. Not ever.
+
+Under that lay something uglier, a thing he wouldn't have said aloud to anyone living. Some day she might stand before a heart tree, or in a sept before the Seven, beside some other man. A man with a name and a roof to give her. And that man would look at her, and wonder, or be told.
+
+His hand had closed on her arm again. He hadn't felt it move. He made it open.
+
+She had felt it. She was looking at him.
+
+"You've gone all still again," she said. "Like at the barrow."
+
+"Aviel." He didn't know where to begin, so he began where he was. "You've no father here. No brothers. No house to say what you are. All you have is what men say of you."
+
+"Then they can say I'm a cook."
+
+"They'll say worse, if they know."
+
+"They won't know."
+
+"Men always know." He thought of the barracks at Castle Black, and of what men said there in the dark when they thought nobody was listening. "Not because anybody tells them. Somebody sees a thing and says it at a fire, and then it's said at every fire from here to Riverrun. That's what a camp is." He swallowed. "You're right. I've got you. You're right about that, and I was wrong to say otherwise, and I'll not say it again."
+
+Her face lit so suddenly it was like a shutter thrown open on a lamp.
+
+"That's *why*," he said, before she could speak. "Not because I don't want you. Because I've got you. And I'll keep you whole, if I can. I'll not have you made into talk at a fire, a night at a time, all the way down the road to Robb, and nothing at the end of it but a bastard who can't ask you anything."
+
+She drew breath to argue. He saw her draw it. He knew that breath.
+
+Then she let it out again, slowly, and didn't argue.
+
+"All right," she said.
+
+He waited for the rest of it. There was always a rest of it.
+
+"You decide." She looked a little surprised to hear it, as she had in the alder hollow on the morning after, with her hand in Aurael's mane. Then she seemed to try it on and find that it fit. "I don't understand all of it. The name part. But you do, and it matters to you. So it matters. You decide."
+
+He couldn't answer her.
+
+"But you have to stop thinking I'm sad," she said, rallying. "I'm not sad. I was happy all day. I'm happy now. I'm happy even while you're explaining things at me." She considered. "And you have to stop saying you've got nothing."
+
+"Aye."
+
+"Say it, then."
+
+"I've got you," Jon said.
+
+"There." One nod. The matter was closed.
+
+He kissed her.
+
+It wasn't like the alder hollow. It was slow, and it stayed where it was, and when it was done he didn't go on and she didn't ask him to. She only put her forehead against his and lay there breathing. Her eyes had closed. Through the lids he could still see their faint warm glow, like a candle behind a curtain.
+
+"Jon," she said, a long while later, more than half asleep.
+
+"Mm."
+
+"Thank you for holding still." A yawn took her. "It's very good of you. I don't like it at all."
+
+He laughed into her hair without a sound, until his chest shook with it and she grumbled at him for joggling her. Then she was asleep, all at once, the way she always went, with her face in the hollow of his throat and one hand fisted in his shirt.
+
+He held her, and lay awake, and listened to the frogs.
+
+*I've got you.* Not *mine*. She had told him at Queenscrown that she wasn't a thing for anyone to own, and she had been right. But *got*, the way a man has a friend at his back in a fight, or a hand in his on a dark stair. He thought he could live with being told he had that. He thought he could live a long time on it.
+
+Out past the thorn trees, a faint gold glow came up once and seemed to consider him. Then it went out again. It said nothing.
+
+---
+
+**AVIEL**
+
+She woke to the sound of Jon arguing with the bay.
+
+He wasn't losing, exactly. But he wasn't winning either. The bay had his ears flat and his mean eye rolled back, and every time Jon lifted the saddle he swung his quarters round, leaving Jon holding it in the air over nothing. The dun mare stood by with her bundles already on and watched them both, chewing.
+
+Aviel lay under the cloak with her chin on her hands and watched too. She didn't offer to help. Jon liked to do the horses himself.
+
+She thought about the name part.
+
+She had turned it over half the night in her sleep, the way she turned dough, and she still didn't understand it all the way through. Nobody in Baldur's Gate had ever said anything for her. She had never had a father to do it, or a house. She had never thought she needed one. She had her two hands, and her name, and her word, and nobody could take those away by saying things at a fire.
+
+But Jon thought it mattered. And Jon knew about Westeros the way she knew about bread. She didn't take his word about bread. She took it about lords.
+
+*You decide,* she had said. That made three times now. Each time it had been easier. And each time it had felt like putting down a pot she hadn't known she was carrying, a big heavy one full right to the brim, carried so long she had stopped noticing that her arms ached.
+
+That surprised her. She had always carried her own pots.
+
+The bay swung round again. Jon said something short and Northern to him. Aurael was lying among the thorn trees with her legs folded under her like a deer's. She lifted her head and looked at the bay. The bay went still all at once, stayed still, and let Jon put the saddle on.
+
+"Thank you," Jon said to the ki-rin, very stiffly.
+
+*You are welcome, wolf.*
+
+Aviel put her face down on her hands and laughed into the cloak.
+
+---
+
+They rode on south into the last of the wet country.
+
+There was more water than land now. The road on its raised bank was the only dry thing for miles, a long grey line laid across the marsh as if someone had drawn it with a finger. Reeds stood higher than Jon on the bay on either side, and the wind made them hiss and lean and come back. There were birds everywhere: herons, and little brown birds that went up out of the reeds in whirring handfuls. Once a great flight of ducks came over, so low and so many that their wings sounded like rain on a roof.
+
+About noon Aurael grew bored, as she did, and stepped up onto the air.
+
+Aviel let her. She leaned forward with her fingers in the gold mane while the ki-rin went up and up in long easy turns, until Jon was a small dark shape on a grey thread and Ghost a white fleck behind him. Up here the wind was steady and clean and smelled of water and green things. The marsh went away in every direction, silver and green and brown, with the sky lying in it in pieces.
+
+To the south it changed. The green went dark and thick, nearly black, with trees in it again, and a white haze lay over all of it in long rags though the sun was out. That was the Neck. She could see where the road went into it.
+
+And where the road went in, something stood up.
+
+She narrowed her eyes. They were very far off, hardly more than dark stubs against the haze. But they weren't trees. They were too straight. She counted them, carefully, twice.
+
+"Three," she said.
+
+*Three,* Aurael agreed.
+
+"Old Nan was right."
+
+*Old Nan is very often right, I think,* said the ki-rin. *She is old enough to have been.*
+
+They came down in long turns and fell in beside Jon again, and she told him. He looked south along the road for a long time, though he couldn't have seen anything from down here.
+
+"Tomorrow," he said. "Before dark, if the road holds."
+
+She nodded. Then something else came to her. She looked up at the sky, which was blue and empty with no moon in it, and counted on her fingers on the mane.
+
+"It's the dark of the moon," she said. "Tomorrow night, or the next. Benjen will have the door open at the Nightfort."
+
+Jon didn't say anything for a moment. Then he said, "Aye."
+
+She thought about Lida and Morning, safe in the Gift now, and about the ones still waiting in the dark on the other side. She thought about Benjen standing at the door in his black with a torch. She hoped there were lots this time. She hoped none of them had to be carried.
+
+She didn't say any of that. When she looked at him he was already looking at her, and he nodded once, as if she had.
+
+That night they camped on the road itself, on the raised bank, because there was nowhere else dry. She lay down against him under the cloak with her back to his chest. He put his arm over her and held still. She didn't ask him anything. She found his hand in the dark, drew it down and held it over her heart, and that was all she did, and she went to sleep like that.
+
+---
+
+**JON**
+
+"At the Moat," he said in the morning, tightening the dun's girth, "let me do the talking."
+
+He had braced himself for an argument. He had his reasons ready: the war, men behind walls with nothing to do but be afraid, lords' captains who would sooner hang a crow than ask a question.
+
+"All right," she said.
+
+He looked round. She was sitting on Aurael's back with her kerchief tied on and her hands folded on the gold mane, looking at him with perfect patience.
+
+"All right," Jon said, after a moment, and swung up.
+
+---
+
+They came to Moat Cailin a little before sunset on the second day out of the thorn trees, with the sun going down red on their right hand over the reeds.
+
+The road came up out of the last of the wet onto a low shelf of firmer ground, and there were the ruins.
+
+From Old Nan's telling he had expected more. As they came closer he thought there was less. Then there was more again, much more, until it was too much to take in at once. Great blocks of black stone lay tumbled through the bog on either side of the road where a wall had once stood, each one as big as a crofter's cottage. They were sunk to their shoulders in the mud and furred with moss and pale lichen, and reeds grew thick between them. There had been a wall, and a castle inside it. It had gone down into the marsh a stone at a time, over more years than anybody could count, until there was only this.
+
+And the three towers.
+
+One was squat and thick. It sat astride the road where the road went on south onto the causeway, so that nobody could pass without going under it. Another stood off to the west and leaned so far out of true that it looked about to topple into the bog. He supposed it had looked like that for longer than anyone had been alive. The third was taller and thinner than either, and its top was broken off jagged, like a snapped stick.
+
+There was smoke from cookfires. A grey direwolf on a white field flew from the squat tower, stirring in the evening wind. There were men on the stones.
+
+He saw something else as they rode in, and it took him a while to understand it. Every slit and window in the three towers looked south, out over the causeway and the black-green forest of the Neck. On the north side there was nothing at all: no gate, no ditch, no wall. Only the fallen stones, the bog between them, and a road running up as open as a hand.
+
+*What about from the north?* she had asked him two days ago, and laughed at him all afternoon when he had no answer.
+
+Here was the answer. Nobody had ever bothered.
+
+"It's facing the wrong way," she said quietly beside him.
+
+"It's facing south. That's where the armies come from."
+
+She looked at the towers. "Not always," she said. Then she looked a little surprised at herself, and didn't explain.
+
+A horn blew from the squat tower: one long low note that went away over the marsh and came back.
+
+Men came out among the stones. By the time Jon, the dun mare, Ghost and the ki-rin were within a long bowshot of the tower, a score of crossbows were pointed at them over the fallen blocks, and every one of them was pointed at Aurael. He had asked the ki-rin to walk in on the road rather than fly. *Let them see you coming slowly,* he had said, and she had answered, *That will not help, wolf, but I will walk.*
+
+*They are afraid,* she said in his head now, unmoved.
+
+"I know," Jon said under his breath.
+
+Someone had driven a line of sharpened stakes across the road below the tower, slanting outward toward the north, with a gap in the middle wide enough for one horse. Behind the stakes stood a dozen men with spears. They wore black surcoats over their mail, and on the black was a white sun in splendour: Karstark. A brazier burned in an iron basket on a pole at the gap.
+
+One man came out through the gap and stood in the middle of the road. The spears followed him and stood behind.
+
+He was a thickset man of fifty or so, short in the leg and broad in the body. His wide face was burned dark by the long summer, and his close-cropped beard had gone the colour of iron. His nose had been broken once and set by someone who didn't much like him. He had an axe through his belt, and he stood with his thumbs hooked beside it and watched them come up, without any hurry.
+
+"That's far enough, crow."
+
+Jon drew rein a spear's length short of the stakes. The bay stamped. Ghost stopped at the bay's shoulder and stood there silent, head low, every hair along his back on end.
+
+"I'm Jon Snow, of Winterfell," Jon said. "Lord Eddard Stark's son. I ride for the Lord Commander of the Night's Watch, with his letters to my brother."
+
+"I know who you say you are."
+
+The man looked at Ghost for a long time.
+
+"That's a Stark wolf," he said at last, grudgingly. "I'll give you that. Lord Robb's was grey."
+
+"His name is Ghost."
+
+"I don't care what its name is." The man's eyes went past Jon, stopped, and stayed. All the men behind him were looking at the same thing, and had been since the ki-rin came up out of the reeds. One of them spat over his shoulder. Another had gone white about the mouth and was holding his spear as if he meant to climb it. "And that? What's that?"
+
+"Her name is Aurael," Jon said. "She's the lady's."
+
+"And the lady?"
+
+"The lady Aviel. Under the Lord Commander's protection. My brother asked for her to come to him with me."
+
+"Did he." It wasn't a question. "I've heard nothing of it. A rider came through from Winterfell a moon back, going south. He said the Old Bear was sending Stark's bastard down with letters, when he could spare him. He said nothing about *that*." He jerked his chin at Aurael. "My name's Harrock. I hold the Moat for Lord Robb and for my lord of Karhold, and nobody goes past me down that causeway unless I know the reason."
+
+One of the spearmen behind him leaned to the man beside him and said something, not quietly. Jon heard *crow*, and *if that's what they're giving crows now*, and then the rest of it: about her, and what she was for, and what the man would do with the black if it came with one like that.
+
+Jon didn't decide to move. He found that the bay had stepped forward between her and the stakes, that his hand was on his sword hilt, and that his voice was coming out cold and quiet, in a way he had only ever heard from his father.
+
+"You'll keep a civil tongue about the lady."
+
+The spearman grinned at him. Behind the grin his eyes went to Ghost and away again.
+
+*Mine.* The word was there before he could stop it, hot and plain as a coal. He knew it was wrong. She had told him so at Queenscrown. It was there all the same.
+
+Harrock hadn't turned his head. "My men'll say what they like on my road, crow," he said. "Take your hand off that."
+
+Jon didn't take his hand off it.
+
+Behind him he felt more than heard her shift on Aurael's back. He waited for her to say something. She always said something. She would tell the spearman his manners wanted mending, or ask him his name, or offer him bread out of Gage's sack.
+
+She said nothing.
+
+Harrock looked past Jon at her, up and down, slowly.
+
+"You're the witch, then," he said. "The one who puts boys' bones back with her hands. They talked of nothing else at Winterfell when we mustered."
+
+"I'm not a witch," she said politely. "I'm a cook."
+
+Then she shut her mouth, looked at Jon, and waited.
+
+With a queer turn in his chest, he understood that she was letting him talk. She had said she would, and she was doing it, here, with a score of crossbows on her and a man saying filth about her ten feet off. She sat very straight on the ki-rin's back with her hands folded on the gold mane. Her eyes had come up bright, and she was looking at him and nobody else.
+
+He made himself take his hand off the hilt.
+
+"What word from my brother?" he said.
+
+Harrock grunted. "Lord Robb's at Riverrun with the Tullys. A rider came up the causeway four days since, going north. And old Lord Tywin's over the Golden Tooth and coming east, they say, with twenty thousand at his back." His eyes came back to Jon's. "So you'll forgive me, crow, if I'm careful who goes down that road."
+
+"Then let us pass, and I'll be at Riverrun the sooner."
+
+"With the Old Bear's letters."
+
+"Aye."
+
+"I know what's in the Old Bear's letters." Harrock spat into the road, neatly, not quite at the bay's feet. "All the North knows. He's letting wildlings through the Wall and giving them the Gift, and now he wants Lord Robb's seal on it. My lord's grandsire died in the Gift with a wildling's axe in him. You know that, crow? And now a Stark's bastard comes riding down off the Wall with the Old Bear's letters in his saddlebags and a witch on a horned horse to sweeten them." He shook his head slowly. "No."
+
+The sun was just on the reeds now. The shadows of the stakes lay long and black across the road and reached nearly to the bay's hooves. Up on the stones a crossbowman shifted his feet, and the small sound carried.
+
+"So here's how it'll be," said Harrock. "You'll give me that sword, and those letters. And you'll bide at the Moat as my guest, you and your wolf and her, till I've sent to Riverrun and had my answer. If Lord Robb wants his father's bastard and the Old Bear's letters, he'll say so, and you'll have the lot back, sword and all, and my pardon with them. If he doesn't—" He shrugged. "Then you'll be glad you were somewhere safe when he said it."
+
+"How long?"
+
+"A rider to Riverrun and back? Eight days there if he spares nothing, and eight back. Half a moon. More, with the Lannisters on the roads." Harrock's mouth moved, not quite a smile. "We've beds. Of a sort. And she can cook, she says."
+
+Half a moon. The letters the Old Bear had put into his hand for Robb's. His sword in a Karstark's fist. And Robb at Riverrun with twenty thousand Lannisters coming east toward him, not knowing that his brother sat in a ruin in a bog, waiting on a Karstark's leave.
+
+The horses blew. Ghost hadn't moved. Somewhere out in the marsh behind them a bittern boomed once, like someone blowing across the neck of a jar.
+
+Harrock held out his hand, palm up.
+
+"Your sword, crow," he said. "Hilt first."
+
+---
+
+((Chapter 009 · turn 8 of about 8–12 · day 210, 2nd moon, 30th day))
+
+((OOC: I found one slip of my own in turn 7, for you to rule on when it suits you.
+
+- **H39:** on night 206 they camped "under a half moon". New moons fall about days 150, 180 and 210, so on night 206 the moon was a thin waning crescent that rose late in the night.
+- **Recommended fix:** "with the road below and the marsh going away silver under a half moon" becomes "with the road below and the marsh going away dark under the stars".
+
+I've also added records for Moat Cailin and for Harrock, the Karstark captain who holds it.))
+
+<!-- /exchange 0216 -->
+
+<!-- session resumed at 2026-12-05T00:01:21Z | marker-id: resume:da879aa7-2032-439a-bf79-09296b822180 | machine restarted (boot id changed); the capture hook kept recording -->
 
 ---
 
