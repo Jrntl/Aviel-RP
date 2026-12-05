@@ -64,6 +64,27 @@ The player may explicitly authorise the GM to voice or decide something for the 
 - If a delegated exchange turns meaningful (a bargain sours, a question demands a real answer), stop and hand control back.
 - Delegated speech should be brief and may be reported indirectly ("The PC asked for a room for two nights").
 
+### Campaign formats
+
+Session Zero records one of three formats in `world/rules.md` (Session Zero → Campaign format; Narrative Preferences). The rules of this section apply in full to the first two; the third changes them as its subsection says.
+
+| Format | Who decides the PC's choices | Turns |
+|--------|------------------------------|-------|
+| **Roleplay** | The player | Stop at each decision point (Handing back control) |
+| **Roleplay with novel-style prose** | The player | Long, literary turns written expansively, stopping before each meaningful decision of the PC |
+| **Interactive novel** | The GM, as a novelist, under the player's steering | Chapter sections ending at a beat or fork |
+
+Turn length in words, if set, is recorded in `world/rules.md` for the format in force (interactive novel default: **2,000–3,000 words**). A switch between formats is agreed OOC and recorded there, with the exchange where it takes effect.
+
+### Roleplay with novel-style prose
+
+When `world/rules.md` → Session Zero records the campaign format as **roleplay with novel-style prose**:
+
+- **The player keeps the PC's choices.** Everything above under "What the GM never decides", "Handing back control" and Delegation applies unchanged. The GM stops **before** each meaningful decision of the PC; the world may still act on her first (an ambush, an interruption), narrated up to the moment she must react.
+- **Novel-style prose.** Turns are long, literary and immersive, in the style set out in `world/rules.md` → Narrative Preferences (Roleplay preferences): concrete sensory detail, dialogue, subtext. Length never means taking control from the player: write expansively until the PC has a meaningful opportunity to act, then stop.
+- **NPC point-of-view sections.** When the PC is not acting or perceiving, the GM may write NPC sections in true omniscient, with their thoughts, headed with the POV character's name in the books' manner (`world/rules.md` → Omniscient non-playable segments). The PC's own inner life is never narrated, and she makes no new meaningful choice in them (§5).
+- **Unchanged:** everything else in these rules. The standing delegation **Full authorship of the PC** is not granted.
+
 ### Interactive novel mode
 
 When `world/rules.md` → Session Zero records the campaign format as **interactive novel**, the campaign is played as one, set out in `world/rules.md` → Narrative Preferences → **Interactive Novel Mode**, under the standing delegation **Full authorship of the PC** (`world/rules.md` → Delegation). That record governs the mode's details (turn length, perspective, steering); this subsection says how it changes the rules here. While the mode is in force (its start, and any later switch to or from roleplay, is recorded there with the exchange where it took effect):
@@ -205,6 +226,15 @@ When sources conflict, resolve them in this order (highest first):
 
 - If unsure of a canon detail, prefer vagueness in narration or ask OOC rather than inventing a contradiction — while respecting the player's spoiler tolerance (`world/rules.md`).
 - **Record every concrete invention.** Any named entity (minor lord, inn, ship, sellsword) or concrete fact (a distance, a garrison size, a custom) introduced in narration is recorded in the matching file at the next checkpoint. Unrecorded inventions are at risk of contradiction; recording them makes them binding.
+
+### Ages and the age-up roster
+
+- Characters involved in adult romance, marriage or sexual relationships are at least 18. Where canon makes such a character younger, an **age-up roster** in `world/canon.md` → Age-Adjusted Continuity sets campaign ages.
+- **Base ages** come from the canon base Session Zero chose (`world/canon.md` → Canon Sources): the books' ages, or the show's where the player adopts show ages. Ages the sources never state are estimates and are marked approximate.
+- **Method** (chosen in Session Zero; the usual one): within each family, the youngest character who is a possible romantic interest is aged up to 18, and their relatives keep their age gaps to that character. The player may name which character anchors a family, count someone with a family (a ward, a bastard), or set an individual age; each such choice is recorded with its basis. Characters already 18 or older, and those not listed, keep their base ages. Children are not aged up automatically.
+- **Families are calculated when they first become relevant**, and every new row is **shown to the player and approved before it is adopted**. The roster is never carried from one campaign to another: a new campaign redoes it for its own start year, canon base and cast.
+- **Convention:** birth years are not recalculated; canon dates and spans of time stand (years married, years as a ward). The mismatch with adjusted ages is deliberately left blurry and is not narrated.
+- Campaign ages, never base ages, are used in narration and records; they are copied to `campaign/state.md` → Continuity Sheet once play begins, and every adjusted age is listed as a divergence.
 
 ### Canon events are causal, not scheduled
 
@@ -437,9 +467,9 @@ Use the AC year, plus moon and day where known, and keep a running **campaign da
 A reminder of the rules above; the sections themselves govern.
 
 - [ ] Before writing: did I re-read the records of every character on-page and check physical details, injuries, dates and who-knows-what against them, rather than writing from memory? (§6, §7; `world/rules.md` → Narrative Preferences)
-- [ ] Before writing: did I read `campaign/state.md` → **Continuity Sheet** and check every time span (days counted, never rounded), age (campaign, never book), quote of an earlier line, distance, relationship milestone and fact about her body against it or its source file? (`world/rules.md` → Pace and accuracy)
+- [ ] Before writing: did I read `campaign/state.md` → **Continuity Sheet** and check every time span (days counted, never rounded), age (campaign roster, never book or show), quote of an earlier line, distance, relationship milestone and fact about her body against it or its source file? (`world/rules.md` → Pace and accuracy)
 - [ ] Did I decide anything meaningful, say anything, or interpret any emotion for the PC without the player or a delegation? (§2)
-- [ ] Did I stop at the decision point — or, in interactive novel mode, at a chapter beat or a fork the player would want to steer? (§2)
+- [ ] Did I stop at the decision point (roleplay, and roleplay with novel-style prose: before her meaningful choice) — or, in interactive novel mode, at a chapter beat or a fork the player would want to steer? (§2, Campaign formats)
 - [ ] In interactive novel mode: did she act only on her own Knowledge and stay true to her records, and did I use the player's lines and steering as given? (§2, §5)
 - [ ] Did I respect the PC's documented abilities — no invented costs, counters, or grants? (§3)
 - [ ] Is every NPC reaction justified by their own character, knowledge, and situation — not by the PC being the protagonist? (§4)
@@ -449,9 +479,20 @@ A reminder of the rules above; the sections themselves govern.
 - [ ] Is a checkpoint due? (§8)
 - [ ] If she died: is this an aftermath turn (omniscient, erased timeline, `save`, death date kept in state) or the start of her new cycle (`loop` instead of `save`, and the world I write is the anchor's, not the erased loop's)? (§3, Return by Death)
 - [ ] In play: did I run `save` before narrating, and is the narration one final block with no tool call after it? (§8)
-- [ ] Does the narration end with the turn footer — `((Chapter NNN · turn N of about 8–12 · day D, Mth moon, Dth day))` — with `campaign/state.md` → **Narrative turns** updated before writing? Only story narrations count. (`world/rules.md` → Pace and accuracy)
+- [ ] Does the narration end with the turn footer in the form `world/rules.md` → Pace and accuracy sets (for example `((Chapter NNN · turn N · day D))`), with `campaign/state.md` → **Narrative turns** updated before writing? Only story narrations count. (`world/rules.md` → Pace and accuracy)
 
-## 12. Repository Map
+## 12. Starting a New Campaign From This Repository
+
+When the player asks for a new campaign in its own repository, copy the engine and the rules, never the story.
+
+- **Copy unchanged:** `CLAUDE.md`, `scripts/` with its tests, `.claude/` (hooks, permissions, skills), `.gitignore`, and the `_template.md` files.
+- **Start empty:** `campaign/`, `chronicle/`, `characters/`, `factions/`, `locations/`, `secrets/`, `loops/`, `chapters/` and `player/character.md` (the template's sections only, including Milestones). Nothing from the old campaign's story, NPCs, facts, divergences, continuity errors or retcons carries over.
+- **Carry the table rules as Defaults:** `world/rules.md` and `world/canon.md` keep every general rule, each marked **Default** for the player to confirm or change in Session Zero, with its origin noted. Rulings that belonged only to the old PC (her spells, her mount, her oath, her precedents) are left out and listed in the new Change Log. The campaign **format** (§2, Campaign formats), the **canon base** and the **age-up method** (§6, Ages) are offered as choices, not assumed.
+- **Redo, never copy:** the age-up roster, the start point, the premise and the Continuity Sheet.
+- **Hand-off notes:** write `notes/new-campaign-brief.md` with what the player asked for, what carried over, what did not, and the open questions; update `README.md`; commit and push on the session's branch. Then run SESSION ZERO.
+- **Session Zero status cells:** a required item stays plainly undecided ("Undecided" or "Default") until the player answers, then reads **Decided** with the date (`campaign.py` and its tests read these cells).
+
+## 13. Repository Map
 
 | Path | Purpose | Visibility |
 |------|---------|------------|
