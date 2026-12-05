@@ -15,12 +15,17 @@ Great blocks of black stone, each as big as a crofter's cottage, lie tumbled and
 
 - A line of sharpened stakes across the road below the squat tower, slanting north, with a one-horse gap and a brazier in an iron basket on a pole (day 210).
 - A horn on the squat tower.
+- The garrison names the towers: the **Gatehouse** (the squat tower: a long guardroom with straw on the ground floor; a windowless salt-fish storeroom with a barred plank door at the stair's second turn, where she sleeps; a flat roof with a broken parapet) and the **Drunkard** (the leaning tower, where the fever-sick lie).
+- The yard: trampled mud and old paving among the fallen blocks, cookfires; Pots's great iron pot in the lee of the Gatehouse; no oven. Stores: barley, oats, salt pork, salt cod; eels from traps in the bog.
 
 ## Notable People
 
 | Character | Role |
 |-----------|------|
 | Harrock | Karstark captain of the garrison |
+| Pots | one-eyed garrison cook with a burned, twisted hand |
+| Skeff (named in records only) | tall thin spearman with a gap in his teeth and a braying laugh; spoke filth about her at the stakes (day 210) |
+| Gerren, Tobbin | garrison men down with marsh fever ('the shakes') in the Drunkard |
 
 ## Travel and Communication
 
@@ -30,7 +35,7 @@ Great blocks of black stone, each as big as a crofter's cottage, lie tumbled and
 
 ## Current Conditions
 
-Held for Robb with orders to let no one down the causeway without a known reason. News at the Moat (day 206 rider): Robb at Riverrun; Tywin over the Golden Tooth coming east with about twenty thousand. Hostile to the Old Bear's envoy and to her (roll 21).
+Held for Robb with orders to let no one down the causeway without a known reason. News at the Moat (day 206 rider): Robb at Riverrun; Tywin over the Golden Tooth coming east with about twenty thousand. Hostile to the Old Bear's envoy and to her (roll 21); wary from day 213 (Torgan vouched). Marsh fever ('the shakes': fever, then cold, then fever) takes somebody every summer in the Neck (Pots).
 
 ## Secrets (GM-only)
 
@@ -40,4 +45,5 @@ See `secrets/secrets.md` → Off-Screen Developments (day 176 garrison; day 210)
 
 | Chapter | Event |
 |---------|-------|
+| 009 | Days 210–214: Jon's sword and letters held; she cooks for the garrison; a storm (day 212); Torgan's levies (213–214); 'Let them see' on the Gatehouse roof (night 214) (exch. 0217) |
 | 009 | Day 208 Jon: 'Three towers left standing, Old Nan used to say… No army's ever taken it from the south.' Day 210 evening: Jon and Aviel arrive from the north; Harrock demands Jon's sword and the letters (exch. 0216) |
