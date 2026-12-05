@@ -124,6 +124,7 @@
 - **Tone preferences (decided 2026-11-30):** Mature, taking its inspiration from the books: a dark and grim world full of peril and lust, and the narration should reflect that. The full range of ASOIAF's mature and darker subject matter, unsanitised where narratively relevant: brutal violence, warfare, injuries, torture, executions, political coercion, slavery, manipulation, exploitation, abuse, trauma, sexuality, nudity, seduction, romance, jealousy, luxury, sensuality, pleasure, humour and affection. Adult, unsoftened and character-driven, not unrelenting misery or shock for its own sake.
 - **Sexual content (decided 2026-11-30):** Depicted on-page in literary rather than graphic language. Anatomical description of the sex act, explicit language for genitals, and step-by-step mechanics are left out. This limit is the GM's own, not a table preference.
 - **Player-supplied explicit text (decided 2026-11-30):** The player may supply explicit text written elsewhere; it is saved verbatim as player input and, if the player adopts it, becomes campaign continuity by retcon. The GM does not continue, expand, rewrite or summarise such text explicitly; records refer to it in plain terms.
+- **Sexual encounters: narrate, then stop (decided 2026-12-04, OOC exch. 0195):** When a sexual encounter happens in play, the GM narrates as much of it as the Sexual content limit above allows, in literary language and in full sensual detail, and ends the turn at the point where going further would cross that limit. The GM does not fade to black, skip past the encounter, summarise the rest or jump to afterward. The player then either steers from that point (the GM continues within the same limit) or brings back text written elsewhere, which is handled under Player-supplied explicit text, above. The stop is a natural turn ending (Interactive Novel Mode); the turn counts as a narrative turn and carries the turn footer.
 
 ## Canon and Spoilers
 
@@ -154,6 +155,14 @@
 - **Record check before every turn:** before writing, re-read the records of every character on-page and check every physical detail (eyes, hair, height, injuries), every date and every "who knows what" against them. Never write such details from memory. (Aeralith's chapter 013 opened with six slips, all from writing from memory.)
 - **Pacing:** every turn moves **at least one relationship and at least one plot thread** forward. The world acts on its own; no stretches where nothing happens.
 - **The PC's appearance is a focal point** in every turn in which she is seen, as recorded in `player/character.md`, never muted or toned down.
+
+### Pace and accuracy (decided 2026-12-04, player, chapter 009, OOC after exch. 0185 and exch. 0189)
+
+- **Continuity sheet before every turn:** before writing any narration, read `campaign/state.md` → **Continuity Sheet** and check every time span, date, age, quote of an earlier line, distance, relationship milestone and fact about her body in the turn against it, or against the file it cites. Never write these from memory. Count days for every "ago"; never round to "a fortnight" or "a moon". The sheet was built from a survey of every correction made in chapters 001–009; the GM keeps it current at every checkpoint (new key days, milestones, distances, ages) and adds each chapter's recurring slips to it when the chapter closes.
+- **Turn footer on every narration:** every narration ends with a one-line OOC footer, inside the final block: `((Chapter NNN · turn N of about 8–12 · day D, Mth moon, Dth day))`. *N* counts only narrative turns in the current chapter: exchanges whose GM response is story narration. OOC exchanges, table commands and agent hand-backs are not counted. The running count and its exchange numbers are kept in `campaign/state.md` → **Narrative turns**, updated before each narration.
+- **Chapter length:** about 8–12 narrative turns. When the count nears that range, the GM suggests a closing beat OOC in the footer.
+- **Unchanged by choice:** per-turn bookkeeping stays as it is, since lighter bookkeeping risks stale records; turn length stays 4,000–6,000 words, since shortening would save time without improving quality or accuracy.
+- **Not session memory:** these rules live here, in `CLAUDE.md` §11 and in the play skill, so that any new session applies them without relying on an earlier conversation.
 
 ### Romance (decided 2026-11-30)
 
@@ -235,3 +244,5 @@
 | 2026-11-30 | Magic: radiant energy is especially effective against the undead (wights), not against the Others; wights count as undead for her Divine Smite and Divine Sense (Magic and the Supernatural → Notes). | Player (OOC, chapter 001, exchanges 0006–0007) |
 | 2026-11-30 | Return by Death: aftermath turns after each death, exploring the erased timeline before her new cycle (Return by Death → Aftermath of a death). | Player (OOC, chapter 002, exchange 0031) |
 | 2026-12-01 | Other House Rules: feats by training (Healer with Aemon); milestone log. | Player (ch. 003) |
+| 2026-12-04 | Narrative Preferences → Pace and accuracy: the continuity sheet is read before every turn; every narration ends with the turn footer (narrative turn count); chapters run about 8–12 narrative turns; bookkeeping and turn length unchanged. | Player (ch. 009, OOC after exch. 0185; exch. 0189) |
+| 2026-12-04 | Content Boundaries → Sexual encounters: narrate as much as the sexual-content limit allows, then stop the turn there; the player steers from that point or brings back text written elsewhere (Player-supplied explicit text). | Player (ch. 009, OOC exch. 0195) |

@@ -7,7 +7,7 @@
 - **Status:** Alive
 - **Current location:** Winterfell
 - **First appeared:** Chapter 001
-- **Last appeared:** Chapter 008
+- **Last appeared:** Chapter 009
 
 ## Appearance
 
@@ -24,7 +24,7 @@ Per book canon.
 ## Motivations
 
 - **Current agenda:** (day 186, GM) Lord in Winterfell in Robb's name, with Ser Rodrik as castellan and Maester Luwin; Rickon; rides Tyrion's saddle; dreams of a golden light at a black gate.
-- **Agenda last updated:** Ch 008 end, day 186
+- **Agenda last updated:** Ch 008 end, day 186; ch. 009, day 198: has flown on Aurael; the Frey wards to come
 
 ## Loyalties and Allegiances
 
@@ -54,13 +54,21 @@ House Stark (and per book canon).
 | Knows | Her letter came while Mikken was still at work on the saddle (S7; confirms the row above): a page and a half in big wobbly letters, 'saddle' spelled three ways; the man in the Lower City who lost both legs to a cart and rode everywhere in a saddle with a back and straps, 'Faster than anybody. You should get one'; the snow from the top of the Wall, 'You should still climb. Just differently.' He keeps it under his pillow | Ch. 008, exch. 0159 (as corrected, S7) | 2 |
 | Knows (overheard) | Mormont's letter to Robb: the Greatjon shouting in the solar about wildlings in the Gift; Lord Karstark's grandfather died at wildlings' hands in the Gift; Robb: 'I believe him. My uncle signed it. Let the children through. We'll watch' | Ch. 008, exch. 0159 | 2 |
 | Knows (dream; its meaning unknown to him) | A crow with three eyes in a tree too tall to see the top of, calling his name; the Wall under the stars; at a black gate in a ruined castle on the Wall, a girl with hair like the morning and a horned golden creature at her back, looking into a dark forest where something pale between two pines looked back. The crow: 'She is a knot. In the river… The water goes round and round her, and comes back. I have watched it come back twice. I do not know why' | Ch. 008, exch. 0159 | 2 |
+| Knows | Day 197: Jon home with her and Aurael; Aurael is the horned gold creature of his dream at the black gate | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | She: 'I'm sorry. I didn't have enough… it still isn't enough for backs'; she spelled 'saddle' three ways ('Was it three?'); she was glad he rides | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Jon's news in Luwin's turret: thirteen dead burned at Castle Black's gate with cauldrons of oil; Mance Rayder's host on the Milkwater; children, mothers and old through the Nightfort; the Old Bear's three letters for Robb (the dead; men and food; consent under seal for the free folk in the Gift); Robb's letter and the Frey courtesies | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Told Jon and her the crow's words at supper; she did not know what they meant ('Is it a bad thing?') | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Day 198: rode Dancer round the yard for her; asked to fly; Aurael agreed ('you look like you'd be good at it'); Rodrik gave way on terms (Bell Tower height, inside the walls, three turns, her arms round him) | Ch. 009, exch. 0196 | 2 |
+| Knows | The flight: her 'Hold on with both hands' — the same words as the voice in his falling dream; Aurael's voice in his mind: 'Look up, little lord. Not down. Up, and out'; the castle and the North from above; he did not like the broken tower's high window and does not know why; he cried; his hands would not open after; she: 'You held on with both hands. Just like you promised' | Ch. 009, exch. 0196 | 2 |
+| Believes | 'Let them look. I've flown' (of the Frey wards to come) | Ch. 009, exch. 0196 | 2 |
+| Knows | Day 199: she promised to write every time there's a maester ('I like it wrong'); she kissed his cheek; Jon promised to come back this way; Rickon would not come down | Ch. 009, exch. 0199 | 2 |
 
 - **Does not know:** anything of Return by Death, her guide, the old gods' binding
 
 ## Relationship to the PC
 
-- **Attitude:** Curious
-- **Basis:** Saw her arrive
+- **Attitude:** Devoted; a boy's crush on her (one-sided, innocent; GM agreed with the player's suggestion, OOC exch. 0197)
+- **Basis:** went red to his ears at her 'good morning, Bran' (ch. 001); she healed him and slowed his fall in his dream; her letter under his pillow; she flew him (day 198)
 
 ## Secrets (GM-only)
 

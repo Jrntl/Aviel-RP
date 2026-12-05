@@ -437,6 +437,7 @@ Use the AC year, plus moon and day where known, and keep a running **campaign da
 A reminder of the rules above; the sections themselves govern.
 
 - [ ] Before writing: did I re-read the records of every character on-page and check physical details, injuries, dates and who-knows-what against them, rather than writing from memory? (§6, §7; `world/rules.md` → Narrative Preferences)
+- [ ] Before writing: did I read `campaign/state.md` → **Continuity Sheet** and check every time span (days counted, never rounded), age (campaign, never book), quote of an earlier line, distance, relationship milestone and fact about her body against it or its source file? (`world/rules.md` → Pace and accuracy)
 - [ ] Did I decide anything meaningful, say anything, or interpret any emotion for the PC without the player or a delegation? (§2)
 - [ ] Did I stop at the decision point — or, in interactive novel mode, at a chapter beat or a fork the player would want to steer? (§2)
 - [ ] In interactive novel mode: did she act only on her own Knowledge and stay true to her records, and did I use the player's lines and steering as given? (§2, §5)
@@ -448,6 +449,7 @@ A reminder of the rules above; the sections themselves govern.
 - [ ] Is a checkpoint due? (§8)
 - [ ] If she died: is this an aftermath turn (omniscient, erased timeline, `save`, death date kept in state) or the start of her new cycle (`loop` instead of `save`, and the world I write is the anchor's, not the erased loop's)? (§3, Return by Death)
 - [ ] In play: did I run `save` before narrating, and is the narration one final block with no tool call after it? (§8)
+- [ ] Does the narration end with the turn footer — `((Chapter NNN · turn N of about 8–12 · day D, Mth moon, Dth day))` — with `campaign/state.md` → **Narrative turns** updated before writing? Only story narrations count. (`world/rules.md` → Pace and accuracy)
 
 ## 12. Repository Map
 

@@ -4,9 +4,9 @@
 - **House / affiliation:** her own; Aviel's companion (called by *find steed*)
 - **Canon or original:** Original (a ki-rin, *Volo's Guide to Monsters*; see `player/ki-rin.md`)
 - **Status:** Alive (manifested in Westeros from dawn day 122)
-- **Current location:** Castle Black, with Aviel (dusk day 186; south with her and Jon at dawn day 187)
+- **Current location:** the kingsroad south, carrying Aviel (day 192)
 - **First appeared:** Chapter 008
-- **Last appeared:** Chapter 008
+- **Last appeared:** Chapter 009
 
 ## Appearance
 
@@ -22,8 +22,8 @@ Speaks aloud in any tongue and in the mind (telepathy 120 ft); calls her 'child'
 
 ## Motivations
 
-- **Current agenda:** (day 186) Keep her; south with her and Jon at dawn day 187; judge the people round her (likes 'the one with the wolf').
-- **Agenda last updated:** Ch 008 end, day 186
+- **Current agenda:** (day 192) Keep her on the road south with Jon; she approves of Jon (night 187 she looked at him and closed her eye; 'Go inside, wolf')
+- **Agenda last updated:** Ch 009, day 192
 
 ## Knowledge
 
@@ -43,6 +43,10 @@ Speaks aloud in any tongue and in the mind (telepathy 120 ft); calls her 'child'
 | Knows | Night 180, the parley ten paces from the watcher, beside her: all of it (her name, 'a cook', a far place, she died and woke under a white tree with a face; 'The tree-singers'; 'Sleep. For the land'; the dead are 'the land's'; she opened the wall because people were frightened; 'come to the wood when the white comes… what you can give'; her promise to come back and listen; 'We know what a promise is'). Her own words after: 'Child… You gave it your name' | Ch. 008, exch. 0172 | 2 |
 | Knows | Day 181: to Jon, 'I have kept her through worse than this'; flew her to the Milkwater and back before dark; circled the hill where three pale riders sat their dead horses half a league above the camp, and one lifted its face to her (N31); lay outside Mance's tent during the talk (Lord Eddard dead; the door kept by Benjen; the watcher's words; Mance's 'Don't go alone…'; his request and her promise to speak to the Stark for the free folk, S14) | Ch. 008, exch. 0176 (day 181) | 2 |
 | Knows | Days 182–186: the bread lesson at the Nightfort; the ride east; dusk day 186 at Castle Black, she goes south with Jon at dawn | Ch. 008, exch. 0176 | 2 |
+| Knows | Days 187–191: carried her south; lay across the holdfast doorway as a wall (night 187) and saw Jon lie down beside her; lay in the inn yard at Queenscrown through the storm ('I have been colder… Go inside, wolf') | Ch. 009, exch. 0184 | 2 |
+| Knows | Day 192: marked a grey-hooded man in Conwy's column who never looked at her, only at Aviel, and told Jon; 'I would know him anywhere'. Day 195: carried Jon and Aviel over the flooded ford and towed the garron | Ch. 009, exch. 0185 | 2 |
+| Knows | Day 197: Winterfell; Rodrik's horse reared at her; lodged in the godswood by Bran's leave | Ch. 009, exch. 0191 (as corrected, T1/J1/H1–H10) | 2 |
+| Knows | Day 198: carried Bran (strapped in his own saddle, Mikken's double girth) three times round Winterfell at Bell Tower height; spoke in his mind; lay by the heart tree at night | Ch. 009, exch. 0196 | 2 |
 
 ## Secrets (GM-only)
 
